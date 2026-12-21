@@ -1,0 +1,561 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "wetsvg sidecar",
+  "description": "Metadata for one SVG in images/ (SPEC §4.2). Law-independent: which prefixes exist is checked against config/laws.json, not here. All groups are always required. Fields that a fresh draft from `wetsvg sync` cannot know yet are optional until review_status is 'reviewed'.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "legal",
+    "source",
+    "semantics",
+    "commons",
+    "qa",
+    "relations"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "legal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "law",
+        "bwb_id",
+        "version_date",
+        "first_seen_version",
+        "location",
+        "official_id",
+        "caption_nl",
+        "sequence",
+        "appearances"
+      ],
+      "properties": {
+        "law": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]+$",
+          "description": "Prefix from config/laws.json."
+        },
+        "bwb_id": {
+          "type": "string",
+          "pattern": "^BWB[A-Z][0-9]{7}$",
+          "description": "BWBR for national regulations, BWBV for treaties, and so on."
+        },
+        "version_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Latest consolidation checked."
+        },
+        "first_seen_version": {
+          "type": "string",
+          "format": "date"
+        },
+        "removed_in": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Consolidation in which the image was gone from the law (SPEC §8)."
+        },
+        "location": {
+          "$ref": "#/$defs/location"
+        },
+        "official_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "As written in the law, e.g. 'A.1a'. Null when the law gives none."
+        },
+        "caption_nl": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Exact text from the law. Null when there is no caption."
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Order in the whole document."
+        },
+        "appearances": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Every place the raster appears, including the main one.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "location",
+              "sequence"
+            ],
+            "properties": {
+              "location": {
+                "$ref": "#/$defs/location"
+              },
+              "sequence": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "caption_nl": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "sha256",
+        "sources_path",
+        "pixel_size"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "sources_path": {
+          "type": "string",
+          "pattern": "^sources/[A-Z0-9]+/[0-9a-f]+\\.[a-z0-9]+$"
+        },
+        "pixel_size": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "width",
+            "height"
+          ],
+          "properties": {
+            "width": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "crop": {
+          "description": "Bounding box in source pixels, for composite parts.",
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "x",
+                "y",
+                "width",
+                "height"
+              ],
+              "properties": {
+                "x": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "y": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "width": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "height": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "semantics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "colors"
+      ],
+      "properties": {
+        "meaning_nl": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "meaning_en": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "category": {
+          "enum": [
+            "prohibition",
+            "mandatory",
+            "restriction",
+            "recommendation",
+            "information",
+            "light-configuration",
+            "day-mark",
+            "sound-signal",
+            "buoy",
+            "other"
+          ]
+        },
+        "colors": {
+          "type": "array",
+          "uniqueItems": true,
+          "description": "Palette names.",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          }
+        },
+        "text_content": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Text that is drawn as outlines."
+        },
+        "cevni_code": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "commons": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "categories",
+        "existing_files"
+      ],
+      "properties": {
+        "target_title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "categories": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "license_template": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "wikidata_qid": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^Q[1-9][0-9]*$"
+        },
+        "existing_files": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "title",
+              "relation",
+              "license"
+            ],
+            "properties": {
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "relation": {
+                "enum": [
+                  "imported-from",
+                  "supersedes",
+                  "equivalent",
+                  "related"
+                ]
+              },
+              "license": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "qa": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "authors",
+        "review_status",
+        "updated"
+      ],
+      "properties": {
+        "method": {
+          "enum": [
+            "hand",
+            "seeded",
+            "imported"
+          ],
+          "description": "Left out as long as there is no SVG."
+        },
+        "authors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "review_status": {
+          "enum": [
+            "draft",
+            "needs-review",
+            "reviewed",
+            "stale"
+          ]
+        },
+        "last_lint": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "passed",
+                "tool_version"
+              ],
+              "properties": {
+                "passed": {
+                  "type": "boolean"
+                },
+                "tool_version": {
+                  "type": "string"
+                },
+                "date": {
+                  "type": "string",
+                  "format": "date"
+                }
+              }
+            }
+          ]
+        },
+        "last_score": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "values",
+                "tool_version"
+              ],
+              "properties": {
+                "values": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [],
+                  "properties": {
+                    "blurred_ssim": {
+                      "$ref": "#/$defs/score"
+                    },
+                    "chamfer": {
+                      "$ref": "#/$defs/score"
+                    },
+                    "hausdorff95": {
+                      "$ref": "#/$defs/score"
+                    },
+                    "simplicity": {
+                      "$ref": "#/$defs/score"
+                    }
+                  },
+                  "minProperties": 1
+                },
+                "tool_version": {
+                  "type": "string"
+                },
+                "date": {
+                  "type": "string",
+                  "format": "date"
+                }
+              }
+            }
+          ]
+        },
+        "updated": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "relations": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "composite_parent",
+        "composite_parts"
+      ],
+      "properties": {
+        "composite_parent": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/basename"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "composite_parts": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/basename"
+          }
+        }
+      }
+    }
+  },
+  "if": {
+    "properties": {
+      "qa": {
+        "properties": {
+          "review_status": {
+            "const": "reviewed"
+          }
+        },
+        "required": [
+          "review_status"
+        ]
+      }
+    },
+    "required": [
+      "qa"
+    ]
+  },
+  "then": {
+    "properties": {
+      "semantics": {
+        "required": [
+          "meaning_nl",
+          "meaning_en",
+          "category"
+        ],
+        "properties": {
+          "meaning_nl": {
+            "type": "string",
+            "minLength": 1
+          },
+          "meaning_en": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "qa": {
+        "required": [
+          "method"
+        ],
+        "properties": {
+          "authors": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "location": {
+      "type": "object",
+      "minProperties": 1,
+      "description": "Place in the law. Extra string keys are allowed so that a location-parser plugin can describe a structure other than annexes and articles.",
+      "properties": {
+        "artikel": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "bijlage": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "section": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "paragraph": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "basename": {
+      "type": "string",
+      "pattern": "^[A-Z0-9]+-[A-Za-z0-9_]+-[A-Za-z0-9_]+(-[1-9][0-9]*)?$"
+    }
+  }
+}

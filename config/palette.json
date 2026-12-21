@@ -1,0 +1,29 @@
+{
+  "$comment": "Shared default palette (SPEC §5.1). Every hex is a TODO: take it from the reference, do not guess. Until it is filled in, the linter rejects the color. Format: lowercase #rrggbb.",
+  "colors": {
+    "red": {
+      "hex": "TODO",
+      "reference": "CEVNI (edition to be chosen) and the RAL number it refers to"
+    },
+    "blue": {
+      "hex": "TODO",
+      "reference": "CEVNI (edition to be chosen) and the RAL number it refers to"
+    },
+    "green": {
+      "hex": "TODO",
+      "reference": "CEVNI (edition to be chosen) and the RAL number it refers to"
+    },
+    "yellow": {
+      "hex": "TODO",
+      "reference": "CEVNI (edition to be chosen) and the RAL number it refers to"
+    },
+    "black": {
+      "hex": "TODO",
+      "reference": "CEVNI (edition to be chosen) and the RAL number it refers to"
+    },
+    "white": {
+      "hex": "TODO",
+      "reference": "CEVNI (edition to be chosen) and the RAL number it refers to"
+    }
+  }
+}

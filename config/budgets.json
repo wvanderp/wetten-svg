@@ -1,0 +1,16 @@
+{
+  "$comment": "Shared complexity budgets and score thresholds (SPEC §7.1, §7.2). \"TODO\" = to be calibrated on the first batch (SPEC §11). Add a class under \"classes\" to deviate from \"default_budget\"; a law can override any value in config/<PREFIX>/budgets.json.",
+  "default_budget": {
+    "max_elements": "TODO",
+    "max_path_commands": "TODO",
+    "max_decimals": 1,
+    "max_bytes": "TODO"
+  },
+  "classes": {},
+  "score_thresholds": {
+    "blurred_ssim": "TODO",
+    "chamfer": "TODO",
+    "hausdorff95": "TODO",
+    "simplicity": "TODO"
+  }
+}

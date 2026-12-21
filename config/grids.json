@@ -1,0 +1,9 @@
+{
+  "$comment": "Shared viewBox grid per image class (SPEC §5.2). \"TODO\" = undecided; the class list and grids come out of the inventory (SPEC §11). A law can override or add classes in config/<PREFIX>/grids.json.",
+  "coordinate_step": 0.5,
+  "classes": {
+    "square-sign": { "viewBox": "0 0 100 100", "stroke_widths": "TODO" },
+    "rectangular-sign": { "viewBox": "TODO", "stroke_widths": "TODO" },
+    "light-diagram": { "viewBox": "TODO", "stroke_widths": "TODO" }
+  }
+}

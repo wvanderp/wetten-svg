@@ -1,0 +1,24 @@
+{
+  "$comment": "Registry of laws (SPEC §1.2). Add a law by adding an entry here; no code change is needed. The string \"TODO\" marks a value nobody has decided yet.",
+  "laws": [
+    {
+      "prefix": "BPR",
+      "name": "Binnenvaartpolitiereglement",
+      "bwb_id": "BWBR0003628",
+      "baseline_date": "2026-06-17",
+      "url": "https://wetten.overheid.nl/BWBR0003628/2026-06-17/",
+      "commons_categories": ["Category:Diagrams of water transport signs in the Netherlands"],
+      "license_template": "PD-NL-Gov"
+    },
+    {
+      "$comment": "TODO commons_categories: look up the exact names of the Dutch road-sign diagram categories on Wikimedia Commons (SPEC §6.2).",
+      "prefix": "RVV",
+      "name": "Reglement verkeersregels en verkeerstekens 1990",
+      "bwb_id": "BWBR0004825",
+      "baseline_date": "2026-07-01",
+      "url": "https://wetten.overheid.nl/BWBR0004825/2026-07-01",
+      "commons_categories": ["TODO"],
+      "license_template": "PD-NL-Gov"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$comment": "RVV overrides of config/palette.json: road signs have their own reference (SPEC §5.1). Every hex is a TODO. Add further traffic-sign colors when the inventory needs them.",
+  "colors": {
+    "red": {
+      "hex": "TODO",
+      "reference": "NEN 3381 / CROW specification for road signs"
+    },
+    "blue": {
+      "hex": "TODO",
+      "reference": "NEN 3381 / CROW specification for road signs"
+    },
+    "green": {
+      "hex": "TODO",
+      "reference": "NEN 3381 / CROW specification for road signs"
+    },
+    "yellow": {
+      "hex": "TODO",
+      "reference": "NEN 3381 / CROW specification for road signs"
+    },
+    "black": {
+      "hex": "TODO",
+      "reference": "NEN 3381 / CROW specification for road signs"
+    },
+    "white": {
+      "hex": "TODO",
+      "reference": "NEN 3381 / CROW specification for road signs"
+    }
+  }
+}

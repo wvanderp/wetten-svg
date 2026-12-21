@@ -1,0 +1,25 @@
+{
+  "$comment": "BPR additions to config/palette.json: the signal-light colors (SPEC §5.1). Every hex is a TODO.",
+  "colors": {
+    "signal-red": {
+      "hex": "TODO",
+      "reference": "CEVNI (edition to be chosen), colors of signal lights on vessels"
+    },
+    "signal-green": {
+      "hex": "TODO",
+      "reference": "CEVNI (edition to be chosen), colors of signal lights on vessels"
+    },
+    "signal-yellow": {
+      "hex": "TODO",
+      "reference": "CEVNI (edition to be chosen), colors of signal lights on vessels"
+    },
+    "signal-white": {
+      "hex": "TODO",
+      "reference": "CEVNI (edition to be chosen), colors of signal lights on vessels"
+    },
+    "signal-blue": {
+      "hex": "TODO",
+      "reference": "CEVNI (edition to be chosen), colors of signal lights on vessels"
+    }
+  }
+}
