@@ -78,14 +78,22 @@ No change to the core tooling, the schema or the folder layout should be needed.
 │   ├── grids.json          # shared viewBox grid per image class (§5.2)
 │   ├── budgets.json        # shared complexity budgets and score thresholds (§7)
 │   └── <PREFIX>/           # optional per-law overrides of the three files above
-├── tools/                  # Python package `wetsvg` + CLI
+├── tools/
+│   ├── wetsvg/             # Python package `wetsvg` + CLI (§7)
+│   │   └── locations/      # location parsers: the shared default and per-law plugins (§1.2)
 │   └── seed/               # one-shot seed generators (§6)
+├── tests/                  # pytest, with fixtures for several laws
 ├── reports/                # generated (gitignored; published as a CI artifact or on Pages)
 ├── .github/workflows/
 ├── LICENSE                 # CC0-1.0 for images/ and sources/
 ├── LICENSE-tools           # MIT for tools/
+├── pyproject.toml          # package and tool config (uv)
+├── README.md
 └── SPEC.md
 ```
+
+Per-law config files are merged over the shared ones as a JSON merge patch (RFC 7396). The string
+`"TODO"` in a config file marks a value that has not been decided; the linter treats it as absent.
 
 ### 4.1 Filename grammar
 
@@ -112,7 +120,7 @@ There is one `.json` file per SVG with the same basename, and it must validate a
 
 - **`legal`**: `law` (the prefix), `bwb_id`, `version_date` (latest version checked), `first_seen_version`,
   `location` (artikel / bijlage / section / paragraph), `official_id`, `caption_nl` (exact text
-  from the law), `sequence` (order in the whole document), `appearances[]`.
+  from the law), `sequence` (order in the whole document), `appearances[]`, `removed_in` (§8).
 - **`source`**: `url`, `sha256`, `sources_path`, `pixel_size`, `crop` (a bbox for composite parts).
 - **`semantics`**: `meaning_nl`, `meaning_en`, `category` (prohibition, mandatory, restriction,
   recommendation, information, light-configuration, day-mark, sound-signal, buoy, other),
@@ -125,6 +133,9 @@ There is one `.json` file per SVG with the same basename, and it must validate a
   (`draft` | `needs-review` | `reviewed` | `stale`), `last_lint`, `last_score` (values and the tool
   version), `updated`.
 - **`relations`**: `composite_parent`, `composite_parts[]`.
+
+All groups are always required. Fields that `wetsvg sync` cannot fill in for a new image (such as the
+meanings, `category` and `qa.method`) may be left out until `review_status` is `reviewed`.
 
 ### 4.3 Composites
 
@@ -189,11 +200,11 @@ Libraries: `lxml` (parsing and linting), `resvg` (the reference renderer), `libr
 | Command | Purpose |
 |---------|---------|
 | `wetsvg sync [--law PREFIX]` | Fetch the latest consolidation of each law (or one law), update `sources/` and its manifest, find new, changed and removed images, and mark sidecars `stale` |
-| `wetsvg commons-match` | Find candidate Commons files and record them in the sidecars |
-| `wetsvg lint [files]` | Run the hard rules (§7.1). Exits non-zero if any fail |
-| `wetsvg score [files]` | Compute the fidelity and simplicity scores (§7.2) and write them to `qa.last_score` |
-| `wetsvg report` | Build the HTML gallery and diff report (§7.3) |
-| `wetsvg seed <family>` | Run a seed generator, without overwriting anything |
+| `wetsvg commons-match [--law PREFIX]` | Find candidate Commons files and record them in the sidecars |
+| `wetsvg lint [--law PREFIX] [files]` | Run the hard rules (§7.1). Exits non-zero if any fail |
+| `wetsvg score [--law PREFIX] [files]` | Compute the fidelity and simplicity scores (§7.2) and write them to `qa.last_score` |
+| `wetsvg report [--law PREFIX]` | Build the HTML gallery and diff report (§7.3) |
+| `wetsvg seed [--law PREFIX] <family>` | Run a seed generator, without overwriting anything |
 
 ### 7.1 Lint rules (pass or fail)
 
