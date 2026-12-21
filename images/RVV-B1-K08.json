@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk K Bewegwijzering"
+    },
+    "official_id": "K8",
+    "caption_nl": "Wegwijzer voor fietsers en bromfietsers (stapelbord), met interlokale doelen en een via een alternatieve route te bereiken doel (cursief)",
+    "sequence": 162,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk K Bewegwijzering"
+        },
+        "sequence": 162,
+        "caption_nl": "Wegwijzer voor fietsers en bromfietsers (stapelbord), met interlokale doelen en een via een alternatieve route te bereiken doel (cursief)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27739.png",
+    "sha256": "43e4c41acd4dd3de7bf244ba8864078ecffd424089c76c22901bb7161e16e0cf",
+    "sources_path": "sources/RVV/43e4c41acd4d.png",
+    "pixel_size": {
+      "width": 513,
+      "height": 337
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

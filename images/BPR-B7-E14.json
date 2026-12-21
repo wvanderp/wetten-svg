@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "E. AANWIJZINGSTEKENS"
+    },
+    "official_id": "E.14",
+    "caption_nl": "Telefoon",
+    "sequence": 286,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "E. AANWIJZINGSTEKENS"
+        },
+        "sequence": 286,
+        "caption_nl": "Telefoon"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65588.png",
+    "sha256": "4bc5603d70b1e2444b9437878af6b1a64da545806826e8df9e5730eaf9bf5fee",
+    "sources_path": "sources/BPR/4bc5603d70b1.png",
+    "pixel_size": {
+      "width": 257,
+      "height": 261
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

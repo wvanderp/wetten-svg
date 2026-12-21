@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk E Parkeren en stilstaan"
+    },
+    "official_id": "E6",
+    "caption_nl": "Gehandicaptenparkeerplaats",
+    "sequence": 63,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk E Parkeren en stilstaan"
+        },
+        "sequence": 63,
+        "caption_nl": "Gehandicaptenparkeerplaats"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27640.png",
+    "sha256": "b39a116ee78b9bce2447bb1b7f73594b0c27ae6540ab9f866aa6c43a9b5363c4",
+    "sources_path": "sources/RVV/b39a116ee78b.png",
+    "pixel_size": {
+      "width": 231,
+      "height": 341
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

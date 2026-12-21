@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk L Informatie"
+    },
+    "official_id": "L14",
+    "caption_nl": "Vluchthaven",
+    "sequence": 184,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk L Informatie"
+        },
+        "sequence": 184,
+        "caption_nl": "Vluchthaven"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/239093.png",
+    "sha256": "a9ed6c19dcae316581ebd753dd2fe6e5cbef1d9b4d17cbaee45572894e1e27a7",
+    "sources_path": "sources/RVV/a9ed6c19dcae.png",
+    "pixel_size": {
+      "width": 241,
+      "height": 239
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "6"
+    },
+    "official_id": null,
+    "caption_nl": "Ik kan niet manoeuvreren",
+    "sequence": 149,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "6"
+        },
+        "sequence": 149,
+        "caption_nl": "Ik kan niet manoeuvreren"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/115877.png",
+    "sha256": "5e904316ed03f25599f6da8fa10d0eac352fc6989bd0215d96c06937b0c33d70",
+    "sources_path": "sources/BPR/5e904316ed03.png",
+    "pixel_size": {
+      "width": 251,
+      "height": 71
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

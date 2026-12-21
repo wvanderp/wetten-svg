@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "G. TEKENS AAN KUNSTWERKEN"
+    },
+    "official_id": null,
+    "caption_nl": "Deze is geplaatst aan de stuurboordzijde of aan beide zijden van de doorvaartopening van een kunstwerk. Een hoogteschaal is verdeeld in blokken van 1 meter; afhankelijk van de plaatselijke situatie kan eveneens een onderverdeling in halve meters en decimeters zijn toegepast.",
+    "sequence": 349,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "G. TEKENS AAN KUNSTWERKEN"
+        },
+        "sequence": 349,
+        "caption_nl": "Deze is geplaatst aan de stuurboordzijde of aan beide zijden van de doorvaartopening van een kunstwerk. Een hoogteschaal is verdeeld in blokken van 1 meter; afhankelijk van de plaatselijke situatie kan eveneens een onderverdeling in halve meters en decimeters zijn toegepast."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65647.png",
+    "sha256": "1d16a34ff956427ae07877e01ca43732923f7713b23a7cf2987bfe49d7f94d21",
+    "sources_path": "sources/BPR/1d16a34ff956.png",
+    "pixel_size": {
+      "width": 229,
+      "height": 501
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

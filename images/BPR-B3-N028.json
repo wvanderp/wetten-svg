@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "9",
+    "caption_nl": "Artikel 3.09, lid 3 onder b: Lengte in een sleep bestaande uit meer dan twee langszijde van elkaar vastgemaakte schepen.",
+    "sequence": 28,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 28,
+        "caption_nl": "Artikel 3.09, lid 3 onder b: Lengte in een sleep bestaande uit meer dan twee langszijde van elkaar vastgemaakte schepen."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53104.png",
+    "sha256": "0ebf2b7ed6a4a108617fe7bce3cd1e01d04d636534bb4d2ceb4967e692e31b59",
+    "sources_path": "sources/BPR/0ebf2b7ed6a4.png",
+    "pixel_size": {
+      "width": 622,
+      "height": 471
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

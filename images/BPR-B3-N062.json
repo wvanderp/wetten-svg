@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "33",
+    "caption_nl": "Artikel 3.14, lid 3: Bijkomende tekens van schepen die bepaalde ontplofbare stoffen vervoeren als bedoeld in het ADN en die geen deel uitmaken van een duwstel of een gekoppeld samenstel.",
+    "sequence": 62,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 62,
+        "caption_nl": "Artikel 3.14, lid 3: Bijkomende tekens van schepen die bepaalde ontplofbare stoffen vervoeren als bedoeld in het ADN en die geen deel uitmaken van een duwstel of een gekoppeld samenstel."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53138.png",
+    "sha256": "c51b59bb486a54eedda69795650e4050daaa9e6d519112c2c6453cae687ad5f0",
+    "sources_path": "sources/BPR/c51b59bb486a.png",
+    "pixel_size": {
+      "width": 623,
+      "height": 479
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

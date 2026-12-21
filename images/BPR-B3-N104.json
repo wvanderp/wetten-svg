@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "57",
+    "caption_nl": "Artikel 3.25, lid 1 onder c en d: In bedrijf zijnd drijvend werktuig, vastgevaren of gezonken schip dat in het vaarwater werken uitvoert; doorvaart slechts aan één zijde vrij. Tevens verplichting hinderlijke waterbeweging te vermijden.",
+    "sequence": 104,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 104,
+        "caption_nl": "Artikel 3.25, lid 1 onder c en d: In bedrijf zijnd drijvend werktuig, vastgevaren of gezonken schip dat in het vaarwater werken uitvoert; doorvaart slechts aan één zijde vrij. Tevens verplichting hinderlijke waterbeweging te vermijden."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53175.png",
+    "sha256": "7574ea0d256c40e5da16ddf73a4a4f04ac399aebda840ee0a8a48c597ed2eab4",
+    "sources_path": "sources/BPR/7574ea0d256c.png",
+    "pixel_size": {
+      "width": 625,
+      "height": 477
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

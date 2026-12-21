@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk L Informatie"
+    },
+    "official_id": "L7",
+    "caption_nl": "Aantal doorgaande rijstroken",
+    "sequence": 177,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk L Informatie"
+        },
+        "sequence": 177,
+        "caption_nl": "Aantal doorgaande rijstroken"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27752.png",
+    "sha256": "538c0452ba488c854b626a3ae768faaa88f87e814d3deea42b070ba1cd0fc0f5",
+    "sources_path": "sources/RVV/538c0452ba48.png",
+    "pixel_size": {
+      "width": 367,
+      "height": 295
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

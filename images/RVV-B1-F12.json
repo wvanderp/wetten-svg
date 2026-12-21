@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk F Overige geboden en verboden"
+    },
+    "official_id": "F12",
+    "caption_nl": "Einde verplicht gebruik passeerbaan of passeerstrook (rijbaan of -strook om ingehaald te kunnen worden), uitsluitend bestemd voor landbouw- en bosbouwtrekkers, motorrijtuigen met beperkte snelheid en mobiele machines",
+    "sequence": 85,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk F Overige geboden en verboden"
+        },
+        "sequence": 85,
+        "caption_nl": "Einde verplicht gebruik passeerbaan of passeerstrook (rijbaan of -strook om ingehaald te kunnen worden), uitsluitend bestemd voor landbouw- en bosbouwtrekkers, motorrijtuigen met beperkte snelheid en mobiele machines"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258560.png",
+    "sha256": "e1fd24139e82b876912ef37a510e34cb2fe7f26981fe5066a99909fa7e412b64",
+    "sources_path": "sources/RVV/e1fd24139e82.png",
+    "pixel_size": {
+      "width": 354,
+      "height": 354
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

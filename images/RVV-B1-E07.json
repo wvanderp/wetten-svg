@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk E Parkeren en stilstaan"
+    },
+    "official_id": "E7",
+    "caption_nl": "Gelegenheid bestemd voor het onmiddellijk laden en lossen van goederen",
+    "sequence": 64,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk E Parkeren en stilstaan"
+        },
+        "sequence": 64,
+        "caption_nl": "Gelegenheid bestemd voor het onmiddellijk laden en lossen van goederen"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27641.png",
+    "sha256": "fb9ff0e5fdda3bb3a5c0e4b7e118ef4cb1c1d2b1427d78a331aec5a9104bba77",
+    "sources_path": "sources/RVV/fb9ff0e5fdda.png",
+    "pixel_size": {
+      "width": 233,
+      "height": 342
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk G Verkeersregels"
+    },
+    "official_id": "G5",
+    "caption_nl": "Erf",
+    "sequence": 100,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk G Verkeersregels"
+        },
+        "sequence": 100,
+        "caption_nl": "Erf"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27672.png",
+    "sha256": "621001df59117f5a8141f47ad8b459a59892f8e1c4f0d59c012aa15434418447",
+    "sources_path": "sources/RVV/621001df5911.png",
+    "pixel_size": {
+      "width": 345,
+      "height": 231
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

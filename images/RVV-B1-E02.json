@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk E Parkeren en stilstaan"
+    },
+    "official_id": "E2",
+    "caption_nl": "Verbod stil te staan",
+    "sequence": 59,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk E Parkeren en stilstaan"
+        },
+        "sequence": 59,
+        "caption_nl": "Verbod stil te staan"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269398.png",
+    "sha256": "3898162ab794ec41164f1069626ef9a5ffc96edba45940c6655bf746b095ad38",
+    "sources_path": "sources/RVV/3898162ab794.png",
+    "pixel_size": {
+      "width": 487,
+      "height": 485
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

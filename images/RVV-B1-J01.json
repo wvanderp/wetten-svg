@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk J Waarschuwing"
+    },
+    "official_id": "J1",
+    "caption_nl": "Slecht wegdek",
+    "sequence": 114,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk J Waarschuwing"
+        },
+        "sequence": 114,
+        "caption_nl": "Slecht wegdek"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269417.png",
+    "sha256": "a195c802edd38c0a99acd540b11b4f12ebfeae04656f9960739527dc5f09310e",
+    "sources_path": "sources/RVV/a195c802edd3.png",
+    "pixel_size": {
+      "width": 493,
+      "height": 430
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

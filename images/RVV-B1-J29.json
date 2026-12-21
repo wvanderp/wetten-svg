@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk J Waarschuwing"
+    },
+    "official_id": "J29",
+    "caption_nl": "Tegenliggers",
+    "sequence": 142,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk J Waarschuwing"
+        },
+        "sequence": 142,
+        "caption_nl": "Tegenliggers"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269445.png",
+    "sha256": "61f1c821d517299c637980efd4f29a127ee4051df54f0142997d9aaf6c744b36",
+    "sources_path": "sources/RVV/61f1c821d517.png",
+    "pixel_size": {
+      "width": 492,
+      "height": 427
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

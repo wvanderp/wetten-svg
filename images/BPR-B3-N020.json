@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "5",
+    "caption_nl": "Artikel 3.09, lid 1: Motorschip dat sleept of assisteert.",
+    "sequence": 20,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 20,
+        "caption_nl": "Artikel 3.09, lid 1: Motorschip dat sleept of assisteert."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53092.png",
+    "sha256": "27e18b597a4e10b461345880e9da8a05e01ac5f8d496c4bcb53959c9ff6a54be",
+    "sources_path": "sources/BPR/27e18b597a4e.png",
+    "pixel_size": {
+      "width": 629,
+      "height": 479
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

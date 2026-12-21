@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "8",
+      "section": "6 MARKERING OP BREDE VAARWATERS EN MEREN"
+    },
+    "official_id": null,
+    "caption_nl": "pilaar of sparboei, eventueel drijf- of kopbaken",
+    "sequence": 393,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "8",
+          "section": "6 MARKERING OP BREDE VAARWATERS EN MEREN"
+        },
+        "sequence": 393,
+        "caption_nl": "pilaar of sparboei, eventueel drijf- of kopbaken"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/68755.png",
+    "sha256": "0c7461db438953d56d91bbe151fc8d7deefc25786c2daef1892a86d7c2b28b40",
+    "sources_path": "sources/BPR/0c7461db4389.png",
+    "pixel_size": {
+      "width": 539,
+      "height": 391
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

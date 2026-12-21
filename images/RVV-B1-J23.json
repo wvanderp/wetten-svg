@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk J Waarschuwing"
+    },
+    "official_id": "J23",
+    "caption_nl": "Voetgangers",
+    "sequence": 136,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk J Waarschuwing"
+        },
+        "sequence": 136,
+        "caption_nl": "Voetgangers"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269438.png",
+    "sha256": "760bb382ee86e7df5813eeff45e8720f43b17946f1d282e9e39be9af0b574472",
+    "sources_path": "sources/RVV/760bb382ee86.png",
+    "pixel_size": {
+      "width": 489,
+      "height": 421
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

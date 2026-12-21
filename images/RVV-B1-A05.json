@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk A Snelheid"
+    },
+    "official_id": "A5",
+    "caption_nl": "Einde adviessnelheid",
+    "sequence": 6,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk A Snelheid"
+        },
+        "sequence": 6,
+        "caption_nl": "Einde adviessnelheid"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269360.png",
+    "sha256": "ec2117ca6598dcda568a26fdbca190109342999b7092cc0998c0d1b3bb4bdae2",
+    "sources_path": "sources/RVV/ec2117ca6598.png",
+    "pixel_size": {
+      "width": 486,
+      "height": 489
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

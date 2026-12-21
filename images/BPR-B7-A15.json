@@ -1,0 +1,50 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7"
+    },
+    "official_id": "A.15",
+    "caption_nl": "Verboden voor zeilschepen",
+    "sequence": 202,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7"
+        },
+        "sequence": 202,
+        "caption_nl": "Verboden voor zeilschepen"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65444.png",
+    "sha256": "3c758e3272964df4bf12af67b0e3b2a5a83a846e46365698e6a29669ac543d37",
+    "sources_path": "sources/BPR/3c758e327296.png",
+    "pixel_size": {
+      "width": 249,
+      "height": 245
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

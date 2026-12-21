@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "8",
+      "section": "5 MARKERING LOOP VAN DE VAARGEUL"
+    },
+    "official_id": null,
+    "caption_nl": "geel onderbroken licht",
+    "sequence": 386,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "8",
+          "section": "5 MARKERING LOOP VAN DE VAARGEUL"
+        },
+        "sequence": 386,
+        "caption_nl": "geel onderbroken licht"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/68751.png",
+    "sha256": "a7f28cd8c4e4c813074bed03281ee838adc7baa4bfd5024864f0322bd258c875",
+    "sources_path": "sources/BPR/a7f28cd8c4e4.png",
+    "pixel_size": {
+      "width": 417,
+      "height": 87
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

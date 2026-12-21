@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "D. AANBEVELINGSTEKENSTEKENS"
+    },
+    "official_id": "D.3c",
+    "caption_nl": "het isofase licht",
+    "sequence": 239,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "D. AANBEVELINGSTEKENSTEKENS"
+        },
+        "sequence": 239,
+        "caption_nl": "het isofase licht"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65517.png",
+    "sha256": "cd1d8bb7495a1733f6ece0b139be8dcaf29c91201649208b603c9abd1fe27dfb",
+    "sources_path": "sources/BPR/cd1d8bb7495a.png",
+    "pixel_size": {
+      "width": 199,
+      "height": 101
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk F Overige geboden en verboden"
+    },
+    "official_id": "F16",
+    "caption_nl": "Einde trambaan of -strook",
+    "sequence": 89,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk F Overige geboden en verboden"
+        },
+        "sequence": 89,
+        "caption_nl": "Einde trambaan of -strook"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258564.png",
+    "sha256": "b72dc8a7e140c067efff00220dbdf0d239ced2418a08cdb4a1229d97fbac05e0",
+    "sources_path": "sources/RVV/b72dc8a7e140.png",
+    "pixel_size": {
+      "width": 354,
+      "height": 355
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

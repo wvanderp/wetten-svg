@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk F Overige geboden en verboden"
+    },
+    "official_id": "F19",
+    "caption_nl": "Rijbaan of -strook uitsluitend ten behoeve van vrachtauto’s en lijnbussen",
+    "sequence": 92,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk F Overige geboden en verboden"
+        },
+        "sequence": 92,
+        "caption_nl": "Rijbaan of -strook uitsluitend ten behoeve van vrachtauto’s en lijnbussen"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258567.png",
+    "sha256": "423b9dcaddec041289c81c5d86ddba7562ac425740222e321e04f3e8534526c7",
+    "sources_path": "sources/RVV/423b9dcaddec.png",
+    "pixel_size": {
+      "width": 354,
+      "height": 350
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

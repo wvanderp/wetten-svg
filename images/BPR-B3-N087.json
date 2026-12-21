@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "47",
+    "caption_nl": "Artikel 3.21: Bijkomende tekens van stilliggende schepen die bepaalde gevaarlijke stoffen vervoeren en die geen deel uitmaken van een duwstel of een gekoppeld samenstel.",
+    "sequence": 87,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 87,
+        "caption_nl": "Artikel 3.21: Bijkomende tekens van stilliggende schepen die bepaalde gevaarlijke stoffen vervoeren en die geen deel uitmaken van een duwstel of een gekoppeld samenstel."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53156.png",
+    "sha256": "44ba36745355ddb13189faf11e57e57c0be60f1ff67d96ce2a223e1b2568b2a0",
+    "sources_path": "sources/BPR/44ba36745355.png",
+    "pixel_size": {
+      "width": 627,
+      "height": 482
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

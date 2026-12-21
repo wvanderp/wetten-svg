@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk D Rijrichting"
+    },
+    "official_id": "D2",
+    "caption_nl": "Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft",
+    "sequence": 52,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk D Rijrichting"
+        },
+        "sequence": 52,
+        "caption_nl": "Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27629.png",
+    "sha256": "2b16bc2983d17969a3ceae5429cbaeefd04911db67f98af313bcfd7e290ae7cc",
+    "sources_path": "sources/RVV/2b16bc2983d1.png",
+    "pixel_size": {
+      "width": 359,
+      "height": 355
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

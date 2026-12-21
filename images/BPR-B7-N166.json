@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "G. TEKENS AAN KUNSTWERKEN"
+    },
+    "official_id": null,
+    "caption_nl": "invaart of uitvaart sluis en doorvaart gesloten brug toegestaan",
+    "sequence": 347,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "G. TEKENS AAN KUNSTWERKEN"
+        },
+        "sequence": 347,
+        "caption_nl": "invaart of uitvaart sluis en doorvaart gesloten brug toegestaan"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65645.png",
+    "sha256": "b5f8817cf02c62542e8076c80709831c2dcfb2bdc30776a2d07fd16687df254a",
+    "sources_path": "sources/BPR/b5f8817cf02c.png",
+    "pixel_size": {
+      "width": 416,
+      "height": 279
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

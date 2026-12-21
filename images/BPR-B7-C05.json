@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "C. BEPERKINGSTEKENS"
+    },
+    "official_id": "C.5",
+    "caption_nl": "Het vaarwater bevindt zich op enige afstand van de oever; het op het bord voorkomende getal geeft in meters de afstand aan die de schepen uit de oever dienen te blijven, gerekend vanaf het bord",
+    "sequence": 232,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "C. BEPERKINGSTEKENS"
+        },
+        "sequence": 232,
+        "caption_nl": "Het vaarwater bevindt zich op enige afstand van de oever; het op het bord voorkomende getal geeft in meters de afstand aan die de schepen uit de oever dienen te blijven, gerekend vanaf het bord"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65473.png",
+    "sha256": "8e4ac76800badc43dbefcc22829d61cba3650012a9dcb9640dad678b27d7bf06",
+    "sources_path": "sources/BPR/8e4ac76800ba.png",
+    "pixel_size": {
+      "width": 251,
+      "height": 243
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

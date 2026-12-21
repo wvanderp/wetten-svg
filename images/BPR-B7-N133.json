@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "G. TEKENS AAN KUNSTWERKEN"
+    },
+    "official_id": null,
+    "caption_nl": "hetzij rood-wit-rode rechthoekige borden",
+    "sequence": 314,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "G. TEKENS AAN KUNSTWERKEN"
+        },
+        "sequence": 314,
+        "caption_nl": "hetzij rood-wit-rode rechthoekige borden"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65618.png",
+    "sha256": "cb44560273f5dae0c8e759d02f23f964a5014002ba22c9184e9c5f74ac0b371e",
+    "sources_path": "sources/BPR/cb44560273f5.png",
+    "pixel_size": {
+      "width": 123,
+      "height": 103
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

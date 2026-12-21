@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk L Informatie"
+    },
+    "official_id": "L13",
+    "caption_nl": "verkeerstunnel",
+    "sequence": 183,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk L Informatie"
+        },
+        "sequence": 183,
+        "caption_nl": "verkeerstunnel"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/239092.png",
+    "sha256": "4e95eb691ad36c116633951ae6541885eac3ba835af6c0db9d646bafed0fa0f3",
+    "sources_path": "sources/RVV/4e95eb691ad3.png",
+    "pixel_size": {
+      "width": 191,
+      "height": 254
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk C Geslotenverklaring"
+    },
+    "official_id": null,
+    "caption_nl": "Onderbord bij C22e: milieuzone voor vrachtauto’s en autobussen, toegankelijk voor vrachtauto’s en autobussen emissieklasse 6",
+    "sequence": 46,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk C Geslotenverklaring"
+        },
+        "sequence": 46,
+        "caption_nl": "Onderbord bij C22e: milieuzone voor vrachtauto’s en autobussen, toegankelijk voor vrachtauto’s en autobussen emissieklasse 6"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273621.png",
+    "sha256": "c96871c6b1c1fff72959b385936152d52dc18b74daefa28ead6b97aa2a45a878",
+    "sources_path": "sources/RVV/c96871c6b1c1.png",
+    "pixel_size": {
+      "width": 178,
+      "height": 142
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

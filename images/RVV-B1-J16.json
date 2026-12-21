@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk J Waarschuwing"
+    },
+    "official_id": "J16",
+    "caption_nl": "Werk in uitvoering",
+    "sequence": 129,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk J Waarschuwing"
+        },
+        "sequence": 129,
+        "caption_nl": "Werk in uitvoering"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269430.png",
+    "sha256": "d9113ce6f674ee397e63ef528b3eb837356e23b9dccc18d40fe9172da58b4f2b",
+    "sources_path": "sources/RVV/d9113ce6f674.png",
+    "pixel_size": {
+      "width": 497,
+      "height": 427
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

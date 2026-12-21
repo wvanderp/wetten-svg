@@ -1,0 +1,50 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "6"
+    },
+    "official_id": null,
+    "caption_nl": "Ik sla achteruit",
+    "sequence": 148,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "6"
+        },
+        "sequence": 148,
+        "caption_nl": "Ik sla achteruit"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/115876.png",
+    "sha256": "62cd50c7c64d585a51a081528591b9f3ad2efa956181b8e02bd81719ed60b017",
+    "sources_path": "sources/BPR/62cd50c7c64d.png",
+    "pixel_size": {
+      "width": 201,
+      "height": 71
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

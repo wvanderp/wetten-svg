@@ -1,0 +1,85 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "6"
+    },
+    "official_id": null,
+    "caption_nl": "Ik wil stuurboord op stuurboord voorbijvaren",
+    "sequence": 155,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "6"
+        },
+        "sequence": 155,
+        "caption_nl": "Ik wil stuurboord op stuurboord voorbijvaren"
+      },
+      {
+        "location": {
+          "bijlage": "6"
+        },
+        "sequence": 156,
+        "caption_nl": "Akkoord, u kunt stuurboord op stuurboord voorbijvaren"
+      },
+      {
+        "location": {
+          "bijlage": "6"
+        },
+        "sequence": 160,
+        "caption_nl": "Opvarend schip: «Ik wil stuurboord op stuurboord voorbijvaren»"
+      },
+      {
+        "location": {
+          "bijlage": "6"
+        },
+        "sequence": 161,
+        "caption_nl": "Afvarend schip: «Akkoord, u kunt stuurboord op stuurboord voorbijvaren»"
+      },
+      {
+        "location": {
+          "bijlage": "6"
+        },
+        "sequence": 164,
+        "caption_nl": "Opgelopene: «Neen, u moet mij aan stuurboord voorbijlopen»"
+      },
+      {
+        "location": {
+          "bijlage": "6"
+        },
+        "sequence": 169,
+        "caption_nl": "Oploper: «Akkoord, ik zal u aan bakboord voorbijlopen»"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/115883.png",
+    "sha256": "22031b57285c547fb02e7ed7b6724c9df12f5b9686f9e9b8977135537d792fe1",
+    "sources_path": "sources/BPR/22031b57285c.png",
+    "pixel_size": {
+      "width": 201,
+      "height": 71
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

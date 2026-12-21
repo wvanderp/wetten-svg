@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk D Rijrichting"
+    },
+    "official_id": "D5",
+    "caption_nl": "Gebod tot het volgen van de rijrichting die op het bord is aangegeven",
+    "sequence": 55,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk D Rijrichting"
+        },
+        "sequence": 55,
+        "caption_nl": "Gebod tot het volgen van de rijrichting die op het bord is aangegeven"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27632.png",
+    "sha256": "24c22a691af19ad5ae9556a2b8e1b785bd79e3f67ed8d44d84c596b9bb25b4cc",
+    "sources_path": "sources/RVV/24c22a691af1.png",
+    "pixel_size": {
+      "width": 355,
+      "height": 357
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7"
+    },
+    "official_id": "A.10",
+    "caption_nl": "Verboden buiten de aangegeven begrenzing te varen (artikel 6.24, lid 2 a)",
+    "sequence": 196,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7"
+        },
+        "sequence": 196,
+        "caption_nl": "Verboden buiten de aangegeven begrenzing te varen (artikel 6.24, lid 2 a)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65438.png",
+    "sha256": "4f3d6a3763542a7cd5fec7e887537a170965be2a35e7b286fe0bfbad24bb12cf",
+    "sources_path": "sources/BPR/4f3d6a376354.png",
+    "pixel_size": {
+      "width": 515,
+      "height": 273
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

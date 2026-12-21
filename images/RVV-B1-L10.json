@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk L Informatie"
+    },
+    "official_id": "L10",
+    "caption_nl": "Vooraanduiding verkeersmaatregel voor de aangegeven richting",
+    "sequence": 180,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk L Informatie"
+        },
+        "sequence": 180,
+        "caption_nl": "Vooraanduiding verkeersmaatregel voor de aangegeven richting"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27755.png",
+    "sha256": "6b073ed60405f76f114a448cc156bc7c5cc4b984ab5aa01afa2f7a9fb756e3f1",
+    "sources_path": "sources/RVV/6b073ed60405.png",
+    "pixel_size": {
+      "width": 367,
+      "height": 335
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

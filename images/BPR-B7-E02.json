@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "E. AANWIJZINGSTEKENS"
+    },
+    "official_id": "E.2",
+    "caption_nl": "Hoogspanningslijn",
+    "sequence": 241,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "E. AANWIJZINGSTEKENS"
+        },
+        "sequence": 241,
+        "caption_nl": "Hoogspanningslijn"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65545.png",
+    "sha256": "62f4af1102975d3ad6e9bf737d9bb1b59e1c07f8d9f0c2797da67ba32a362a74",
+    "sources_path": "sources/BPR/62f4af110297.png",
+    "pixel_size": {
+      "width": 259,
+      "height": 259
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

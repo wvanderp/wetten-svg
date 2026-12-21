@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk F Overige geboden en verboden"
+    },
+    "official_id": "F5",
+    "caption_nl": "Verbod voor bestuurders door te gaan bij nadering van verkeer uit tegengestelde richting",
+    "sequence": 78,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk F Overige geboden en verboden"
+        },
+        "sequence": 78,
+        "caption_nl": "Verbod voor bestuurders door te gaan bij nadering van verkeer uit tegengestelde richting"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269402.png",
+    "sha256": "cf9a655cc8011c9814d08974d584ce7758bfb46ff6e55f64a2f8a13351386c45",
+    "sources_path": "sources/RVV/cf9a655cc801.png",
+    "pixel_size": {
+      "width": 493,
+      "height": 492
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

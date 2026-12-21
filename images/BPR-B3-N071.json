@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "38",
+    "caption_nl": "Artikel 3.16, lid 2: Meest bovenstrooms gelegen ankerschuit of drijver van een veerpont aan een langskabel.",
+    "sequence": 71,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 71,
+        "caption_nl": "Artikel 3.16, lid 2: Meest bovenstrooms gelegen ankerschuit of drijver van een veerpont aan een langskabel."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53147.png",
+    "sha256": "a2c27eb945e07fdc6b3d4bd97ca564aa4c84bb48761dd63121179ec6cc8b5367",
+    "sources_path": "sources/BPR/a2c27eb945e0.png",
+    "pixel_size": {
+      "width": 619,
+      "height": 475
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

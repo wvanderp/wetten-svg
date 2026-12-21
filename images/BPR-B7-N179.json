@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "H. OVERIGE AANDUIDINGEN"
+    },
+    "official_id": "2.2a",
+    "caption_nl": "Vooraanduiding (vóór een vertakking)",
+    "sequence": 360,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "H. OVERIGE AANDUIDINGEN"
+        },
+        "sequence": 360,
+        "caption_nl": "Vooraanduiding (vóór een vertakking)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65657.png",
+    "sha256": "1640af999976e4161be7da423c13c90451b29a6fc8d117341675db8b51d00503",
+    "sources_path": "sources/BPR/1640af999976.png",
+    "pixel_size": {
+      "width": 491,
+      "height": 329
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

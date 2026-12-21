@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk L Informatie"
+    },
+    "official_id": "L6",
+    "caption_nl": "Splitsing",
+    "sequence": 176,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk L Informatie"
+        },
+        "sequence": 176,
+        "caption_nl": "Splitsing"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27751.png",
+    "sha256": "d6811151ae8c760c30516dfa4f9abe6f940adcb573c7b28c2966090dd47153e2",
+    "sources_path": "sources/RVV/d6811151ae8c.png",
+    "pixel_size": {
+      "width": 471,
+      "height": 293
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

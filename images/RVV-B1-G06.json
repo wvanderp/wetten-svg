@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk G Verkeersregels"
+    },
+    "official_id": "G6",
+    "caption_nl": "Einde erf",
+    "sequence": 101,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk G Verkeersregels"
+        },
+        "sequence": 101,
+        "caption_nl": "Einde erf"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269410.png",
+    "sha256": "dc35073b8e9e3aaaa5dcffb36965f8db39a329b979c2628038dabe2052f97ec7",
+    "sources_path": "sources/RVV/dc35073b8e9e.png",
+    "pixel_size": {
+      "width": 726,
+      "height": 495
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

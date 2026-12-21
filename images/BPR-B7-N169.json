@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "G. TEKENS AAN KUNSTWERKEN"
+    },
+    "official_id": null,
+    "caption_nl": "Deze tekens geven de plaats van de overspanning aan waarop de aanwijzing van de hoogteschaal betrekking heeft;",
+    "sequence": 350,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "G. TEKENS AAN KUNSTWERKEN"
+        },
+        "sequence": 350,
+        "caption_nl": "Deze tekens geven de plaats van de overspanning aan waarop de aanwijzing van de hoogteschaal betrekking heeft;"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65648.png",
+    "sha256": "be9f95443a787715db24fc92c753ea877a80a07d15fa113097eca29598eb4424",
+    "sources_path": "sources/BPR/be9f95443a78.png",
+    "pixel_size": {
+      "width": 143,
+      "height": 263
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

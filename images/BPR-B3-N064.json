@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "34",
+    "caption_nl": "Artikel 3.14, lid 4: Bijkomende tekens van duwstellen die gevaarlijke stoffen vervoeren als bedoeld in het ADN.",
+    "sequence": 64,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 64,
+        "caption_nl": "Artikel 3.14, lid 4: Bijkomende tekens van duwstellen die gevaarlijke stoffen vervoeren als bedoeld in het ADN."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53140.png",
+    "sha256": "df9cd0fb3a9c29ab41626826d76f683352cfdd1242caba2ca76f7a74cc41c731",
+    "sources_path": "sources/BPR/df9cd0fb3a9c.png",
+    "pixel_size": {
+      "width": 626,
+      "height": 480
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

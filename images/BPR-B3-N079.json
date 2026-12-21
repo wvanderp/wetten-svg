@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "43",
+    "caption_nl": "Artikel 3.20, leden 1 en 4: Gemeerd schip",
+    "sequence": 79,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 79,
+        "caption_nl": "Artikel 3.20, leden 1 en 4: Gemeerd schip"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53153.png",
+    "sha256": "2a13ded5684010c42e4bca2bde4645603e83c5b32cc533e2ac1fb4e5fc7e6809",
+    "sources_path": "sources/BPR/2a13ded56840.png",
+    "pixel_size": {
+      "width": 620,
+      "height": 477
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

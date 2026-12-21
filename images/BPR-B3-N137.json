@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "75",
+    "caption_nl": "Artikel 6.04a en 6.05: Ontmoeten stuurboord op stuurboord.",
+    "sequence": 137,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 137,
+        "caption_nl": "Artikel 6.04a en 6.05: Ontmoeten stuurboord op stuurboord."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53196.png",
+    "sha256": "88ddc654ee5c15ab18ecb4fa8b6523baa338ad3a0033f56704e17066eb0e7214",
+    "sources_path": "sources/BPR/88ddc654ee5c.png",
+    "pixel_size": {
+      "width": 430,
+      "height": 474
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

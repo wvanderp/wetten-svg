@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "32b",
+    "caption_nl": "Artikel 3.14, lid 2: Bijkomende tekens van schepen die bepaalde voor de gezondheid schadelijke stoffen vervoeren als bedoeld in het ADN en die geen deel uitmaken van een duwstel of een gekoppeld samenstel.",
+    "sequence": 60,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 60,
+        "caption_nl": "Artikel 3.14, lid 2: Bijkomende tekens van schepen die bepaalde voor de gezondheid schadelijke stoffen vervoeren als bedoeld in het ADN en die geen deel uitmaken van een duwstel of een gekoppeld samenstel."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53136.png",
+    "sha256": "cf7de507021896d1f3028dc0307e62c30d3b7c2ac7ab3396d3da577ea7f0c1c9",
+    "sources_path": "sources/BPR/cf7de5070218.png",
+    "pixel_size": {
+      "width": 622,
+      "height": 470
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

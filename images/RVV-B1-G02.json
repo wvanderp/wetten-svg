@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk G Verkeersregels"
+    },
+    "official_id": "G2",
+    "caption_nl": "Einde Autosnelweg",
+    "sequence": 97,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk G Verkeersregels"
+        },
+        "sequence": 97,
+        "caption_nl": "Einde Autosnelweg"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269408.png",
+    "sha256": "c32f017b95fb5f893b6e3a173ba7314be3af8f8c6a0c5c1453ac2fe09b64ffb3",
+    "sources_path": "sources/RVV/c32f017b95fb.png",
+    "pixel_size": {
+      "width": 485,
+      "height": 740
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

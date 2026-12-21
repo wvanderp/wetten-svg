@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "26",
+    "caption_nl": "Artikel 3.13, lid 4: Klein schip dat wordt gesleept dan wel langszijde van een ander schip vastgemaakt wordt voorbewogen.",
+    "sequence": 50,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 50,
+        "caption_nl": "Artikel 3.13, lid 4: Klein schip dat wordt gesleept dan wel langszijde van een ander schip vastgemaakt wordt voorbewogen."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53120.png",
+    "sha256": "d6e467782db853fffa7b219ab33f0545f7aa130f5b58572af4b22cf69a6ef9e2",
+    "sources_path": "sources/BPR/d6e467782db8.png",
+    "pixel_size": {
+      "width": 620,
+      "height": 480
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

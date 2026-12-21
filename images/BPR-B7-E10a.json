@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "E. AANWIJZINGSTEKENS"
+    },
+    "official_id": "E.10a",
+    "caption_nl": "Het gevolgde vaarwater geldt als nevenvaarwater ten opzichte van het vaarwater waarin het uitmondt (geen verwijzing)",
+    "sequence": 275,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "E. AANWIJZINGSTEKENS"
+        },
+        "sequence": 275,
+        "caption_nl": "Het gevolgde vaarwater geldt als nevenvaarwater ten opzichte van het vaarwater waarin het uitmondt (geen verwijzing)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65579.png",
+    "sha256": "38a321a955443a0f12a8acc790b235cb6ca2c9906af0cbc5ba99c52474e4c9c0",
+    "sources_path": "sources/BPR/38a321a95544.png",
+    "pixel_size": {
+      "width": 261,
+      "height": 253
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

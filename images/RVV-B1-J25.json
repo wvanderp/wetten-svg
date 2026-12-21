@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk J Waarschuwing"
+    },
+    "official_id": "J25",
+    "caption_nl": "Losliggende stenen",
+    "sequence": 138,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk J Waarschuwing"
+        },
+        "sequence": 138,
+        "caption_nl": "Losliggende stenen"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269441.png",
+    "sha256": "88604796799d65bea7828020b6b6cb960b90d750e68fb13cfc8591629dd69782",
+    "sources_path": "sources/RVV/88604796799d.png",
+    "pixel_size": {
+      "width": 487,
+      "height": 425
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

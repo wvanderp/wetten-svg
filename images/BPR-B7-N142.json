@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "G. TEKENS AAN KUNSTWERKEN"
+    },
+    "official_id": null,
+    "caption_nl": "aanbevolen doorvaartopening, (**) tegenliggende vaart mogelijk",
+    "sequence": 323,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "G. TEKENS AAN KUNSTWERKEN"
+        },
+        "sequence": 323,
+        "caption_nl": "aanbevolen doorvaartopening, (**) tegenliggende vaart mogelijk"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65626.png",
+    "sha256": "b78ac3634f16b434bcfca7c87724c50b0981280bc482f0222a91463cc82cc304",
+    "sources_path": "sources/BPR/b78ac3634f16.png",
+    "pixel_size": {
+      "width": 705,
+      "height": 265
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

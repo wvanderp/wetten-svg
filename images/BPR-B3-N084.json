@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "46",
+    "caption_nl": "Artikel 3.20, lid 4: Geankerd klein schip.",
+    "sequence": 84,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 84,
+        "caption_nl": "Artikel 3.20, lid 4: Geankerd klein schip."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53154.png",
+    "sha256": "b567525c0ff767f760c849179498f6d55b10d8ef96f82c9a7c4b95107e7e69b6",
+    "sources_path": "sources/BPR/b567525c0ff7.png",
+    "pixel_size": {
+      "width": 616,
+      "height": 479
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

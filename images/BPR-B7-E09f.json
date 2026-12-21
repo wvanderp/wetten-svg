@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "E. AANWIJZINGSTEKENS"
+    },
+    "official_id": "E.9f",
+    "caption_nl": "idem",
+    "sequence": 271,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "E. AANWIJZINGSTEKENS"
+        },
+        "sequence": 271,
+        "caption_nl": "idem"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65574.png",
+    "sha256": "9b3a0f17ab89c52879c4d678ea0804f6b364d283a8fb4ebab8bf292a79040ca7",
+    "sources_path": "sources/BPR/9b3a0f17ab89.png",
+    "pixel_size": {
+      "width": 257,
+      "height": 257
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

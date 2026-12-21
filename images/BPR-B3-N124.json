@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "67",
+    "caption_nl": "Artikel 3.33 Verbod evenwijdig aan een schip ligplaats te nemen.",
+    "sequence": 124,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 124,
+        "caption_nl": "Artikel 3.33 Verbod evenwijdig aan een schip ligplaats te nemen."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53194.png",
+    "sha256": "015a8f0335da36662d5920ae083c6e1d51e2b9c7ac72f4a7b9a458d23623f26d",
+    "sources_path": "sources/BPR/015a8f0335da.png",
+    "pixel_size": {
+      "width": 337,
+      "height": 473
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "C. BEPERKINGSTEKENS"
+    },
+    "official_id": "C.1",
+    "caption_nl": "Beperkte waterdiepte; eventueel de beschikbare diepte aangegeven in centimeters",
+    "sequence": 227,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "C. BEPERKINGSTEKENS"
+        },
+        "sequence": 227,
+        "caption_nl": "Beperkte waterdiepte; eventueel de beschikbare diepte aangegeven in centimeters"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/67699.png",
+    "sha256": "336c8ae45ec8b02f2362af538cf36e455acde13c56b543d0161b6bd2c0925302",
+    "sources_path": "sources/BPR/336c8ae45ec8.png",
+    "pixel_size": {
+      "width": 246,
+      "height": 248
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

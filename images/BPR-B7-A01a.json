@@ -1,0 +1,50 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7"
+    },
+    "official_id": "A.1a",
+    "caption_nl": "Buiten gebruik gestelde gedeelten van de vaarweg; vaarverbod, niet geldend voor een klein schip zonder motor (artikel 6.22, lid 2)",
+    "sequence": 185,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7"
+        },
+        "sequence": 185,
+        "caption_nl": "Buiten gebruik gestelde gedeelten van de vaarweg; vaarverbod, niet geldend voor een klein schip zonder motor (artikel 6.22, lid 2)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65428.png",
+    "sha256": "45a99733e5e6861226549c452f18d2e1086a01d79b09961a82457f7a887adebb",
+    "sources_path": "sources/BPR/45a99733e5e6.png",
+    "pixel_size": {
+      "width": 285,
+      "height": 261
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "B. GEBODSTEKENS"
+    },
+    "official_id": "B.12",
+    "caption_nl": "Verplichting tot het gebruik van walstroomaansluitingen (artikel 7.06a, eerste lid)",
+    "sequence": 225,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "B. GEBODSTEKENS"
+        },
+        "sequence": 225,
+        "caption_nl": "Verplichting tot het gebruik van walstroomaansluitingen (artikel 7.06a, eerste lid)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/272782.png",
+    "sha256": "42665a67b7a90c74a462f6799ab51d18967feb9f305b005d8ee710a2b66bd0b3",
+    "sources_path": "sources/BPR/42665a67b7a9.png",
+    "pixel_size": {
+      "width": 189,
+      "height": 188
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

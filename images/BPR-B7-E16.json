@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "E. AANWIJZINGSTEKENS"
+    },
+    "official_id": "E.16",
+    "caption_nl": "Kleine schepen toegestaan",
+    "sequence": 288,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "E. AANWIJZINGSTEKENS"
+        },
+        "sequence": 288,
+        "caption_nl": "Kleine schepen toegestaan"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65590.png",
+    "sha256": "76d93c8f0467f919c6f464d30edebdc2c95d5776efda20607199cf276837fcb0",
+    "sources_path": "sources/BPR/76d93c8f0467.png",
+    "pixel_size": {
+      "width": 259,
+      "height": 253
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

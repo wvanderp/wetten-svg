@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk G Verkeersregels"
+    },
+    "official_id": "G12a",
+    "caption_nl": "Fiets/bromfietspad",
+    "sequence": 108,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk G Verkeersregels"
+        },
+        "sequence": 108,
+        "caption_nl": "Fiets/bromfietspad"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/29586.png",
+    "sha256": "e5de8023236ffdf67f3621a5cf8adf137553f086356314413a87e65663161b70",
+    "sources_path": "sources/RVV/e5de8023236f.png",
+    "pixel_size": {
+      "width": 343,
+      "height": 340
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

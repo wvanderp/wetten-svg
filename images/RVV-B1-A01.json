@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk A Snelheid"
+    },
+    "official_id": "A1",
+    "caption_nl": "Maximumsnelheid",
+    "sequence": 2,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk A Snelheid"
+        },
+        "sequence": 2,
+        "caption_nl": "Maximumsnelheid"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269359.png",
+    "sha256": "beca6d08c50ac99a6d0ebd11c1023fb2b2dbbc6b9b3d8f8c0d8ecc4514634d42",
+    "sources_path": "sources/RVV/beca6d08c50a.png",
+    "pixel_size": {
+      "width": 481,
+      "height": 482
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

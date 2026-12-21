@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk E Parkeren en stilstaan"
+    },
+    "official_id": "E8a",
+    "caption_nl": "Parkeergelegenheid alleen bestemd voor kampeerwagens",
+    "sequence": 66,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk E Parkeren en stilstaan"
+        },
+        "sequence": 66,
+        "caption_nl": "Parkeergelegenheid alleen bestemd voor kampeerwagens"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269356.png",
+    "sha256": "83e7173600208aa65d0f1606bd889ea58bd81484ad7a19b4555b334ad386c749",
+    "sources_path": "sources/RVV/83e717360020.png",
+    "pixel_size": {
+      "width": 310,
+      "height": 443
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

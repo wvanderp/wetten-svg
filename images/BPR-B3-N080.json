@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "44",
+    "caption_nl": "Artikel 3.20, lid 2: Geankerd groot schip.",
+    "sequence": 80,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 80,
+        "caption_nl": "Artikel 3.20, lid 2: Geankerd groot schip."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/68717.png",
+    "sha256": "96d8696952c24955e34b6dd18f678fa1df37c7b9e225c73e021cd383c4eb5f80",
+    "sources_path": "sources/BPR/96d8696952c2.png",
+    "pixel_size": {
+      "width": 640,
+      "height": 493
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

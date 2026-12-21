@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "28",
+    "caption_nl": "Artikel 3.13, lid 5: Klein zeilschip waarbij de boordlichten en het heklicht in één lantaarn aan de top van de mast verenigd zijn.",
+    "sequence": 52,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 52,
+        "caption_nl": "Artikel 3.13, lid 5: Klein zeilschip waarbij de boordlichten en het heklicht in één lantaarn aan de top van de mast verenigd zijn."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53122.png",
+    "sha256": "0073562baca95ab94aeac90ad7db11669e69f4fa073e22cbf67b5ce663815328",
+    "sources_path": "sources/BPR/0073562baca9.png",
+    "pixel_size": {
+      "width": 612,
+      "height": 473
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

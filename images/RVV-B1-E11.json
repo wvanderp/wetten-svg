@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk E Parkeren en stilstaan"
+    },
+    "official_id": "E11",
+    "caption_nl": "Einde parkeerschijf-zone met verplicht gebruik van parkeerschijf",
+    "sequence": 71,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk E Parkeren en stilstaan"
+        },
+        "sequence": 71,
+        "caption_nl": "Einde parkeerschijf-zone met verplicht gebruik van parkeerschijf"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27645.png",
+    "sha256": "48c8b57120cad02fdd1f0341eb9dcd35d7c95440ba8a890cc1432de0d372b33e",
+    "sources_path": "sources/RVV/48c8b57120ca.png",
+    "pixel_size": {
+      "width": 352,
+      "height": 432
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

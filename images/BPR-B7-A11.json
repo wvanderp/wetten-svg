@@ -1,0 +1,50 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7"
+    },
+    "official_id": "A.11",
+    "caption_nl": "In-, uit- of doorvaren, wordt aanstonds toegestaan (artikelen 6.26, lid 4c, 6.28a, lid 1c)",
+    "sequence": 197,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7"
+        },
+        "sequence": 197,
+        "caption_nl": "In-, uit- of doorvaren, wordt aanstonds toegestaan (artikelen 6.26, lid 4c, 6.28a, lid 1c)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65439.png",
+    "sha256": "20c0e9434001bdf0a58da74ef9e5b9aeaddeedd302cc915400230b6c801b6983",
+    "sources_path": "sources/BPR/20c0e9434001.png",
+    "pixel_size": {
+      "width": 104,
+      "height": 164
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

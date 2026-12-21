@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk C Geslotenverklaring"
+    },
+    "official_id": "C22",
+    "caption_nl": "Gesloten voor voertuigen met bepaalde gevaarlijke stoffen",
+    "sequence": 37,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk C Geslotenverklaring"
+        },
+        "sequence": 37,
+        "caption_nl": "Gesloten voor voertuigen met bepaalde gevaarlijke stoffen"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269392.png",
+    "sha256": "72c930a451f991991f151527e6169ce50325064d9964b578db044b9ac5d49568",
+    "sources_path": "sources/RVV/72c930a451f9.png",
+    "pixel_size": {
+      "width": 489,
+      "height": 491
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

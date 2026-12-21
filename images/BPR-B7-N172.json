@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "G. TEKENS AAN KUNSTWERKEN"
+    },
+    "official_id": null,
+    "caption_nl": "Indien op een bepaald punt van een overspanning meer of minder hoogte beschikbaar is dan de hoogteschaal aanwijst, dan kan dit zijn aangegeven met een teken waarin de betreffende over- of ondermaat in meters is vermeld.",
+    "sequence": 353,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "G. TEKENS AAN KUNSTWERKEN"
+        },
+        "sequence": 353,
+        "caption_nl": "Indien op een bepaald punt van een overspanning meer of minder hoogte beschikbaar is dan de hoogteschaal aanwijst, dan kan dit zijn aangegeven met een teken waarin de betreffende over- of ondermaat in meters is vermeld."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65651.png",
+    "sha256": "7461a9425501d8bf15377793a433e4b91a24c4b0af50116a71ebc4a2bee2d111",
+    "sources_path": "sources/BPR/7461a9425501.png",
+    "pixel_size": {
+      "width": 243,
+      "height": 527
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

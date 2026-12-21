@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "52",
+    "caption_nl": "Artikel 3.23: Stilliggend drijvend voorwerp of drijvende inrichting.",
+    "sequence": 94,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 94,
+        "caption_nl": "Artikel 3.23: Stilliggend drijvend voorwerp of drijvende inrichting."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53163.png",
+    "sha256": "e7e012a9ef37cebac173c091b7d16465e101d9485d309e43b7a660f2674f8dd8",
+    "sources_path": "sources/BPR/e7e012a9ef37.png",
+    "pixel_size": {
+      "width": 613,
+      "height": 480
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

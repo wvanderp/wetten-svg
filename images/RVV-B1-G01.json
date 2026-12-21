@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk G Verkeersregels"
+    },
+    "official_id": "G1",
+    "caption_nl": "Autosnelweg",
+    "sequence": 96,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk G Verkeersregels"
+        },
+        "sequence": 96,
+        "caption_nl": "Autosnelweg"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27666.png",
+    "sha256": "854d3db9098a3fd9236ea05669f6bf91065d2ed324353ac7512a4a136c9e0f3d",
+    "sources_path": "sources/RVV/854d3db9098a.png",
+    "pixel_size": {
+      "width": 235,
+      "height": 344
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

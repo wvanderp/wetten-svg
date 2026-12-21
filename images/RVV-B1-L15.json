@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk L Informatie"
+    },
+    "official_id": "L15",
+    "caption_nl": "Vluchthaven voorzien van een noodtelefoon en brandblusapparaat",
+    "sequence": 185,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk L Informatie"
+        },
+        "sequence": 185,
+        "caption_nl": "Vluchthaven voorzien van een noodtelefoon en brandblusapparaat"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/239094.png",
+    "sha256": "e216fb1014a1b55656a5b7b77e8a613bc5736ea2a0ac514951363e1a67b36804",
+    "sources_path": "sources/RVV/e216fb1014a1.png",
+    "pixel_size": {
+      "width": 155,
+      "height": 233
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

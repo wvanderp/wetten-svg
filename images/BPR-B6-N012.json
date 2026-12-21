@@ -1,0 +1,50 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "6"
+    },
+    "official_id": null,
+    "caption_nl": "Noodsein",
+    "sequence": 152,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "6"
+        },
+        "sequence": 152,
+        "caption_nl": "Noodsein"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/115880.png",
+    "sha256": "cc56bdc6ccaefcc56c90a58886920101334320c4979336491fae0c4a4fa22c53",
+    "sources_path": "sources/BPR/cc56bdc6ccae.png",
+    "pixel_size": {
+      "width": 415,
+      "height": 229
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

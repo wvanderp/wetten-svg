@@ -1,0 +1,60 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "66",
+    "caption_nl": "Artikel 3.32: Verboden te roken en onbeschermd licht of vuur te gebruiken.",
+    "sequence": 122,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 122,
+        "caption_nl": "Artikel 3.32: Verboden te roken en onbeschermd licht of vuur te gebruiken."
+      },
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 123,
+        "caption_nl": "Artikel 3.32: Verboden te roken en onbeschermd licht of vuur te gebruiken."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/272771.png",
+    "sha256": "8c9354efb5cdc08463cc58312283339c2addf4f85f4884c0aa6c84d5bfbff7d9",
+    "sources_path": "sources/BPR/8c9354efb5cd.png",
+    "pixel_size": {
+      "width": 339,
+      "height": 365
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

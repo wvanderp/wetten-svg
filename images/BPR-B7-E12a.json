@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "E. AANWIJZINGSTEKENS"
+    },
+    "official_id": "E.12a",
+    "caption_nl": "Voorwaarschuwing. vaste lichten: moeilijkheden vooruit, stoppen indien de voorschriften zulks vereisen.",
+    "sequence": 282,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "E. AANWIJZINGSTEKENS"
+        },
+        "sequence": 282,
+        "caption_nl": "Voorwaarschuwing. vaste lichten: moeilijkheden vooruit, stoppen indien de voorschriften zulks vereisen."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65598.png",
+    "sha256": "b4b93c4d205b549484312b833daeaf25242fdecff32ce4b7d3997f42d6efd35d",
+    "sources_path": "sources/BPR/b4b93c4d205b.png",
+    "pixel_size": {
+      "width": 227,
+      "height": 107
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

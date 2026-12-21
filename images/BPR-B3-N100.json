@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "55",
+    "caption_nl": "Artikel 3.25, lid 1 onder a en b: In bedrijf zijnd drijvend werktuig of schip dat in het vaarwater werken uitvoert; doorvaart aan één zijde vrij.",
+    "sequence": 100,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 100,
+        "caption_nl": "Artikel 3.25, lid 1 onder a en b: In bedrijf zijnd drijvend werktuig of schip dat in het vaarwater werken uitvoert; doorvaart aan één zijde vrij."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53171.png",
+    "sha256": "38481c61b1bb1a23c74c3c7c73586cfb1bad608f67aa13392cf33665d4c8f247",
+    "sources_path": "sources/BPR/38481c61b1bb.png",
+    "pixel_size": {
+      "width": 627,
+      "height": 475
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "6"
+    },
+    "official_id": null,
+    "caption_nl": "Varende veerpont die met de andere schepen geen marifooncontact tot stand kan brengen",
+    "sequence": 177,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "6"
+        },
+        "sequence": 177,
+        "caption_nl": "Varende veerpont die met de andere schepen geen marifooncontact tot stand kan brengen"
+      },
+      {
+        "location": {
+          "bijlage": "6"
+        },
+        "sequence": 179,
+        "caption_nl": "Varende veerpont"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/115905.png",
+    "sha256": "b7c86e33f66c31d2a72601f804696f21d39a8ad4d7408d559fea6d1003695b45",
+    "sources_path": "sources/BPR/b7c86e33f66c.png",
+    "pixel_size": {
+      "width": 265,
+      "height": 71
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "8",
+      "section": "5 MARKERING LOOP VAN DE VAARGEUL"
+    },
+    "official_id": null,
+    "caption_nl": "Ter markering van een overgang over langere afstand kan op dezelfde oever een stel van de onder 5.2.1 of 5.2.2 genoemde tekens zijn geplaatst, waarvan het achterste teken hoger is dan het voorste. Deze tekens inéén (verticaal boven elkaar) gezien geven de as van de overgang aan.",
+    "sequence": 389,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "8",
+          "section": "5 MARKERING LOOP VAN DE VAARGEUL"
+        },
+        "sequence": 389,
+        "caption_nl": "Ter markering van een overgang over langere afstand kan op dezelfde oever een stel van de onder 5.2.1 of 5.2.2 genoemde tekens zijn geplaatst, waarvan het achterste teken hoger is dan het voorste. Deze tekens inéén (verticaal boven elkaar) gezien geven de as van de overgang aan."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65677.png",
+    "sha256": "faf074e7ac632cd2ebbcea6322d60b4fdc06935132e9fcd6732951ff2b0fe210",
+    "sources_path": "sources/BPR/faf074e7ac63.png",
+    "pixel_size": {
+      "width": 457,
+      "height": 511
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

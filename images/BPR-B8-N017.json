@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "8",
+      "section": "5 MARKERING LOOP VAN DE VAARGEUL"
+    },
+    "official_id": null,
+    "caption_nl": "groen onderbroken licht, met verschillende perioden van de even en de oneven genummerde lichten",
+    "sequence": 384,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "8",
+          "section": "5 MARKERING LOOP VAN DE VAARGEUL"
+        },
+        "sequence": 384,
+        "caption_nl": "groen onderbroken licht, met verschillende perioden van de even en de oneven genummerde lichten"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/68749.png",
+    "sha256": "f048070480808688b08bb91e01c85eb98b543366f060549ce45733c5f7f635ab",
+    "sources_path": "sources/BPR/f04807048080.png",
+    "pixel_size": {
+      "width": 408,
+      "height": 118
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "36",
+    "caption_nl": "Artikel 3.14, lid 5: Bijkomende tekens van een duwstel dat door twee duwboten naast elkaar wordt voortbewogen en dat gevaarlijke stoffen vervoert als bedoeld in het ADN.",
+    "sequence": 67,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 67,
+        "caption_nl": "Artikel 3.14, lid 5: Bijkomende tekens van een duwstel dat door twee duwboten naast elkaar wordt voortbewogen en dat gevaarlijke stoffen vervoert als bedoeld in het ADN."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53143.png",
+    "sha256": "4d65337b115acb5fdf0beaa3fb7b5faac5130d04b58ee209dd330703f95b3683",
+    "sources_path": "sources/BPR/4d65337b115a.png",
+    "pixel_size": {
+      "width": 592,
+      "height": 467
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

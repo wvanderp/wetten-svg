@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "22",
+    "caption_nl": "Artikel 3.13, lid 1 alleenvarend klein motorschip.",
+    "sequence": 46,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 46,
+        "caption_nl": "Artikel 3.13, lid 1 alleenvarend klein motorschip."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53117.png",
+    "sha256": "d09ef7ff7dc738e66702459dadd2d5c64c68960866a9999351d32fae8290da41",
+    "sources_path": "sources/BPR/d09ef7ff7dc7.png",
+    "pixel_size": {
+      "width": 609,
+      "height": 471
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

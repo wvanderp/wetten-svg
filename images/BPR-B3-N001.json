@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": null,
+    "caption_nl": "vast licht dat rondomschijnend is (een licht dat schijnt over een boog van de horizon van 360°)",
+    "sequence": 1,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 1,
+        "caption_nl": "vast licht dat rondomschijnend is (een licht dat schijnt over een boog van de horizon van 360°)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/15407.png",
+    "sha256": "301803b905681e88bf01553a0828c34ee4e101565dbc9cc07acf3bda6e979618",
+    "sources_path": "sources/BPR/301803b90568.png",
+    "pixel_size": {
+      "width": 148,
+      "height": 240
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

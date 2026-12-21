@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "E. AANWIJZINGSTEKENS"
+    },
+    "official_id": "E.5.7",
+    "caption_nl": "Toestemming ligplaats te nemen (ankeren en meren) uitsluitend voor duwvaart die drie blauwe kegels of drie blauwe lichten moet voeren aan de zijde van de vaarweg, waar het bord is geplaatst (artikel 7.06, lid 1)",
+    "sequence": 252,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "E. AANWIJZINGSTEKENS"
+        },
+        "sequence": 252,
+        "caption_nl": "Toestemming ligplaats te nemen (ankeren en meren) uitsluitend voor duwvaart die drie blauwe kegels of drie blauwe lichten moet voeren aan de zijde van de vaarweg, waar het bord is geplaatst (artikel 7.06, lid 1)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65555.png",
+    "sha256": "559e8c63c0ea50603d57d49bfad3cc73e0d920fd4befdbf3f174ba283bf1ab56",
+    "sources_path": "sources/BPR/559e8c63c0ea.png",
+    "pixel_size": {
+      "width": 249,
+      "height": 252
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

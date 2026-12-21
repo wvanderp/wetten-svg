@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "H. OVERIGE AANDUIDINGEN"
+    },
+    "official_id": "H.3b",
+    "caption_nl": "Er wordt ingelaten",
+    "sequence": 365,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "H. OVERIGE AANDUIDINGEN"
+        },
+        "sequence": 365,
+        "caption_nl": "Er wordt ingelaten"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65662.png",
+    "sha256": "27a072023600dc4a64900e511a762285ca172db11fb1e97732bb200eacc24415",
+    "sources_path": "sources/BPR/27a072023600.png",
+    "pixel_size": {
+      "width": 883,
+      "height": 331
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

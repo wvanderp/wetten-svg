@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "E. AANWIJZINGSTEKENS"
+    },
+    "official_id": "E.5.12",
+    "caption_nl": "Toestemming ligplaats te nemen (ankeren en meren) uitsluitend voor schepen - zowel duwvaart als andere schepen dan duwvaart - die geen blauwe kegels of lichten behoeven te voeren, aan de zijde van de vaarweg waar het bord is geplaatst (artikel 7.06, lid 1)",
+    "sequence": 257,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "E. AANWIJZINGSTEKENS"
+        },
+        "sequence": 257,
+        "caption_nl": "Toestemming ligplaats te nemen (ankeren en meren) uitsluitend voor schepen - zowel duwvaart als andere schepen dan duwvaart - die geen blauwe kegels of lichten behoeven te voeren, aan de zijde van de vaarweg waar het bord is geplaatst (artikel 7.06, lid 1)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65561.png",
+    "sha256": "33b36b827001b7f877515d6fd70a45210bb1faf313c7c3b24ac72dbc79e59cb6",
+    "sources_path": "sources/BPR/33b36b827001.png",
+    "pixel_size": {
+      "width": 259,
+      "height": 255
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

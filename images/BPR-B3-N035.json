@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "14",
+    "caption_nl": "Artikel 3.10 lid 1 onder c: 2e: Duwstel waarbij op de schepen (aan de buitenzijden), die van achteren over de volle breedte zichtbaar zijn, heklichten worden gevoerd.",
+    "sequence": 35,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 35,
+        "caption_nl": "Artikel 3.10 lid 1 onder c: 2e: Duwstel waarbij op de schepen (aan de buitenzijden), die van achteren over de volle breedte zichtbaar zijn, heklichten worden gevoerd."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53110.png",
+    "sha256": "516bc263d8ca8888b6c6ddc484436e2c46e63cb3984380be55377f6d86db462d",
+    "sources_path": "sources/BPR/516bc263d8ca.png",
+    "pixel_size": {
+      "width": 629,
+      "height": 477
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "E. AANWIJZINGSTEKENS"
+    },
+    "official_id": "E.5.1",
+    "caption_nl": "Toestemming ligplaats te nemen (ankeren en meren) tot ten hoogste de aangegeven breedte, in meters gerekend vanaf het bord (artikel 7.05, lid 2)",
+    "sequence": 246,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "E. AANWIJZINGSTEKENS"
+        },
+        "sequence": 246,
+        "caption_nl": "Toestemming ligplaats te nemen (ankeren en meren) tot ten hoogste de aangegeven breedte, in meters gerekend vanaf het bord (artikel 7.05, lid 2)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65549.png",
+    "sha256": "c383d9707fe8fc4f6a521afa52db74c31e2181db956240cea4f80bf8b7f79ced",
+    "sources_path": "sources/BPR/c383d9707fe8.png",
+    "pixel_size": {
+      "width": 257,
+      "height": 261
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "23",
+    "caption_nl": "Artikel 3.13, lid 1: Alleenvarend klein motorschip dat de boordlichten onmiddellijk naast elkaar of in één lantaarn verenigd aan of nabij de boeg voert.",
+    "sequence": 47,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 47,
+        "caption_nl": "Artikel 3.13, lid 1: Alleenvarend klein motorschip dat de boordlichten onmiddellijk naast elkaar of in één lantaarn verenigd aan of nabij de boeg voert."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53118.png",
+    "sha256": "b237958ecd4fa674b2a9c07426affe0e59d44def3e8495800eb0310d004caf0a",
+    "sources_path": "sources/BPR/b237958ecd4f.png",
+    "pixel_size": {
+      "width": 623,
+      "height": 478
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

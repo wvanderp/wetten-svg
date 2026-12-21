@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "H. OVERIGE AANDUIDINGEN"
+    },
+    "official_id": "H.3c",
+    "caption_nl": "Er zal weldra worden gespuid/ingelaten en/of ingelaten",
+    "sequence": 366,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "H. OVERIGE AANDUIDINGEN"
+        },
+        "sequence": 366,
+        "caption_nl": "Er zal weldra worden gespuid/ingelaten en/of ingelaten"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65663.png",
+    "sha256": "7807b3b9f23e9a481cc8b16f1d5b7d39d3dd2890df99b07087d93ef3eb5219da",
+    "sources_path": "sources/BPR/7807b3b9f23e.png",
+    "pixel_size": {
+      "width": 898,
+      "height": 322
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

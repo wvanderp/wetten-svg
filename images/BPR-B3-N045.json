@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "21",
+    "caption_nl": "De artikelen 3.08, lid 5, en 3.13, lid 7: Schip dat onder zeil vaart en tegelijkertijd zijn mechanische middelen tot voortbeweging gebruikt.",
+    "sequence": 45,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 45,
+        "caption_nl": "De artikelen 3.08, lid 5, en 3.13, lid 7: Schip dat onder zeil vaart en tegelijkertijd zijn mechanische middelen tot voortbeweging gebruikt."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53127.png",
+    "sha256": "8009d4b238ad8b6bc2db29a436dadfe2f899caefedca59d041f0fd0b4ef41353",
+    "sources_path": "sources/BPR/8009d4b238ad.png",
+    "pixel_size": {
+      "width": 627,
+      "height": 478
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

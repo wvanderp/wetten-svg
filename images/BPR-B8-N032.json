@@ -1,0 +1,54 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "8",
+      "section": "7 MARKERING INGANG VAN HAVENS EN AFTAKKINGEN",
+      "paragraph": "7.1 Indien voorzien van lichten"
+    },
+    "official_id": null,
+    "caption_nl": "groen-wit horizontaal gestreepte (kegelvormige) lichtopstand",
+    "sequence": 399,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "8",
+          "section": "7 MARKERING INGANG VAN HAVENS EN AFTAKKINGEN",
+          "paragraph": "7.1 Indien voorzien van lichten"
+        },
+        "sequence": 399,
+        "caption_nl": "groen-wit horizontaal gestreepte (kegelvormige) lichtopstand"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65682.png",
+    "sha256": "7dc075b45a23f02fd2d1b586d1c52527bfb02ed94580c424b5fd53586581b341",
+    "sources_path": "sources/BPR/7dc075b45a23.png",
+    "pixel_size": {
+      "width": 393,
+      "height": 301
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

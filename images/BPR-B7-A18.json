@@ -1,0 +1,50 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7"
+    },
+    "official_id": "A.18",
+    "caption_nl": "Einde van het vaarweggedeelte waar door snelle motorboten zonder beperking van de snelheid mag worden gevaren",
+    "sequence": 205,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7"
+        },
+        "sequence": 205,
+        "caption_nl": "Einde van het vaarweggedeelte waar door snelle motorboten zonder beperking van de snelheid mag worden gevaren"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/68704.png",
+    "sha256": "b6fc499d8cbb6891b498bc15cdfaf8e5bef22c4abafe20f7b7c759536a56c269",
+    "sources_path": "sources/BPR/b6fc499d8cbb.png",
+    "pixel_size": {
+      "width": 238,
+      "height": 235
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

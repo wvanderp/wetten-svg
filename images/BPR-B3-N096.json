@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "53",
+    "caption_nl": "Artikel 3.24 Stilliggend visserschip met netten of uitleggers.",
+    "sequence": 96,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 96,
+        "caption_nl": "Artikel 3.24 Stilliggend visserschip met netten of uitleggers."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/68723.png",
+    "sha256": "d2b193d8ec6f68c5151e1cb79efb4f551e5826bf1d9a4823d4ca8e01738cefd3",
+    "sources_path": "sources/BPR/d2b193d8ec6f.png",
+    "pixel_size": {
+      "width": 649,
+      "height": 490
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

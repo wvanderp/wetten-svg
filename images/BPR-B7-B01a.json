@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "B. GEBODSTEKENS"
+    },
+    "official_id": "B.1a",
+    "caption_nl": "Verplichting te varen in de richting aangegeven door de pijl (artikel 6.12)",
+    "sequence": 208,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "B. GEBODSTEKENS"
+        },
+        "sequence": 208,
+        "caption_nl": "Verplichting te varen in de richting aangegeven door de pijl (artikel 6.12)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65453.png",
+    "sha256": "f4198cd21c5487d17f594313c43b2e33944dbaddcfcdf01698fa73da7e542515",
+    "sources_path": "sources/BPR/f4198cd21c54.png",
+    "pixel_size": {
+      "width": 365,
+      "height": 246
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

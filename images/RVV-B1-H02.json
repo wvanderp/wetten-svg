@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk H Bebouwde kom"
+    },
+    "official_id": "H2",
+    "caption_nl": "Einde bebouwde kom",
+    "sequence": 113,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk H Bebouwde kom"
+        },
+        "sequence": 113,
+        "caption_nl": "Einde bebouwde kom"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269416.png",
+    "sha256": "3e261eb121382d61c79871c1475ec586289a755583d5e2f413e7e9fc60084265",
+    "sources_path": "sources/RVV/3e261eb12138.png",
+    "pixel_size": {
+      "width": 993,
+      "height": 301
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

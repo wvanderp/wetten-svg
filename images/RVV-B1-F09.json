@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk F Overige geboden en verboden"
+    },
+    "official_id": "F9",
+    "caption_nl": "Einde van alle op een elektronisch signaleringsbord aangegeven verboden",
+    "sequence": 82,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk F Overige geboden en verboden"
+        },
+        "sequence": 82,
+        "caption_nl": "Einde van alle op een elektronisch signaleringsbord aangegeven verboden"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27663.png",
+    "sha256": "f0b5b477829581cad6c4d4ba31dbdcbf76cc16fd1379f24bca3b028e368d2a03",
+    "sources_path": "sources/RVV/f0b5b4778295.png",
+    "pixel_size": {
+      "width": 351,
+      "height": 281
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

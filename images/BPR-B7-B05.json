@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "B. GEBODSTEKENS"
+    },
+    "official_id": "B.5",
+    "caption_nl": "Verplichting vóór het bord stil te houden onder bepaalde omstandigheden (artikelen 6.26, lid 3, onder b, en 6.28, lid 1)",
+    "sequence": 216,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "B. GEBODSTEKENS"
+        },
+        "sequence": 216,
+        "caption_nl": "Verplichting vóór het bord stil te houden onder bepaalde omstandigheden (artikelen 6.26, lid 3, onder b, en 6.28, lid 1)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65461.png",
+    "sha256": "8ae1b6e9a149b6421347cffb67f5077715bd61a2fd5b7f5863689cad12e8ea5d",
+    "sources_path": "sources/BPR/8ae1b6e9a149.png",
+    "pixel_size": {
+      "width": 251,
+      "height": 249
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

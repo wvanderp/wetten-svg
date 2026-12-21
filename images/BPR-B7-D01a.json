@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "D. AANBEVELINGSTEKENSTEKENS"
+    },
+    "official_id": "D.1a",
+    "caption_nl": "doorvaart uit de tegengestelde richting toegestaan (artikelen 6.25, lid 2, 6.26, lid 4, 6.27, lid 3)",
+    "sequence": 233,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "D. AANBEVELINGSTEKENSTEKENS"
+        },
+        "sequence": 233,
+        "caption_nl": "doorvaart uit de tegengestelde richting toegestaan (artikelen 6.25, lid 2, 6.26, lid 4, 6.27, lid 3)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65511.png",
+    "sha256": "b297f4c2c3b828e61d843018a208ee2c624676ae2f796ac5e7be0f3d3f4ac9d9",
+    "sources_path": "sources/BPR/b297f4c2c3b8.png",
+    "pixel_size": {
+      "width": 592,
+      "height": 166
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

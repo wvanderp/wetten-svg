@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "59",
+    "caption_nl": "Artikel 3.26, leden 2 en 3: Drijvend voorwerp of drijvende inrichtingen waarvan de ankers een gevaar voor de scheepvaart kunnen vormen",
+    "sequence": 107,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 107,
+        "caption_nl": "Artikel 3.26, leden 2 en 3: Drijvend voorwerp of drijvende inrichtingen waarvan de ankers een gevaar voor de scheepvaart kunnen vormen"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53178.png",
+    "sha256": "a285faa94d3a6ebb1221b99cc709d6425c5b48161430cd0514ffb94ec0c66626",
+    "sources_path": "sources/BPR/a285faa94d3a.png",
+    "pixel_size": {
+      "width": 621,
+      "height": 476
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

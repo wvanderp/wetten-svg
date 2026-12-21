@@ -1,0 +1,54 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "8",
+      "section": "7 MARKERING INGANG VAN HAVENS EN AFTAKKINGEN",
+      "paragraph": "7.2 Indien niet voorzien van lichten"
+    },
+    "official_id": null,
+    "caption_nl": "rood-wit horizontaal gestreepte paal met rood cilindervormig topteken",
+    "sequence": 401,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "8",
+          "section": "7 MARKERING INGANG VAN HAVENS EN AFTAKKINGEN",
+          "paragraph": "7.2 Indien niet voorzien van lichten"
+        },
+        "sequence": 401,
+        "caption_nl": "rood-wit horizontaal gestreepte paal met rood cilindervormig topteken"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65684.png",
+    "sha256": "6a512ac9fed1574e84199eeed75c2318b20ccf736496b45ee4907b4299656f0d",
+    "sources_path": "sources/BPR/6a512ac9fed1.png",
+    "pixel_size": {
+      "width": 225,
+      "height": 305
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

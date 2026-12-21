@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "8",
+      "section": "6 MARKERING OP BREDE VAARWATERS EN MEREN"
+    },
+    "official_id": null,
+    "caption_nl": null,
+    "sequence": 392,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "8",
+          "section": "6 MARKERING OP BREDE VAARWATERS EN MEREN"
+        },
+        "sequence": 392,
+        "caption_nl": null
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/68754.png",
+    "sha256": "f4871125eb77592a8de7d0aa8427ec5c4aa7d3bb67d6fccdf6c0936028a72e76",
+    "sources_path": "sources/BPR/f4871125eb77.png",
+    "pixel_size": {
+      "width": 1481,
+      "height": 1453
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

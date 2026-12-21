@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "H. OVERIGE AANDUIDINGEN"
+    },
+    "official_id": "2.2b",
+    "caption_nl": "Beslissingsaanduiding (ter plaatse van een vertakking) )",
+    "sequence": 361,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "H. OVERIGE AANDUIDINGEN"
+        },
+        "sequence": 361,
+        "caption_nl": "Beslissingsaanduiding (ter plaatse van een vertakking) )"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65658.png",
+    "sha256": "4602d57241282f2ae17e2a4b43e85285a2bb8d6da52c0269303191c565f3d6f3",
+    "sources_path": "sources/BPR/4602d5724128.png",
+    "pixel_size": {
+      "width": 497,
+      "height": 113
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

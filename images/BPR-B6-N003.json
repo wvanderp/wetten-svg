@@ -1,0 +1,71 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "6"
+    },
+    "official_id": null,
+    "caption_nl": "Lange stoot, tijdsduur ongeveer 4 seconden",
+    "sequence": 143,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "6"
+        },
+        "sequence": 143,
+        "caption_nl": "Lange stoot, tijdsduur ongeveer 4 seconden"
+      },
+      {
+        "location": {
+          "bijlage": "6"
+        },
+        "sequence": 145,
+        "caption_nl": "Attentie"
+      },
+      {
+        "location": {
+          "bijlage": "6"
+        },
+        "sequence": 176,
+        "caption_nl": "Varend groot schip of samenstel, dat met de andere schepen geen marifooncontact tot stand kan brengen"
+      },
+      {
+        "location": {
+          "bijlage": "6"
+        },
+        "sequence": 178,
+        "caption_nl": "Varend schip of samenstel"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/115873.png",
+    "sha256": "a39f43fd2060b3c909c2f0f29610f1b060eb7ff7a779b6f00115ba29d85d4eb4",
+    "sources_path": "sources/BPR/a39f43fd2060.png",
+    "pixel_size": {
+      "width": 201,
+      "height": 71
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

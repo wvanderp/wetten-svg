@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "H. OVERIGE AANDUIDINGEN"
+    },
+    "official_id": "H.1b",
+    "caption_nl": "Hectometeraanduiding",
+    "sequence": 357,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "H. OVERIGE AANDUIDINGEN"
+        },
+        "sequence": 357,
+        "caption_nl": "Hectometeraanduiding"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65654.png",
+    "sha256": "8e045b4385305776463de5a5e2b81a74eedabc4a1d50e6a13b0b74367bf20160",
+    "sources_path": "sources/BPR/8e045b438530.png",
+    "pixel_size": {
+      "width": 148,
+      "height": 232
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

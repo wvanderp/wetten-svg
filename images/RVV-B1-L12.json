@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk L Informatie"
+    },
+    "official_id": "L12",
+    "caption_nl": "Verkeersbord geldt alleen voor de aangegeven rijstrook",
+    "sequence": 182,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk L Informatie"
+        },
+        "sequence": 182,
+        "caption_nl": "Verkeersbord geldt alleen voor de aangegeven rijstrook"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27757.png",
+    "sha256": "28e71d77879b53e2626685af702fac0a9c80cc5b2bd44c044745c6d98f0d14ab",
+    "sources_path": "sources/RVV/28e71d77879b.png",
+    "pixel_size": {
+      "width": 234,
+      "height": 347
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

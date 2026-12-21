@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "F. BIJKOMENDE TEKENS"
+    },
+    "official_id": null,
+    "caption_nl": "Maximum snelheid 7 km/u, ingaande na 800 m.",
+    "sequence": 298,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "F. BIJKOMENDE TEKENS"
+        },
+        "sequence": 298,
+        "caption_nl": "Maximum snelheid 7 km/u, ingaande na 800 m."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65600.png",
+    "sha256": "5d5aca8295cd2ec46d3414816ecafb46d3767a1fdfc833cf8c54a9ba107c5ebb",
+    "sources_path": "sources/BPR/5d5aca8295cd.png",
+    "pixel_size": {
+      "width": 253,
+      "height": 319
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

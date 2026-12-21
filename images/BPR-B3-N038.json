@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "16",
+    "caption_nl": "Artikel 3.10, lid 3: Twee duwboten.",
+    "sequence": 38,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 38,
+        "caption_nl": "Artikel 3.10, lid 3: Twee duwboten."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53111.png",
+    "sha256": "daeee1afa35cf966030ffbb3dfde2d5ecbd35ac0053621007fc60a5b00da9705",
+    "sources_path": "sources/BPR/daeee1afa35c.png",
+    "pixel_size": {
+      "width": 691,
+      "height": 465
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

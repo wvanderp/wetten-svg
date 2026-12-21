@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk C Geslotenverklaring"
+    },
+    "official_id": "C20",
+    "caption_nl": "Gesloten voor voertuigen waarvan de aslast hoger is dan op het bord is aangegeven",
+    "sequence": 35,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk C Geslotenverklaring"
+        },
+        "sequence": 35,
+        "caption_nl": "Gesloten voor voertuigen waarvan de aslast hoger is dan op het bord is aangegeven"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269389.png",
+    "sha256": "a0590a9a64a5aa798254cb8679e1c4a1891f77c1be922b76f6247b78fd3f103e",
+    "sources_path": "sources/RVV/a0590a9a64a5.png",
+    "pixel_size": {
+      "width": 485,
+      "height": 487
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

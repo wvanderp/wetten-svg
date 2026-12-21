@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "60",
+    "caption_nl": "Artikel 3.26, lid 4: In bedrijf zijnd drijvend werktuig waarvan de ankers een gevaar voor de scheepvaart kunnen vormen.",
+    "sequence": 109,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 109,
+        "caption_nl": "Artikel 3.26, lid 4: In bedrijf zijnd drijvend werktuig waarvan de ankers een gevaar voor de scheepvaart kunnen vormen."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53180.png",
+    "sha256": "ed2cbc798a522255f28b3a031750f873e8c27a4ece963512502b5ebbff9b6e56",
+    "sources_path": "sources/BPR/ed2cbc798a52.png",
+    "pixel_size": {
+      "width": 621,
+      "height": 478
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

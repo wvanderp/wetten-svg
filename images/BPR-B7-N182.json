@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "H. OVERIGE AANDUIDINGEN"
+    },
+    "official_id": "2.4",
+    "caption_nl": "Naamgeving vaarwater of object (haven, brug, sluis, e.d.",
+    "sequence": 363,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "H. OVERIGE AANDUIDINGEN"
+        },
+        "sequence": 363,
+        "caption_nl": "Naamgeving vaarwater of object (haven, brug, sluis, e.d."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65660.png",
+    "sha256": "d4c90e7087fd668eb2f19b1f45d579825b12f08c06023cd2c908f73ed2e8ebf8",
+    "sources_path": "sources/BPR/d4c90e7087fd.png",
+    "pixel_size": {
+      "width": 645,
+      "height": 107
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "8",
+      "section": "2.2 Aanvullende markering"
+    },
+    "official_id": null,
+    "caption_nl": "stomp, in principe een ander betonningsvoorwerp dan gebruikt voor de hoofdbetonning",
+    "sequence": 375,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "8",
+          "section": "2.2 Aanvullende markering"
+        },
+        "sequence": 375,
+        "caption_nl": "stomp, in principe een ander betonningsvoorwerp dan gebruikt voor de hoofdbetonning"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/124936.png",
+    "sha256": "6e4bde8d5aaace4874a91a4b8b011ac7af092f2ff4b87f093cc022914076539c",
+    "sources_path": "sources/BPR/6e4bde8d5aaa.png",
+    "pixel_size": {
+      "width": 541,
+      "height": 393
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

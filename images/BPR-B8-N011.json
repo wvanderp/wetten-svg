@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "8",
+      "section": "4 BIJZONDERE MARKERING"
+    },
+    "official_id": null,
+    "caption_nl": "geel liggend kruis of, alleen in geval van een verboden gebied het verbodsteken A.1 (bijlage 5) in de vorm van een cilinder",
+    "sequence": 378,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "8",
+          "section": "4 BIJZONDERE MARKERING"
+        },
+        "sequence": 378,
+        "caption_nl": "geel liggend kruis of, alleen in geval van een verboden gebied het verbodsteken A.1 (bijlage 5) in de vorm van een cilinder"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65674.png",
+    "sha256": "856cbea628118fa4e2d340e26fa01c1ad82ac69790d45e237011eeabbae91e6d",
+    "sources_path": "sources/BPR/856cbea62811.png",
+    "pixel_size": {
+      "width": 515,
+      "height": 345
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

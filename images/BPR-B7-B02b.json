@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "B. GEBODSTEKENS"
+    },
+    "official_id": "B.2b",
+    "caption_nl": "Verplichting zich naar de stuurboordszijde van het vaarwater te begeven (artikel 6.12)",
+    "sequence": 211,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "B. GEBODSTEKENS"
+        },
+        "sequence": 211,
+        "caption_nl": "Verplichting zich naar de stuurboordszijde van het vaarwater te begeven (artikel 6.12)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65456.png",
+    "sha256": "04c1ad48ab7cb161f4bbfbb7d6ac58401da8792e9b26675118370adc931aa178",
+    "sources_path": "sources/BPR/04c1ad48ab7c.png",
+    "pixel_size": {
+      "width": 247,
+      "height": 361
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

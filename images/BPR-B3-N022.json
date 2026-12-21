@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "6",
+    "caption_nl": "Artikel 3.09, lid 2: Motorschepen die, niet in kiellinie varend, slepen of assisteren.",
+    "sequence": 22,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 22,
+        "caption_nl": "Artikel 3.09, lid 2: Motorschepen die, niet in kiellinie varend, slepen of assisteren."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53097.png",
+    "sha256": "24dde784198db467ec684f12a2a9ebf2ddc50b7ec0ae6028b99f372f72e0a86e",
+    "sources_path": "sources/BPR/24dde784198d.png",
+    "pixel_size": {
+      "width": 625,
+      "height": 481
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

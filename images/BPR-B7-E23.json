@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "E. AANWIJZINGSTEKENS"
+    },
+    "official_id": "E.23",
+    "caption_nl": "Marifoonkanaal voor nautische informatie, bijvoorbeeld: kanaal 18.",
+    "sequence": 295,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "E. AANWIJZINGSTEKENS"
+        },
+        "sequence": 295,
+        "caption_nl": "Marifoonkanaal voor nautische informatie, bijvoorbeeld: kanaal 18."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65597.png",
+    "sha256": "451090938bfe7b10d186ee7f45e8587a218740030c5ccb4127c6855908f0a7bc",
+    "sources_path": "sources/BPR/451090938bfe.png",
+    "pixel_size": {
+      "width": 264,
+      "height": 254
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

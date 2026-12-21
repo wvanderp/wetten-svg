@@ -1,0 +1,4251 @@
+{
+  "law": "RVV",
+  "bwb_id": "BWBR0004825",
+  "version_date": "2026-07-01",
+  "images": {
+    "8eaaa1acad3c26ed3fc1ac72f0d11a07b65e0e8c960277f178f0008afca56c3f": {
+      "path": "sources/RVV/8eaaa1acad3c.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/219037.png",
+      "pixel_size": {
+        "width": 782,
+        "height": 806
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 1,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/219037.png",
+          "location": {
+            "artikel": "59a",
+            "paragraph": "2"
+          },
+          "official_id": null,
+          "caption_nl": null
+        }
+      ]
+    },
+    "beca6d08c50ac99a6d0ebd11c1023fb2b2dbbc6b9b3d8f8c0d8ecc4514634d42": {
+      "path": "sources/RVV/beca6d08c50a.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269359.png",
+      "pixel_size": {
+        "width": 481,
+        "height": 482
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 2,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269359.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk A Snelheid"
+          },
+          "official_id": "A1",
+          "caption_nl": "Maximumsnelheid"
+        }
+      ]
+    },
+    "5ab0e8686b15d672b0ef7f2d7e48ede327075c5b98e5b015ae74adcd524b950d": {
+      "path": "sources/RVV/5ab0e8686b15.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27594.png",
+      "pixel_size": {
+        "width": 385,
+        "height": 381
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 3,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27594.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk A Snelheid"
+          },
+          "official_id": "A2",
+          "caption_nl": "Einde maximumsnelheid"
+        }
+      ]
+    },
+    "d12d3a470ff90a86a3367c719576214afb5fdd1b88bc494444ffda042f40b9ae": {
+      "path": "sources/RVV/d12d3a470ff9.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27596.png",
+      "pixel_size": {
+        "width": 361,
+        "height": 293
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 4,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27596.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk A Snelheid"
+          },
+          "official_id": "A3",
+          "caption_nl": "Maximumsnelheid op een electronisch signaleringsbord"
+        }
+      ]
+    },
+    "e3d3a8f621277f3a6b789226c4f12da47a7abeb09b615cf6921c13b798207a11": {
+      "path": "sources/RVV/e3d3a8f62127.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27597.png",
+      "pixel_size": {
+        "width": 369,
+        "height": 365
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 5,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27597.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk A Snelheid"
+          },
+          "official_id": "A4",
+          "caption_nl": "Adviessnelheid"
+        }
+      ]
+    },
+    "ec2117ca6598dcda568a26fdbca190109342999b7092cc0998c0d1b3bb4bdae2": {
+      "path": "sources/RVV/ec2117ca6598.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269360.png",
+      "pixel_size": {
+        "width": 486,
+        "height": 489
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 6,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269360.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk A Snelheid"
+          },
+          "official_id": "A5",
+          "caption_nl": "Einde adviessnelheid"
+        }
+      ]
+    },
+    "9de20a9b2081bfcd1ae435d4b4410c27c7451501ffdf9ddca4e4af8892035955": {
+      "path": "sources/RVV/9de20a9b2081.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269361.png",
+      "pixel_size": {
+        "width": 483,
+        "height": 477
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 7,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269361.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk B Voorrang"
+          },
+          "official_id": "B1",
+          "caption_nl": "Voorrangsweg"
+        }
+      ]
+    },
+    "8243ca71a2c1af35411efa99bcd13dd3e62fd3ac4cc0ce614def9802bb702a67": {
+      "path": "sources/RVV/8243ca71a2c1.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269362.png",
+      "pixel_size": {
+        "width": 492,
+        "height": 492
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 8,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269362.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk B Voorrang"
+          },
+          "official_id": "B2",
+          "caption_nl": "Einde voorrangsweg"
+        }
+      ]
+    },
+    "00c284574406f5f1c3befc4fbc44aa999d572789f5433dc038e1f3b67aaf5ca2": {
+      "path": "sources/RVV/00c284574406.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269363.png",
+      "pixel_size": {
+        "width": 482,
+        "height": 423
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 9,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269363.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk B Voorrang"
+          },
+          "official_id": "B3",
+          "caption_nl": "Voorrangskruispunt"
+        }
+      ]
+    },
+    "906ef2d4fc1dd3e11f1156537db1578e3da8a420a369eba56e839c0609bef0d7": {
+      "path": "sources/RVV/906ef2d4fc1d.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269364.png",
+      "pixel_size": {
+        "width": 482,
+        "height": 425
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 10,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269364.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk B Voorrang"
+          },
+          "official_id": "B4",
+          "caption_nl": "Voorrangskruispunt Zijweg links"
+        }
+      ]
+    },
+    "93165a4753bd2796bda5e5f6b948ca5a1c3f035098719d6888b2d62fa93bb563": {
+      "path": "sources/RVV/93165a4753bd.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269366.png",
+      "pixel_size": {
+        "width": 482,
+        "height": 424
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 11,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269366.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk B Voorrang"
+          },
+          "official_id": "B5",
+          "caption_nl": "Voorrangskruispunt Zijweg rechts"
+        }
+      ]
+    },
+    "8a073a7b5d2308e48b26d1a96e15c39040fbeebc3eb98c2dea9994ac3a205b7a": {
+      "path": "sources/RVV/8a073a7b5d23.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269367.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 423
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 12,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269367.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk B Voorrang"
+          },
+          "official_id": "B6",
+          "caption_nl": "Verleen voorrang aan bestuurders op de kruisende weg"
+        }
+      ]
+    },
+    "ef6a4498a7c8c8fcce3455dc803bd878eec64dae1ee24cae2b55ce239db739a4": {
+      "path": "sources/RVV/ef6a4498a7c8.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27605.png",
+      "pixel_size": {
+        "width": 353,
+        "height": 351
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 13,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27605.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk B Voorrang"
+          },
+          "official_id": "B7",
+          "caption_nl": "Stop; verleen voorrang aan bestuurders op de kruisende weg"
+        }
+      ]
+    },
+    "51cc863f51e2166de1766f2903d52d7f8c5878b51ece775af4e0d180271df2b8": {
+      "path": "sources/RVV/51cc863f51e2.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269369.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 487
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 14,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269369.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C1",
+          "caption_nl": "Gesloten in beide richtingen voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee"
+        }
+      ]
+    },
+    "67d0e9d065ea09b82354cd3216094c7dd165805c0b69b4d9d4fdb57731a1dc64": {
+      "path": "sources/RVV/67d0e9d065ea.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269370.png",
+      "pixel_size": {
+        "width": 487,
+        "height": 490
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 15,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269370.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C2",
+          "caption_nl": "Eenrichtingsweg, in deze richting gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee"
+        }
+      ]
+    },
+    "99cd5fef615ddd809c4532773d0940f3226bed8b6338a7c0e2746d4ee2a99af3": {
+      "path": "sources/RVV/99cd5fef615d.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27608.png",
+      "pixel_size": {
+        "width": 358,
+        "height": 352
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 16,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27608.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C3",
+          "caption_nl": "Eenrichtingsweg"
+        }
+      ]
+    },
+    "6257f3047bd7f55d0d9577ae22896b366b590c5e91af19064920e2133bdb886a": {
+      "path": "sources/RVV/6257f3047bd7.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27609.png",
+      "pixel_size": {
+        "width": 358,
+        "height": 241
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 17,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27609.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C4",
+          "caption_nl": "Eenrichtingsweg"
+        }
+      ]
+    },
+    "d65f26d7d463dc77838d2e8075d415ebb5f61116b3cb6187cbeb4aa0f85924b2": {
+      "path": "sources/RVV/d65f26d7d463.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27610.png",
+      "pixel_size": {
+        "width": 358,
+        "height": 355
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 18,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27610.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C5",
+          "caption_nl": "Inrijden toegestaan"
+        }
+      ]
+    },
+    "32ac8305d98cc80faebb0b6353231cd3fd6ecfc18efbadb70eaa117042676356": {
+      "path": "sources/RVV/32ac8305d98c.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269371.png",
+      "pixel_size": {
+        "width": 481,
+        "height": 483
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 19,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269371.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C6",
+          "caption_nl": "Gesloten voor motorvoertuigen op meer dan twee wielen"
+        }
+      ]
+    },
+    "7ccb70906e95ff6307c8aa406e183b69673962b8d757977a3f377055b7bbdf03": {
+      "path": "sources/RVV/7ccb70906e95.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269372.png",
+      "pixel_size": {
+        "width": 482,
+        "height": 484
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 20,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269372.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C7",
+          "caption_nl": "Gesloten voor vrachtauto's"
+        }
+      ]
+    },
+    "118255daad2d74e824cfcd2c1fbeab8b794a90a9efc62a54e605f1219d093ff2": {
+      "path": "sources/RVV/118255daad2d.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269373.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 485
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 21,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269373.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C7a",
+          "caption_nl": "Gesloten voor autobussen"
+        }
+      ]
+    },
+    "65a4d23e3c40473c3aa918d030caa19b53ad06d40efab6024bb32a39146a5d0b": {
+      "path": "sources/RVV/65a4d23e3c40.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269374.png",
+      "pixel_size": {
+        "width": 489,
+        "height": 488
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 22,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269374.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C7b",
+          "caption_nl": "Gesloten voor autobussen en vrachtauto’s"
+        }
+      ]
+    },
+    "860a41101f14d075d5c4ef2575f666d4d15a3659ee70f6cf661cb6d7c602c59c": {
+      "path": "sources/RVV/860a41101f14.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269375.png",
+      "pixel_size": {
+        "width": 484,
+        "height": 485
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 23,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269375.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C8",
+          "caption_nl": "Gesloten voor landbouw- en bosbouwtrekkers, motorrijtuigen met beperkte snelheid en mobiele machines"
+        }
+      ]
+    },
+    "9aabd2998b7b51c036925ba30cb37770d6907abecf5cdda907fad403bb405637": {
+      "path": "sources/RVV/9aabd2998b7b.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269376.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 482
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 24,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269376.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C9",
+          "caption_nl": "Gesloten voor ruiters, vee, wagens, landbouw- en bosbouwtrekkers, motorrijtuigen met beperkte snelheid, mobiele machines, brommobielen, fietsen, snorfietsen, bromfietsen en gehandicaptenvoertuigen"
+        }
+      ]
+    },
+    "6b9e47cb02e0fca6e1edc5b93924e6ffd55a9c8f87b0f52323cfa350f38cc072": {
+      "path": "sources/RVV/6b9e47cb02e0.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269377.png",
+      "pixel_size": {
+        "width": 482,
+        "height": 482
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 25,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269377.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C10",
+          "caption_nl": "Gesloten voor motorvoertuigen met aanhangwagen"
+        }
+      ]
+    },
+    "54bda8692ada2690de7d9ee29ec8d1f5f9016820427ee7da335c05553f928f25": {
+      "path": "sources/RVV/54bda8692ada.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269378.png",
+      "pixel_size": {
+        "width": 487,
+        "height": 489
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 26,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269378.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C11",
+          "caption_nl": "Gesloten voor motorfietsen"
+        }
+      ]
+    },
+    "6c7ac945e30b4d0cd398fece653d0d7cccfc5bd68019d5f9ca514c86d0469438": {
+      "path": "sources/RVV/6c7ac945e30b.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269379.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 487
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 27,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269379.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C12",
+          "caption_nl": "Gesloten voor alle motorvoertuigen"
+        }
+      ]
+    },
+    "d2d12a4cfa422fbc9b2003eefadd016997bfe630d14c617e211589c49a6bdaeb": {
+      "path": "sources/RVV/d2d12a4cfa42.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269380.png",
+      "pixel_size": {
+        "width": 489,
+        "height": 489
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 28,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269380.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C13",
+          "caption_nl": "Gesloten voor bromfietsen, snorfietsen en gehandicaptenvoertuigen, met in werking zijnde motor"
+        }
+      ]
+    },
+    "f2a4d8fd41ba525584f78007722aea53d98f594cfeb034be33926cd01b5fdba6": {
+      "path": "sources/RVV/f2a4d8fd41ba.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269381.png",
+      "pixel_size": {
+        "width": 484,
+        "height": 485
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 29,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269381.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C14",
+          "caption_nl": "Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor"
+        }
+      ]
+    },
+    "d701973e6687b8df03eb41eb07ae1da682bf66599021d6dd01998e895e03e427": {
+      "path": "sources/RVV/d701973e6687.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269382.png",
+      "pixel_size": {
+        "width": 487,
+        "height": 489
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 30,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269382.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C15",
+          "caption_nl": "Gesloten voor fietsen, bromfietsen en gehandicaptenvoertuigen"
+        }
+      ]
+    },
+    "c0932d8baf9585f3cba8e7bb292f14913f7c575c9218abab61636836930e655b": {
+      "path": "sources/RVV/c0932d8baf95.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269383.png",
+      "pixel_size": {
+        "width": 487,
+        "height": 487
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 31,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269383.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C16",
+          "caption_nl": "Gesloten voor voetgangers"
+        }
+      ]
+    },
+    "0434fd657feb4a944d01971cf5a8f4954aef26dfc59d7a063df0ab7fe991424b": {
+      "path": "sources/RVV/0434fd657feb.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269384.png",
+      "pixel_size": {
+        "width": 477,
+        "height": 481
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 32,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269384.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C17",
+          "caption_nl": "Gesloten voor voertuigen en samenstellen van voertuigen die, met inbegrip van de lading, langer zijn dan op het bord is aangegeven"
+        }
+      ]
+    },
+    "030bbf6e5856a646f631517c7cfed2a88cf47e289945848031799ce416497478": {
+      "path": "sources/RVV/030bbf6e5856.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269386.png",
+      "pixel_size": {
+        "width": 484,
+        "height": 487
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 33,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269386.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C18",
+          "caption_nl": "Gesloten voor voertuigen die, met inbegrip van de lading, breder zijn dan op het bord is aangegeven"
+        }
+      ]
+    },
+    "1641ebb1e9049b8589d02d94898ee9a0fccc82b8dfa47dd5578c66f23aeae7d7": {
+      "path": "sources/RVV/1641ebb1e904.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269387.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 484
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 34,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269387.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C19",
+          "caption_nl": "Gesloten voor voertuigen die, met inbegrip van de lading, hoger zijn dan op het bord is aangegeven"
+        }
+      ]
+    },
+    "a0590a9a64a5aa798254cb8679e1c4a1891f77c1be922b76f6247b78fd3f103e": {
+      "path": "sources/RVV/a0590a9a64a5.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269389.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 487
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 35,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269389.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C20",
+          "caption_nl": "Gesloten voor voertuigen waarvan de aslast hoger is dan op het bord is aangegeven"
+        }
+      ]
+    },
+    "3a7917b909c743af25abfc957a2be639c05b52fcb0d63c93e0f8afc5817f910a": {
+      "path": "sources/RVV/3a7917b909c7.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269390.png",
+      "pixel_size": {
+        "width": 488,
+        "height": 493
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 36,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269390.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C21",
+          "caption_nl": "Gesloten voor voertuigen en samenstellen van voertuigen, waarvan de totaalmassa of de som van de aslasten hoger is dan op het bord is aangegeven"
+        }
+      ]
+    },
+    "72c930a451f991991f151527e6169ce50325064d9964b578db044b9ac5d49568": {
+      "path": "sources/RVV/72c930a451f9.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269392.png",
+      "pixel_size": {
+        "width": 489,
+        "height": 491
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 37,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269392.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C22",
+          "caption_nl": "Gesloten voor voertuigen met bepaalde gevaarlijke stoffen"
+        }
+      ]
+    },
+    "b1b5d991afc36b01bef1987a47e2f8418627a329f5aa2dbed50108fb9e2658a1": {
+      "path": "sources/RVV/b1b5d991afc3.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273613.png",
+      "pixel_size": {
+        "width": 139,
+        "height": 142
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 38,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273613.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C22e",
+          "caption_nl": "Gesloten voor personenauto’s, bedrijfsauto’s, vrachtauto’s of autobussen vanwege emissie-eisen (milieuzone of nul-emissiezone)"
+        }
+      ]
+    },
+    "cbbf0f593402fe69175932a9593b7ec83b34637816ff07e5486173741343d0aa": {
+      "path": "sources/RVV/cbbf0f593402.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273614.png",
+      "pixel_size": {
+        "width": 161,
+        "height": 59
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 39,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273614.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": null,
+          "caption_nl": "Onderbord bij C22e: nul-emissiezone voor bedrijfsauto’s en vrachtauto’s, toegankelijk voor emissieloze voertuigen"
+        }
+      ]
+    },
+    "9bfc9dd7b31158aa19ff37dd565704eac64995379f8327100d9cff2d4c1556d7": {
+      "path": "sources/RVV/9bfc9dd7b311.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273615.png",
+      "pixel_size": {
+        "width": 163,
+        "height": 130
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 40,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273615.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": null,
+          "caption_nl": "Onderbord bij C22e: milieuzone voor dieselpersonenauto’s, toegankelijk voor emissieklasse 4 tot en met 6"
+        }
+      ]
+    },
+    "0e4d7a0e0127f5999c5bee0750aa6290dfdc0422a1936d61ba716549f838b9d9": {
+      "path": "sources/RVV/0e4d7a0e0127.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273616.png",
+      "pixel_size": {
+        "width": 171,
+        "height": 139
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 41,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273616.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": null,
+          "caption_nl": "Onderbord bij C22e: milieuzone voor dieselpersonenauto’s, toegankelijk voor emissieklasse 5 en 6"
+        }
+      ]
+    },
+    "38967c0d1a1d16a74ad752c7c8129adff48528aaebec5b438651ced6c63cba78": {
+      "path": "sources/RVV/38967c0d1a1d.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273617.png",
+      "pixel_size": {
+        "width": 176,
+        "height": 142
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 42,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273617.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": null,
+          "caption_nl": "Onderbord bij C22e: milieuzone voor dieselpersonenauto’s en bedrijfsauto’s, toegankelijk voor emissieklasse 4 tot en met 6"
+        }
+      ]
+    },
+    "ea38e9088fb6da486d24df2031b5828e90a2b205c3438802be37301fab740544": {
+      "path": "sources/RVV/ea38e9088fb6.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273618.png",
+      "pixel_size": {
+        "width": 177,
+        "height": 141
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 43,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273618.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": null,
+          "caption_nl": "Onderbord bij C22e: milieuzone voor dieselpersonenauto’s en bedrijfsauto’s, toegankelijk voor emissieklasse 5 en 6"
+        }
+      ]
+    },
+    "ba80af07d13879f396bcd3b5b8ffafaf2ed5eff98dfd4c87856d62c7079784a6": {
+      "path": "sources/RVV/ba80af07d138.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273619.png",
+      "pixel_size": {
+        "width": 197,
+        "height": 155
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 44,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273619.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": null,
+          "caption_nl": "Onderbord bij C22e: milieuzone voor vrachtauto’s, toegankelijk voor vrachtauto’s emissieklasse 6"
+        }
+      ]
+    },
+    "3bdca4f56e4a411b20e08ca9022f60a883106f3a93bc8118f8d944f54d4b1f29": {
+      "path": "sources/RVV/3bdca4f56e4a.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273620.png",
+      "pixel_size": {
+        "width": 178,
+        "height": 140
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 45,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273620.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": null,
+          "caption_nl": "Onderbord bij C22e: milieuzone voor autobussen, toegankelijk voor autobussen emissieklasse 6"
+        }
+      ]
+    },
+    "c96871c6b1c1fff72959b385936152d52dc18b74daefa28ead6b97aa2a45a878": {
+      "path": "sources/RVV/c96871c6b1c1.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273621.png",
+      "pixel_size": {
+        "width": 178,
+        "height": 142
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 46,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273621.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": null,
+          "caption_nl": "Onderbord bij C22e: milieuzone voor vrachtauto’s en autobussen, toegankelijk voor vrachtauto’s en autobussen emissieklasse 6"
+        }
+      ]
+    },
+    "c6f6d62f74e2d99235e4079382fa0b10e10a577f2e50b9436cd6e9d86548afcd": {
+      "path": "sources/RVV/c6f6d62f74e2.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273622.png",
+      "pixel_size": {
+        "width": 142,
+        "height": 142
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 47,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/273622.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C22f",
+          "caption_nl": "Einde geslotenverklaring vanwege emissie-eisen (milieuzone of nul-emissiezone)"
+        }
+      ]
+    },
+    "ccfbdc0b55275023d3d0203a8cdb4d97513124724ecd23e5ac5db244d37e819e": {
+      "path": "sources/RVV/ccfbdc0b5527.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/53250.png",
+      "pixel_size": {
+        "width": 394,
+        "height": 315
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 48,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/53250.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C23-01",
+          "caption_nl": "Spitsstrook open"
+        }
+      ]
+    },
+    "111233bcf7fbc8640a57041b17e72aa18a862b07fb769444c55a146ff00d40ed": {
+      "path": "sources/RVV/111233bcf7fb.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/53251.png",
+      "pixel_size": {
+        "width": 394,
+        "height": 315
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 49,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/53251.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C23-02",
+          "caption_nl": "Spitsstrook vrijmaken"
+        }
+      ]
+    },
+    "5315a674e19310b41b432d69666647ea124a4238066e9fe4b4a6317dda7a934e": {
+      "path": "sources/RVV/5315a674e193.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/53252.png",
+      "pixel_size": {
+        "width": 394,
+        "height": 315
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 50,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/53252.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk C Geslotenverklaring"
+          },
+          "official_id": "C23-03",
+          "caption_nl": "Einde spitsstrook"
+        }
+      ]
+    },
+    "500551496e5b6d46f7328e6453a6b48d66b2635c3b2bd229de31c9558b498b48": {
+      "path": "sources/RVV/500551496e5b.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27628.png",
+      "pixel_size": {
+        "width": 357,
+        "height": 359
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 51,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27628.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk D Rijrichting"
+          },
+          "official_id": "D1",
+          "caption_nl": "Rotonde; verplichte rijrichting"
+        }
+      ]
+    },
+    "2b16bc2983d17969a3ceae5429cbaeefd04911db67f98af313bcfd7e290ae7cc": {
+      "path": "sources/RVV/2b16bc2983d1.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27629.png",
+      "pixel_size": {
+        "width": 359,
+        "height": 355
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 52,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27629.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk D Rijrichting"
+          },
+          "official_id": "D2",
+          "caption_nl": "Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft"
+        }
+      ]
+    },
+    "2f4920407607c400b24b5cb84fd27160aaaf92cfd7c9f4488820f3f2e3d51e37": {
+      "path": "sources/RVV/2f4920407607.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27630.png",
+      "pixel_size": {
+        "width": 351,
+        "height": 355
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 53,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27630.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk D Rijrichting"
+          },
+          "official_id": "D3",
+          "caption_nl": "Bord mag aan beide zijden worden voorbijgegaan"
+        }
+      ]
+    },
+    "10d8d9af25ceed53c1a7fbb15c0bb1744ad787091212f4d499d04fd045f747f4": {
+      "path": "sources/RVV/10d8d9af25ce.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27631.png",
+      "pixel_size": {
+        "width": 351,
+        "height": 347
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 54,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27631.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk D Rijrichting"
+          },
+          "official_id": "D4",
+          "caption_nl": "Gebod tot het volgen van de rijrichting die op het bord is aangegeven"
+        }
+      ]
+    },
+    "24c22a691af19ad5ae9556a2b8e1b785bd79e3f67ed8d44d84c596b9bb25b4cc": {
+      "path": "sources/RVV/24c22a691af1.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27632.png",
+      "pixel_size": {
+        "width": 355,
+        "height": 357
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 55,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27632.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk D Rijrichting"
+          },
+          "official_id": "D5",
+          "caption_nl": "Gebod tot het volgen van de rijrichting die op het bord is aangegeven"
+        }
+      ]
+    },
+    "d2dd92d7d284ef110f83ff1c1ad6f3657233c40a9e9f118e8a58af7a45aaf73b": {
+      "path": "sources/RVV/d2dd92d7d284.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27633.png",
+      "pixel_size": {
+        "width": 357,
+        "height": 351
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 56,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27633.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk D Rijrichting"
+          },
+          "official_id": "D6",
+          "caption_nl": "Gebod tot het volgen van één van de rijrichtingen die op het bord zijn aangegeven"
+        }
+      ]
+    },
+    "43fcdb226e3d6ef3a0e8414828343ecd2f14111c0d59e0386f444ba6ee9f2280": {
+      "path": "sources/RVV/43fcdb226e3d.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27634.png",
+      "pixel_size": {
+        "width": 349,
+        "height": 355
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 57,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27634.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk D Rijrichting"
+          },
+          "official_id": "D7",
+          "caption_nl": "Gebod tot het volgen van één van de rijrichtingen die op het bord zijn aangegeven"
+        }
+      ]
+    },
+    "925c8eb44d32f6cd32dbdf2de77774f73224900e477e4eddfecdb9d8954975cf": {
+      "path": "sources/RVV/925c8eb44d32.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269397.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 485
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 58,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269397.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk E Parkeren en stilstaan"
+          },
+          "official_id": "E1",
+          "caption_nl": "Parkeerverbod"
+        }
+      ]
+    },
+    "3898162ab794ec41164f1069626ef9a5ffc96edba45940c6655bf746b095ad38": {
+      "path": "sources/RVV/3898162ab794.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269398.png",
+      "pixel_size": {
+        "width": 487,
+        "height": 485
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 59,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269398.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk E Parkeren en stilstaan"
+          },
+          "official_id": "E2",
+          "caption_nl": "Verbod stil te staan"
+        }
+      ]
+    },
+    "7a6f1a71edc607193ea4a06908f2345bb5477c08461d20793851354196a9c8d2": {
+      "path": "sources/RVV/7a6f1a71edc6.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269399.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 485
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 60,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269399.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk E Parkeren en stilstaan"
+          },
+          "official_id": "E3",
+          "caption_nl": "Verbod fietsen en bromfietsen te plaatsen"
+        }
+      ]
+    },
+    "2c398caf001d3c055ff3e8e7552223a2d3525127b3935c22168953fb6cf0cc33": {
+      "path": "sources/RVV/2c398caf001d.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27638.png",
+      "pixel_size": {
+        "width": 353,
+        "height": 353
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 61,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27638.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk E Parkeren en stilstaan"
+          },
+          "official_id": "E4",
+          "caption_nl": "Parkeergelegenheid"
+        }
+      ]
+    },
+    "623eb37658614e41dc1ff6a6f1e81796e9d80fe6517b959cdaadaf12c5d2f9c8": {
+      "path": "sources/RVV/623eb3765861.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27639.png",
+      "pixel_size": {
+        "width": 241,
+        "height": 353
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 62,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27639.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk E Parkeren en stilstaan"
+          },
+          "official_id": "E5",
+          "caption_nl": "Taxistandplaats"
+        }
+      ]
+    },
+    "b39a116ee78b9bce2447bb1b7f73594b0c27ae6540ab9f866aa6c43a9b5363c4": {
+      "path": "sources/RVV/b39a116ee78b.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27640.png",
+      "pixel_size": {
+        "width": 231,
+        "height": 341
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 63,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27640.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk E Parkeren en stilstaan"
+          },
+          "official_id": "E6",
+          "caption_nl": "Gehandicaptenparkeerplaats"
+        }
+      ]
+    },
+    "fb9ff0e5fdda3bb3a5c0e4b7e118ef4cb1c1d2b1427d78a331aec5a9104bba77": {
+      "path": "sources/RVV/fb9ff0e5fdda.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27641.png",
+      "pixel_size": {
+        "width": 233,
+        "height": 342
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 64,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27641.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk E Parkeren en stilstaan"
+          },
+          "official_id": "E7",
+          "caption_nl": "Gelegenheid bestemd voor het onmiddellijk laden en lossen van goederen"
+        }
+      ]
+    },
+    "6c715d711be767d3fc3ebcdddaac0a8a815d7820010fe241614b7fdc571ddc32": {
+      "path": "sources/RVV/6c715d711be7.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27642.png",
+      "pixel_size": {
+        "width": 232,
+        "height": 344
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 65,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27642.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk E Parkeren en stilstaan"
+          },
+          "official_id": "E8",
+          "caption_nl": "Parkeergelegenheid alleen bestemd voor de voertuigcategorie of groep voertuigen die op het bord is aangegeven"
+        }
+      ]
+    },
+    "83e7173600208aa65d0f1606bd889ea58bd81484ad7a19b4555b334ad386c749": {
+      "path": "sources/RVV/83e717360020.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269356.png",
+      "pixel_size": {
+        "width": 310,
+        "height": 443
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 66,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269356.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk E Parkeren en stilstaan"
+          },
+          "official_id": "E8a",
+          "caption_nl": "Parkeergelegenheid alleen bestemd voor kampeerwagens"
+        }
+      ]
+    },
+    "d73bcc03c75e1a2f066405f592f388a03a140dbac198a33135fc77ebac333f8a": {
+      "path": "sources/RVV/d73bcc03c75e.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269357.png",
+      "pixel_size": {
+        "width": 290,
+        "height": 440
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 67,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269357.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk E Parkeren en stilstaan"
+          },
+          "official_id": "E8b",
+          "caption_nl": "Parkeergelegenheid voor het parkeren met twee wielen op het trottoir"
+        }
+      ]
+    },
+    "452a8f192db3f65b9785bd681d7090ef34945629ecafb8b8209070d4d3327308": {
+      "path": "sources/RVV/452a8f192db3.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269358.png",
+      "pixel_size": {
+        "width": 287,
+        "height": 444
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 68,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269358.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk E Parkeren en stilstaan"
+          },
+          "official_id": "E8c",
+          "caption_nl": "Parkeergelegenheid alleen bestemd voor het opladen van elektrische voertuigen"
+        }
+      ]
+    },
+    "e1ba856886034ac255b88fea304c7e99e410df855bbeb96e0ae2a5b604a08534": {
+      "path": "sources/RVV/e1ba85688603.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27643.png",
+      "pixel_size": {
+        "width": 233,
+        "height": 343
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 69,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27643.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk E Parkeren en stilstaan"
+          },
+          "official_id": "E9",
+          "caption_nl": "Parkeergelegenheid alleen bestemd voor vergunninghouders"
+        }
+      ]
+    },
+    "7428b43354eb2938a4e18398da1f747f4cc60b40413f900a56cfcb4283d893c6": {
+      "path": "sources/RVV/7428b43354eb.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27644.png",
+      "pixel_size": {
+        "width": 352,
+        "height": 432
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 70,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27644.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk E Parkeren en stilstaan"
+          },
+          "official_id": "E10",
+          "caption_nl": "Parkeerschijf-zone met verplicht gebruik van parkeerschijf, tevens parkeerverbod indien er langer wordt geparkeerd dan de parkeerduur die op het bord is aangegeven"
+        }
+      ]
+    },
+    "48c8b57120cad02fdd1f0341eb9dcd35d7c95440ba8a890cc1432de0d372b33e": {
+      "path": "sources/RVV/48c8b57120ca.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27645.png",
+      "pixel_size": {
+        "width": 352,
+        "height": 432
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 71,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27645.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk E Parkeren en stilstaan"
+          },
+          "official_id": "E11",
+          "caption_nl": "Einde parkeerschijf-zone met verplicht gebruik van parkeerschijf"
+        }
+      ]
+    },
+    "9cdfc948db45b55a43cc02d9d9f68fda9288c8382adb1516f4b338a789838446": {
+      "path": "sources/RVV/9cdfc948db45.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27646.png",
+      "pixel_size": {
+        "width": 233,
+        "height": 343
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 72,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27646.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk E Parkeren en stilstaan"
+          },
+          "official_id": "E12",
+          "caption_nl": "Parkeergelegenheid ten behoeve van overstappers op het openbaar vervoer"
+        }
+      ]
+    },
+    "fcecfb0010c8eead2b6abf8c49e193c8323f261ffab8f3dab1e15ce4028a4df7": {
+      "path": "sources/RVV/fcecfb0010c8.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27647.png",
+      "pixel_size": {
+        "width": 234,
+        "height": 344
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 73,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27647.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk E Parkeren en stilstaan"
+          },
+          "official_id": "E13",
+          "caption_nl": "Parkeergelegenheid ten behoeve van carpoolers"
+        }
+      ]
+    },
+    "add9f7e4459f2bd5849572fe1e0d33a88a421a7c9450fc73d974d7cd5f73109f": {
+      "path": "sources/RVV/add9f7e4459f.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269400.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 489
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 74,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269400.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F1",
+          "caption_nl": "Verbod voor motorvoertuigen om elkaar onderling in te halen"
+        }
+      ]
+    },
+    "8bcb4ce6a5120972be00c828f908626b2a572814ad7454454aab1714c6255246": {
+      "path": "sources/RVV/8bcb4ce6a512.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27655.png",
+      "pixel_size": {
+        "width": 355,
+        "height": 349
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 75,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27655.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F2",
+          "caption_nl": "Einde verbod voor motorvoertuigen om elkaar onderling in te halen"
+        }
+      ]
+    },
+    "51f8fd6b27f47bfc270bf9cb3bad4f67b2caeb29ddc5d69361f0d49cefe13cd7": {
+      "path": "sources/RVV/51f8fd6b27f4.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269401.png",
+      "pixel_size": {
+        "width": 492,
+        "height": 496
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 76,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269401.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F3",
+          "caption_nl": "Verbod voor vrachtauto's om motorvoertuigen in te halen"
+        }
+      ]
+    },
+    "35b83300f66fd64c53a3208e7aad70ebd0965e5e4224b271ef04ea6283b55022": {
+      "path": "sources/RVV/35b83300f66f.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27657.png",
+      "pixel_size": {
+        "width": 357,
+        "height": 357
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 77,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27657.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F4",
+          "caption_nl": "Einde verbod voor vrachtauto's om motorvoertuigen in te halen"
+        }
+      ]
+    },
+    "cf9a655cc8011c9814d08974d584ce7758bfb46ff6e55f64a2f8a13351386c45": {
+      "path": "sources/RVV/cf9a655cc801.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269402.png",
+      "pixel_size": {
+        "width": 493,
+        "height": 492
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 78,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269402.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F5",
+          "caption_nl": "Verbod voor bestuurders door te gaan bij nadering van verkeer uit tegengestelde richting"
+        }
+      ]
+    },
+    "0241a6917cc10646c3550d46338dc762c1557bc92c5acc44bbda29bc7affebb2": {
+      "path": "sources/RVV/0241a6917cc1.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269403.png",
+      "pixel_size": {
+        "width": 489,
+        "height": 490
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 79,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269403.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F6",
+          "caption_nl": "Bestuurders uit tegengestelde richting moeten verkeer dat van deze richting nadert voor laten gaan"
+        }
+      ]
+    },
+    "fcb5e32c225a83b1c285c566831a901c2988a340b3683a2dbc4d62d2ac7d79bc": {
+      "path": "sources/RVV/fcb5e32c225a.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269404.png",
+      "pixel_size": {
+        "width": 487,
+        "height": 487
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 80,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269404.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F7",
+          "caption_nl": "Keerverbod"
+        }
+      ]
+    },
+    "84233f272575c2c7a052401b7f6399848df0c411a7d3d230b9669e62586b0206": {
+      "path": "sources/RVV/84233f272575.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27661.png",
+      "pixel_size": {
+        "width": 353,
+        "height": 351
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 81,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27661.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F8",
+          "caption_nl": "Einde van alle door verkeersborden aangegeven verboden"
+        }
+      ]
+    },
+    "f0b5b477829581cad6c4d4ba31dbdcbf76cc16fd1379f24bca3b028e368d2a03": {
+      "path": "sources/RVV/f0b5b4778295.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27663.png",
+      "pixel_size": {
+        "width": 351,
+        "height": 281
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 82,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27663.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F9",
+          "caption_nl": "Einde van alle op een elektronisch signaleringsbord aangegeven verboden"
+        }
+      ]
+    },
+    "54e25639238d24e9474d6b037cad109bc35e8c9e5aaf483279477aeb1eeffa57": {
+      "path": "sources/RVV/54e25639238d.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269406.png",
+      "pixel_size": {
+        "width": 490,
+        "height": 490
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 83,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269406.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F10",
+          "caption_nl": "Stop. In het bord kan worden aangegeven door wie of waarom het bord wordt toegepast"
+        }
+      ]
+    },
+    "d5f188bfde66eff402e9d8182269f05f59f6f12971b6f9230131f85aa2bf21c1": {
+      "path": "sources/RVV/d5f188bfde66.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258559.png",
+      "pixel_size": {
+        "width": 354,
+        "height": 354
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 84,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258559.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F11",
+          "caption_nl": "Verplicht gebruik passeerbaan of passeerstrook (rijbaan of -strook om ingehaald te kunnen worden), uitsluitend bestemd voor landbouw- en bosbouwtrekkers, motorrijtuigen met beperkte snelheid en mobiele machines"
+        }
+      ]
+    },
+    "e1fd24139e82b876912ef37a510e34cb2fe7f26981fe5066a99909fa7e412b64": {
+      "path": "sources/RVV/e1fd24139e82.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258560.png",
+      "pixel_size": {
+        "width": 354,
+        "height": 354
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 85,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258560.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F12",
+          "caption_nl": "Einde verplicht gebruik passeerbaan of passeerstrook (rijbaan of -strook om ingehaald te kunnen worden), uitsluitend bestemd voor landbouw- en bosbouwtrekkers, motorrijtuigen met beperkte snelheid en mobiele machines"
+        }
+      ]
+    },
+    "da62c71d92d0b62421d3c3ca18206584a252e70c3af105fd479580b262027fad": {
+      "path": "sources/RVV/da62c71d92d0.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258561.png",
+      "pixel_size": {
+        "width": 354,
+        "height": 354
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 86,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258561.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F13",
+          "caption_nl": "Rijbaan of -strook uitsluitend ten behoeve van lijnbussen"
+        }
+      ]
+    },
+    "d53780f49606037d5e6bf3846de740131330b8b8f26e8e09d8780eb4e3340b76": {
+      "path": "sources/RVV/d53780f49606.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258562.png",
+      "pixel_size": {
+        "width": 354,
+        "height": 354
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 87,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258562.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F14",
+          "caption_nl": "Einde busbaan of -strook"
+        }
+      ]
+    },
+    "b6cffae14864bbdbcf54781b314532c54262ab0447355f6fd42ea221435b1abc": {
+      "path": "sources/RVV/b6cffae14864.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258563.png",
+      "pixel_size": {
+        "width": 354,
+        "height": 352
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 88,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258563.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F15",
+          "caption_nl": "Rijbaan of -strook uitsluitend ten behoeve van trams"
+        }
+      ]
+    },
+    "b72dc8a7e140c067efff00220dbdf0d239ced2418a08cdb4a1229d97fbac05e0": {
+      "path": "sources/RVV/b72dc8a7e140.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258564.png",
+      "pixel_size": {
+        "width": 354,
+        "height": 355
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 89,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258564.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F16",
+          "caption_nl": "Einde trambaan of -strook"
+        }
+      ]
+    },
+    "6b571b885c952efa5d5dcf0f0709724675edeec7a08f9412ea2908a17ede19f9": {
+      "path": "sources/RVV/6b571b885c95.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258565.png",
+      "pixel_size": {
+        "width": 354,
+        "height": 358
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 90,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258565.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F17",
+          "caption_nl": "Rijbaan of -strook uitsluitend ten behoeve van lijnbussen en trams"
+        }
+      ]
+    },
+    "f29c3a7e3d3a8de88027fada75d11729c20a7c12e6f8e7f0d34ea34601ecc5df": {
+      "path": "sources/RVV/f29c3a7e3d3a.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258566.png",
+      "pixel_size": {
+        "width": 354,
+        "height": 355
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 91,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258566.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F18",
+          "caption_nl": "Einde bus- en trambaan of -strook"
+        }
+      ]
+    },
+    "423b9dcaddec041289c81c5d86ddba7562ac425740222e321e04f3e8534526c7": {
+      "path": "sources/RVV/423b9dcaddec.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258567.png",
+      "pixel_size": {
+        "width": 354,
+        "height": 350
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 92,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258567.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F19",
+          "caption_nl": "Rijbaan of -strook uitsluitend ten behoeve van vrachtauto’s en lijnbussen"
+        }
+      ]
+    },
+    "e88ebef3cafd4339e0855ed2078fda0fe7ec0b2d30ec96c6b8270b6672c97d74": {
+      "path": "sources/RVV/e88ebef3cafd.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258568.png",
+      "pixel_size": {
+        "width": 354,
+        "height": 353
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 93,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258568.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F20",
+          "caption_nl": "Einde rijbaan of -strook voor vrachtauto’s en lijnbussen"
+        }
+      ]
+    },
+    "086e9be7ed25ce2cc98742a21a02792a7792380504424fb21f32a8c8c6ec5874": {
+      "path": "sources/RVV/086e9be7ed25.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258569.png",
+      "pixel_size": {
+        "width": 354,
+        "height": 354
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 94,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258569.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F21",
+          "caption_nl": "Rijbaan of -strook uitsluitend ten behoeve van vrachtauto’s"
+        }
+      ]
+    },
+    "7920e955e238daa73480b5e1f7694a18c54f567f514cbb4fc8fcf8ebee991f88": {
+      "path": "sources/RVV/7920e955e238.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258570.png",
+      "pixel_size": {
+        "width": 354,
+        "height": 353
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 95,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258570.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk F Overige geboden en verboden"
+          },
+          "official_id": "F22",
+          "caption_nl": "Einde rijbaan of -strook voor vrachtauto’s"
+        }
+      ]
+    },
+    "854d3db9098a3fd9236ea05669f6bf91065d2ed324353ac7512a4a136c9e0f3d": {
+      "path": "sources/RVV/854d3db9098a.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27666.png",
+      "pixel_size": {
+        "width": 235,
+        "height": 344
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 96,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27666.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk G Verkeersregels"
+          },
+          "official_id": "G1",
+          "caption_nl": "Autosnelweg"
+        }
+      ]
+    },
+    "c32f017b95fb5f893b6e3a173ba7314be3af8f8c6a0c5c1453ac2fe09b64ffb3": {
+      "path": "sources/RVV/c32f017b95fb.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269408.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 740
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 97,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269408.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk G Verkeersregels"
+          },
+          "official_id": "G2",
+          "caption_nl": "Einde Autosnelweg"
+        }
+      ]
+    },
+    "2068916c87b45fd400ea8855ca994345904d25a39fadef4a84157b3cc4a401bd": {
+      "path": "sources/RVV/2068916c87b4.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27668.png",
+      "pixel_size": {
+        "width": 347,
+        "height": 343
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 98,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27668.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk G Verkeersregels"
+          },
+          "official_id": "G3",
+          "caption_nl": "Autoweg"
+        }
+      ]
+    },
+    "3a4ffcb874a81b189890a4a38a921ff7af3e1de893a0d3b99dc8f9bbe5aa82e8": {
+      "path": "sources/RVV/3a4ffcb874a8.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269409.png",
+      "pixel_size": {
+        "width": 499,
+        "height": 497
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 99,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269409.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk G Verkeersregels"
+          },
+          "official_id": "G4",
+          "caption_nl": "Einde autoweg"
+        }
+      ]
+    },
+    "621001df59117f5a8141f47ad8b459a59892f8e1c4f0d59c012aa15434418447": {
+      "path": "sources/RVV/621001df5911.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27672.png",
+      "pixel_size": {
+        "width": 345,
+        "height": 231
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 100,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27672.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk G Verkeersregels"
+          },
+          "official_id": "G5",
+          "caption_nl": "Erf"
+        }
+      ]
+    },
+    "dc35073b8e9e3aaaa5dcffb36965f8db39a329b979c2628038dabe2052f97ec7": {
+      "path": "sources/RVV/dc35073b8e9e.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269410.png",
+      "pixel_size": {
+        "width": 726,
+        "height": 495
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 101,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269410.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk G Verkeersregels"
+          },
+          "official_id": "G6",
+          "caption_nl": "Einde erf"
+        }
+      ]
+    },
+    "5d66366636d24c6abaad972d1fcd4d016922d01c6c42af185d89272ff2cd0f0d": {
+      "path": "sources/RVV/5d66366636d2.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27675.png",
+      "pixel_size": {
+        "width": 351,
+        "height": 349
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 102,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27675.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk G Verkeersregels"
+          },
+          "official_id": "G7",
+          "caption_nl": "Voetpad"
+        }
+      ]
+    },
+    "36146c9581043f81bf41182c0f9600b1a04946810b079a9c5aa75b1032e6b802": {
+      "path": "sources/RVV/36146c958104.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269411.png",
+      "pixel_size": {
+        "width": 493,
+        "height": 494
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 103,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269411.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk G Verkeersregels"
+          },
+          "official_id": "G8",
+          "caption_nl": "Einde voetpad"
+        }
+      ]
+    },
+    "5c7294c3e138d051d415ef807f5ad060f96d80fd291be57323834852e88ac982": {
+      "path": "sources/RVV/5c7294c3e138.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27678.png",
+      "pixel_size": {
+        "width": 349,
+        "height": 347
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 104,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27678.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk G Verkeersregels"
+          },
+          "official_id": "G9",
+          "caption_nl": "Ruiterpad"
+        }
+      ]
+    },
+    "d8bc51115d50feed49286be3ac128ce79a0300ae25458a8fa09a9f01daedcf53": {
+      "path": "sources/RVV/d8bc51115d50.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269412.png",
+      "pixel_size": {
+        "width": 493,
+        "height": 495
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 105,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269412.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk G Verkeersregels"
+          },
+          "official_id": "G10",
+          "caption_nl": "Einde ruiterpad"
+        }
+      ]
+    },
+    "df43cc0de0e40df11ec413b99bf1f7e2ec64517c40281447339593b5bd75e8f1": {
+      "path": "sources/RVV/df43cc0de0e4.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27680.png",
+      "pixel_size": {
+        "width": 355,
+        "height": 353
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 106,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27680.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk G Verkeersregels"
+          },
+          "official_id": "G11",
+          "caption_nl": "Verplicht fietspad"
+        }
+      ]
+    },
+    "1c8b05c9b5f11bea95f42540ce19056ffdc3677d050ee833b5cc7cff348c2712": {
+      "path": "sources/RVV/1c8b05c9b5f1.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269413.png",
+      "pixel_size": {
+        "width": 488,
+        "height": 488
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 107,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269413.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk G Verkeersregels"
+          },
+          "official_id": "G12",
+          "caption_nl": "Einde verplicht fietspad"
+        }
+      ]
+    },
+    "e5de8023236ffdf67f3621a5cf8adf137553f086356314413a87e65663161b70": {
+      "path": "sources/RVV/e5de8023236f.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/29586.png",
+      "pixel_size": {
+        "width": 343,
+        "height": 340
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 108,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/29586.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk G Verkeersregels"
+          },
+          "official_id": "G12a",
+          "caption_nl": "Fiets/bromfietspad"
+        }
+      ]
+    },
+    "511122912df839a4fa2d9835748508f74b7ad8e3e9f352f53c86396158dab9bb": {
+      "path": "sources/RVV/511122912df8.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269414.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 485
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 109,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269414.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk G Verkeersregels"
+          },
+          "official_id": "G12b",
+          "caption_nl": "Einde fiets/bromfietspad"
+        }
+      ]
+    },
+    "46a38321c7f9b809a232d94f38dc75f65966254dadcc8ad968e0b5eda3e86021": {
+      "path": "sources/RVV/46a38321c7f9.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27682.png",
+      "pixel_size": {
+        "width": 353,
+        "height": 127
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 110,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27682.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk G Verkeersregels"
+          },
+          "official_id": "G13",
+          "caption_nl": "Onverplicht fietspad"
+        }
+      ]
+    },
+    "ee0adadc5c683298df5698d747713ad5a329765f6b2e8742024dace614891698": {
+      "path": "sources/RVV/ee0adadc5c68.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269415.png",
+      "pixel_size": {
+        "width": 961,
+        "height": 349
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 111,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269415.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk G Verkeersregels"
+          },
+          "official_id": "G14",
+          "caption_nl": "Einde onverplicht fietspad"
+        }
+      ]
+    },
+    "a3f2f0e7bbcf8840c742876e10b3eaa6027a515769aa54017a278addc59fffa4": {
+      "path": "sources/RVV/a3f2f0e7bbcf.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27685.png",
+      "pixel_size": {
+        "width": 451,
+        "height": 139
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 112,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27685.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk H Bebouwde kom"
+          },
+          "official_id": "H1",
+          "caption_nl": "Bebouwde kom"
+        }
+      ]
+    },
+    "3e261eb121382d61c79871c1475ec586289a755583d5e2f413e7e9fc60084265": {
+      "path": "sources/RVV/3e261eb12138.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269416.png",
+      "pixel_size": {
+        "width": 993,
+        "height": 301
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 113,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269416.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk H Bebouwde kom"
+          },
+          "official_id": "H2",
+          "caption_nl": "Einde bebouwde kom"
+        }
+      ]
+    },
+    "a195c802edd38c0a99acd540b11b4f12ebfeae04656f9960739527dc5f09310e": {
+      "path": "sources/RVV/a195c802edd3.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269417.png",
+      "pixel_size": {
+        "width": 493,
+        "height": 430
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 114,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269417.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J1",
+          "caption_nl": "Slecht wegdek"
+        }
+      ]
+    },
+    "9295687385ea6608bf39314b2a4db711798e5631645fae792965641089c4121d": {
+      "path": "sources/RVV/9295687385ea.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269418.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 424
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 115,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269418.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J2",
+          "caption_nl": "Bocht naar rechts"
+        }
+      ]
+    },
+    "af136222cc3ae319ff12432399c5f20cd80ce2732c46e296fe48867c9ee21f7b": {
+      "path": "sources/RVV/af136222cc3a.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269419.png",
+      "pixel_size": {
+        "width": 489,
+        "height": 423
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 116,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269419.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J3",
+          "caption_nl": "Bocht naar links"
+        }
+      ]
+    },
+    "0fa9421ac141c721050c647f76a9783deb86722a574dcad3c8d112f0c9217ef3": {
+      "path": "sources/RVV/0fa9421ac141.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269420.png",
+      "pixel_size": {
+        "width": 484,
+        "height": 428
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 117,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269420.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J4",
+          "caption_nl": "S-bocht(en), eerst naar rechts"
+        }
+      ]
+    },
+    "a3378b672e23e7d7f4674d7cdc67b68addea7c238ae413b122c1281e193e2661": {
+      "path": "sources/RVV/a3378b672e23.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269421.png",
+      "pixel_size": {
+        "width": 487,
+        "height": 422
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 118,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269421.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J5",
+          "caption_nl": "S-bocht(en), eerst naar links"
+        }
+      ]
+    },
+    "bc2bb933ef3baf3968459c9a0561f1168ad2cd54fc8b370faadce928d9c68be8": {
+      "path": "sources/RVV/bc2bb933ef3b.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269422.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 424
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 119,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269422.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J6",
+          "caption_nl": "Steile helling"
+        }
+      ]
+    },
+    "e22610147a513d60338a57359b3d2d246ebd82775a7ba436f2200e230312c8b0": {
+      "path": "sources/RVV/e22610147a51.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269423.png",
+      "pixel_size": {
+        "width": 487,
+        "height": 422
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 120,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269423.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J7",
+          "caption_nl": "Gevaarlijke daling"
+        }
+      ]
+    },
+    "c8314de0b2b2f3c41ef32e049797a0f0345f71c8475503856ecb5d3f1cb4ac48": {
+      "path": "sources/RVV/c8314de0b2b2.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269424.png",
+      "pixel_size": {
+        "width": 487,
+        "height": 421
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 121,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269424.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J8",
+          "caption_nl": "Gevaarlijk kruispunt"
+        }
+      ]
+    },
+    "00579f2357dad266d0af923bfd303acbdf0788d97e37b8d11e7b040a83a67597": {
+      "path": "sources/RVV/00579f2357da.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269425.png",
+      "pixel_size": {
+        "width": 489,
+        "height": 421
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 122,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269425.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J9",
+          "caption_nl": "Rotonde"
+        }
+      ]
+    },
+    "0d358dc19772a527c1f987b84291219e72c500557d3e661922e1cfe31a336d9f": {
+      "path": "sources/RVV/0d358dc19772.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269426.png",
+      "pixel_size": {
+        "width": 493,
+        "height": 443
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 123,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269426.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J10",
+          "caption_nl": "Overweg met slagbomen"
+        }
+      ]
+    },
+    "d642304dd1df8393b1c0ea71f122820e89599d0916ca8ba292743ae187319cd4": {
+      "path": "sources/RVV/d642304dd1df.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269427.png",
+      "pixel_size": {
+        "width": 491,
+        "height": 427
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 124,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269427.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J11",
+          "caption_nl": "Overweg zonder slagbomen"
+        }
+      ]
+    },
+    "844e0de7815828271c4d2158485259c9a02091536772b77cd5c762b432ce6ff2": {
+      "path": "sources/RVV/844e0de78158.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27702.png",
+      "pixel_size": {
+        "width": 149,
+        "height": 277
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 125,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27702.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J12",
+          "caption_nl": "Overweg met enkel spoor"
+        }
+      ]
+    },
+    "9ca72f0f0502dc4dfcc097c0f2a5adf4711fdb72f354cd293a1492bb1cec22bf": {
+      "path": "sources/RVV/9ca72f0f0502.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27703.png",
+      "pixel_size": {
+        "width": 138,
+        "height": 288
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 126,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27703.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J13",
+          "caption_nl": "Overweg met twee of meer sporen"
+        }
+      ]
+    },
+    "97b373740459619addd55df5c7cbffe1116352d474240e9c424887bbe8f4fa71": {
+      "path": "sources/RVV/97b373740459.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269428.png",
+      "pixel_size": {
+        "width": 487,
+        "height": 424
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 127,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269428.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J14",
+          "caption_nl": "Tram(kruising)"
+        }
+      ]
+    },
+    "805d5009d0da320f73f3e2ae88723fa16bebe0a78b6ef82c37c088e0146386d3": {
+      "path": "sources/RVV/805d5009d0da.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269429.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 421
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 128,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269429.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J15",
+          "caption_nl": "Beweegbare brug"
+        }
+      ]
+    },
+    "d9113ce6f674ee397e63ef528b3eb837356e23b9dccc18d40fe9172da58b4f2b": {
+      "path": "sources/RVV/d9113ce6f674.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269430.png",
+      "pixel_size": {
+        "width": 497,
+        "height": 427
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 129,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269430.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J16",
+          "caption_nl": "Werk in uitvoering"
+        }
+      ]
+    },
+    "ba7c16145358817244d4f18547238a73a532cad325de9c0289d23c4e84bcc9ca": {
+      "path": "sources/RVV/ba7c16145358.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269431.png",
+      "pixel_size": {
+        "width": 489,
+        "height": 431
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 130,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269431.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J17",
+          "caption_nl": "Rijbaanversmalling"
+        }
+      ]
+    },
+    "99c690068bea1e56ded76f9cfaf4bdb7683048f8b2ae57d04ac7629f3b27e851": {
+      "path": "sources/RVV/99c690068bea.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269432.png",
+      "pixel_size": {
+        "width": 495,
+        "height": 432
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 131,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269432.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J18",
+          "caption_nl": "Rijbaanversmalling rechts"
+        }
+      ]
+    },
+    "40a6f9b3555a98aad68f0ce7e5886780d2cdfca942399b6a5b68996eafd03599": {
+      "path": "sources/RVV/40a6f9b3555a.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269433.png",
+      "pixel_size": {
+        "width": 489,
+        "height": 429
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 132,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269433.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J19",
+          "caption_nl": "Rijbaanversmalling links"
+        }
+      ]
+    },
+    "d498eb41482962e8a93a83ddbe9b92150a7e45beabc64faf131e0764bea79de3": {
+      "path": "sources/RVV/d498eb414829.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269434.png",
+      "pixel_size": {
+        "width": 487,
+        "height": 426
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 133,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269434.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J20",
+          "caption_nl": "Slipgevaar"
+        }
+      ]
+    },
+    "be88fa2e627d40f5f5df7d47f268e13b00761d16ce17a3851be320c014750011": {
+      "path": "sources/RVV/be88fa2e627d.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269435.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 426
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 134,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269435.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J21",
+          "caption_nl": "Kinderen"
+        }
+      ]
+    },
+    "37b5bc8c6f123cf7401447282a0b301e5ab23549691e715ae89966a2a1d1ef56": {
+      "path": "sources/RVV/37b5bc8c6f12.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269436.png",
+      "pixel_size": {
+        "width": 489,
+        "height": 423
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 135,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269436.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J22",
+          "caption_nl": "Voetgangersoversteekplaats"
+        }
+      ]
+    },
+    "760bb382ee86e7df5813eeff45e8720f43b17946f1d282e9e39be9af0b574472": {
+      "path": "sources/RVV/760bb382ee86.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269438.png",
+      "pixel_size": {
+        "width": 489,
+        "height": 421
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 136,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269438.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J23",
+          "caption_nl": "Voetgangers"
+        }
+      ]
+    },
+    "d26eb72182e583dfdcf97749706e0a04601ade383c15af0d24fdf0959048996c": {
+      "path": "sources/RVV/d26eb72182e5.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269439.png",
+      "pixel_size": {
+        "width": 482,
+        "height": 419
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 137,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269439.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J24",
+          "caption_nl": "Fietsers en bromfietsers"
+        }
+      ]
+    },
+    "88604796799d65bea7828020b6b6cb960b90d750e68fb13cfc8591629dd69782": {
+      "path": "sources/RVV/88604796799d.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269441.png",
+      "pixel_size": {
+        "width": 487,
+        "height": 425
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 138,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269441.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J25",
+          "caption_nl": "Losliggende stenen"
+        }
+      ]
+    },
+    "40b13afad8558d6217ad4516cbf259ef0d7e5eaaf5216df2bd87a99e46cf17d6": {
+      "path": "sources/RVV/40b13afad855.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269442.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 423
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 139,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269442.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J26",
+          "caption_nl": "Kade of rivieroever"
+        }
+      ]
+    },
+    "928503fae0b62f299084d462bb2e91163b4feaef754cce0aed552b66c0da92dd": {
+      "path": "sources/RVV/928503fae0b6.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269443.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 421
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 140,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269443.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J27",
+          "caption_nl": "Groot wild"
+        }
+      ]
+    },
+    "6eca8eef48d725959f6b11b2a1c1b2890d78543138fb42a7ff7c230afb05197f": {
+      "path": "sources/RVV/6eca8eef48d7.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269444.png",
+      "pixel_size": {
+        "width": 487,
+        "height": 423
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 141,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269444.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J28",
+          "caption_nl": "Vee"
+        }
+      ]
+    },
+    "61f1c821d517299c637980efd4f29a127ee4051df54f0142997d9aaf6c744b36": {
+      "path": "sources/RVV/61f1c821d517.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269445.png",
+      "pixel_size": {
+        "width": 492,
+        "height": 427
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 142,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269445.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J29",
+          "caption_nl": "Tegenliggers"
+        }
+      ]
+    },
+    "9cfc7acacdb9bd412098f2c76b54baa3490038055ad27db7d0145da3c4983eb8": {
+      "path": "sources/RVV/9cfc7acacdb9.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269446.png",
+      "pixel_size": {
+        "width": 492,
+        "height": 433
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 143,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269446.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J30",
+          "caption_nl": "Laagvliegende vliegtuigen"
+        }
+      ]
+    },
+    "ea3966130b963bfee2c4686294e3b05f6f40c52151bf90bfb4daa16c68f08089": {
+      "path": "sources/RVV/ea3966130b96.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269447.png",
+      "pixel_size": {
+        "width": 491,
+        "height": 430
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 144,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269447.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J31",
+          "caption_nl": "Zijwind"
+        }
+      ]
+    },
+    "9bfaa517f531070371012f04fbecf63d6f41fe6dd3789c6ee5031ba37c07faf3": {
+      "path": "sources/RVV/9bfaa517f531.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269448.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 424
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 145,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269448.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J32",
+          "caption_nl": "Verkeerslichten"
+        }
+      ]
+    },
+    "1e70d1be23c9ed4f61b563da849d636e8bbc45341e7e6f3de1093e8776e13d05": {
+      "path": "sources/RVV/1e70d1be23c9.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269449.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 425
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 146,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269449.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J33",
+          "caption_nl": "File"
+        }
+      ]
+    },
+    "1b09c162468ccd0467d4b2fbcd48b95d8579881aa9a638426f104a6c53b9afae": {
+      "path": "sources/RVV/1b09c162468c.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269450.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 425
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 147,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269450.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J34",
+          "caption_nl": "Ongeval"
+        }
+      ]
+    },
+    "6dc1c3b2308c13b1985eb012d3aebe705f8adc53b207801d0acdaeef9a159f0d": {
+      "path": "sources/RVV/6dc1c3b2308c.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269451.png",
+      "pixel_size": {
+        "width": 491,
+        "height": 433
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 148,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269451.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J35",
+          "caption_nl": "Slecht zicht door sneeuw, regen of mist"
+        }
+      ]
+    },
+    "a351c34b5cfacfc6a5cf997d972834e43f64ac6e44a8573e02aa953e196fba81": {
+      "path": "sources/RVV/a351c34b5cfa.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269452.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 424
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 149,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269452.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J36",
+          "caption_nl": "IJzel of sneeuw"
+        }
+      ]
+    },
+    "220877a7ed8cc6b5e235269c560cd0ae98964e96e82ef2a9e7279cd8d329cc40": {
+      "path": "sources/RVV/220877a7ed8c.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269453.png",
+      "pixel_size": {
+        "width": 481,
+        "height": 424
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 150,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269453.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J37",
+          "caption_nl": "Gevaar (de aard van het gevaar is aangegeven op het onderbord"
+        }
+      ]
+    },
+    "b2bdb37893d64d4e185fcf7297eb63141b5c8bd4fb5d32e122db576061a53cb5": {
+      "path": "sources/RVV/b2bdb37893d6.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269454.png",
+      "pixel_size": {
+        "width": 485,
+        "height": 422
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 151,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269454.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J38",
+          "caption_nl": "Verkeersdrempel"
+        }
+      ]
+    },
+    "fad9b7c2c8a9729b725fc2aed15a3e45370ec5eafce7c6f48278733bb16b905c": {
+      "path": "sources/RVV/fad9b7c2c8a9.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269455.png",
+      "pixel_size": {
+        "width": 486,
+        "height": 425
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 152,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269455.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk J Waarschuwing"
+          },
+          "official_id": "J39",
+          "caption_nl": "Waarschuwing voor elektrische in- en uitschuifbare paal in de rijbaan (poller) waarmee toegankelijkheid van straten en gebieden kan worden geregeld."
+        }
+      ]
+    },
+    "88bb91698cce3ac04b4aa39f3e0e44395c1d3a2d44a97d7ab9580f8f5cc62f18": {
+      "path": "sources/RVV/88bb91698cce.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27732.png",
+      "pixel_size": {
+        "width": 428,
+        "height": 245
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 153,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27732.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk K Bewegwijzering"
+          },
+          "official_id": "K1",
+          "caption_nl": "Lage beslissingwegwijzer langs autosnelweg voor de doorgaande richting, met interlokale doelen en routenummer autosnelweg"
+        }
+      ]
+    },
+    "c0e3d7564f2127960d5516ec99f94659b4d1ac60887744201ad109e63702792a": {
+      "path": "sources/RVV/c0e3d7564f21.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27733.png",
+      "pixel_size": {
+        "width": 339,
+        "height": 401
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 154,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27733.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk K Bewegwijzering"
+          },
+          "official_id": "K2",
+          "caption_nl": "Voorwegwijzer langs autosnelweg voor de afgaande richting, met afstandaanduiding, afritnummer, interlokale doelen (bovenste doel = afritnaam), verwijzing naar vliegveld/luchthaven en routenummer niet-autosnelweg"
+        }
+      ]
+    },
+    "6b63b61067e984e6d62cb8df9bb8ae727e6fba464fc94672015daab93fc37fe5": {
+      "path": "sources/RVV/6b63b61067e9.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/246893.png",
+      "pixel_size": {
+        "width": 285,
+        "height": 320
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 155,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/246893.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk K Bewegwijzering"
+          },
+          "official_id": "K2",
+          "caption_nl": "Voorwegwijzer langs autosnelweg voor de afgaande richting, met afstandaanduiding, afritnummer, interlokale doelen (bovenste doel = afritnaam), verwijzing naar vliegveld/luchthaven en routenummer niet-autosnelweg"
+        }
+      ]
+    },
+    "cfbcff9079e7198a444aaed817d40f22290fd7f79d381f1a9bc40c9e7c68d7d1": {
+      "path": "sources/RVV/cfbcff9079e7.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27734.png",
+      "pixel_size": {
+        "width": 300,
+        "height": 262
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 156,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27734.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk K Bewegwijzering"
+          },
+          "official_id": "K3",
+          "caption_nl": "Beslissingswegwijzer langs autosnelweg voor de afgaande richting naar een verzorgingsplaats, met de naam van de parkeerplaats en symbolen die de aard van de voorzieningen aangeven"
+        }
+      ]
+    },
+    "52d866e78729376beb5611e7cf0f8e201d5208328d4a6064052acb6b10f94428": {
+      "path": "sources/RVV/52d866e78729.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27735.png",
+      "pixel_size": {
+        "width": 651,
+        "height": 351
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 157,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27735.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk K Bewegwijzering"
+          },
+          "official_id": "K4",
+          "caption_nl": "Hoge beslissingswegwijzer langs autosnelweg met rijstrookpaneel voor de doorgaande richting en aftakkingspaneel voor de afgaande richting, met interlokale doelen, routenummers autosnelwegen en Europese hoofdroutes"
+        }
+      ]
+    },
+    "fe6ddde1afef2f28583e8e34057954a4a1cf25a8db371c65b1354442777d7fa2": {
+      "path": "sources/RVV/fe6ddde1afef.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/246894.png",
+      "pixel_size": {
+        "width": 554,
+        "height": 301
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 158,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/246894.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk K Bewegwijzering"
+          },
+          "official_id": "K4",
+          "caption_nl": "Hoge beslissingswegwijzer langs autosnelweg met rijstrookpaneel voor de doorgaande richting en aftakkingspaneel voor de afgaande richting, met interlokale doelen, routenummers autosnelwegen en Europese hoofdroutes"
+        }
+      ]
+    },
+    "90d4d14aaf916443d497f69ef44c2945a777924f237f4ee43b05abecd652ccdc": {
+      "path": "sources/RVV/90d4d14aaf91.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27736.png",
+      "pixel_size": {
+        "width": 377,
+        "height": 377
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 159,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27736.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk K Bewegwijzering"
+          },
+          "official_id": "K5",
+          "caption_nl": "Voorwegwijzer langs niet-autosnelweg, met interlokale doelen, routenummers, viaductsymbool en aanduiding industrieterrein"
+        }
+      ]
+    },
+    "5180103f5607331760a4be22b9e8e4af3fa00b8f7fdeca9feb8ab2ccf3bb1036": {
+      "path": "sources/RVV/5180103f5607.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27737.png",
+      "pixel_size": {
+        "width": 399,
+        "height": 385
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 160,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27737.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk K Bewegwijzering"
+          },
+          "official_id": "K6",
+          "caption_nl": "Beslissingswegwijzer langs niet-autosnelweg met interlokale doelen en routenummer niet-autosnelweg"
+        }
+      ]
+    },
+    "40afd4c47a69e9770f7c058e571bc5d2e2d3c6a7ba260e964ca3ff450bb43580": {
+      "path": "sources/RVV/40afd4c47a69.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27738.png",
+      "pixel_size": {
+        "width": 547,
+        "height": 357
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 161,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27738.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk K Bewegwijzering"
+          },
+          "official_id": "K7",
+          "caption_nl": "Wegwijzer voor fietsers en bromfietsers (handwijzer), met lokaal doel, interlokaal doel, stedelijk fietsroutenummer (boven), en met interlokale doelen en interlokaal fietsroutenummer (onder)"
+        }
+      ]
+    },
+    "43e4c41acd4dd3de7bf244ba8864078ecffd424089c76c22901bb7161e16e0cf": {
+      "path": "sources/RVV/43e4c41acd4d.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27739.png",
+      "pixel_size": {
+        "width": 513,
+        "height": 337
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 162,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27739.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk K Bewegwijzering"
+          },
+          "official_id": "K8",
+          "caption_nl": "Wegwijzer voor fietsers en bromfietsers (stapelbord), met interlokale doelen en een via een alternatieve route te bereiken doel (cursief)"
+        }
+      ]
+    },
+    "ed78b9a0753b7138c4eb8921683e98c5ef9f450495e299e320c1051652089973": {
+      "path": "sources/RVV/ed78b9a0753b.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27740.png",
+      "pixel_size": {
+        "width": 325,
+        "height": 419
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 163,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27740.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk K Bewegwijzering"
+          },
+          "official_id": "K9",
+          "caption_nl": "Omleiding. Maatregel op voorwegwijzer langs niet-autosnelweg"
+        }
+      ]
+    },
+    "2dfbc6d16a5918d0aafa550460d6349ebb280201e2f24bc34effb378941c93b1": {
+      "path": "sources/RVV/2dfbc6d16a59.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27741.png",
+      "pixel_size": {
+        "width": 441,
+        "height": 335
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 164,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27741.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk K Bewegwijzering"
+          },
+          "official_id": "K10",
+          "caption_nl": "Voorwegwijzer binnen de bebouwde kom met interlokaal doel, lokaal doel, een dagrecreatiecentrum, objecten en stadsroutenummers"
+        }
+      ]
+    },
+    "03ded10ca76043ff3b2cfcee2526b0e9328899fdd63004e400db2ed373095bf7": {
+      "path": "sources/RVV/03ded10ca760.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27742.png",
+      "pixel_size": {
+        "width": 465,
+        "height": 261
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 165,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27742.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk K Bewegwijzering"
+          },
+          "official_id": "K11",
+          "caption_nl": "Voorsorteren op niet-autosnelweg. Bord met interlokale doelen, routenummers en verwijzing naar autosnelweg"
+        }
+      ]
+    },
+    "19c214e18501a565336c917d364ef9a43bc2c69a0a017a33603cd98f6bc5dbda": {
+      "path": "sources/RVV/19c214e18501.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27743.png",
+      "pixel_size": {
+        "width": 471,
+        "height": 453
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 166,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27743.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk K Bewegwijzering"
+          },
+          "official_id": "K12",
+          "caption_nl": "Wijkwegwijzer binnen de bebouwde kom, met wijknamen (in verkeersgebieden)"
+        }
+      ]
+    },
+    "2172be99f0d04e132e5ac5e6b8a7425fa6ab94fac5e5fc8c18dbb7a87c5580eb": {
+      "path": "sources/RVV/2172be99f0d0.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27744.png",
+      "pixel_size": {
+        "width": 529,
+        "height": 485
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 167,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27744.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk K Bewegwijzering"
+          },
+          "official_id": "K13",
+          "caption_nl": "Wijkwegwijzer binnen de bebouwde kom, met wijknummers (in verkeersgebieden)"
+        }
+      ]
+    },
+    "e6c6dd72d1cac21409f17dfb629c9102bbc4f21867b15a66a15d5ee1606dcebb": {
+      "path": "sources/RVV/e6c6dd72d1ca.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27745.png",
+      "pixel_size": {
+        "width": 309,
+        "height": 447
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 168,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27745.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk K Bewegwijzering"
+          },
+          "official_id": "K14",
+          "caption_nl": "Route voor het vervoer van bepaalde gevaarlijke stoffen"
+        }
+      ]
+    },
+    "38045f353cc224b34d8dd962b94b009cb4f87d00551143a834df3182bd06805f": {
+      "path": "sources/RVV/38045f353cc2.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27746.png",
+      "pixel_size": {
+        "width": 357,
+        "height": 353
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 169,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27746.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L1",
+          "caption_nl": "Hoogte onderdoorgang"
+        }
+      ]
+    },
+    "feb5c7b9d159b57b2496a836cb23ac5a62a06a84f2e447431b473027d123234a": {
+      "path": "sources/RVV/feb5c7b9d159.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27747.png",
+      "pixel_size": {
+        "width": 353,
+        "height": 351
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 170,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27747.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L2",
+          "caption_nl": "Voetgangersoversteekplaats"
+        }
+      ]
+    },
+    "d2acb9bbca57e29a3bfe207cd387282725f0c2d1ca7bf0d2ec850c0600a86227": {
+      "path": "sources/RVV/d2acb9bbca57.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/250762.png",
+      "pixel_size": {
+        "width": 390,
+        "height": 381
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 171,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/250762.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L3",
+          "caption_nl": "Bushalte / tramhalte"
+        }
+      ]
+    },
+    "1bdbe13c76d3e997e0bfa2f816639c5368285c89ba657f9e1080a7ee588bad5b": {
+      "path": "sources/RVV/1bdbe13c76d3.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/250763.png",
+      "pixel_size": {
+        "width": 387,
+        "height": 381
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 172,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/250763.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L3",
+          "caption_nl": "Bushalte / tramhalte"
+        }
+      ]
+    },
+    "e9c10651691a8ecfa9921e46e5d6893f74e062de60f4c86cdb4b1aef28c5a06e": {
+      "path": "sources/RVV/e9c10651691a.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/250764.png",
+      "pixel_size": {
+        "width": 388,
+        "height": 381
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 173,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/250764.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L3",
+          "caption_nl": "Bushalte / tramhalte"
+        }
+      ]
+    },
+    "907abfca5a1ab4b2c5d6afec120168bb429b01238298f913cadb4a6700aabdeb": {
+      "path": "sources/RVV/907abfca5a1a.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27749.png",
+      "pixel_size": {
+        "width": 359,
+        "height": 239
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 174,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27749.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L4",
+          "caption_nl": "Voorsorteren"
+        }
+      ]
+    },
+    "c9a3c707df429307d7f1f8d35d18026e6eaabfdcd205155c2f52575636fa5f88": {
+      "path": "sources/RVV/c9a3c707df42.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27750.png",
+      "pixel_size": {
+        "width": 325,
+        "height": 295
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 175,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27750.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L5",
+          "caption_nl": "Einde rijstrook"
+        }
+      ]
+    },
+    "d6811151ae8c760c30516dfa4f9abe6f940adcb573c7b28c2966090dd47153e2": {
+      "path": "sources/RVV/d6811151ae8c.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27751.png",
+      "pixel_size": {
+        "width": 471,
+        "height": 293
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 176,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27751.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L6",
+          "caption_nl": "Splitsing"
+        }
+      ]
+    },
+    "538c0452ba488c854b626a3ae768faaa88f87e814d3deea42b070ba1cd0fc0f5": {
+      "path": "sources/RVV/538c0452ba48.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27752.png",
+      "pixel_size": {
+        "width": 367,
+        "height": 295
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 177,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27752.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L7",
+          "caption_nl": "Aantal doorgaande rijstroken"
+        }
+      ]
+    },
+    "80ede87c4c1a8a99432a601900a5639997de656c8df578e6476963a47b4c34f1": {
+      "path": "sources/RVV/80ede87c4c1a.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27753.png",
+      "pixel_size": {
+        "width": 243,
+        "height": 353
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 178,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27753.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L8",
+          "caption_nl": "Doodlopende weg"
+        }
+      ]
+    },
+    "31ed30f28e832412af8bd73f08444b9061e98218cff5f490a0faf32f336cd86a": {
+      "path": "sources/RVV/31ed30f28e83.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27754.png",
+      "pixel_size": {
+        "width": 245,
+        "height": 353
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 179,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27754.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L9",
+          "caption_nl": "Vooraanduiding doodlopende weg"
+        }
+      ]
+    },
+    "6b073ed60405f76f114a448cc156bc7c5cc4b984ab5aa01afa2f7a9fb756e3f1": {
+      "path": "sources/RVV/6b073ed60405.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27755.png",
+      "pixel_size": {
+        "width": 367,
+        "height": 335
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 180,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27755.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L10",
+          "caption_nl": "Vooraanduiding verkeersmaatregel voor de aangegeven richting"
+        }
+      ]
+    },
+    "96a24f8ad86fed3b017537d4bb1332aae86960a6116b9fa48b426f887216b237": {
+      "path": "sources/RVV/96a24f8ad86f.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27756.png",
+      "pixel_size": {
+        "width": 353,
+        "height": 327
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 181,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27756.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L11",
+          "caption_nl": "Verkeersbord geldt alleen voor de aangegeven rijstrook/rijstroken"
+        }
+      ]
+    },
+    "28e71d77879b53e2626685af702fac0a9c80cc5b2bd44c044745c6d98f0d14ab": {
+      "path": "sources/RVV/28e71d77879b.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27757.png",
+      "pixel_size": {
+        "width": 234,
+        "height": 347
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 182,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/27757.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L12",
+          "caption_nl": "Verkeersbord geldt alleen voor de aangegeven rijstrook"
+        }
+      ]
+    },
+    "4e95eb691ad36c116633951ae6541885eac3ba835af6c0db9d646bafed0fa0f3": {
+      "path": "sources/RVV/4e95eb691ad3.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/239092.png",
+      "pixel_size": {
+        "width": 191,
+        "height": 254
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 183,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/239092.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L13",
+          "caption_nl": "verkeerstunnel"
+        }
+      ]
+    },
+    "a9ed6c19dcae316581ebd753dd2fe6e5cbef1d9b4d17cbaee45572894e1e27a7": {
+      "path": "sources/RVV/a9ed6c19dcae.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/239093.png",
+      "pixel_size": {
+        "width": 241,
+        "height": 239
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 184,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/239093.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L14",
+          "caption_nl": "Vluchthaven"
+        }
+      ]
+    },
+    "e216fb1014a1b55656a5b7b77e8a613bc5736ea2a0ac514951363e1a67b36804": {
+      "path": "sources/RVV/e216fb1014a1.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/239094.png",
+      "pixel_size": {
+        "width": 155,
+        "height": 233
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 185,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/239094.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L15",
+          "caption_nl": "Vluchthaven voorzien van een noodtelefoon en brandblusapparaat"
+        }
+      ]
+    },
+    "e9c3833e76dc5ddd9d5022ccaa8a55debc10954c2903e13e11d3baed63cf2237": {
+      "path": "sources/RVV/e9c3833e76dc.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/239095.png",
+      "pixel_size": {
+        "width": 243,
+        "height": 242
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 186,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/239095.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L16",
+          "caption_nl": "Noodtelefoon"
+        }
+      ]
+    },
+    "c91a2ee68c544b48cad633a948e74a2b09e111b6ed4485571609085c0d3b48af": {
+      "path": "sources/RVV/c91a2ee68c54.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/239096.png",
+      "pixel_size": {
+        "width": 244,
+        "height": 243
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 187,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/239096.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L17",
+          "caption_nl": "Brandblusapparaat"
+        }
+      ]
+    },
+    "6b32b93e69a2bc6e993bdb7b3b06af3d5ed19d93f19ef6caf73718b0e6e900c0": {
+      "path": "sources/RVV/6b32b93e69a2.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/239097.png",
+      "pixel_size": {
+        "width": 194,
+        "height": 101
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 188,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/239097.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L18",
+          "caption_nl": "Noodtelefoon en brandblusapparaat"
+        }
+      ]
+    },
+    "44200c6d055109e820e892375c019df8cc95574b9ab015a82661344b3b3c5b36": {
+      "path": "sources/RVV/44200c6d0551.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/239098.png",
+      "pixel_size": {
+        "width": 823,
+        "height": 128
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 189,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/239098.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L19",
+          "caption_nl": "Dichtstbijzijnde uitgang of twee dichtstbijzijnde uitgangen in de op het bord aangegeven richting en afstand"
+        }
+      ]
+    },
+    "48121b26ceeb7f55537a157024c2e768401a81a47748d375347d55c95ffb6070": {
+      "path": "sources/RVV/48121b26ceeb.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258571.png",
+      "pixel_size": {
+        "width": 354,
+        "height": 354
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 190,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258571.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L20",
+          "caption_nl": "Uitwijkplaats rechts van de weg"
+        }
+      ]
+    },
+    "b723431dbb8eee1e03ef5f39219b0b4917448522c6aeb1c12734b596d13ba3a8": {
+      "path": "sources/RVV/b723431dbb8e.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258572.png",
+      "pixel_size": {
+        "width": 354,
+        "height": 355
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 191,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/258572.png",
+          "location": {
+            "bijlage": "1",
+            "section": "Hoofdstuk L Informatie"
+          },
+          "official_id": "L21",
+          "caption_nl": "Uitwijkplaats links van de weg"
+        }
+      ]
+    },
+    "9be81f8e4513223a7ee5c10cbf11bc1023b33678715a480578a7ce3b0858c232": {
+      "path": "sources/RVV/9be81f8e4513.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/201058.png",
+      "pixel_size": {
+        "width": 1820,
+        "height": 2324
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 192,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/201058.png",
+          "location": {
+            "bijlage": "2"
+          },
+          "official_id": null,
+          "caption_nl": null
+        }
+      ]
+    },
+    "baf5a49630cc7ea71ee77fd71411ce9f6aa2c7ed44b4fcaaacb2d10cc42ab1b8": {
+      "path": "sources/RVV/baf5a49630cc.png",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/201059.png",
+      "pixel_size": {
+        "width": 1821,
+        "height": 2491
+      },
+      "first_seen_version": "2026-07-01",
+      "last_seen_version": "2026-07-01",
+      "appearances": [
+        {
+          "sequence": 193,
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/201059.png",
+          "location": {
+            "bijlage": "2"
+          },
+          "official_id": null,
+          "caption_nl": null
+        }
+      ]
+    }
+  }
+}

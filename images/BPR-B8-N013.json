@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "8",
+      "section": "4 BIJZONDERE MARKERING"
+    },
+    "official_id": null,
+    "caption_nl": "de aanduiding - of een afkorting daarvan - van het doel waarvoor de markering is gelegd, of een pictogram (teken van bijlage 5 onder A en E) dat de betekenis van het gebied aangeeft.",
+    "sequence": 380,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "8",
+          "section": "4 BIJZONDERE MARKERING"
+        },
+        "sequence": 380,
+        "caption_nl": "de aanduiding - of een afkorting daarvan - van het doel waarvoor de markering is gelegd, of een pictogram (teken van bijlage 5 onder A en E) dat de betekenis van het gebied aangeeft."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65676.png",
+    "sha256": "45c5f1f96df4583666e44364c22a80d8d6cd6363b73a43ba924b9bb151fcb2bc",
+    "sources_path": "sources/BPR/45c5f1f96df4.png",
+    "pixel_size": {
+      "width": 259,
+      "height": 259
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

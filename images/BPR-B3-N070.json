@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "3",
+      "section": "I Algemeen"
+    },
+    "official_id": "37",
+    "caption_nl": "Artikel 3.16, lid 1: Niet-vrijvarende veerpont.",
+    "sequence": 70,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "3",
+          "section": "I Algemeen"
+        },
+        "sequence": 70,
+        "caption_nl": "Artikel 3.16, lid 1: Niet-vrijvarende veerpont."
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/53146.png",
+    "sha256": "6307cdb7d687bbcb5189088311f39f849c003df171c105bc0bd54335f33b2db8",
+    "sources_path": "sources/BPR/6307cdb7d687.png",
+    "pixel_size": {
+      "width": 611,
+      "height": 475
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

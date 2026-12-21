@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "D. AANBEVELINGSTEKENSTEKENS"
+    },
+    "official_id": "D.3a",
+    "caption_nl": "de pijl",
+    "sequence": 237,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "D. AANBEVELINGSTEKENSTEKENS"
+        },
+        "sequence": 237,
+        "caption_nl": "de pijl"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65515.png",
+    "sha256": "7a23fd6a4edd51fd854b49ffaf631313b74bbed335f03bf55896807fb5cfd1c6",
+    "sources_path": "sources/BPR/7a23fd6a4edd.png",
+    "pixel_size": {
+      "width": 387,
+      "height": 263
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

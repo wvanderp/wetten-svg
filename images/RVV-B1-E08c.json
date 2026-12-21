@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "1",
+      "section": "Hoofdstuk E Parkeren en stilstaan"
+    },
+    "official_id": "E8c",
+    "caption_nl": "Parkeergelegenheid alleen bestemd voor het opladen van elektrische voertuigen",
+    "sequence": 68,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1",
+          "section": "Hoofdstuk E Parkeren en stilstaan"
+        },
+        "sequence": 68,
+        "caption_nl": "Parkeergelegenheid alleen bestemd voor het opladen van elektrische voertuigen"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/269358.png",
+    "sha256": "452a8f192db3f65b9785bd681d7090ef34945629ecafb8b8209070d4d3327308",
+    "sources_path": "sources/RVV/452a8f192db3.png",
+    "pixel_size": {
+      "width": 287,
+      "height": 444
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

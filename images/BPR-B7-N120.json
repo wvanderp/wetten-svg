@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "F. BIJKOMENDE TEKENS"
+    },
+    "official_id": null,
+    "caption_nl": "Ligplaats nemen verboden op het gedeelte tussen de borden (over 2 km)",
+    "sequence": 301,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "F. BIJKOMENDE TEKENS"
+        },
+        "sequence": 301,
+        "caption_nl": "Ligplaats nemen verboden op het gedeelte tussen de borden (over 2 km)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65604.png",
+    "sha256": "70ce3cc467518352b0a8a85ab957808bf70cd33b1a9dd5bf569ca31b2bf8ff00",
+    "sources_path": "sources/BPR/70ce3cc46751.png",
+    "pixel_size": {
+      "width": 923,
+      "height": 253
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

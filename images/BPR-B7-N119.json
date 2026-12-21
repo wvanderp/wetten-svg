@@ -1,0 +1,52 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "F. BIJKOMENDE TEKENS"
+    },
+    "official_id": null,
+    "caption_nl": "Ligplaats nemen toegestaan op het gedeelte tussen de borden",
+    "sequence": 300,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "F. BIJKOMENDE TEKENS"
+        },
+        "sequence": 300,
+        "caption_nl": "Ligplaats nemen toegestaan op het gedeelte tussen de borden"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65603.png",
+    "sha256": "f742c8e3ef9bfd4f94c08effb485de135a5079a763d57ffb21dae6364646fd86",
+    "sources_path": "sources/BPR/f742c8e3ef9b.png",
+    "pixel_size": {
+      "width": 927,
+      "height": 253
+    }
+  },
+  "semantics": {
+    "colors": []
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}
