@@ -1,0 +1,44 @@
+# Weekly check for new consolidations, one PR per law (SPEC §8).
+#
+# STUB: `wetsvg sync` is not implemented, so every job is skipped unless the repository
+# variable SYNC_ENABLED is 'true'. Set it only after sync and the last step below are done.
+name: Sync
+
+on:
+  schedule:
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  laws:
+    if: vars.SYNC_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    outputs:
+      prefixes: ${{ steps.list.outputs.prefixes }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - id: list
+        run: echo "prefixes=$(jq -c '[.laws[].prefix]' config/laws.json)" >> "$GITHUB_OUTPUT"
+
+  sync:
+    needs: laws
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        law: ${{ fromJSON(needs.laws.outputs.prefixes) }}
+    env:
+      LAW: ${{ matrix.law }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --locked
+      - run: uv run wetsvg sync --law "$LAW"
+      # TODO: open or update one PR from branch sync/<LAW> that lists the affected IDs.
+      # This job then needs the permissions contents: write and pull-requests: write.
+      - run: |
+          echo "::error::opening the sync PR is not implemented (SPEC §8)"
+          exit 1
