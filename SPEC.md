@@ -104,9 +104,9 @@ Per-law config files are merged over the shared ones as a JSON merge patch (RFC 
 | Token  | Meaning | Examples |
 |--------|---------|----------|
 | `LAW`  | The law's prefix from `config/laws.json`: uppercase letters and digits | `BPR`, `RVV` |
-| `LOC`  | Where it is in the law. `B<n>` = Bijlage n; `ART<n>_<m>` = artikel n.m | `B7`, `B3`, `ART3_20` |
-| `ID`   | The official figure or sign ID, zero-padded so it sorts naturally. The period is dropped | `A01` (BPR A.1), `A01a` (BPR A.1a), `C22a` (RVV C22a), `L01` (RVV L1) |
-|        | When the law gives no ID: `N` + the 3-digit order of appearance within `LOC` | `N012` |
+| `LOC`  | Where it is in the law. `B<n>` = Bijlage n; `ART<n>` = artikel n, `ART<n>_<m>` = artikel n.m | `B7`, `B3`, `ART59a`, `ART3_20` |
+| `ID`   | The official figure or sign ID, zero-padded so it sorts naturally. The period is dropped | `A01` (BPR A.1), `A01a` (BPR A.1a), `C22a` (RVV C22a), `L01` (RVV L1). Further levels follow a `_`: `E05_01` (BPR E.5.1), `C23_01` (RVV C23-01) |
+|        | When the law gives no ID, only a number, or an ID that another image in `LOC` already has: `N` + the 3-digit order of appearance within `LOC` (or the next free number). An ID or number is still recorded in `legal.official_id` | `N012` |
 | `PART` | A part split out of a composite, numbered in reading order (left→right, top→bottom) | `-1`, `-2` |
 
 Only ASCII `[A-Za-z0-9_-]` is allowed. The sidecar's basename always matches its SVG's.
@@ -176,7 +176,8 @@ meanings, `category` and `qa.method`) may be left out until `review_status` is `
 
 ## 6. Production workflow
 
-1. **Inventory.** `wetsvg sync` gathers every image, its location, caption and hash, saves the
+1. **Inventory.** `wetsvg sync` reads the law from the [BWB repository](https://repository.officiele-overheidspublicaties.nl/bwb/),
+   the open-data source of wetten.overheid.nl. It gathers every image, its location, caption and hash, saves the
    rasters to `sources/`, and creates a draft sidecar for each image that has no SVG yet.
 2. **Commons matching.** `wetsvg commons-match` looks for candidates in
    the Commons categories configured for that law (for BPR:
@@ -249,7 +250,10 @@ CI publishes it as an artifact (and optionally on GitHub Pages).
 - When an image is new, changed (by hash) or removed, the Action opens a PR. The PR updates `sources/` and
   the manifest, adds draft sidecars for new images, marks affected sidecars
   `review_status = stale`, and lists the affected IDs.
-- Images whose hash has not changed only get their `legal.version_date` updated.
+- Images whose hash has not changed only get their `legal.version_date` and their place in the law
+  (`location`, `sequence`, `appearances`) updated. `official_id` and `caption_nl` can be corrected by hand.
+- A new hash counts as a *change* of an existing image when its `LOC` and official ID, or else its `LOC` and
+  caption, are the same. Otherwise it is a new image, and the old one is removed. Filenames never change.
 - SVGs are never deleted automatically. When an image is removed from the law, its sidecar is
   marked (`legal.removed_in`) and a person decides what to do with it.
 
@@ -271,7 +275,6 @@ separate decision.
 - The palette hex values and the reference they come from (CEVNI edition, RAL numbers).
 - The full list of image classes and their viewBox grids (comes out of the inventory).
 - The starting threshold values for the scores (to be calibrated on the first batch).
-- The ID scheme for images inside articles (rather than annexes), once the inventory shows how many there are.
 - The RVV reference colors and canvas grids (road signs have their own geometry standards).
 - The final repo and package name (working names: repo `wetten-svg`, package `wetsvg`).
 - The GitHub organization and repository name.

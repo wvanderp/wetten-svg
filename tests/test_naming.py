@@ -12,6 +12,8 @@ from wetsvg.naming import FigureName, InvalidName, parse_name
         ("RVV-B1-C22a", FigureName("RVV", "B1", "C22a")),
         ("BPR-ART3_20-N001", FigureName("BPR", "ART3_20", "N001")),
         ("BPR-B3-N012-2", FigureName("BPR", "B3", "N012", 2)),
+        ("BPR-B7-E05_01", FigureName("BPR", "B7", "E05_01")),
+        ("RVV-ART59a-N001", FigureName("RVV", "ART59a", "N001")),
         ("TST-H2-A01", FigureName("TST", "H2", "A01")),
     ],
 )
@@ -48,7 +50,14 @@ def test_invalid(project, basename):
 
 @pytest.mark.parametrize(
     ("official_id", "token"),
-    [("A.1", "A01"), ("A.1a", "A01a"), ("C22a", "C22a"), ("L1", "L01")],
+    [
+        ("A.1", "A01"),
+        ("A.1a", "A01a"),
+        ("C22a", "C22a"),
+        ("L1", "L01"),
+        ("E.5.1", "E05_01"),
+        ("C23-01", "C23_01"),
+    ],
 )
 def test_id_token(official_id, token):
     parser = LocationParser()
@@ -56,7 +65,7 @@ def test_id_token(official_id, token):
     assert parser.id_pattern.fullmatch(token)
 
 
-@pytest.mark.parametrize("official_id", ["E.5.1", "A.0", "7", ""])
+@pytest.mark.parametrize("official_id", ["A.0", "A.1.0", "7", ""])
 def test_undefined_id_is_refused(official_id):
     with pytest.raises(ValueError, match="does not define"):
         LocationParser().id_token(official_id)

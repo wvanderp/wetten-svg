@@ -1,6 +1,7 @@
 """Command line interface (SPEC §7).
 
-Exit codes: 0 ok, 1 lint errors, 2 wrong usage or configuration, 3 not implemented yet.
+Exit codes: 0 ok, 1 lint errors, 2 wrong usage or configuration, 3 not implemented yet,
+4 the source of the laws failed.
 """
 
 from __future__ import annotations
@@ -11,6 +12,7 @@ from collections.abc import Callable, Sequence
 from pathlib import Path
 
 from . import __version__, commons, lint, report, score, seed, sync
+from .bwb import SourceError
 from .config import ConfigError
 from .project import Project
 
@@ -26,7 +28,13 @@ def _files(args: argparse.Namespace, project: Project) -> list[Path]:
 
 def _sync(args: argparse.Namespace, project: Project) -> int:
     for law in project.registry.select(args.law):
-        sync.sync_law(project, law)
+        result = sync.sync_law(project, law)
+        groups = {"new": result.new, "changed": result.changed, "removed": result.removed}
+        counts = ", ".join(f"{len(names)} {group}" for group, names in groups.items())
+        print(f"{law.prefix} {result.version_date}: {counts}")
+        for group, names in groups.items():
+            for name in names:
+                print(f"  {group}: {name}")
     return 0
 
 
@@ -76,7 +84,7 @@ def build_parser() -> argparse.ArgumentParser:
         command.set_defaults(run=run)
         return command
 
-    add("sync", _sync, "fetch the latest consolidation of each law [stub]")
+    add("sync", _sync, "fetch the latest consolidation of each law")
     add("commons-match", _commons_match, "find candidate Wikimedia Commons files [stub]")
     for name, run, help in (
         ("lint", _lint, "run the hard rules"),
@@ -97,6 +105,9 @@ def main(argv: Sequence[str] | None = None) -> int:
     except NotImplementedError as exc:
         print(f"wetsvg: not implemented yet: {exc}", file=sys.stderr)
         return 3
+    except SourceError as exc:
+        print(f"wetsvg: {exc}", file=sys.stderr)
+        return 4
     except (ConfigError, FileNotFoundError) as exc:
         print(f"wetsvg: {exc}", file=sys.stderr)
         return 2

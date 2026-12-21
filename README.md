@@ -4,8 +4,9 @@ Hand-authored, idealized SVG versions of the raster images in Dutch laws on
 [wetten.overheid.nl](https://wetten.overheid.nl), each with a JSON metadata sidecar.
 [SPEC.md](SPEC.md) is the full specification.
 
-**Status:** scaffolding. There are no images yet. `wetsvg lint` works; `sync`, `commons-match`,
-`score`, `report` and `seed` are stubs that exit with code 3. The palette colors and most grids and
+**Status:** the official rasters are in `sources/`, and every one has a draft sidecar in `images/`.
+There are no SVGs yet. `wetsvg sync` and `wetsvg lint` work; `commons-match`, `score`, `report` and
+`seed` are stubs that exit with code 3. The palette colors and most grids and
 budgets are still `TODO`, so for now the linter rejects every color.
 
 | Prefix | Law |
@@ -21,6 +22,7 @@ Requires [uv](https://docs.astral.sh/uv/).
 uv sync
 uv run pytest
 uv run ruff check && uv run ruff format --check
+uv run wetsvg sync              # fetch the latest version of every law
 uv run wetsvg lint              # everything in images/
 uv run wetsvg lint --law BPR    # one law
 ```

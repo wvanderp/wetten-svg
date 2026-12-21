@@ -1,7 +1,7 @@
 # Weekly check for new consolidations, one PR per law (SPEC §8).
 #
-# STUB: `wetsvg sync` is not implemented, so every job is skipped unless the repository
-# variable SYNC_ENABLED is 'true'. Set it only after sync and the last step below are done.
+# STUB: opening the PR is not implemented, so every job is skipped unless the repository
+# variable SYNC_ENABLED is 'true'. Set it only after the last step below is done.
 name: Sync
 
 on:

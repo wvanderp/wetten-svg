@@ -7,10 +7,12 @@ requires-python = ">=3.12"
 license = "MIT"
 license-files = ["LICENSE-tools"]
 # Only what the implemented parts import. The other libraries from SPEC §7 are
-# added together with the code that needs them (sync, commons-match, score).
+# added together with the code that needs them (score).
 dependencies = [
     "jsonschema>=4.23",
     "lxml>=5.3",
+    "pillow>=13.0.0",
+    "requests>=2.34.2",
 ]
 
 [project.scripts]

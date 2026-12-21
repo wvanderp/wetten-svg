@@ -29,9 +29,7 @@ def test_wrong_usage(project, tmp_path):
     assert run(project, "lint", str(tmp_path / "missing.svg")) == 2
 
 
-@pytest.mark.parametrize(
-    "command", [["sync"], ["commons-match"], ["score"], ["report"], ["seed", "frame"]]
-)
+@pytest.mark.parametrize("command", [["commons-match"], ["score"], ["report"], ["seed", "frame"]])
 def test_stubs_fail_and_accept_law(project, command, capsys):
     assert run(project, *command, "--law", "RVV") == 3
     assert "SPEC §" in capsys.readouterr().err
