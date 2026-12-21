@@ -1,0 +1,41 @@
+# wetten-svg
+
+Hand-authored, idealized SVG versions of the raster images in Dutch laws on
+[wetten.overheid.nl](https://wetten.overheid.nl), each with a JSON metadata sidecar.
+[SPEC.md](SPEC.md) is the full specification.
+
+**Status:** scaffolding. There are no images yet. `wetsvg lint` works; `sync`, `commons-match`,
+`score`, `report` and `seed` are stubs that exit with code 3. The palette colors and most grids and
+budgets are still `TODO`, so for now the linter rejects every color.
+
+| Prefix | Law |
+|--------|-----|
+| `BPR`  | [Binnenvaartpolitiereglement](https://wetten.overheid.nl/BWBR0003628/2026-06-17/) |
+| `RVV`  | [Reglement verkeersregels en verkeerstekens 1990](https://wetten.overheid.nl/BWBR0004825/2026-07-01) |
+
+## Development
+
+Requires [uv](https://docs.astral.sh/uv/).
+
+```sh
+uv sync
+uv run pytest
+uv run ruff check && uv run ruff format --check
+uv run wetsvg lint              # everything in images/
+uv run wetsvg lint --law BPR    # one law
+```
+
+## Adding a law
+
+1. Add an entry to `config/laws.json`.
+2. Optional: put `palette.json`, `grids.json` or `budgets.json` in `config/<PREFIX>/`. They are
+   merged over the shared files as a JSON merge patch ([RFC 7396](https://www.rfc-editor.org/rfc/rfc7396)):
+   objects merge key by key, other values are replaced, and `null` removes a key.
+3. Only if the law does not fit the shared annex/article model: add a subclass of `LocationParser`
+   in `tools/wetsvg/locations/` and name it as `location_parser` in the entry.
+
+In all config files the string `"TODO"` marks a value that is not decided yet.
+
+## License
+
+`images/` and `sources/` are [CC0-1.0](LICENSE). `tools/` is [MIT](LICENSE-tools).

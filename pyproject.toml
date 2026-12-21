@@ -1,0 +1,44 @@
+[project]
+name = "wetsvg"
+version = "0.1.0"
+description = "Tooling for hand-authored SVG versions of the images in Dutch laws"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE-tools"]
+# Only what the implemented parts import. The other libraries from SPEC §7 are
+# added together with the code that needs them (sync, commons-match, score).
+dependencies = [
+    "jsonschema>=4.23",
+    "lxml>=5.3",
+]
+
+[project.scripts]
+wetsvg = "wetsvg.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.8",
+]
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["tools/wetsvg"]
+
+[tool.hatch.build.targets.sdist]
+include = ["tools", "LICENSE-tools", "README.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["tools", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
