@@ -1,0 +1,7 @@
+{
+  "coordinate_step": 0.5,
+  "classes": {
+    "square-sign": { "viewBox": "0 0 100 100", "stroke_widths": [2, 5] },
+    "light-diagram": { "viewBox": "TODO", "stroke_widths": "TODO" }
+  }
+}

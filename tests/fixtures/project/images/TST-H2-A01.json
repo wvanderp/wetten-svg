@@ -1,0 +1,50 @@
+{
+  "legal": {
+    "law": "TST",
+    "bwb_id": "BWBV0000001",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "location": {
+      "hoofdstuk": "2"
+    },
+    "official_id": "A.1",
+    "caption_nl": "Testfiguur",
+    "sequence": 1,
+    "appearances": [
+      {
+        "location": {
+          "hoofdstuk": "2"
+        },
+        "sequence": 1
+      }
+    ]
+  },
+  "source": {
+    "url": "https://example.org/image.png",
+    "sha256": "f2360349c053b874c1c94bd301fa4300d74ff4c572dafe82e3f173f5c66b6b0b",
+    "sources_path": "sources/TST/f2360349c053.png",
+    "pixel_size": {
+      "width": 80,
+      "height": 80
+    }
+  },
+  "semantics": {
+    "colors": [
+      "red",
+      "white"
+    ]
+  },
+  "commons": {
+    "categories": [],
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

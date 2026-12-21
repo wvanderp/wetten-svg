@@ -1,0 +1,50 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "location": {
+      "bijlage": "1"
+    },
+    "official_id": "C22a",
+    "caption_nl": "Testfiguur",
+    "sequence": 1,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "1"
+        },
+        "sequence": 1
+      }
+    ]
+  },
+  "source": {
+    "url": "https://example.org/image.png",
+    "sha256": "d3505bcfa190cba0d35b6dc6461d9531eccac88d42f2bdf08506c89cd1f00019",
+    "sources_path": "sources/RVV/d3505bcfa190.png",
+    "pixel_size": {
+      "width": 80,
+      "height": 80
+    }
+  },
+  "semantics": {
+    "colors": [
+      "red",
+      "white"
+    ]
+  },
+  "commons": {
+    "categories": [],
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "draft",
+    "updated": "2026-12-22"
+  },
+  "relations": {
+    "composite_parent": null,
+    "composite_parts": []
+  }
+}

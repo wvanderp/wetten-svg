@@ -1,0 +1,46 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "17-06-2026",
+    "first_seen_version": "2026-07-01",
+    "location": {
+      "bijlage": "7"
+    },
+    "official_id": "A.2",
+    "caption_nl": "Testfiguur",
+    "sequence": 1,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7"
+        },
+        "sequence": 1
+      }
+    ]
+  },
+  "source": {
+    "url": "https://example.org/image.png",
+    "sha256": "a7ab73b2d2f4ff9c289e621925053cb01f596e039f1311aa4853f1eeb57837e4",
+    "sources_path": "sources/BPR/a7ab73b2d2f4.png",
+    "pixel_size": {
+      "width": 80,
+      "height": 80
+    }
+  },
+  "semantics": {
+    "colors": [
+      "red",
+      "white"
+    ]
+  },
+  "commons": {
+    "categories": [],
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "perfect",
+    "updated": "2026-12-22"
+  }
+}

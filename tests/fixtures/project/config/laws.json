@@ -1,0 +1,33 @@
+{
+  "$comment": "Test data. TST stands for a law that is added with config and a plugin only.",
+  "laws": [
+    {
+      "prefix": "BPR",
+      "name": "Binnenvaartpolitiereglement",
+      "bwb_id": "BWBR0003628",
+      "baseline_date": "2026-06-17",
+      "url": "https://wetten.overheid.nl/BWBR0003628/2026-06-17/",
+      "commons_categories": [],
+      "license_template": "PD-NL-Gov"
+    },
+    {
+      "prefix": "RVV",
+      "name": "Reglement verkeersregels en verkeerstekens 1990",
+      "bwb_id": "BWBR0004825",
+      "baseline_date": "2026-07-01",
+      "url": "https://wetten.overheid.nl/BWBR0004825/2026-07-01",
+      "commons_categories": [],
+      "license_template": "PD-NL-Gov"
+    },
+    {
+      "prefix": "TST",
+      "name": "Test treaty",
+      "bwb_id": "BWBV0000001",
+      "baseline_date": "2026-01-01",
+      "url": "https://example.org/",
+      "commons_categories": [],
+      "license_template": "PD-NL-Gov",
+      "location_parser": "chapter_plugin:ChapterParser"
+    }
+  ]
+}

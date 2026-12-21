@@ -1,0 +1,11 @@
+<?xml-stylesheet href="https://example.org/a.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 99 99" width="100" height="100" inkscape:version="1.0">
+  <!-- a comment
+       on two lines -->
+  <image href="photo.png"/>
+  <text x="10" y="10">A.2</text>
+  <script>alert(1)</script>
+  <rect id="Rect_1" x="1.25" y="10" width="50%" height="10" fill="#00ff00" onclick="x()"/>
+  <circle cx="50" cy="50" r="10" fill="red" transform="skewX(10)"/>
+  <path d="M10 10 L20" style="stroke: #aa0000"/>
+</svg>

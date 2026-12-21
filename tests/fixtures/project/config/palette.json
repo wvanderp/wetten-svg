@@ -1,0 +1,8 @@
+{
+  "$comment": "TEST VALUES, not official colors.",
+  "colors": {
+    "red": { "hex": "#aa0000", "reference": "test" },
+    "white": { "hex": "#fefefe", "reference": "test" },
+    "green": { "hex": "TODO", "reference": "test" }
+  }
+}
