@@ -1,29 +1,37 @@
 {
-  "$comment": "RVV overrides of config/palette.json: road signs have their own reference (SPEC §5.1). Every hex is a TODO. Add further traffic-sign colors when the inventory needs them.",
+  "$comment": "RVV colors, merged over config/palette.json (SPEC §5.1). NEN 3381 (with NEN-EN 12899-1) defines the colors of road signs as areas in the CIE color space, not as hex values, and the standard is not public, so it could not be checked. The hex values are the usual sRGB approximations of the RAL traffic colors, the series RAL made for road signs, and are the same as in config/BPR/palette.json. White and black are pure instead of RAL 9016 and 9017, so that they match page backgrounds and line art.",
   "colors": {
     "red": {
-      "hex": "TODO",
-      "reference": "NEN 3381 / CROW specification for road signs"
+      "hex": "#bb1e10",
+      "reference": "RAL 3020 traffic red; hex is the usual sRGB approximation of that RAL color"
     },
     "blue": {
-      "hex": "TODO",
-      "reference": "NEN 3381 / CROW specification for road signs"
+      "hex": "#005a8c",
+      "reference": "RAL 5017 traffic blue; hex is the usual sRGB approximation of that RAL color"
     },
     "green": {
-      "hex": "TODO",
-      "reference": "NEN 3381 / CROW specification for road signs"
+      "hex": "#008351",
+      "reference": "RAL 6024 traffic green; hex is the usual sRGB approximation of that RAL color"
     },
     "yellow": {
-      "hex": "TODO",
-      "reference": "NEN 3381 / CROW specification for road signs"
+      "hex": "#fad201",
+      "reference": "RAL 1023 traffic yellow; hex is a common sRGB approximation"
+    },
+    "orange": {
+      "hex": "#f08200",
+      "reference": "TBD"
+    },
+    "gray": {
+      "hex": "#8d948d",
+      "reference": "RAL 7042 traffic grey A; hex is the usual sRGB approximation of that RAL color. For the symbols on end signs and the gray emission class"
     },
     "black": {
-      "hex": "TODO",
-      "reference": "NEN 3381 / CROW specification for road signs"
+      "hex": "#000000",
+      "reference": "Idealized from RAL 9017 traffic black"
     },
     "white": {
-      "hex": "TODO",
-      "reference": "NEN 3381 / CROW specification for road signs"
+      "hex": "#ffffff",
+      "reference": "Idealized from RAL 9016 traffic white"
     }
   }
 }
