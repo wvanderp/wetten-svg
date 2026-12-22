@@ -93,6 +93,80 @@ def test_a_waiver_does_not_excuse_a_wrong_color(project, figure):
     assert any(not issue.warning for issue in fidelity(project, figure))
 
 
+def painted(project, svg, paint, fill=None):
+    """The scores after the raster of the figure and the fill of its circle are changed."""
+    path = project.root / json.loads(svg.with_suffix(".json").read_text())["source"]["sources_path"]
+    with Image.open(path) as image:
+        scan = np.asarray(image.convert("RGB")).copy()
+    y, x = np.mgrid[: scan.shape[0], : scan.shape[1]]
+    # The circle of SIGN, where the raster of `figure` has it.
+    circle = np.hypot(x + 0.5 - 140, y + 0.5 - 104) < 34.5
+    paint(scan, circle, x, y)
+    Image.fromarray(scan).save(path, format="PNG")
+    if fill:
+        svg.write_text(SIGN.replace('r="15" fill="#aa0000"', f'r="15" fill="{fill}"'))
+    return score.compare(svg, project)
+
+
+def solid(color):
+    def paint(scan, circle, x, y):
+        scan[circle] = color
+
+    return paint
+
+
+def halftone(paper, dot):
+    """Soft dots that cover half of the paper, five pixels apart, as in the scans of old laws."""
+
+    def paint(scan, circle, x, y):
+        wave = np.cos(2 * np.pi * x / 5) + np.cos(2 * np.pi * y / 5)
+        ink = np.clip(0.5 + wave, 0, 1)[..., None]
+        scan[circle] = (np.array(dot) * ink + np.array(paper) * (1 - ink))[circle]
+
+    return paint
+
+
+GRAY, GREEN, YELLOW, WHITE, BLACK = "#8d948d", "#008351", "#fad201", "#ffffff", "#000000"
+
+
+@pytest.mark.parametrize(
+    ("paint", "fill", "wrong"),
+    [
+        (solid((135, 135, 135)), GRAY, (WHITE, BLACK)),
+        (halftone((248, 246, 240), (70, 64, 66)), GRAY, (WHITE, BLACK)),
+        (solid((150, 163, 50)), GREEN, (YELLOW, BLACK)),
+        (halftone((245, 215, 20), (60, 70, 90)), GREEN, (YELLOW, BLACK)),
+        (solid((245, 215, 20)), YELLOW, (GREEN, WHITE)),
+    ],
+    ids=["gray", "gray screen", "olive", "green screen", "yellow"],
+)
+def test_gray_green_and_yellow_are_told_apart(project, figure, paint, fill, wrong):
+    good = painted(project, figure, paint, fill)
+    assert min(good.values.values()) > 0.95 and not good.wrong_colors
+    for other in wrong:
+        figure.write_text(SIGN.replace('r="15" fill="#aa0000"', f'r="15" fill="{other}"'))
+        assert score.compare(figure, project).wrong_colors
+
+
+def test_a_blurred_edge_is_not_gray():
+    ramp = np.concatenate([np.zeros(20), np.linspace(0, 1, 5), np.ones(20)])
+    image = np.repeat(np.tile(ramp, (40, 1))[..., None], 3, axis=2).astype(np.float32)
+    assert set(np.unique(score.families(image))) == {score.WHITE, score.BLACK}
+
+
+def test_a_pale_thin_line_is_black():
+    image = np.full((40, 40, 3), 0.97, dtype=np.float32)
+    image[:, 20] = 0.62
+    assert (score.families(image)[:, 20] == score.BLACK).all()
+    image[:, 20] = 0.9  # The other side of the paper shines through.
+    assert (score.families(image) == score.WHITE).all()
+
+
+def test_a_drawing_without_a_screen_is_left_alone(project, figure):
+    render = score._rgb(score.render_svg(figure, 300))
+    assert score.without_screen(render) is render
+
+
 def test_ignored_areas_count_as_paper(project, figure):
     sidecar = figure.with_suffix(".json")
     data = json.loads(sidecar.read_text())

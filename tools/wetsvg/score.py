@@ -40,18 +40,31 @@ MAX_SKEW = 2.0
 MIN_SPECK = 6
 """Areas of one color with fewer pixels than this are print or JPEG noise."""
 
+GRAY_RANGE = (0.4, 0.7)
+"""The lightness of gray: darker is black, lighter is white."""
+OLIVE = 0.8
+"""The green ink of some laws has the hue of yellow, but is darker than this."""
+MIN_AREA = 3
+"""Gray and olive are also what the blurred edge of a black shape on white or yellow looks
+like. They count only where they are at least this many pixels wide."""
+SCREEN_DOTS = 100
+"""A raster with this many dots close together is printed with a halftone screen."""
+
 MIN_COLOR = 0.02
 """A color family with at least this share of a figure must be in the other image as well."""
 WAIVER_FLOOR = 0.90
 """Below this score a ``qa.fidelity_waiver`` does not help."""
 
 # The color families, with a color that stands for each of them in the comparison.
-WHITE, BLACK, RED, ORANGE, YELLOW, GREEN, BLUE = range(7)
+WHITE, BLACK, RED, ORANGE, YELLOW, GREEN, BLUE, GRAY = range(8)
 _FAMILY_COLORS = np.array(
-    [[1, 1, 1], [0, 0, 0], [1, 0, 0], [1, 0.5, 0], [1, 1, 0], [0, 0.6, 0], [0, 0, 1]],
+    [
+        *([1, 1, 1], [0, 0, 0], [1, 0, 0], [1, 0.5, 0]),
+        *([1, 1, 0], [0, 0.6, 0], [0, 0, 1], [0.5, 0.5, 0.5]),
+    ],
     dtype=np.float32,
 )
-_FAMILY_NAMES = ("white", "black", "red", "orange", "yellow", "green", "blue")
+_FAMILY_NAMES = ("white", "black", "red", "orange", "yellow", "green", "blue", "gray")
 _HUES = ((20, RED), (48, ORANGE), (75, YELLOW), (180, GREEN), (270, BLUE), (361, RED))
 
 
@@ -85,7 +98,10 @@ class Comparison:
 
 
 def families(rgb: np.ndarray) -> np.ndarray:
-    """The color family of every pixel of an RGB image with values 0-1."""
+    """The color family of every pixel of an RGB image with values 0-1.
+
+    Gray and olive green are areas, and not the blurred edges between other colors.
+    """
     high, low = rgb.max(axis=2), rgb.min(axis=2)
     chroma = high - low
     r, g, b = np.moveaxis(rgb, 2, 0)
@@ -100,8 +116,111 @@ def families(rgb: np.ndarray) -> np.ndarray:
     pale = np.select(
         [result == GREEN, result == BLUE], [0.25, np.where(high < 0.45, 0.18, 0.25)], 0.4
     )
-    gray = (chroma < pale) | ((high < 0.35) & (result != BLUE))
-    return np.where(gray, np.where((high + low) / 2 < 0.55, BLACK, WHITE), result).astype(np.uint8)
+    neutral = (chroma < pale) | ((high < 0.35) & (result != BLUE))
+    lightness = (high + low) / 2
+    gray = neutral & (chroma < 0.15) & (lightness > GRAY_RANGE[0]) & (lightness < GRAY_RANGE[1])
+    area = _wide(gray)
+    # A line of less than a pixel is pale in a raster. It counts when it stands out from the paper
+    # around it. The blurred edge of a black or gray shape is not a line, and a pale line with a
+    # hue is the edge of that color.
+    darkest = ndimage.minimum_filter(lightness, 5)
+    contrast = ndimage.maximum_filter(lightness, 5) - darkest
+    shapes = area | _wide(lightness < 0.55)
+    line = (chroma < 0.15) & (contrast > 0.2)
+    line &= ~ndimage.binary_dilation(shapes, np.ones((5, 5)))
+    limit = np.where(line, np.maximum(darkest + contrast / 2, 0.55), 0.55)
+    result = np.where(neutral, np.where(lightness < limit, BLACK, WHITE), result)
+    # The ink is grainy in some scans: a pixel that is only a little blue belongs to the blue
+    # around it. Real black has no hue.
+    faint = (result == BLACK) & (chroma > 0.1) & (hue >= 180) & (hue < 300)
+    around = ndimage.uniform_filter((result == BLUE).astype(np.float32), 5)
+    result[faint & (around > 0.3)] = BLUE
+    # In the same way a thin white line on blue is light blue in a raster. But the edge of a white
+    # shape is not a line, and a larger area of light blue is water.
+    light = (result == BLUE) & (lightness > 0.5)
+    light &= ~ndimage.binary_opening(light, np.ones((7, 7)))
+    light &= ~ndimage.binary_dilation(_wide(result == WHITE), np.ones((5, 5)))
+    result[light & (contrast > 0.2) & (lightness > darkest + contrast / 2)] = WHITE
+    olive = (chroma > 0.25) & (hue >= 45) & (hue < 100) & (high < OLIVE) & (high >= 0.35)
+    result[_wide(olive)] = GREEN
+    result[gray & ndimage.binary_dilation(area, np.ones((3, 3)))] = GRAY
+    return result.astype(np.uint8)
+
+
+def _wide(mask: np.ndarray) -> np.ndarray:
+    """The parts of a mask that are at least MIN_AREA pixels wide."""
+    return ndimage.binary_opening(mask, np.ones((MIN_AREA, MIN_AREA)))
+
+
+def _disk(radius: int) -> np.ndarray:
+    y, x = np.mgrid[-radius : radius + 1, -radius : radius + 1]
+    return x * x + y * y <= radius * radius + 0.5
+
+
+def _dots(tone: np.ndarray) -> np.ndarray:
+    """The centers of dark dots: every direction gets lighter within three pixels.
+
+    In a line, and at the edge of a larger shape, at least one direction does not.
+    """
+    dots = tone <= ndimage.minimum_filter(tone, 3)
+    padded = np.pad(tone, 3, mode="edge")
+    rows, columns = tone.shape
+
+    def moved(dy: int, dx: int) -> np.ndarray:
+        return padded[3 + dy : 3 + dy + rows, 3 + dx : 3 + dx + columns]
+
+    for dy, dx in ((0, 1), (1, 0), (1, 1), (1, -1)):
+        one, other = (
+            np.max([moved(sign * k * dy, sign * k * dx) for k in (1, 2, 3)], axis=0)
+            for sign in (1, -1)
+        )
+        dots &= np.minimum(one, other) - tone > 0.12
+    areas, count = ndimage.label(dots, np.ones((3, 3)))
+    centers = np.zeros_like(dots)
+    if count:
+        middle = np.array(ndimage.center_of_mass(dots, areas, range(1, count + 1)))
+        centers[tuple(middle.round().astype(int).T)] = True
+    return centers
+
+
+def _screened(dots: np.ndarray, neighbors: int, least: int) -> np.ndarray:
+    """The areas between dots that have enough other dots around them."""
+    around = ndimage.convolve(dots.astype(int), _disk(5).astype(int), mode="constant")
+    dots = dots & (around > neighbors)
+    # Dots of one screen are at most six pixels apart.
+    parts, count = ndimage.label(ndimage.binary_dilation(dots, _disk(3)), np.ones((3, 3)))
+    sizes = np.bincount(parts[dots], minlength=count + 1)
+    return _closed(dots & (sizes[parts] >= least), 3)
+
+
+def _closed(mask: np.ndarray, radius: int) -> np.ndarray:
+    padded = ndimage.binary_closing(np.pad(mask, 2 * radius), _disk(radius))
+    return padded[2 * radius : -2 * radius, 2 * radius : -2 * radius]
+
+
+def without_screen(rgb: np.ndarray) -> np.ndarray:
+    """Mix the inks of a halftone screen, as the eye does, in an RGB image with values 0-1.
+
+    The scans print gray as black dots on white, and green as blue dots on yellow.
+    """
+    tone = rgb.mean(axis=2)
+    dark, light = _dots(tone), _dots(1 - tone)
+    area = _screened(dark, 3, 20) | _screened(light, 3, 20)
+    if (dark & area).sum() < SCREEN_DOTS:
+        return rgb
+    # Now that there is a screen, a few dots are enough: thin letters are only one dot wide.
+    area |= _screened(dark, 1, 4) | _screened(light, 1, 4)
+    # The outermost dots stick out of the area by half a dot. What is larger than a dot is not
+    # part of the screen: a black shape, or white lettering.
+    solid = ndimage.binary_opening(tone < 0.45, np.ones((5, 5)))
+    solid |= ndimage.binary_opening(rgb.min(axis=2) > 0.8, np.ones((3, 3)))
+    area = ndimage.binary_dilation(area, _disk(2)) & ~solid
+    weight = ndimage.gaussian_filter(area.astype(np.float32), 3)[..., None]
+    ink = ndimage.gaussian_filter(rgb * area[..., None], (3, 3, 0)) / np.maximum(weight, 1e-6)
+    # The paper shows through a gray screen, but in a colored one white can only be lettering.
+    colored = ink.max(axis=2) - ink.min(axis=2) > 0.25
+    area &= ~(colored & (rgb.min(axis=2) > 0.5))
+    return np.where(area[..., None], ink, rgb)
 
 
 def without_specks(image: np.ndarray) -> np.ndarray:
@@ -355,7 +474,7 @@ def compare(svg: Path, project: Project) -> Comparison:
     """Register the render of an SVG on the raster its sidecar names."""
     sidecar = json.loads(svg.with_suffix(".json").read_bytes())
     image = load_source(sidecar, project)
-    source = without_specks(families(_rgb(image)))
+    source = without_specks(families(without_screen(_rgb(image))))
     # A render of about the size of the source keeps the anti-aliasing the same.
     render = _rgb(render_svg(svg, image.width))
     return Comparison(source, without_specks(register(render, source)))

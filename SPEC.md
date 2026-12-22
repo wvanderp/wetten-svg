@@ -235,8 +235,14 @@ source (via the crop and threshold), and do an affine fit, limited to scale, tra
 render onto that box. An edge moves by at most 5% of the figure, and the horizontal and vertical scales differ
 by at most 3%, and the render may turn by at most 2° (scans are often a little skewed). That is so little that a drawing with the wrong proportions does not fit.
 
-Both images are first reduced to color families (white, black, red, orange, yellow, green, blue). The palette is
-idealized, so another shade does not count as a difference, but another color does.
+Both images are first reduced to color families (white, black, gray, red, orange, yellow, green, blue). The
+palette is idealized, so another shade does not count as a difference, but another color does. Old prints need three
+extra rules, for how the source was printed:
+
+- *Halftone screens* are mixed to the color they stand for: black dots on white are gray, blue dots on yellow are green.
+- *Olive*, the green ink of some laws, is green and not yellow.
+- *Pale thin lines* are black. Gray and olive count only in areas of at least 3 pixels wide, because the blurred edge
+  of a black shape has the same shade.
 
 - **Fidelity**
   - *Blurred SSIM:* the SVG is rendered at the source resolution, then both images are blurred with a
