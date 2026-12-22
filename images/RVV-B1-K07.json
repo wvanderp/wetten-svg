@@ -33,7 +33,15 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "meaning_nl": "Wegwijzer voor fietsers en bromfietsers (handwijzer), met lokaal doel, interlokaal doel, stedelijk fietsroutenummer (boven), en met interlokale doelen en interlokaal fietsroutenummer (onder)",
+    "category": "information",
+    "text_content": "Centrum 1, Brielle 32, route 18, Delft 6, Den Haag 16, route 254",
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -55,8 +63,18 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.965,
+        "chamfer": 0.998,
+        "hausdorff95": 0.995
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

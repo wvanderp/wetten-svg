@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="286" viewBox="0 0 600 286">
+  <title>L18: Noodtelefoon en brandblusapparaat</title>
+  <desc>Noodtelefoon en brandblusapparaat. Tekst: S.O.S..</desc>
+  <rect x="0" y="0" width="600" height="286" rx="28" fill="#ffffff"/>
+  <g transform="translate(-125.5 -48) scale(0.901)">
+    <path d="M157.5 334.5V122Q157.5 107 172 105L195.5 102V88C172 90 150 104 146.5 129H134V94C150 74 172 66 196 64Q197 59.5 206 59.5T216 64C232 66 241 70 241 77S232 88 216 88V102L236 105Q250 107 250 122V334.5z" fill="#bb1e10"/>
+  </g>
+  <path d="M192 164.5Q180 153 165 153Q137.5 153 137.5 172.5C137.5 201 194.5 186 194.5 214Q194.5 235.5 165 235.5Q147.5 235.5 136 223.5" fill="none" stroke="#000000" stroke-width="23.5"/>
+  <rect x="208" y="224" width="23.5" height="23.5" fill="#000000"/>
+  <path d="M256.5 194V175.5Q256.5 153 285 153T314 175.5V213Q314 235.5 285 235.5T256.5 213z" fill="none" stroke="#000000" stroke-width="23.5"/>
+  <rect x="331.5" y="224" width="23.5" height="23.5" fill="#000000"/>
+  <path d="M429.5 164.5Q417.5 153 403 153Q375 153 375 172.5C375 201 432 186 432 214Q432 235.5 403 235.5Q385 235.5 373.5 223.5" fill="none" stroke="#000000" stroke-width="23.5"/>
+  <rect x="448" y="224" width="23.5" height="23.5" fill="#000000"/>
+  <g transform="translate(221 -99.5) scale(1.15 1.15)">
+    <path d="M95 131.5Q95 116 110 97Q119 87 133 89Q168 97 200 121Q264 163 292.5 226Q308 252 308 265Q307 280 296 290Q284 302 271.5 302Q260 302 253 291L229 250Q225 240 230 232L244 224Q254 215 247 208L198.5 165Q192 150 185 149Q177 148 172 157Q164 169 153 168L107 144Q95 140 95 131.5z" fill="#000000"/>
+  </g>
+</svg>

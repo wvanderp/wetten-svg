@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <title>E8b: Parkeergelegenheid voor het parkeren met twee wielen op het trottoir</title>
+  <desc>Parkeergelegenheid voor het parkeren met twee wielen op het trottoir. Tekst: P.</desc>
+  <rect x="0" y="0" width="400" height="600" rx="17.5" fill="#005a8c"/>
+  <rect x="21" y="21" width="358.5" height="558.5" rx="20" fill="none" stroke="#ffffff" stroke-width="13.5"/>
+  <path d="M126 325.5V72.5H214a63 63 0 0 1 0 126H126" fill="none" stroke="#ffffff" stroke-width="46"/>
+  <g transform="translate(65.5 379) rotate(-8.5) scale(1.184) translate(-102 -126.5)">
+    <path d="M131 131.5Q166 126.5 200 126.5T269 131.5L285 175L298 185V229L284.5 242.5V272.5L282 275H261L258.5 272.5V242.5H141.5V272.5L139 275H118L115.5 272.5V242.5L102 229V185L115 175zM138 142Q169 137 200 137T262 142L275 175.5Q238 172.5 200 172.5T125 175.5zM111 192H117V218H111zM289 192H283V218H289zM174.5 210H225.5V219H174.5z" fill="#ffffff" fill-rule="evenodd"/>
+  </g>
+  <path d="M35 548H197V527H359V550H35z" fill="#ffffff"/>
+</svg>

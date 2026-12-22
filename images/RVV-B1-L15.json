@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 155,
       "height": 233
+    },
+    "crop": {
+      "x": 3,
+      "y": 6,
+      "width": 146,
+      "height": 222
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "black",
+      "blue",
+      "white"
+    ],
+    "meaning_nl": "Vluchthaven voorzien van een noodtelefoon en brandblusapparaat",
+    "category": "information",
+    "text_content": "SOS",
+    "notes": "Het raster toont ook een dunne rand om het bord; die is niet getekend (source.crop)."
   },
   "commons": {
     "categories": [],
@@ -49,8 +63,18 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.953,
+        "chamfer": 0.998,
+        "hausdorff95": 0.994
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

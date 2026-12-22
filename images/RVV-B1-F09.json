@@ -33,7 +33,14 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "black",
+      "white"
+    ],
+    "meaning_nl": "Einde van alle op een elektronisch signaleringsbord aangegeven verboden",
+    "category": "information",
+    "text_content": null,
+    "notes": "Het teken bestaat uit lichtpunten."
   },
   "commons": {
     "categories": [],
@@ -49,8 +56,18 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.955,
+        "chamfer": 0.997,
+        "hausdorff95": 0.967
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

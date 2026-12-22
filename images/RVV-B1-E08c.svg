@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <title>E8c: Parkeergelegenheid alleen bestemd voor het opladen van elektrische voertuigen</title>
+  <desc>Parkeergelegenheid alleen bestemd voor het opladen van elektrische voertuigen. Tekst: P.</desc>
+  <rect x="0" y="0" width="400" height="600" rx="14" fill="#005a8c"/>
+  <rect x="30" y="30" width="340" height="540" rx="10" fill="none" stroke="#ffffff" stroke-width="12"/>
+  <path d="M122.5 336.5V78.5H213a64 64 0 0 1 0 128H122.5" fill="none" stroke="#ffffff" stroke-width="46"/>
+  <rect x="117.5" y="359" width="85" height="60" rx="4" fill="none" stroke="#ffffff" stroke-width="11"/>
+  <rect x="113" y="437" width="95" height="113" rx="3" fill="#ffffff"/>
+  <polygon points="163.5,445 188.5,445 164.5,476 185,474 144.5,523 158.5,525.5 131,538.5 126.5,509 136.5,520 152,493.5 138,493.5" fill="#005a8c"/>
+  <rect x="221" y="472" width="27" height="5" fill="#ffffff"/>
+  <rect x="221" y="499" width="27" height="5" fill="#ffffff"/>
+  <rect x="246" y="464.5" width="6.5" height="45.5" fill="#ffffff"/>
+  <polygon points="257,466 285.5,475 285.5,500.5 257,509" fill="#ffffff"/>
+  <path d="M285.5 487.5H294Q309 489.5 309 503.5V550.5" fill="none" stroke="#ffffff" stroke-width="6.5"/>
+</svg>

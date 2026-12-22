@@ -33,7 +33,18 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "black",
+      "gray",
+      "green",
+      "orange",
+      "red",
+      "white"
+    ],
+    "meaning_nl": "Onderbord bij C22e: milieuzone voor dieselpersonenauto’s, toegankelijk voor emissieklasse 5 en 6",
+    "category": "information",
+    "text_content": "diesel 0 1 2 3 4",
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -49,8 +60,18 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.962,
+        "chamfer": 0.998,
+        "hausdorff95": 0.995
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

@@ -33,7 +33,14 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "blue",
+      "white"
+    ],
+    "meaning_nl": "Parkeergelegenheid alleen bestemd voor het opladen van elektrische voertuigen",
+    "category": "information",
+    "text_content": "P",
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +49,18 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.978,
+        "chamfer": 0.998,
+        "hausdorff95": 0.996
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

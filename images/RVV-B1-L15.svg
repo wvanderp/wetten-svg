@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <title>L15: Vluchthaven voorzien van een noodtelefoon en brandblusapparaat</title>
+  <desc>Vluchthaven voorzien van een noodtelefoon en brandblusapparaat. Tekst: SOS.</desc>
+  <rect x="0" y="0" width="400" height="600" fill="#005a8c"/>
+  <polygon points="57,0 196,0 196,97.5 340.5,191 340.5,414.5 196,507 196,600 57,600" fill="#ffffff"/>
+  <rect x="186" y="119" width="19.5" height="46" rx="3" fill="#000000"/>
+  <rect x="186" y="197" width="19.5" height="46" rx="3" fill="#000000"/>
+  <rect x="186" y="275" width="19.5" height="46" rx="3" fill="#000000"/>
+  <rect x="186" y="353" width="19.5" height="46" rx="3" fill="#000000"/>
+  <rect x="186" y="431" width="19.5" height="46" rx="3" fill="#000000"/>
+  <path d="M289.5 205Q284 198 277 198Q264.5 198 264.5 209.5C264.5 226.5 290.5 217.5 290.5 234.5Q290.5 247 277 247Q269 247 264 239.5" fill="none" stroke="#000000" stroke-width="19"/>
+  <path d="M264 296.5V284.5Q264 272 277 272T290.5 284.5V308.5Q290.5 321 277 321T264 308.5z" fill="none" stroke="#000000" stroke-width="19"/>
+  <path d="M289.5 353Q284 346 277 346Q264.5 346 264.5 357.5C264.5 374.5 290.5 365.5 290.5 382.5Q290.5 395 277 395Q269 395 264 387.5" fill="none" stroke="#000000" stroke-width="19"/>
+</svg>
