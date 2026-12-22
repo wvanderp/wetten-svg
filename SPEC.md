@@ -297,9 +297,11 @@ separate decision.
 - The hex values of the RVV palette. The BPR colors follow the RAL numbers in SIGNI (UNECE Resolution No. 90),
   Appendix 3; `config/BPR/palette.json` records the choices.
 - The full list of image classes and their viewBox grids (comes out of the inventory). Bijlage 7 of
-  the BPR is done, in `config/BPR/grids.json`; its stroke widths are still open.
+  the BPR and Bijlage 1 of the RVV are done, in `config/BPR/grids.json` and `config/RVV/grids.json`;
+  their stroke widths are still open.
 - The threshold for the simplicity score, and the complexity budgets.
-- The RVV reference colors and canvas grids (road signs have their own geometry standards).
+- The RVV reference colors, of which orange has no reference yet, and whether the RVV grids should follow a
+  geometry standard for road signs.
 - The final repo and package name (working names: repo `wetten-svg`, package `wetsvg`).
 - The GitHub organization and repository name.
 - Whether a CEVNI/SIGNI cross-reference counts as required metadata or as best effort.
