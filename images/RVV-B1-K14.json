@@ -33,7 +33,14 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "black",
+      "orange"
+    ],
+    "meaning_nl": "Route voor het vervoer van bepaalde gevaarlijke stoffen",
+    "category": "information",
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,15 +49,27 @@
       {
         "title": "File:Nederlands verkeersbord K14.svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Nederlands_verkeersbord_K14.svg",
-        "relation": "equivalent",
+        "relation": "imported-from",
         "license": "Public domain"
       }
     ]
   },
   "qa": {
-    "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "authors": [
+      "Bouwe Brouwer"
+    ],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "imported",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.999,
+        "chamfer": 0.999,
+        "hausdorff95": 0.998
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

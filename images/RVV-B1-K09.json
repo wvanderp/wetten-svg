@@ -33,7 +33,16 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "black",
+      "blue",
+      "white",
+      "yellow"
+    ],
+    "meaning_nl": "Omleiding. Maatregel op voorwegwijzer langs niet-autosnelweg",
+    "category": "information",
+    "text_content": "Montfoort, Woerden, N 212, N 210, IJsselstein, Utrecht, 400 m, Woerden",
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,15 +51,27 @@
       {
         "title": "File:Nederlands verkeersbord K9.svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Nederlands_verkeersbord_K9.svg",
-        "relation": "equivalent",
+        "relation": "imported-from",
         "license": "Public domain"
       }
     ]
   },
   "qa": {
-    "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "authors": [
+      "SAMnl"
+    ],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "imported",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.985,
+        "chamfer": 0.999,
+        "hausdorff95": 0.995
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

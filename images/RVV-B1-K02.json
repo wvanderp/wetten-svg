@@ -33,7 +33,16 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "black",
+      "blue",
+      "white",
+      "yellow"
+    ],
+    "meaning_nl": "Voorwegwijzer langs autosnelweg voor de afgaande richting, met afstandaanduiding, afritnummer, interlokale doelen (bovenste doel = afritnaam), verwijzing naar vliegveld/luchthaven en routenummer niet-autosnelweg",
+    "category": "information",
+    "text_content": "1200 m, Arnhem, Apeldoorn, Terlet, N 50",
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,15 +51,27 @@
       {
         "title": "File:Nederlands verkeersbord K2.svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Nederlands_verkeersbord_K2.svg",
-        "relation": "equivalent",
+        "relation": "imported-from",
         "license": "Public domain"
       }
     ]
   },
   "qa": {
-    "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "authors": [
+      "Bouwe Brouwer"
+    ],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "imported",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.987,
+        "chamfer": 0.998,
+        "hausdorff95": 0.998
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

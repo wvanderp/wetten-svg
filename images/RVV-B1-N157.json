@@ -33,7 +33,16 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "blue",
+      "green",
+      "red",
+      "white"
+    ],
+    "meaning_nl": "Hoge beslissingswegwijzer langs autosnelweg met rijstrookpaneel voor de doorgaande richting en aftakkingspaneel voor de afgaande richting, met interlokale doelen, routenummers autosnelwegen en Europese hoofdroutes",
+    "category": "information",
+    "text_content": "Arnhem, Utrecht, A 12, E 30",
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,15 +51,27 @@
       {
         "title": "File:Nederlands verkeersbord K4 2010.svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Nederlands_verkeersbord_K4_2010.svg",
-        "relation": "equivalent",
+        "relation": "imported-from",
         "license": "Public domain"
       }
     ]
   },
   "qa": {
-    "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "authors": [
+      "Bouwe Brouwer"
+    ],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "imported",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.968,
+        "chamfer": 0.998,
+        "hausdorff95": 0.996
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="367" viewBox="0 0 400 367">
+  <title>L5: Einde rijstrook</title>
+  <desc>Einde rijstrook.</desc>
+  <rect x="0" y="0" width="400" height="367" fill="#005a8c"/>
+  <rect x="10.5" y="10.5" width="379" height="346" rx="44" fill="none" stroke="#ffffff" stroke-width="9"/>
+  <path d="M105 187L84.5 174.5C79 172 78 167 84 165.5L145 154.5C150.5 153.5 152.5 155.5 151.5 161L140.5 221C139 227 134 226 131.5 220.5L119 200.5L87.5 231.5V314.5H68V223z" fill="#ffffff"/>
+  <path d="M197 314.5V103L219.5 108C224.5 110 229 107.5 226 102.5L192 54.5C189 50 186.5 50 183.5 54.5L149.5 102.5C146.5 107.5 150.5 110 156 108L178 103V314.5z" fill="#ffffff"/>
+  <path d="M310.5 314.5V102.5L333 107.5C338.5 109.5 342.5 107 339.5 102L305.5 54C302.5 49.5 300 49.5 297 54L263 102C260 107 264 109.5 269.5 107.5L292 102.5V314.5z" fill="#ffffff"/>
+</svg>

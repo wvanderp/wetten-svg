@@ -33,7 +33,17 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "black",
+      "blue",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "meaning_nl": "Voorwegwijzer langs niet-autosnelweg, met interlokale doelen, routenummers, viaductsymbool en aanduiding industrieterrein",
+    "category": "information",
+    "text_content": "Boekmeer, Driebergen, N 225, A 12, Arnhem, A 12, Utrecht",
+    "notes": "Het viaductsymbool is geel, zoals in het raster; in het Commons-bestand is het wit."
   },
   "commons": {
     "categories": [],
@@ -42,15 +52,27 @@
       {
         "title": "File:Nederlands verkeersbord K5.svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Nederlands_verkeersbord_K5.svg",
-        "relation": "equivalent",
+        "relation": "imported-from",
         "license": "Public domain"
       }
     ]
   },
   "qa": {
-    "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "authors": [
+      "SAMnl"
+    ],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "imported",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.986,
+        "chamfer": 0.998,
+        "hausdorff95": 0.996
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

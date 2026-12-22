@@ -33,7 +33,16 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "black",
+      "blue",
+      "white",
+      "yellow"
+    ],
+    "meaning_nl": "Beslissingswegwijzer langs niet-autosnelweg met interlokale doelen en routenummer niet-autosnelweg",
+    "category": "information",
+    "text_content": "N 212, Montfoort 7, Woerden 14",
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -48,15 +57,27 @@
       {
         "title": "File:Nederlands Verkeersbord K6.svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Nederlands_Verkeersbord_K6.svg",
-        "relation": "equivalent",
+        "relation": "imported-from",
         "license": "Public domain"
       }
     ]
   },
   "qa": {
-    "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "authors": [
+      "SAMnl"
+    ],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "imported",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.958,
+        "chamfer": 0.998,
+        "hausdorff95": 0.996
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

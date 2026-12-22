@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <title>K14: Route voor het vervoer van bepaalde gevaarlijke stoffen</title>
+  <desc>Route voor het vervoer van bepaalde gevaarlijke stoffen.</desc>
+  <rect x="8" y="8" width="384" height="584" rx="24" fill="#f08200" stroke="#000000" stroke-width="16"/>
+  <polygon points="230,224 235,332 165.5,332 170.5,224 92.5,241.5 90,241.5 86,239.5 82.5,236.5 80.5,232 80,230 81,225.5 190.5,68 193.5,65 198,63 202.5,63 207,65 210,68 319.5,225.5 320.5,230 320,232 318,236.5 314.5,239.5 310.5,241.5 305.5,241" fill="#000000"/>
+  <circle cx="200" cy="472" r="83" fill="#000000"/>
+</svg>

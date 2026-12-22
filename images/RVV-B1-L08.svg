@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <title>L8: Doodlopende weg</title>
+  <desc>Doodlopende weg.</desc>
+  <rect x="0" y="0" width="400" height="600" fill="#005a8c"/>
+  <rect x="12" y="12" width="376" height="576" rx="24.5" fill="none" stroke="#ffffff" stroke-width="9"/>
+  <rect x="182.5" y="150.5" width="35" height="371" fill="#ffffff"/>
+  <rect x="128.5" y="77" width="144.5" height="73" fill="#bb1e10"/>
+</svg>

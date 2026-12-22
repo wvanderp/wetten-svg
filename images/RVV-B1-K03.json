@@ -33,7 +33,15 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "black",
+      "blue",
+      "white"
+    ],
+    "meaning_nl": "Beslissingswegwijzer langs autosnelweg voor de afgaande richting naar een verzorgingsplaats, met de naam van de parkeerplaats en symbolen die de aard van de voorzieningen aangeven",
+    "category": "information",
+    "text_content": "P, Boermark",
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,15 +50,27 @@
       {
         "title": "File:Nederlands verkeersbord K3.svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Nederlands_verkeersbord_K3.svg",
-        "relation": "equivalent",
+        "relation": "imported-from",
         "license": "Public domain"
       }
     ]
   },
   "qa": {
-    "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "authors": [
+      "Bouwe Brouwer"
+    ],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "imported",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.986,
+        "chamfer": 0.998,
+        "hausdorff95": 0.997
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

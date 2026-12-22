@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="404" viewBox="0 0 500 404">
+  <title>L7: Aantal doorgaande rijstroken</title>
+  <desc>Aantal doorgaande rijstroken.</desc>
+  <rect x="0" y="0" width="500" height="404" fill="#005a8c"/>
+  <rect x="10.5" y="10.5" width="479" height="383" rx="52" fill="none" stroke="#ffffff" stroke-width="8"/>
+  <path d="M133 349.5V109.5L158 114.5C164 116.5 169 114 165.5 109L127 61C123.5 56.5 120.5 56.5 117 61L79 109C75.5 114 80 116.5 86.5 114.5L111.5 109.5V349.5z" fill="#ffffff"/>
+  <path d="M260.5 348V110L286.5 115C292.5 117.5 297.5 114.5 294 109.5L255 60.5C251 56 248.5 56 244.5 60.5L205.5 109.5C202 114.5 207 117.5 213 115L239 110V348z" fill="#ffffff"/>
+  <path d="M387.5 348.5V110L413 115C419 117.5 424 114.5 420.5 109.5L381.5 61C378 56.5 375 56.5 371.5 61L333 109.5C329.5 114.5 334 117.5 340.5 115L366 110V348.5z" fill="#ffffff"/>
+</svg>

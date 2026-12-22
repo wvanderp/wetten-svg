@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 244,
       "height": 243
+    },
+    "crop": {
+      "x": 5,
+      "y": 7,
+      "width": 231,
+      "height": 228
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "meaning_nl": "Brandblusapparaat",
+    "category": "information",
+    "text_content": null,
+    "notes": "Het raster toont ook de witte buitenrand van het bord; die is niet getekend (source.crop)."
   },
   "commons": {
     "categories": [],
@@ -42,15 +56,27 @@
       {
         "title": "File:Nederlands verkeersbord L17.svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Nederlands_verkeersbord_L17.svg",
-        "relation": "equivalent",
+        "relation": "imported-from",
         "license": "Public domain"
       }
     ]
   },
   "qa": {
-    "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "authors": [
+      "Bouwe Brouwer"
+    ],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "imported",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.989,
+        "chamfer": 0.999,
+        "hausdorff95": 0.996
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

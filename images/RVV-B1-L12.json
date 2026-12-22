@@ -33,7 +33,16 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "black",
+      "blue",
+      "red",
+      "white"
+    ],
+    "meaning_nl": "Verkeersbord geldt alleen voor de aangegeven rijstrook",
+    "category": "information",
+    "text_content": "2 m",
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,15 +51,27 @@
       {
         "title": "File:Nederlands verkeersbord L12.svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Nederlands_verkeersbord_L12.svg",
-        "relation": "equivalent",
+        "relation": "imported-from",
         "license": "Public domain"
       }
     ]
   },
   "qa": {
-    "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "authors": [
+      "Bouwe Brouwer"
+    ],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "imported",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.97,
+        "chamfer": 0.998,
+        "hausdorff95": 0.995
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

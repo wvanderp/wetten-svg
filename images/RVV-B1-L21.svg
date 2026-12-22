@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>L21: Uitwijkplaats links van de weg</title>
+  <desc>Uitwijkplaats links van de weg.</desc>
+  <rect x="0" y="0" width="400" height="400" rx="12" fill="#005a8c"/>
+  <rect x="15" y="15" width="370" height="370" rx="13" fill="none" stroke="#ffffff" stroke-width="10"/>
+  <path d="M158 299V272C147 272 138 263.5 138 252V160.5C138 152 143.5 145 150.5 142L222.5 112.5C238.5 105 250 88.5 250 69.5V43H223.5V69.5C223.5 78 218.5 85 211.5 88L140 117.5C124 124.5 112 140 111.5 159V252C111.5 278 132.5 299 158 299z" fill="#ffffff"/>
+  <polygon points="119.5,323.5 202,306 156.5,235 148,283.5" fill="#ffffff" stroke="#ffffff" stroke-width="10.5" stroke-linejoin="round"/>
+  <path d="M237 357.5V197.5" fill="#ffffff" stroke="#ffffff" stroke-width="26.5"/>
+  <polygon points="285,211 237,141.5 189,211 237,200" fill="#ffffff" stroke="#ffffff" stroke-width="10.5" stroke-linejoin="round"/>
+</svg>
