@@ -54,7 +54,7 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.96,
+        "blurred_ssim": 0.95,
         "chamfer": 0.998,
         "hausdorff95": 0.986
       },

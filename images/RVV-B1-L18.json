@@ -32,10 +32,10 @@
       "height": 101
     },
     "crop": {
-      "x": 0,
+      "x": 1,
       "y": 3,
-      "width": 185,
-      "height": 90
+      "width": 189,
+      "height": 95
     }
   },
   "semantics": {
@@ -47,7 +47,7 @@
     "meaning_nl": "Noodtelefoon en brandblusapparaat",
     "category": "information",
     "text_content": "S.O.S.",
-    "notes": "Het raster toont ook de witte buitenrand van het bord; die is niet getekend (source.crop)."
+    "notes": "Het raster toont ook de achtergrond om het bord; die is niet getekend (source.crop)."
   },
   "commons": {
     "categories": [],
@@ -70,7 +70,7 @@
       "values": {
         "blurred_ssim": 0.952,
         "chamfer": 0.998,
-        "hausdorff95": 0.994
+        "hausdorff95": 0.995
       },
       "tool_version": "0.1.0",
       "date": "2026-12-22"
