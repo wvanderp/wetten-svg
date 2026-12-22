@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="350" viewBox="0 0 400 350">
+  <title>J23: Voetgangers</title>
+  <desc>Voetgangers.</desc>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10" stroke="#bb1e10" stroke-width="24" stroke-linejoin="round"/>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10" stroke="#ffffff" stroke-width="15" stroke-linejoin="round"/>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10"/>
+  <polygon points="200,85 326,302.5 74,302.5" fill="#ffffff"/>
+  <path d="M199.5 154.5C195.5 154.5 192 156.5 189.5 159.5L150.5 199L155.5 204L186.5 180.5C187 193.5 189.5 207.5 189.5 207.5L165.5 294.5H174.5L203 229L213 257L238 293.5L245 287.5L225.5 249L216.5 205V181L223 186L228 210H234.5L232.5 180.5L210.5 157.5C205.5 153 199.5 154.5 199.5 154.5zM199.5 152.5C207 152.5 213 146.5 213 139 213 131.5 207 125.5 199.5 125.5 192 125.5 186 131.5 186 139 186 146.5 192 152.5 199.5 152.5z" fill="#000000"/>
+</svg>

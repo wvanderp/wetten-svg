@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="350" viewBox="0 0 400 350">
+  <title>J37: Gevaar (de aard van het gevaar is aangegeven op het onderbord</title>
+  <desc>Gevaar (de aard van het gevaar is aangegeven op het onderbord.</desc>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10" stroke="#bb1e10" stroke-width="24" stroke-linejoin="round"/>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10" stroke="#ffffff" stroke-width="15" stroke-linejoin="round"/>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10"/>
+  <polygon points="200,85 326,302.5 74,302.5" fill="#ffffff"/>
+  <circle cx="200" cy="151.5" r="14" fill="#000000"/>
+  <rect x="186" y="151.5" width="27.5" height="86" fill="#000000"/>
+  <circle cx="200" cy="237.5" r="14" fill="#000000"/>
+  <circle cx="200" cy="275" r="14" fill="#000000"/>
+</svg>

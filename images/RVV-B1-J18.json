@@ -33,7 +33,15 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "meaning_nl": "Rijbaanversmalling rechts",
+    "category": "information",
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,7 +50,7 @@
       {
         "title": "File:Nederlands verkeersbord J18 2023.svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Nederlands_verkeersbord_J18_2023.svg",
-        "relation": "equivalent",
+        "relation": "imported-from",
         "license": "Public domain"
       },
       {
@@ -54,9 +62,21 @@
     ]
   },
   "qa": {
-    "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "authors": [
+      "Bouwe Brouwer"
+    ],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "imported",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.997,
+        "chamfer": 0.999,
+        "hausdorff95": 0.998
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

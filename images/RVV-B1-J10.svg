@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="350" viewBox="0 0 400 350">
+  <title>J10: Overweg met slagbomen</title>
+  <desc>Overweg met slagbomen.</desc>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10" stroke="#bb1e10" stroke-width="24" stroke-linejoin="round"/>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10" stroke="#ffffff" stroke-width="15" stroke-linejoin="round"/>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10"/>
+  <polygon points="200,85 326,302.5 74,302.5" fill="#ffffff"/>
+  <path d="M155 189L148 201V216.5H138V232H148V267.5H138V282.5H148V297H162.5V282.5H171.5V297H185.5V282.5H194.5V297H208.5V282.5H217.5V297H231.5V282.5H240.5V297H255V282.5H265V267.5H255V232H265V216.5H255V201.5L247.5 189L240.5 201V216.5H231.5V201.5L224.5 189L217.5 201V216.5H208.5V201.5L201.5 189L194.5 201V216.5H185.5V201.5L178.5 189L171.5 201V216.5H162.5V201.5zM162.5 232H171.5V267.5H162.5zM185.5 232H194.5V267.5H185.5zM208.5 232H217.5V267.5H208.5zM231.5 232H240.5V267.5H231.5z" fill="#000000"/>
+</svg>

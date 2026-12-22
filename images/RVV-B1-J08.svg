@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="350" viewBox="0 0 400 350">
+  <title>J8: Gevaarlijk kruispunt</title>
+  <desc>Gevaarlijk kruispunt.</desc>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10" stroke="#bb1e10" stroke-width="24" stroke-linejoin="round"/>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10" stroke="#ffffff" stroke-width="15" stroke-linejoin="round"/>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10"/>
+  <polygon points="200,85 326,302.5 74,302.5" fill="#ffffff"/>
+  <polygon points="236.5,180.5 200.5,216.5 165,180.5 144.5,201 180,237 144.5,273 165,293.5 200.5,257.5 236.5,293.5 257,273 221.5,237 257,201" fill="#000000"/>
+</svg>

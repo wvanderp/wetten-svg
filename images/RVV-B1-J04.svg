@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="350" viewBox="0 0 400 350">
+  <title>J4: S-bocht(en), eerst naar rechts</title>
+  <desc>S-bocht(en), eerst naar rechts.</desc>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10" stroke="#bb1e10" stroke-width="24" stroke-linejoin="round"/>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10" stroke="#ffffff" stroke-width="15" stroke-linejoin="round"/>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10"/>
+  <polygon points="200,85 326,302.5 74,302.5" fill="#ffffff"/>
+  <path d="M228.5 162L245 191.5V228.5C245 228.5 243.5 263 205 263 205 263 186.5 262.5 175.5 252.5 175.5 252.5 160.5 240 160.5 256.5V299.5L143 287L125.5 300V247C125.5 247 126.5 212.5 165.5 212.5 165.5 212.5 183.5 212.5 195 222.5 195 222.5 210 235.5 210 218.5V193z" fill="#000000"/>
+</svg>
