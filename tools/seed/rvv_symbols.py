@@ -41,9 +41,7 @@ def ring(x: float, y: float, r: float, color: str, width: float) -> str:
 
 def rect(x, y, w, h, fill: str, rx: float = 0) -> str:
     corner = f' rx="{n(rx)}"' if rx else ""
-    return (
-        f'<rect x="{n(x)}" y="{n(y)}" width="{n(w)}" height="{n(h)}"{corner} fill="@{fill}"/>'
-    )
+    return f'<rect x="{n(x)}" y="{n(y)}" width="{n(w)}" height="{n(h)}"{corner} fill="@{fill}"/>'
 
 
 def polygon(points: str, fill: str) -> str:
@@ -134,8 +132,11 @@ truck = Symbol(_truck, (78, 146, 320.5))
 def _delivery(c: str, g: str) -> list[str]:
     """The lorry with a tail lift of E7, with the man and his hand truck."""
     return [
-        path("M92 418H241.5V512H62L62.5 518H41.5V507H45L43 475L59.5 435H92z"
-             "M61.5 441.5L51 469H92V441.5z", c),
+        path(
+            "M92 418H241.5V512H62L62.5 518H41.5V507H45L43 475L59.5 435H92z"
+            "M61.5 441.5L51 469H92V441.5z",
+            c,
+        ),
         *(circle(x, 518, 24.5, g) for x in (87, 207)),
         *(circle(x, 518, 19, c) for x in (87, 207)),
         rect(248, 418, 31, 74.5, c),
@@ -491,7 +492,8 @@ cow = Symbol(_cow, (140.5, 203, 261))
 def _plane(c: str, g: str) -> list[str]:
     return [
         path(
-            "M124 227.5Q127 219.5 137.5 219.5L175.5 218L209 164H221L209 190V218.5L245 221L255.5 203.5"
+            "M124 227.5Q127 219.5 137.5 219.5L175.5 218L209 164H221L209 190V218.5L245 221"
+            "L255.5 203.5"
             "H261V226L266 227.5L261 229V251.5H255.5L245 234L209 236.5V265L221 291H209L175.5 237"
             "L137.5 235.5Q127 235.5 124 227.5z",
             c,
@@ -555,7 +557,7 @@ def _windsock(c: str, g: str) -> list[str]:
             "M261 236L283 246Q256 255 268.5 286L245 280Q240 247 261 236z",
             c,
         ).replace(' fill-rule="evenodd"', ""),
-        "<g transform=\"rotate(16 276.5 266)\">"
+        '<g transform="rotate(16 276.5 266)">'
         f'<ellipse cx="276.5" cy="266" rx="13.5" ry="20" fill="@{g}" stroke="@{c}" '
         'stroke-width="2"/></g>',
     ]
@@ -567,7 +569,8 @@ windsock = Symbol(_windsock, (133.5, 205, 291))
 def _snowflake(c: str, g: str) -> list[str]:
     """Six equal arms around (201, 225.5); each has two side branches and pointed ends."""
     arm = (
-        "M0-7.5H36L49-26.5L60-25.5L62-18L55-7.5H67.5L73 0L67.5 7.5H55L62 18L60 25.5L49 26.5L36 7.5H0z"
+        "M0-7.5H36L49-26.5L60-25.5L62-18L55-7.5H67.5L73 0"
+        "L67.5 7.5H55L62 18L60 25.5L49 26.5L36 7.5H0z"
     )
     turned = [i for a in range(0, 360, 60) for i in group([path(arm, c)], f"rotate({a})")]
     return group(turned, "translate(201 225.5)")
@@ -654,7 +657,7 @@ def _cutlery(c: str, g: str) -> list[str]:
         line("M213 186L265 252M271 173L207 252", c, 4),
         line("M255 239.5L265 252M219 237L207 252", c, 9, ' stroke-linecap="round"'),
         *group(
-            ['<ellipse cx="212" cy="184" rx="11" ry="17" fill="@' + c + '"/>'], "rotate(-38 212 184)"
+            [f'<ellipse cx="212" cy="184" rx="11" ry="17" fill="@{c}"/>'], "rotate(-38 212 184)"
         ),
         line("M259 186L271 171M264 191L279 178M256.5 183L267 169M262 189L275 174.5", c, 2),
         line("M255 193L262 184", c, 11),

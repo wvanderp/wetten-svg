@@ -7,20 +7,13 @@ In the drawings ``@red`` stands for a palette color; `Drawing.svg` fills in the 
 
 from __future__ import annotations
 
-import json
 import math
 from collections.abc import Iterable
-from datetime import date
 
 import rvv_symbols as sym
 import strokefont as font
-from bpr_signs import Drawing, _content_box
+from bpr_signs import Drawing
 from rvv_symbols import circle, group, line, n, path, polygon, rect, ring
-
-from wetsvg.config import Law
-from wetsvg.naming import parse_name
-from wetsvg.project import Project
-from wetsvg.seed import write_seed
 
 K, W, R, B, Y, G = "black", "white", "red", "blue", "yellow", "green"
 ROUND = ' stroke-linecap="round"'
@@ -227,8 +220,9 @@ def comma(x, y, r, color) -> str:
     """A comma: a dot around (x, y) with a tail."""
     return path(
         f"M{n(x - r)} {n(y)}a{n(r)} {n(r)} 0 1 1 {n(2 * r)} 0c0 {n(1.1 * r)}{n(-0.6 * r)} "
-        f"{n(1.7 * r)}{n(-1.5 * r)} {n(2 * r)}l{n(-0.2 * r)}{n(-0.5 * r)}c{n(0.4 * r)}{n(-0.2 * r)} "
-        f"{n(0.6 * r)}{n(-0.4 * r)} {n(0.7 * r)}{n(-0.6 * r)}a{n(r)} {n(r)} 0 0 1{n(-r)}{n(-0.9 * r)}z",
+        f"{n(1.7 * r)}{n(-1.5 * r)} {n(2 * r)}l{n(-0.2 * r)}{n(-0.5 * r)}"
+        f"c{n(0.4 * r)}{n(-0.2 * r)} {n(0.6 * r)}{n(-0.4 * r)} {n(0.7 * r)}{n(-0.6 * r)}"
+        f"a{n(r)} {n(r)} 0 0 1{n(-r)}{n(-0.9 * r)}z",
         color,
     )
 
@@ -236,8 +230,12 @@ def comma(x, y, r, color) -> str:
 def fifty(x, baseline, scale, color) -> list[str]:
     """The number 50 in wide digits, as on the speed limits."""
     digits = [
-        line("M97-129H16.5V-77.5C32-85 44-85 57-85C82-85 100-68 100-47.5C100-26 82-11 60-11"
-             "C40-11 22-15.5 5.5-23", color, 22),
+        line(
+            "M97-129H16.5V-77.5C32-85 44-85 57-85C82-85 100-68 100-47.5C100-26 82-11 60-11"
+            "C40-11 22-15.5 5.5-23",
+            color,
+            22,
+        ),
         f'<ellipse cx="185" cy="-70" rx="48" ry="60.5" fill="none" stroke="@{color}" '
         'stroke-width="22"/>',
     ]
@@ -248,7 +246,9 @@ FOUR = "M60.5 0H47V-23.5H0V-39L47-103.5H60.5V-37.5H73.5V-23.5H60.5zM47-76.5L18-3
 
 
 def four(x, baseline, color, scale=1.0) -> list[str]:
-    return group([path(FOUR, color)], f"translate({n(x)} {n(baseline)}) scale({font.number(scale)})")
+    return group(
+        [path(FOUR, color)], f"translate({n(x)} {n(baseline)}) scale({font.number(scale)})"
+    )
 
 
 def two(x, baseline, color, scale=1.0) -> list[str]:
@@ -278,7 +278,10 @@ def one(x, baseline, scale=1.0) -> list[str]:
 
 
 def tonne(x, baseline, scale=1.0) -> list[str]:
-    d = "M8-73L20.5-78.5V-59.5H31.5V-48.5H20.5V-17Q20.5-10 25-12.5L30-20.5V-9Q27 0 18.5 0Q8 0 8-14V-48.5H0V-59.5H8z"
+    d = (
+        "M8-73L20.5-78.5V-59.5H31.5V-48.5H20.5V-17Q20.5-10 25-12.5L30-20.5V-9Q27 0 18.5 0"
+        "Q8 0 8-14V-48.5H0V-59.5H8z"
+    )
     return group([path(d, K)], f"translate({n(x)} {n(baseline)}) scale({font.number(scale)})")
 
 
@@ -292,7 +295,7 @@ def plate(x, y, w, h, color, border=0.0, r=4.0) -> list[str]:
     ]
 
 
-# --- The signs --------------------------------------------------------------------------------------
+# --- The signs ------------------------------------------------------------------------------------
 
 DOTTED = ' stroke-dasharray="1.5 2.5"'
 
@@ -392,10 +395,16 @@ def _priority(fig: dict[str, Drawing]) -> None:
         square,
         [
             polygon("117,0 283,0 400,117 400,283 283,400 117,400 0,283 0,117", R),
-            polygon("117.5,1.5 282.5,1.5 398.5,117.5 398.5,282.5 282.5,398.5 117.5,398.5 1.5,282.5"
-                    " 1.5,117.5", W),
-            polygon("121.5,11.5 278.5,11.5 388.5,121.5 388.5,278.5 278.5,388.5 121.5,388.5"
-                    " 11.5,278.5 11.5,121.5", R),
+            polygon(
+                "117.5,1.5 282.5,1.5 398.5,117.5 398.5,282.5 282.5,398.5 117.5,398.5 1.5,282.5"
+                " 1.5,117.5",
+                W,
+            ),
+            polygon(
+                "121.5,11.5 278.5,11.5 388.5,121.5 388.5,278.5 278.5,388.5 121.5,388.5"
+                " 11.5,278.5 11.5,121.5",
+                R,
+            ),
             *(line(d, W, 18) for d in letters),
             '<ellipse cx="231" cy="197.5" rx="34" ry="57.5" fill="none" stroke="@white" '
             'stroke-width="18"/>',
@@ -474,9 +483,11 @@ def _closed(fig: dict[str, Drawing]) -> None:
         *text("m", 268, 323, 268, 63, K, 2.0),
         text="3,1 m",
     )
-    small_eight = (
-        line("M228 117.5a16.5 15 0 1 0 0 30a16.5 15 0 1 0 0-30zM228 147a19 18 0 1 0 0 36"
-             "a19 18 0 1 0 0-36z", K, 10.5)
+    small_eight = line(
+        "M228 117.5a16.5 15 0 1 0 0 30a16.5 15 0 1 0 0-30zM228 147a19 18 0 1 0 0 36"
+        "a19 18 0 1 0 0-36z",
+        K,
+        10.5,
     )
     no(
         "C20",
@@ -490,8 +501,12 @@ def _closed(fig: dict[str, Drawing]) -> None:
     )
     no(
         "C21",
-        line("M156.5 140H95.5V205C101 190 110 183.5 122 183.5C143 183.5 154 199 154 220"
-             "C154 242 142 257.5 122 257.5C107 257.5 95 249 89 235.5", K, 19),
+        line(
+            "M156.5 140H95.5V205C101 190 110 183.5 122 183.5C143 183.5 154 199 154 220"
+            "C154 242 142 257.5 122 257.5C107 257.5 95 249 89 235.5",
+            K,
+            19,
+        ),
         comma(178.5, 258, 10, K),
         *four(199, 269, K),
         *tonne(288.5, 269),
@@ -599,8 +614,11 @@ def _parking(fig: dict[str, Drawing]) -> None:
         '<rect x="119.5" y="358.5" width="83" height="60" rx="4" fill="none" stroke="@white" '
         'stroke-width="10"/>',
         rect(114.5, 435, 93, 113, W, 3),
-        polygon("165,443 190,443 166,474 186.5,472 146,521 160,523.5 132.5,536.5 128,507 138,518"
-                " 153.5,491.5 139.5,491.5", B),
+        polygon(
+            "165,443 190,443 166,474 186.5,472 146,521 160,523.5 132.5,536.5 128,507 138,518"
+            " 153.5,491.5 139.5,491.5",
+            B,
+        ),
         rect(222, 470.5, 27, 4.5, W),
         rect(222, 497.5, 27, 4.5, W),
         rect(247, 463, 6.5, 45.5, W),
@@ -621,8 +639,10 @@ def _parking(fig: dict[str, Drawing]) -> None:
             polygon("108,517 119,517 113.5,528", W),
             *text("P", 109.5, 118, 564, 11, W, 2.4),
         ]
-        letters = [*text("ZONE", 154, 346, 100, 48.5, ink, 2.4), *text(
-            "max 2h", 168, 421.5, 550.5, 50, ink, 2.6)]
+        letters = [
+            *text("ZONE", 154, 346, 100, 48.5, ink, 2.4),
+            *text("max 2h", 168, 421.5, 550.5, 50, ink, 2.6),
+        ]
         return [
             rect(0, 0, 500, 622, K),
             rect(1.5, 1.5, 497, 619, W),
@@ -731,9 +751,7 @@ def _roads(fig: dict[str, Drawing]) -> None:
     car = sym.car_front.at(65, 95.5, 271, W, B)
     fig["G03"] = Drawing(square, board(400, 400, *car), "information")
     car = sym.car_front.at(65, 97, 271, W, B)
-    fig["G04"] = Drawing(
-        square, board(400, 400, *car, *board_slash(400, 400), r=22), "information"
-    )
+    fig["G04"] = Drawing(square, board(400, 400, *car, *board_slash(400, 400), r=22), "information")
     home = [
         circle(128, 101, 22, W),
         path(
@@ -806,27 +824,41 @@ def _warnings(fig: dict[str, Drawing]) -> None:
 
     warn(
         "J01",
-        path("M116.5 276.5V256H122C139 256 143 230.5 158 230.5S182 256 199.5 256S224 230.5 239 230.5"
-             "S261 256 276 256H281V276.5z", K),
+        path(
+            "M116.5 276.5V256H122C139 256 143 230.5 158 230.5S182 256 199.5 256"
+            "S224 230.5 239 230.5S261 256 276 256H281V276.5z",
+            K,
+        ),
     )
     bend = "M137 296.5V240C137 200 160 175 196.5 158H232.5L215 188.5C190 199 172.5 218 172.5 242"
     warn("J02", path(bend + "V296.5L155 279.5z", K))
     warn(
         "J03",
-        path("M263 296.5V240C263 200 240 175 203.5 158H167.5L185 188.5C210 199 227.5 218 227.5 242"
-             "V296.5L245 279.5z", K),
+        path(
+            "M263 296.5V240C263 200 240 175 203.5 158H167.5L185 188.5C210 199 227.5 218 227.5 242"
+            "V296.5L245 279.5z",
+            K,
+        ),
     )
     warn(
         "J04",
-        path("M126 297V244C126 224 142 212 163 212C180 212 189 217 197 223C205 229 210.5 227 210.5 219"
-             "V192L229 162L245.5 191V230C245.5 250 231 261 207 261C192 261 185 257 177 252"
-             "C168 245 160.5 246 160.5 253V297L143.5 285.5z", K),
+        path(
+            "M126 297V244C126 224 142 212 163 212C180 212 189 217 197 223"
+            "C205 229 210.5 227 210.5 219"
+            "V192L229 162L245.5 191V230C245.5 250 231 261 207 261C192 261 185 257 177 252"
+            "C168 245 160.5 246 160.5 253V297L143.5 285.5z",
+            K,
+        ),
     )
     warn(
         "J05",
-        path("M274 297V244C274 224 258 212 237 212C220 212 211 217 203 223C195 229 189.5 227 189.5 219"
-             "V192L171 162L154.5 191V230C154.5 250 169 261 193 261C208 261 215 257 223 252"
-             "C232 245 239.5 246 239.5 253V297L256.5 285.5z", K),
+        path(
+            "M274 297V244C274 224 258 212 237 212C220 212 211 217 203 223"
+            "C195 229 189.5 227 189.5 219"
+            "V192L171 162L154.5 191V230C154.5 250 169 261 193 261C208 261 215 257 223 252"
+            "C232 245 239.5 246 239.5 253V297L256.5 285.5z",
+            K,
+        ),
     )
 
     def ten(x, y, turn, sign: list[str]) -> list[str]:
@@ -1027,10 +1059,17 @@ def _information(fig: dict[str, Drawing]) -> None:
     height = [
         polygon("123.5,30 272.5,30 198,105", W),
         polygon("123.5,367.5 272.5,367.5 198,293", W),
-        path("M139.5 260H117.5V233H35.5V211L111 125H139.5V212H161V233H139.5z"
-             "M117.5 155L67 212H117.5z", W),
+        path(
+            "M139.5 260H117.5V233H35.5V211L111 125H139.5V212H161V233H139.5z"
+            "M117.5 155L67 212H117.5z",
+            W,
+        ),
         comma(173, 251, 11, W),
-        line("M205 181Q218 168 236 168C256 168 266 178 266 190C266 210 212 206 209 248.5H279.5", W, 23),
+        line(
+            "M205 181Q218 168 236 168C256 168 266 178 266 190C266 210 212 206 209 248.5H279.5",
+            W,
+            23,
+        ),
         *text("m", 303.5, 369, 260, 62, W, 2.3),
     ]
     info("L01", square, board(400, 400, *height), "4,2 m")
@@ -1204,8 +1243,12 @@ def _information(fig: dict[str, Drawing]) -> None:
     )
     bay = [
         *arrow(163.5, 263, 108, 26, 222, "down"),
-        line("M163.5 356V342C163.5 318 176 304 198 296L246 278C266 270 275 255 275 239V140"
-             "C275 124 268 114 254 106L235 100", W, 26),
+        line(
+            "M163.5 356V342C163.5 318 176 304 198 296L246 278C266 270 275 255 275 239V140"
+            "C275 124 268 114 254 106L235 100",
+            W,
+            26,
+        ),
         *arrow(193, 94, 108, to=289),
     ]
     info("L20", square, board(400, 400, *bay, edge=10, corner=12, r=18))
@@ -1237,8 +1280,11 @@ def _emission_plates(fig: dict[str, Drawing]) -> None:
             discs += [
                 circle(x, 317, 33, K),
                 circle(x, 317, 28, ground),
-                *([digit["0"]] if i == 0 else text(str(i), x - (9 if i == 1 else 14.5),
-                                                   x + 14, 335, 36, ink, 3.4)),
+                *(
+                    [digit["0"]]
+                    if i == 0
+                    else text(str(i), x - (9 if i == 1 else 14.5), x + 14, 335, 36, ink, 3.4)
+                ),
             ]
         words = text("diesel", 141, 358, 78, 51, W, 2.6)
         shown = "diesel " + " ".join(str(i) for i in range(count))
