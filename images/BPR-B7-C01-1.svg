@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
   <title>C.1: Beperkte waterdiepte; eventueel de beschikbare diepte aangegeven in centimeters (deel 1 van 2)</title>
   <desc>Beperkte waterdiepte; eventueel de beschikbare diepte aangegeven in centimeters.</desc>
-  <rect x="0" y="0" width="100" height="100" fill="#ffffff"/>
-  <rect x="5" y="5" width="90" height="90" fill="none" stroke="#bb1e10" stroke-width="10"/>
+  <rect x="0" y="0" width="100" height="100" fill="#bb1e10"/>
+  <rect x="10.5" y="10.5" width="79" height="79" fill="#ffffff"/>
   <polygon points="50,63 74.5,88 25.5,88" fill="#000000"/>
 </svg>

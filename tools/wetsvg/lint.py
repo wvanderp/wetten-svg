@@ -1,7 +1,8 @@
 """Hard lint rules (SPEC §7.1).
 
 Implemented: filename grammar (§4.1), sidecar schema (§4.2), structure (§5.3), palette-only
-colors (§5.1), and viewBox, coordinate grid and stroke widths (§5.2).
+colors (§5.1), viewBox, coordinate grid and stroke widths (§5.2), and fidelity to the raster
+(§7.2).
 `NOT_IMPLEMENTED` lists what §7.1 still asks for.
 
 A shape without any fill is painted black by the renderer. The color rule only sees colors
@@ -19,6 +20,7 @@ from pathlib import Path
 
 from lxml import etree
 
+from . import score
 from .config import HEX_RE, KEBAB_RE, LawConfig
 from .naming import InvalidName, parse_name
 from .pathdata import NUMBER, path_coordinates
@@ -96,9 +98,33 @@ def lint_file(path: Path, project: Project) -> list[Issue]:
         issues.append(Issue(path, "filename", str(exc)))
     if path.suffix == ".json":
         return issues + list(_lint_sidecar(path, project, config))
+    issues += lint_svg(path, config)
     if not path.with_suffix(".json").is_file():
         issues.append(Issue(path, "sidecar", f"has no sidecar {path.stem}.json"))
-    return issues + lint_svg(path, config)
+    elif config and not any(issue.rule == "xml" for issue in issues):
+        issues += _lint_fidelity(path, project, config)
+    return issues
+
+
+def _lint_fidelity(path: Path, project: Project, config: LawConfig) -> Iterator[Issue]:
+    """The scores of SPEC §7.2, always computed again: the ones in the sidecar can be old."""
+    if not score.fidelity_thresholds(config):
+        return
+    try:
+        comparison = score.compare(path, project)
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        yield Issue(path, "fidelity", f"cannot be compared with its raster: {exc!r}")
+        return
+    for message in comparison.wrong_colors:
+        yield Issue(path, "fidelity", message)
+    failures = score.failures(comparison.values, config)
+    waiver = score.waiver(path) if failures else None
+    for name, (value, threshold) in failures.items():
+        message = f"{name} is {score.shown(value)}, below {threshold}: too far from the raster"
+        waived = waiver is not None and value >= score.WAIVER_FLOOR
+        if waived:
+            message += f" (waived: {waiver})"
+        yield Issue(path, "fidelity", message, warning=waived)
 
 
 def _lint_sidecar(path: Path, project: Project, config: LawConfig | None) -> Iterator[Issue]:

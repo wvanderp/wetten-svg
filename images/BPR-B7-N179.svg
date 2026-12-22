@@ -2,42 +2,44 @@
   <title>2.2a: Vooraanduiding (vóór een vertakking)</title>
   <desc>Vooraanduiding (vóór een vertakking). Tekst: 's-Hertogenbosch Rietveldhaven.</desc>
   <rect x="0" y="0" width="240" height="150" fill="#008351"/>
-  <rect x="2" y="2" width="236" height="146" fill="none" stroke="#ffffff" stroke-width="2"/>
-  <path d="M50.5 137V62M50.5 100H94" fill="none" stroke="#ffffff" stroke-width="6"/>
-  <polygon points="50.5,52 61,64 61,69 50.5,62 40,69 40,64" fill="#ffffff"/>
-  <polygon points="101,100 89,110.5 84,110.5 91,100 84,89.5 89,89.5" fill="#ffffff"/>
-  <rect x="66" y="111" width="138" height="23" fill="#ffffff"/>
-  <g transform="translate(40.5 43) scale(0.97)" fill="none" stroke="#ffffff" stroke-width="2">
-    <path d="M1-14V-10"/>
-    <path d="M11-9H7a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H4.5"/>
-    <path d="M14-5H19"/>
-    <path d="M22 0V-14M31 0V-14M22-7H31"/>
-    <path d="M35-5H43a4 4 0 1 0-1 2.5"/>
-    <path d="M47 0V-10M47-5.5a3.5 3.5 0 0 1 3.5-3.5H52"/>
-    <path d="M56.5-13V-3.5a2.5 2.5 0 0 0 2.5 2.5H60.5M54-9H60.5"/>
-    <path d="M63.5-5a4 4 0 1 0 8 0a4 4 0 1 0-8 0z"/>
-    <path d="M83.5-10V0a3.5 3.5 0 0 1-3.5 3.5H76.5M83.5-5a4 4 0 1 0-8 0a4 4 0 1 0 8 0"/>
-    <path d="M87.5-5H95.5a4 4 0 1 0-1 2.5"/>
-    <path d="M99.5 0V-10M99.5-5.5a3.5 3.5 0 0 1 7 0V0"/>
-    <path d="M110.5 0V-14M110.5-5a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
-    <path d="M122.5-5a4 4 0 1 0 8 0a4 4 0 1 0-8 0z"/>
-    <path d="M140.5-9H136.5a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H134"/>
-    <path d="M152-7.5a4 4 0 1 0 0 5"/>
-    <path d="M155.5 0V-14M155.5-5.5a3.5 3.5 0 0 1 7 0V0"/>
+  <rect x="1" y="1" width="238" height="148" fill="#ffffff"/>
+  <rect x="3" y="3" width="234" height="144" fill="#008351"/>
+  <rect x="44" y="56" width="6.5" height="78.5" fill="#ffffff"/>
+  <rect x="44" y="93.5" width="46" height="6.5" fill="#ffffff"/>
+  <polygon points="47.5,47 56.5,56 56.5,62 47.5,57.5 38,62 38,56" fill="#ffffff"/>
+  <polygon points="100,97 91,106 85,106 89.5,97 85,88 91,88" fill="#ffffff"/>
+  <rect x="63" y="108.5" width="142.5" height="24" fill="#ffffff"/>
+  <g transform="translate(0 39) scale(0.9)" fill="none" stroke="#ffffff" stroke-width="2">
+    <path d="M45-14V-10"/>
+    <path d="M57.5-9H53a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H50.5"/>
+    <path d="M62-5H66"/>
+    <path d="M71 0V-14M80 0V-14M71-7H80"/>
+    <path d="M86-5H93.5a3.5 4 0 1 0-1 2.5"/>
+    <path d="M99 0V-10M99-5.5a2.5 3.5 0 0 1 2.5-3.5H102.5"/>
+    <path d="M109-13V-3.5a2 2.5 0 0 0 2 2.5H112M107-9H112"/>
+    <path d="M117-5a3.5 4 0 1 0 7.5 0 3.5 4 0 1 0-7.5 0z"/>
+    <path d="M137-10V0a3.5 3.5 0 0 1-3.5 3.5H130.5M137-5a3.5 4 0 1 0-7.5 0 3.5 4 0 1 0 7.5 0"/>
+    <path d="M142-5H149.5a3.5 4 0 1 0-1 2.5"/>
+    <path d="M155 0V-10M155-5.5a3 3.5 0 0 1 6.5 0V0"/>
+    <path d="M167 0V-14M167-5a3.5 4 0 1 0 7 0 3.5 4 0 1 0-7 0"/>
+    <path d="M179.5-5a3.5 4 0 1 0 7.5 0 3.5 4 0 1 0-7.5 0z"/>
+    <path d="M197.5-9H194a1.5 2 0 0 0 0 4h1.5a1.5 2 0 0 1 0 4H192"/>
+    <path d="M208.5-7.5a4 4 0 1 0 0 5"/>
+    <path d="M215 0V-14M215-5.5a3.5 3.5 0 0 1 7.5 0V0"/>
   </g>
-  <g transform="translate(74 127.5) scale(0.95)" fill="none" stroke="#000000" stroke-width="2">
-    <path d="M1 0V-13H5.5a3 3 0 0 1 0 6H1M5-7L8.5 0"/>
-    <path d="M12.5 0V-10M12.5-14V-12"/>
-    <path d="M16.5-5H24.5a4 4 0 1 0-1 2.5"/>
-    <path d="M30-13V-3.5a2.5 2.5 0 0 0 2.5 2.5H34M27.5-9H34"/>
-    <path d="M36-10H38.5L40.5-3L42.5-10H45L41.5 0H39.5z" fill="#000000" stroke="none"/>
-    <path d="M48-5H56a4 4 0 1 0-1 2.5"/>
-    <path d="M60 0V-14"/>
-    <path d="M72 0V-14M72-5a4 4 0 1 0-8 0a4 4 0 1 0 8 0"/>
-    <path d="M76 0V-14M76-5.5a3.5 3.5 0 0 1 7 0V0"/>
-    <path d="M88-9H90.5a3 3 0 0 1 3 3V0M93.5-6H89.5a2.5 2.5 0 0 0 0 5H90.5a3 3 0 0 0 3-3"/>
-    <path d="M96.5-10H99L101-3L103-10H105.5L102 0H100z" fill="#000000" stroke="none"/>
-    <path d="M108.5-5H116.5a4 4 0 1 0-1 2.5"/>
-    <path d="M120.5 0V-10M120.5-5.5a3.5 3.5 0 0 1 7 0V0"/>
+  <g transform="translate(0 125.5) scale(0.85)" fill="none" stroke="#000000" stroke-width="2">
+    <path d="M80.5 0V-13H86.5a4 3 0 0 1 0 6H80.5M85.5-7 90 0"/>
+    <path d="M96.5 0V-10M96.5-14V-12"/>
+    <path d="M102-5H111a4.5 4 0 1 0-1 2.5"/>
+    <path d="M118-13V-3.5a2 2.5 0 0 0 2 2.5H121.5M115.5-9H121.5"/>
+    <path d="M126-10H129L131-3 133.5-10H136.5L132.5 0H130z" fill="#000000" stroke="none"/>
+    <path d="M140.5-5H149a4.5 4 0 1 0-1 2.5"/>
+    <path d="M154 0V-14"/>
+    <path d="M166.5 0V-14M166.5-5a3.5 4 0 1 0-7.5 0 3.5 4 0 1 0 7.5 0"/>
+    <path d="M173.5 0V-14M173.5-5.5a3.5 3.5 0 0 1 7.5 0V0"/>
+    <path d="M186.5-9H189.5a3.5 3 0 0 1 3.5 3V0M193-6H188a3 2.5 0 0 0 0 5H189.5a3.5 3 0 0 0 3.5-3"/>
+    <path d="M195.5-10H198.5L201-3 204-10H207L202.5 0H200z" fill="#000000" stroke="none"/>
+    <path d="M211-5H219.5a4.5 4 0 1 0-1 2.5"/>
+    <path d="M225.5 0V-10M225.5-5.5a3.5 3.5 0 0 1 7 0V0"/>
   </g>
 </svg>

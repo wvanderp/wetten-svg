@@ -1,0 +1,129 @@
+import json
+
+import numpy as np
+import pytest
+from PIL import Image
+
+from wetsvg import score
+from wetsvg.cli import main
+from wetsvg.lint import lint_file
+
+NAME = "BPR-B7-A01a"
+THRESHOLDS = {"blurred_ssim": 0.95, "chamfer": 0.95, "hausdorff95": 0.95, "simplicity": "TODO"}
+SIGN = """<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <title>T</title>
+  <desc>D</desc>
+  <rect x="0" y="0" width="100" height="100" fill="#fefefe"/>
+  <rect x="5" y="5" width="90" height="90" fill="none" stroke="#aa0000" stroke-width="10"/>
+  <circle cx="50" cy="40" r="15" fill="#aa0000"/>
+  <rect x="25" y="65" width="50" height="10" fill="#aa0000"/>
+</svg>"""
+
+
+@pytest.fixture
+def figure(project):
+    """An SVG whose raster is a noisy scan of it, in other shades and off center."""
+    budgets = project.root / "config" / "budgets.json"
+    data = json.loads(budgets.read_text())
+    budgets.write_text(json.dumps({**data, "score_thresholds": THRESHOLDS}))
+    svg = project.images / f"{NAME}.svg"
+    svg.write_text(SIGN)
+
+    render = np.asarray(score.render_svg(svg, 230).convert("RGB")).astype(int)
+    scan = np.full((260, 270, 3), (247, 243, 236))
+    red = render[..., 1] < 128
+    scan[12:242, 25:255][red] = (240, 60, 45)
+    scan += np.random.default_rng(1).integers(-12, 12, scan.shape)
+    sidecar = json.loads(svg.with_suffix(".json").read_text())
+    path = project.root / sidecar["source"]["sources_path"]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    Image.fromarray(scan.clip(0, 255).astype(np.uint8)).save(path, format="PNG")
+    return svg
+
+
+def fidelity(project, svg):
+    return [issue for issue in lint_file(svg, project) if issue.rule == "fidelity"]
+
+
+def test_a_faithful_drawing_passes_in_other_shades(project, figure):
+    assert min(score.compare(figure, project).values.values()) > 0.97
+    assert fidelity(project, figure) == []
+
+
+@pytest.mark.parametrize(
+    ("old", "new"),
+    [
+        ('<circle cx="50" cy="40" r="15" fill="#aa0000"/>', ""),
+        ('cy="40" r="15"', 'cy="45" r="15"'),
+        ('cx="50" cy="40" r="15"', 'cx="50" cy="40" r="10"'),
+        ('r="15" fill="#aa0000"', 'r="15" fill="#000000"'),
+        ('stroke-width="10"', 'stroke-width="5"'),
+        ('width="50" height="10"', 'width="10" height="10"'),
+    ],
+)
+def test_a_wrong_drawing_is_rejected(project, figure, old, new):
+    text = figure.read_text()
+    assert old in text
+    figure.write_text(text.replace(old, new))
+    issues = fidelity(project, figure)
+    assert issues and not any(issue.warning for issue in issues)
+
+
+def test_a_waiver_excuses_a_near_miss_only(project, figure, monkeypatch):
+    sidecar = figure.with_suffix(".json")
+    data = json.loads(sidecar.read_text())
+    data["qa"]["fidelity_waiver"] = "The raster is blurry; bending the drawing would be worse."
+    sidecar.write_text(json.dumps(data))
+    values = {"blurred_ssim": 0.94, "chamfer": 1.0, "hausdorff95": 1.0}
+    monkeypatch.setattr(score.Comparison, "values", property(lambda self: values))
+    (issue,) = fidelity(project, figure)
+    assert issue.warning and "waived" in issue.message
+    values["blurred_ssim"] = 0.89
+    (issue,) = fidelity(project, figure)
+    assert not issue.warning
+
+
+def test_a_waiver_does_not_excuse_a_wrong_color(project, figure):
+    sidecar = figure.with_suffix(".json")
+    data = json.loads(sidecar.read_text())
+    data["qa"]["fidelity_waiver"] = "The raster is blurry; bending the drawing would be worse."
+    sidecar.write_text(json.dumps(data))
+    text = figure.read_text()
+    figure.write_text(text.replace('r="15" fill="#aa0000"', 'r="15" fill="#000000"'))
+    assert any(not issue.warning for issue in fidelity(project, figure))
+
+
+def test_ignored_areas_count_as_paper(project, figure):
+    sidecar = figure.with_suffix(".json")
+    data = json.loads(sidecar.read_text())
+    path = project.root / data["source"]["sources_path"]
+    with Image.open(path) as image:
+        image.paste((0, 0, 0), (100, 170, 180, 220))
+        image.save(path, format="PNG")
+    before = score.compare(figure, project).source
+    data["source"]["ignore"] = [{"x": 100, "y": 170, "width": 80, "height": 50}]
+    sidecar.write_text(json.dumps(data))
+    after = score.compare(figure, project).source
+    assert (before[175:200, 110:170] == score.BLACK).all()
+    assert (after[175:200, 110:170] == score.WHITE).all()
+
+
+def test_a_missing_raster_is_an_error(project, figure):
+    sidecar = json.loads(figure.with_suffix(".json").read_text())
+    (project.root / sidecar["source"]["sources_path"]).unlink()
+    assert "cannot be compared" in fidelity(project, figure)[0].message
+
+
+def test_undecided_thresholds_are_not_checked(project):
+    assert fidelity(project, project.images / f"{NAME}.svg") == []
+
+
+def test_score_command_records_the_scores(project, figure, capsys):
+    command = ["--root", str(project.root), "score", str(figure)]
+    assert main(command) == 0
+    last = json.loads(figure.with_suffix(".json").read_text())["qa"]["last_score"]
+    assert set(last["values"]) == {"blurred_ssim", "chamfer", "hausdorff95"}
+    figure.write_text(SIGN.replace('r="15"', 'r="9"'))
+    assert main(command) == 1
+    assert "BELOW" in capsys.readouterr().out
+    assert lint_file(figure.with_suffix(".json"), project) == []

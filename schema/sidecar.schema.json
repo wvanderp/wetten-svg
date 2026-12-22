@@ -156,7 +156,7 @@
           }
         },
         "crop": {
-          "description": "Bounding box in source pixels, for composite parts.",
+          "description": "Bounding box in source pixels: the part of the raster that the SVG draws.",
           "anyOf": [
             {
               "type": "null"
@@ -190,6 +190,38 @@
               }
             }
           ]
+        },
+        "ignore": {
+          "description": "Areas in pixels of the whole raster that do not belong to the figure, such as a footnote mark. The comparison treats them as empty paper; semantics.notes says why.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "x",
+              "y",
+              "width",
+              "height"
+            ],
+            "properties": {
+              "x": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "y": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "width": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "height": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          }
         }
       }
     },
@@ -432,6 +464,11 @@
               }
             }
           ]
+        },
+        "fidelity_waiver": {
+          "type": "string",
+          "minLength": 20,
+          "description": "Why a clean drawing scores a little below the fidelity threshold (SPEC §7.2). The lint error becomes a warning."
         },
         "updated": {
           "type": "string",

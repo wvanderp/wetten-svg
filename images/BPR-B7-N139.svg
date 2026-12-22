@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="120" viewBox="0 0 240 120">
   <title>verboden buiten de aangegeven begrenzing te varen (A.10)</title>
   <desc>verboden buiten de aangegeven begrenzing te varen (A.10).</desc>
-  <path d="M4 4H236M4 38H236M22 38L18 98H40L37 38M218 38L222 98H200L203 38M40 98H200" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
-  <path d="M40 93q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M40 88q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M40 83q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M40 78q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0" fill="none" stroke="#000000" stroke-width="1"/>
-  <polygon points="50,9.5 61.5,21 50,32.5 38.5,21" fill="#ffffff" stroke="#000000" stroke-width="1"/>
-  <polygon points="50,9.5 38.5,21 50,32.5" fill="#bb1e10"/>
-  <polygon points="190,9.5 201.5,21 190,32.5 178.5,21" fill="#ffffff" stroke="#000000" stroke-width="1"/>
-  <polygon points="190,9.5 201.5,21 190,32.5" fill="#bb1e10"/>
+  <path d="M4 3H236M4 36H236M4 111H236M21 36L17 98H37L34 36M219 36L223 98H203L206 36M37 98H203" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M37 96.5Q41 95.5 45 96.5Q50 98 55 96.5Q60 95 65 96.5Q70 98 75 96.5Q80 95 85 96.5Q90 98 95 96.5Q100 95 105 96.5Q110 98 115 96.5Q120 95 125 96.5Q130 98 135 96.5Q140 95 145 96.5Q150 98 155 96.5Q160 95 165 96.5Q170 98 175 96.5Q180 95 185 96.5Q190 98 195 96.5Q199 95.5 203 96.5M37 92.5Q41 91.5 45 92.5Q50 94 55 92.5Q60 91 65 92.5Q70 94 75 92.5Q80 91 85 92.5Q90 94 95 92.5Q100 91 105 92.5Q110 94 115 92.5Q120 91 125 92.5Q130 94 135 92.5Q140 91 145 92.5Q150 94 155 92.5Q160 91 165 92.5Q170 94 175 92.5Q180 91 185 92.5Q190 94 195 92.5Q199 91.5 203 92.5M37 88.5Q41 87.5 45 88.5Q50 90 55 88.5Q60 87 65 88.5Q70 90 75 88.5Q80 87 85 88.5Q90 90 95 88.5Q100 87 105 88.5Q110 90 115 88.5Q120 87 125 88.5Q130 90 135 88.5Q140 87 145 88.5Q150 90 155 88.5Q160 87 165 88.5Q170 90 175 88.5Q180 87 185 88.5Q190 90 195 88.5Q199 87.5 203 88.5M37 84.5Q41 83.5 45 84.5Q50 86 55 84.5Q60 83 65 84.5Q70 86 75 84.5Q80 83 85 84.5Q90 86 95 84.5Q100 83 105 84.5Q110 86 115 84.5Q120 83 125 84.5Q130 86 135 84.5Q140 83 145 84.5Q150 86 155 84.5Q160 83 165 84.5Q170 86 175 84.5Q180 83 185 84.5Q190 86 195 84.5Q199 83.5 203 84.5" fill="none" stroke="#000000" stroke-width="1.5"/>
+  <polygon points="49,10.5 59.5,21 49,31.5 38.5,21" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <polygon points="49,10.5 38.5,21 49,31.5" fill="#bb1e10"/>
+  <polygon points="190,10.5 200.5,21 190,31.5 179.5,21" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <polygon points="190,10.5 200.5,21 190,31.5" fill="#bb1e10"/>
 </svg>

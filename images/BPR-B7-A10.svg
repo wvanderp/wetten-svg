@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="120" viewBox="0 0 240 120">
   <title>A.10: Verboden buiten de aangegeven begrenzing te varen (artikel 6.24, lid 2 a)</title>
   <desc>Verboden buiten de aangegeven begrenzing te varen.</desc>
-  <polygon points="32,2 62,32 32,62 2,32" fill="#ffffff" stroke="#bb1e10" stroke-width="1"/>
-  <polygon points="32,2 2,32 32,62" fill="#bb1e10"/>
-  <polygon points="208,2 238,32 208,62 178,32" fill="#ffffff" stroke="#bb1e10" stroke-width="1"/>
-  <polygon points="208,2 238,32 208,62" fill="#bb1e10"/>
-  <path d="M32 67V113M208 67V113M34 113H206" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6 3"/>
-  <path d="M38 109L32 113L38 117M202 109L208 113L202 117" fill="none" stroke="#000000" stroke-width="1"/>
+  <polygon points="32.5,2 62.5,32 32.5,62 2.5,32" fill="#ffffff" stroke="#bb1e10" stroke-width="1"/>
+  <polygon points="32.5,2 2.5,32 32.5,62" fill="#bb1e10"/>
+  <polygon points="207.5,2 237.5,32 207.5,62 177.5,32" fill="#ffffff" stroke="#bb1e10" stroke-width="1"/>
+  <polygon points="207.5,2 237.5,32 207.5,62" fill="#bb1e10"/>
+  <path d="M32.5 66.5V113M207.5 66.5V113" fill="none" stroke="#000000" stroke-width="0.5" stroke-dasharray="7 4"/>
+  <path d="M36.5 113H205" fill="none" stroke="#000000" stroke-width="0.5" stroke-dasharray="11.5 10"/>
+  <path d="M43.5 107.5 32.5 113 43.5 118.5M196.5 107.5 207.5 113 196.5 118.5" fill="none" stroke="#000000" stroke-width="0.5"/>
 </svg>

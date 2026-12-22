@@ -2,7 +2,8 @@
   <title>E.15: Motorschepen toegestaan</title>
   <desc>Motorschepen toegestaan.</desc>
   <rect x="0" y="0" width="100" height="100" fill="#005a8c"/>
-  <rect x="2" y="2" width="96" height="96" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <rect x="1.5" y="1.5" width="97" height="97" fill="#ffffff"/>
+  <rect x="3" y="3" width="94" height="94" fill="#005a8c"/>
   <path d="M43.5 48C44 38 32.5 37 32.5 29C32.5 24 36.5 20 41.5 20C49 20 56 30 54.5 46z" fill="#ffffff"/>
   <g transform="rotate(120 49.5 50)">
     <path d="M43.5 48C44 38 32.5 37 32.5 29C32.5 24 36.5 20 41.5 20C49 20 56 30 54.5 46z" fill="#ffffff"/>

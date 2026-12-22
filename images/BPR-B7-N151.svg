@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="120" viewBox="0 0 240 120">
   <title>doorvaart gesloten brug toegestaan, tegenliggende vaart mogelijk</title>
   <desc>doorvaart gesloten brug toegestaan, tegenliggende vaart mogelijk.</desc>
-  <path d="M5 9H232V24L60 43H5M33 43V117H232V24M60 43V117M204 27V117" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
-  <path d="M60 112q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M60 107q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M60 102q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M60 97q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0" fill="none" stroke="#000000" stroke-width="1"/>
-  <circle cx="46.5" cy="56" r="7.5" fill="#e8112d" stroke="#000000" stroke-width="1"/>
-  <circle cx="46.5" cy="77" r="7.5" fill="#e8112d" stroke="#000000" stroke-width="1"/>
-  <circle cx="218" cy="56" r="7.5" fill="#e8112d" stroke="#000000" stroke-width="1"/>
-  <circle cx="218" cy="77" r="7.5" fill="#e8112d" stroke="#000000" stroke-width="1"/>
-  <circle cx="132" cy="44" r="7.5" fill="#ffdd00" stroke="#000000" stroke-width="1"/>
+  <path d="M5 10.5H228.5V23.5L63 42.5H5M37 42.5V113H228.5V23.5M63 42.5V113M202.5 26.5V113" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M63 110.5Q71 113 79.5 110.5Q88 108 97 110.5Q106 113 114.5 110.5Q123 108 132 110.5Q141 113 149.5 110.5Q158 108 167 110.5Q176 113 184.5 110.5Q193 108 202 110.5Q202 110.5 202.5 110.5M63 104.5Q71 107 79.5 104.5Q88 102 97 104.5Q106 107 114.5 104.5Q123 102 132 104.5Q141 107 149.5 104.5Q158 102 167 104.5Q176 107 184.5 104.5Q193 102 202 104.5Q202 104.5 202.5 104.5M63 98.5Q71 101 79.5 98.5Q88 96 97 98.5Q106 101 114.5 98.5Q123 96 132 98.5Q141 101 149.5 98.5Q158 96 167 98.5Q176 101 184.5 98.5Q193 96 202 98.5Q202 98.5 202.5 98.5M63 92.5Q71 95 79.5 92.5Q88 90 97 92.5Q106 95 114.5 92.5Q123 90 132 92.5Q141 95 149.5 92.5Q158 90 167 92.5Q176 95 184.5 92.5Q193 90 202 92.5Q202 92.5 202.5 92.5" fill="none" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="49.5" cy="56" r="8" fill="#e8112d" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="49.5" cy="78.5" r="8" fill="#e8112d" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="215" cy="56" r="8" fill="#e8112d" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="215" cy="78.5" r="8" fill="#e8112d" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="132" cy="43" r="8" fill="#ffdd00" stroke="#000000" stroke-width="1.5"/>
 </svg>

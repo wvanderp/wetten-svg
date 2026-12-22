@@ -32,10 +32,10 @@
       "height": 527
     },
     "crop": {
-      "x": 13,
-      "y": 8,
-      "width": 212,
-      "height": 234
+      "x": 9,
+      "y": 4,
+      "width": 220,
+      "height": 242
     }
   },
   "semantics": {
@@ -57,7 +57,16 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-22",
-    "method": "seeded"
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.966,
+        "chamfer": 0.997,
+        "hausdorff95": 0.992
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": "BPR-B7-N172",

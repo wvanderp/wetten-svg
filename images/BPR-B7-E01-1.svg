@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="150" height="100" viewBox="0 0 150 100">
   <title>E.1: In-, uit- of doorvaren toegestaan (algemeen teken) (artikelen 6.08, onder b, 6.16, lid 10, onder a, 6.26, leden 4 en 6, 6.27, lid 2, 6.28a) (deel 1 van 3)</title>
   <desc>In-, uit- of doorvaren toegestaan (algemeen teken).</desc>
-  <rect x="0.5" y="0.5" width="149" height="99" fill="#ffffff" stroke="#008351" stroke-width="1"/>
-  <rect x="3" y="3" width="57" height="94" fill="#008351"/>
-  <rect x="90" y="3" width="57" height="94" fill="#008351"/>
+  <rect x="0" y="0" width="150" height="99" fill="#008351"/>
+  <rect x="0.5" y="0.5" width="149" height="98" fill="#ffffff"/>
+  <rect x="5" y="4.5" width="54.5" height="89.5" fill="#008351"/>
+  <rect x="90.5" y="4.5" width="54" height="89.5" fill="#008351"/>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="50" height="100" viewBox="0 0 50 100">
   <title>D.1b: doorvaart uit de tegengestelde richting verboden ((artikelen 6.25, lid 2, 6.26, lid 4, 6.27, lid 3) (deel 1 van 2)</title>
   <desc>doorvaart uit de tegengestelde richting verboden.</desc>
-  <polygon points="25,1.5 48.5,25 25,48.5 1.5,25" fill="#fad201" stroke="#000000" stroke-width="1"/>
-  <polygon points="25,51.5 48.5,75 25,98.5 1.5,75" fill="#fad201" stroke="#000000" stroke-width="1"/>
+  <polygon points="25,1.5 49,24.5 25,47.5 1,24.5" fill="#fad201" stroke="#000000" stroke-width="1"/>
+  <polygon points="25,52.5 49,75.5 25,98.5 1,75.5" fill="#fad201" stroke="#000000" stroke-width="1"/>
 </svg>

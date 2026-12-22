@@ -1,14 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="100" viewBox="0 0 240 100">
   <title>A.1: In-, uit-, of doorvaren verboden (algemeen teken) (artikelen 6.08, onder a, 6.16, lid 9, onder a, 6.22, lid 1, 6.25 lid 1, 6.26, leden 4 en 5, 6.27, lid 1, 6.28a)</title>
   <desc>In-, uit-, of doorvaren verboden (algemeen teken). Tekst: of.</desc>
-  <polygon points="38,5 78,20 66,50.5 26,35.5" fill="#bb1e10"/>
-  <path d="M39.5 2L2 97" fill="none" stroke="#000000" stroke-width="1"/>
-  <g transform="translate(160 0)">
+  <g transform="translate(23 0)">
+    <polygon points="38,5 78,20 66,50.5 26,35.5" fill="#bb1e10"/>
+    <path d="M39.5 2L2 97" fill="none" stroke="#000000" stroke-width="1"/>
+  </g>
+  <g transform="translate(141 0)">
     <polygon points="38,5 78,20 66,50.5 26,35.5" fill="#bb1e10"/>
     <polygon points="23,43 63,58 51,88.5 11,73.5" fill="#bb1e10"/>
     <path d="M39.5 2L2 97" fill="none" stroke="#000000" stroke-width="1"/>
   </g>
-  <g transform="translate(111 56) scale(1)" fill="none" stroke="#000000" stroke-width="1.5">
+  <g transform="translate(119 54) scale(0.75)" fill="none" stroke="#000000" stroke-width="1.5">
     <path d="M1-5a4 4 0 1 0 8 0a4 4 0 1 0-8 0z"/>
     <path d="M14.5 0V-10.5a2.5 2.5 0 0 1 2.5-2.5H18M12-9H18"/>
   </g>

@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="120" viewBox="0 0 240 120">
   <title>invaart verboden</title>
   <desc>invaart verboden.</desc>
-  <path d="M10 8H36V112H212V8H238" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
-  <path d="M36 107q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M36 102q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M36 97q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M36 92q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0" fill="none" stroke="#000000" stroke-width="1"/>
-  <circle cx="22" cy="38" r="7.5" fill="#e8112d" stroke="#000000" stroke-width="1"/>
-  <circle cx="22" cy="63" r="7.5" fill="#e8112d" stroke="#000000" stroke-width="1"/>
-  <circle cx="226" cy="38" r="7.5" fill="#e8112d" stroke="#000000" stroke-width="1"/>
-  <circle cx="226" cy="63" r="7.5" fill="#e8112d" stroke="#000000" stroke-width="1"/>
+  <path d="M15 11H39V107H208V11H233" fill="none" stroke="#000000" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M39 103Q46 105.5 53.5 103Q62 100 71 103Q80 106 88.5 103Q97 100 106 103Q115 106 123.5 103Q132 100 141 103Q150 106 158.5 103Q167 100 176 103Q185 106 193.5 103Q201 100.5 208 103M39 97Q46 99.5 53.5 97Q62 94 71 97Q80 100 88.5 97Q97 94 106 97Q115 100 123.5 97Q132 94 141 97Q150 100 158.5 97Q167 94 176 97Q185 100 193.5 97Q201 94.5 208 97M39 91Q46 93.5 53.5 91Q62 88 71 91Q80 94 88.5 91Q97 88 106 91Q115 94 123.5 91Q132 88 141 91Q150 94 158.5 91Q167 88 176 91Q185 94 193.5 91Q201 88.5 208 91M39 85Q46 87.5 53.5 85Q62 82 71 85Q80 88 88.5 85Q97 82 106 85Q115 88 123.5 85Q132 82 141 85Q150 88 158.5 85Q167 82 176 85Q185 88 193.5 85Q201 82.5 208 85" fill="none" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="24" cy="38" r="8" fill="#e8112d" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="24" cy="62" r="8" fill="#e8112d" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="224" cy="38" r="8" fill="#e8112d" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="224" cy="62" r="8" fill="#e8112d" stroke="#000000" stroke-width="1.5"/>
 </svg>

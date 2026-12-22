@@ -6,7 +6,9 @@ Hand-authored, idealized SVG versions of the raster images in Dutch laws on
 
 **Status:** the official rasters are in `sources/`, and every one has a draft sidecar in `images/`.
 The signs of the BPR (Bijlage 7) have seeded SVGs that still need review; the other images have none yet.
-`wetsvg sync`, `lint` and `seed` work; `commons-match`, `score` and `report` are stubs that exit with code 3.
+The linter rejects an SVG that scores below 0.95 against its raster (SPEC §7.2). One SVG, `BPR-B7-E06_01`, has a
+waiver, because its raster is too small and blurry.
+`wetsvg sync`, `lint`, `score` and `seed` work; `commons-match` and `report` are stubs that exit with code 3.
 The RVV palette and grids and all budgets are still `TODO`, so the linter rejects every color in an RVV image.
 
 | Prefix | Law |
@@ -25,6 +27,7 @@ uv run ruff check && uv run ruff format --check
 uv run wetsvg sync              # fetch the latest version of every law
 uv run wetsvg lint              # everything in images/
 uv run wetsvg lint --law BPR    # one law
+uv run wetsvg score             # compare every SVG with its raster and record the scores
 ```
 
 ## Adding a law

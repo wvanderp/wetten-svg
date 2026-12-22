@@ -77,6 +77,10 @@ def at(x: float, y: float, items: Iterable[str]) -> list[str]:
     return group(items, f"translate({n(x)} {n(y)})") if x or y else list(items)
 
 
+def scaled(x: float, y: float, scale: float, items: Iterable[str]) -> list[str]:
+    return group(items, f"translate({n(x)} {n(y)}) scale({font.number(scale)})")
+
+
 def text(content, cx, baseline, color, *, width=None, height=None, tracking=2.0, weight=2.0):
     """Lettering centered on `cx`; the size follows from the total width or the cap height."""
     units = font.measure(content, tracking)
@@ -88,6 +92,14 @@ def text(content, cx, baseline, color, *, width=None, height=None, tracking=2.0,
         *(f"  {p}" for p in font.paths(content, tracking, f"@{color}")),
         "</g>",
     ]
+
+
+def spread(content, x0, x1, baseline, height, color, weight=2.4) -> list[str]:
+    """Lettering of a given cap height, tracked so that it runs from `x0` to `x1`."""
+    units = (x1 - x0) / (height / font.CAP_HEIGHT)
+    tracking = (units - font.measure(content, 0)) / max(len(content) - 1, 1)
+    middle = (x0 + x1) / 2
+    return text(content, middle, baseline, color, height=height, tracking=tracking, weight=weight)
 
 
 def mirrored(pairs: Iterable[Point], width: float = 100) -> list[Point]:
@@ -120,30 +132,38 @@ def arrow(x, y, length, color, direction="up", size=1.0, shaft=5.5) -> str:
 # --- Sign faces ---------------------------------------------------------------------------
 
 
-def red_sign(w=100, h=100, *symbol: str, slash=False) -> list[str]:
+def red_sign(w=100, h=100, *symbol: str, slash=False, border=None) -> list[str]:
     """Red border on white; the slash runs from the top left corner to the bottom right one."""
-    items = [rect(0, 0, w, h, "white")]
+    # The rasters with a slash have a slightly thinner border.
+    border = border or (10 if slash else 10.5)
+    items = [rect(0, 0, w, h, "red"), inset(w, h, border, "white")]
     if slash:
         items.append(stroke(f"M5 5L{n(w - 5)} {n(h - 5)}", "red", 10))
-    return [*items, frame(0, 0, w, h, "red", 10), *symbol]
+    return [*items, *symbol]
 
 
-def panel(w, h, color, *symbol: str) -> list[str]:
+def inset(w, h, distance, fill) -> str:
+    return rect(distance, distance, w - 2 * distance, h - 2 * distance, fill)
+
+
+def panel(w, h, color, *symbol: str, edge=None) -> list[str]:
     """A colored board with a white line just inside its edge."""
-    return [rect(0, 0, w, h, color), frame(1, 1, w - 2, h - 2, "white", 2), *symbol]
+    return [rect(0, 0, w, h, edge or color), inset(w, h, 1.5, "white"), inset(w, h, 3, color)] + [
+        *symbol
+    ]
 
 
-def blue_sign(*symbol: str, w=100, h=100) -> list[str]:
-    return panel(w, h, "blue", *symbol)
+def blue_sign(*symbol: str, w=100, h=100, edge=None) -> list[str]:
+    return panel(w, h, "blue", *symbol, edge=edge)
 
 
 def plate(y, w, h, *content: str) -> list[str]:
     """A white plate with a black border above or below a sign."""
-    return [frame(0, y, w, h, "black", 1.5, "white"), *content]
+    return [rect(0, y, w, h, "black"), rect(1.5, y + 1.5, w - 3, h - 3, "white"), *content]
 
 
-def box(w, h, *lights: str) -> list[str]:
-    return [frame(0, 0, w, h, "black", 1, "white"), *lights]
+def box(w, h, *lights: str, line=1.5) -> list[str]:
+    return [rect(0, 0, w, h, "black"), inset(w, h, line, "white"), *lights]
 
 
 # --- Lights -------------------------------------------------------------------------------
@@ -165,10 +185,23 @@ def _sector(x, y, r, start, end) -> str:
     return f"M{n(x)} {n(y)}L{p[0]} {p[1]}A{n(r)} {n(r)} 0 0 1 {q[0]} {q[1]}z"
 
 
-def flicker(x, y, color, r=17.0) -> list[str]:
-    """A flickering light: four narrow blades on a black disc."""
-    d = "".join(_sector(x, y, r * 0.85, s, s + 40) for s in (-40, 50, 140, 230))
+def flicker(x, y, color, r=17.0, start=-42, inner=0.2) -> list[str]:
+    """A flickering light: four narrow blades on a black disc.
+
+    `start` is the angle of the first blade and `inner` the share of the radius it leaves free.
+    """
+    d = "".join(_blade(x, y, r * inner, r * 0.84, start + turn) for turn in (0, 90, 180, 270))
     return [circle(x, y, r, "black"), path(d, f"signal-{color}")]
+
+
+def _blade(x, y, near, far, start, width=42) -> str:
+    def point(radius, degrees) -> str:
+        angle = math.radians(degrees)
+        return f"{n(x + radius * math.cos(angle))} {n(y + radius * math.sin(angle))}"
+
+    end, middle = start + width, start + width / 2
+    tip = f"L{point(far, start)}A{n(far)} {n(far)} 0 0 1 {point(far, end)}z"
+    return f"M{point(near, middle)}{tip}"
 
 
 def isophase(x, y, r=17.0) -> list[str]:
@@ -221,13 +254,19 @@ def flag_part(double=False) -> list[str]:
     return [*flags, stroke("M39.5 2L2 97", "black", 1)]
 
 
-def sluice_flag(kind: str) -> list[str]:
-    pole = [rect(4, 1, 12, 3, "black"), stroke("M10 4V78", "black", 1)]
+def sluice_flag(kind: str, width=83.0, height=31.5, top=5.0, foot=80.0) -> list[str]:
+    """The flag of a sluice on its pole, which stands at x=6."""
+    pole = [rect(0.5, 0.5, 11, 2, "black"), stroke(f"M6 1V{n(foot)}", "black", 1)]
     if kind == "spuien":
-        cloth = rect(10, 6, 84, 32, "blue")
-        return [cloth, *text("spuien", 52, 28, "white", width=68), *pole]
-    cloth = polygon([(10, 5), (118, 23), (10, 41)], "blue")
-    return [cloth, *text("inlaten", 48, 28, "white", width=64), *pole]
+        cloth = rect(6, top, width, height, "blue")
+    else:
+        cloth = polygon([(6, top), (6 + width, top + height / 2), (6, top + height)], "blue")
+    start, end = (0.07, 0.93) if kind == "spuien" else (0.05, 0.67)
+    baseline = top + height * (0.65 if kind == "spuien" else 0.68)
+    letters = spread(
+        kind, 6 + width * start, 6 + width * end, baseline, height * 0.44, "white", 2.8
+    )
+    return [cloth, *letters, *pole]
 
 
 # --- Symbols: black on red signs, white on blue signs -----------------------------------------
@@ -236,9 +275,12 @@ DOUBLE_ARROW = symmetric(
     [(0, 0), (14.5, 20), (14.5, 24), (5.5, 22), (5.5, 33), (14.5, 47), (14.5, 51), (5.5, 49)]
     + [(5.5, 64)]
 )
-CONVOY_ARROW = symmetric(
-    [(0, 0), (10, 17), (6, 17.5), (6, 43.5), (10, 51), (6, 51), (6, 102)],
-)
+
+
+def convoy_arrow(waist: float) -> list[Point]:
+    """A long arrow with a second pair of barbs, whose ends are `waist` below the tip."""
+    shaft = [(6, 17.5), (6, waist - 7.5), (10.5, waist), (6, waist), (6, 102)]
+    return symmetric([(0, 0), (10.5, 17), *shaft])
 
 
 def parking(c) -> str:
@@ -537,84 +579,266 @@ MIRRORED = {"E09c": "E09b", "E09e": "E09d", "E09g": "E09f", "E09i": "E09h"} | {
 # --- Scenes: bridges, weirs and locks -----------------------------------------------------------
 
 
-def water(x0: int, x1: int, bottom: float) -> list[str]:
-    """Four waves above the bottom line. The width must be a multiple of 8."""
-    waves = (int(x1) - int(x0)) // 8
-    lines = [f"M{n(x0)} {n(bottom - y)}q4-3 8 0" + "t8 0" * (waves - 1) for y in (5, 10, 15, 20)]
-    return [stroke("".join(lines), "black", 1)]
+def water(x0, x1, bottom, half=17.5, lead=17.5, up=1, rise=2.5, first=1.5, gap=6.0, width=1.5):
+    """Four waves above the bottom line, which are half as many periods as there are `half`s.
+
+    `lead` is the length of the first half wave, and `up` is -1 if that one goes down.
+    """
+    ends = [x0]
+    while ends[-1] < x1:
+        ends.append(min(x1, ends[-1] + (lead if len(ends) == 1 else half)))
+    waves = []
+    for k in range(4):
+        y = bottom - first - k * gap
+        d = f"M{n(x0)} {n(y)}"
+        for i, (a, b) in enumerate(zip(ends, ends[1:], strict=False)):
+            height = up * (-1) ** i * rise * min(1, (b - a) / half)
+            d += f"Q{n((a + b) / 2)} {n(y - height)} {n(b)} {n(y)}"
+        waves.append(d)
+    return [stroke("".join(waves), "black", width)]
 
 
 def lines(*paths: str, width=1.5) -> list[str]:
     return [stroke("".join(paths), "black", width, ' stroke-linejoin="round"')]
 
 
-def lamp(x, y, color) -> list[str]:
+def lamp(x, y, color, r=7.5) -> list[str]:
     if color == "flicker":
-        return flicker(x, y, "green", 8)
-    return [light(x, y, color, 7.5, 1)]
+        return flicker(x, y, "green", r + 0.5)
+    return [light(x, y, color, r, 1.5)]
 
 
-def lamps(xs, colors: str, y, step=21.0) -> list[str]:
+def lamps(xs, colors: str, y, step=21.0, r=7.5) -> list[str]:
     """The same column of lights at every x."""
-    return [i for x in xs for k, c in enumerate(colors.split()) for i in lamp(x, y + k * step, c)]
+    pairs = [(x, k, c) for x in xs for k, c in enumerate(colors.split())]
+    return [i for x, k, c in pairs for i in lamp(x, y + k * step, c, r)]
 
 
-def fixed_bridge(*signs: str) -> list[str]:
-    pillars = "M22 38L18 98H40L37 38M218 38L222 98H200L203 38M40 98H200"
-    return [*lines("M4 4H236M4 38H236", pillars), *water(40, 200, 98), *signs]
+def fixed_bridge(
+    sign: str,
+    xs,
+    y=21.0,
+    r=11.5,
+    height=24.0,
+    top=4.0,
+    deck=38.0,
+    bottom=98.0,
+    foot=18.0,
+    inner=40.0,
+    head=22.0,
+    neck=37.0,
+    ground=0.0,
+    left=4.0,
+    line=1.5,
+    **waves,
+) -> list[str]:
+    """A bridge on two pillars; `ground` is the height of a line below it, if there is one."""
+    pillars = "".join(
+        f"M{n(x(head))} {n(deck)}L{n(x(foot))} {n(bottom)}H{n(x(inner))}L{n(x(neck))} {n(deck)}"
+        for x in (lambda v: v, lambda v: 240 - v)
+    )
+    across = "".join(f"M{n(left)} {n(y)}H{n(240 - left)}" for y in (top, deck, ground) if y)
+    floor = f"M{n(inner)} {n(bottom)}H{n(240 - inner)}"
+    wet = water(inner, 240 - inner, bottom, **waves)
+    return [*lines(across, pillars, floor, width=line), *wet, *bridge_signs(sign, xs, y, r, height)]
 
 
-def closed_bridge(side: str, middle: int = 0) -> list[str]:
-    deck = "M5 9H232V24L60 43H5"
-    walls = "M33 43V117H232V24M60 43V117M204 27V117"
-    centers = {0: (), 1: (132,), 2: (122, 142)}[middle]
-    yellow = [i for x in centers for i in lamp(x, 44, "yellow")]
-    return [*lines(deck, walls), *water(60, 204, 117), *lamps((46.5, 218), side, 56), *yellow]
+def closed_bridge(
+    side: str,
+    middle: Iterable[float] = (),
+    top=9.0,
+    deck=43.0,
+    end=24.0,
+    bottom=117.0,
+    x0=33.0,
+    x1=60.0,
+    x2=204.0,
+    x3=232.0,
+    y=56.0,
+    step=21.0,
+    r=7.5,
+    lamp0=46.5,
+    lamp1=218.0,
+    over=44.0,
+    line=1.5,
+    **waves,
+) -> list[str]:
+    """A movable bridge that is closed; `middle` has the yellow lights under the deck."""
+    under = deck - (deck - end) * (x2 - x1) / (x3 - x1)
+    outline = f"M5 {n(top)}H{n(x3)}V{n(end)}L{n(x1)} {n(deck)}H5"
+    walls = f"M{n(x0)} {n(deck)}V{n(bottom)}H{n(x3)}V{n(end)}"
+    walls += f"M{n(x1)} {n(deck)}V{n(bottom)}M{n(x2)} {n(under)}V{n(bottom)}"
+    yellow = [i for x in middle for i in lamp(x, over, "yellow", r)]
+    sides = lamps((lamp0, lamp1), side, y, step, r)
+    return [*lines(outline, walls, width=line), *water(x1, x2, bottom, **waves), *sides, *yellow]
 
 
-def open_bridge(side: str) -> list[str]:
-    leaf = "M33 224L6 211L96 4L107 9L60 165"
-    walls = "M33 237V165H60V237M204 237V165H231V237zM33 237H204"
-    return [*lines(leaf, walls), *water(60, 204, 237), *lamps((46.5, 217.5), side, 182)]
+def open_bridge(
+    side: str,
+    y=182.0,
+    step=21.0,
+    r=7.5,
+    tip=(96.0, 4.0),
+    tip_end=(107.0, 9.0),
+    low=(6.0, 211.0),
+    root=224.0,
+    top=165.0,
+    bottom=237.0,
+    x0=33.0,
+    x1=60.0,
+    x2=204.0,
+    x3=231.0,
+    line=1.5,
+    **waves,
+) -> list[str]:
+    leaf = f"M{n(x0)} {n(root)}L{points([low])}L{points([tip])}L{points([tip_end])}"
+    leaf += f"L{n(x1)} {n(top)}"
+    walls = "".join(
+        f"M{n(a)} {n(bottom)}V{n(top)}H{n(b)}V{n(bottom)}" for a, b in ((x0, x1), (x2, x3))
+    )
+    walls += f"M{n(x0)} {n(bottom)}H{n(x3)}"
+    sides = lamps(((x0 + x1) / 2, (x2 + x3) / 2), side, y, step, r)
+    return [*lines(leaf, walls, width=line), *water(x1, x2, bottom, **waves), *sides]
 
 
-def weir(side: str, y=18.0) -> list[str]:
-    walls = "M4 4H44V76H4zM196 4H236V76H196zM44 76H196"
-    return [*lines(walls), *water(44, 196, 76), *lamps((24, 216), side, y, 26)]
+def weir(
+    side: str,
+    y=18.0,
+    step=26.0,
+    r=7.5,
+    top=4.0,
+    bottom=76.0,
+    wall=44.0,
+    lamp_x=24.0,
+    line=1.5,
+    **waves,
+) -> list[str]:
+    walls = f"M4 {n(top)}H{n(wall)}V{n(bottom)}H4zM{n(240 - wall)} {n(top)}H236V{n(bottom)}"
+    walls += f"H{n(240 - wall)}zM{n(wall)} {n(bottom)}H{n(240 - wall)}"
+    wet = water(wall, 240 - wall, bottom, **waves)
+    return [*lines(walls, width=line), *wet, *lamps((lamp_x, 240 - lamp_x), side, y, step, r)]
 
 
-def weir_bridge(*signs: str) -> list[str]:
-    walls = "M4 5H236M7 40H233V112H7zM48 40V112M192 40V112"
-    return [*lines(walls), *water(48, 192, 112), *signs]
+def weir_bridge(
+    sign: str,
+    xs,
+    y=22.5,
+    r=11.5,
+    height=27.0,
+    top=5.0,
+    deck=40.0,
+    bottom=112.0,
+    wall=48.0,
+    line=1.5,
+    left=4.0,
+    **waves,
+) -> list[str]:
+    walls = f"M{n(left)} {n(top)}H{n(240 - left)}M7 {n(deck)}H233V{n(bottom)}H7z"
+    walls += f"M{n(wall)} {n(deck)}V{n(bottom)}M{n(240 - wall)} {n(deck)}V{n(bottom)}"
+    wet = water(wall, 240 - wall, bottom, **waves)
+    return [*lines(walls, width=line), *wet, *bridge_signs(sign, xs, y, r, height)]
 
 
-def lock(side: str, y=25.0, step=21.0) -> list[str]:
-    walls = "M10 8H36V112H212V8H238"
-    return [*lines(walls), *water(36, 212, 112), *lamps((22, 226), side, y, step)]
+def lock(
+    side: str,
+    y=25.0,
+    step=21.0,
+    r=7.5,
+    x0=36.0,
+    x1=212.0,
+    top=8.0,
+    bottom=112.0,
+    lamp0=22.0,
+    lamp1=226.0,
+    left=10.0,
+    right=238.0,
+    line=1.5,
+    **waves,
+) -> list[str]:
+    walls = f"M{n(left)} {n(top)}H{n(x0)}V{n(bottom)}H{n(x1)}V{n(top)}H{n(right)}"
+    wet = water(x0, x1, bottom, **waves)
+    return [*lines(walls, width=line), *wet, *lamps((lamp0, lamp1), side, y, step, r)]
 
 
-def lock_with_bridge(side: str, y, middle=()) -> list[str]:
-    walls = "M36 45V152H212V31"
-    deck = "M8 10H228V29L36 45H8"
-    yellow = [i for x in middle for i in lamp(x, 46, "yellow")]
-    return [*lines(deck, walls), *water(36, 212, 152), *lamps((22, 226), side, y), *yellow]
+def lock_with_bridge(
+    side: str,
+    middle: Iterable[float] = (),
+    y=58.0,
+    step=21.0,
+    r=7.5,
+    x0=36.0,
+    x1=212.0,
+    top=10.0,
+    deck=45.0,
+    end=29.0,
+    right=228.0,
+    bottom=152.0,
+    lamp0=22.0,
+    lamp1=226.0,
+    over=46.0,
+    line=1.5,
+    **waves,
+) -> list[str]:
+    under = deck - (deck - end) * (x1 - x0) / (right - x0)
+    outline = f"M8 {n(top)}H{n(right)}V{n(end)}L{n(x0)} {n(deck)}H8"
+    walls = f"M{n(x0)} {n(deck)}V{n(bottom)}H{n(x1)}V{n(under)}"
+    yellow = [i for x in middle for i in lamp(x, over, "yellow", r)]
+    sides = lamps((lamp0, lamp1), side, y, step, r)
+    return [*lines(outline, walls, width=line), *water(x0, x1, bottom, **waves), *sides, *yellow]
 
 
-def lock_with_open_bridge(side: str) -> list[str]:
-    leaf = "M56 168L109 10L97 4L6 209L33 221L39 209"
-    walls = "M33 168H56V262H208V168H231"
-    return [*lines(leaf, walls), *water(56, 208, 262), *lamps((43, 221), side, 190)]
+def lock_with_open_bridge(
+    side: str,
+    y=190.0,
+    r=7.5,
+    x0=56.0,
+    x1=208.0,
+    top=168.0,
+    bottom=262.0,
+    lamp0=43.0,
+    lamp1=221.0,
+    tip=(109.0, 10.0),
+    tip_end=(97.0, 4.0),
+    low=(6.0, 209.0),
+    root=(33.0, 221.0),
+    hook=(39.0, 209.0),
+    line=1.5,
+    **waves,
+) -> list[str]:
+    leaf = f"M{n(x0)} {n(top)}L" + "L".join(points([q]) for q in (tip, tip_end, low, root, hook))
+    walls = f"M{n(x0 - 23)} {n(top)}H{n(x0)}V{n(bottom)}H{n(x1)}V{n(top)}H{n(x1 + 23)}"
+    wet = water(x0, x1, bottom, **waves)
+    return [*lines(leaf, walls, width=line), *wet, *lamps((lamp0, lamp1), side, y, 21, r)]
 
 
-def limits(color, inner: bool) -> list[str]:
-    """A.10 and D.2: two half colored diamonds and the distance between them."""
+def bridge_signs(kind: str, xs, y, r, height) -> list[str]:
+    """Signs on the deck: two half "red" or "green" diamonds, a "board" or "yellow" diamonds."""
+    if kind == "board":
+        return [i for x in xs for i in small_board(x - r, y - height / 2, 2 * r, height, "red")]
+    if kind == "yellow":
+        return [diamond(x, y, r, "yellow", width=1.5) for x in xs]
+    side = 1 if kind == "green" else -1
+    (a, b) = xs
+    return half_diamond(a, y, r, kind, side, "black") + half_diamond(b, y, r, kind, -side, "black")
+
+
+def limits(color, inner: bool, level: float, head: float, across: str, down: str) -> list[str]:
+    """A.10 and D.2: two half colored diamonds and the distance between them.
+
+    `level` is the height of the arrow and `head` the length of its heads; `across` and `down`
+    are the dashes of the lines.
+    """
     left = 1 if inner else -1
-    marks = "M32 67V113M208 67V113M34 113H206"
+    half = head / 2
+    heads = f"M{n(32 + head)} {n(level - half)}L32 {n(level)}L{n(32 + head)} {n(level + half)}"
+    heads += f"M{n(208 - head)} {n(level - half)}L208 {n(level)}L{n(208 - head)} {n(level + half)}"
+    dashes = ' stroke-dasharray="{}"'.format
     return [
         *half_diamond(32, 32, 30, color, left),
         *half_diamond(208, 32, 30, color, -left),
-        stroke(marks, "black", 1, ' stroke-dasharray="6 3"'),
-        stroke("M38 109L32 113L38 117M202 109L208 113L202 117", "black", 1),
+        stroke(f"M32 66.5V{n(level)}M208 66.5V{n(level)}", "black", 1, dashes(down)),
+        stroke(f"M36.5 {n(level)}H205", "black", 1, dashes(across)),
+        stroke(heads, "black", 1),
     ]
 
 
@@ -628,12 +852,13 @@ def reference_marks(color, inner: bool) -> list[str]:
 
 def between(sign: list[str], label: bool) -> list[str]:
     """Two signs with arrow plates that point at each other."""
-    pairs = [(101, 1), (147, 1), (187, 50), (147, 99), (101, 99)]
+    pairs = [(101, 1), (144, 1), (185, 50), (144, 99), (101, 99)]
     extra = ' stroke="@black" stroke-width="1"'
     items = [polygon(pairs, "white", extra), polygon(mirrored(pairs, 380), "white", extra)]
     if label:
-        for x in (133, 247):
-            items += text("2", x, 45, "black", height=17) + text("km", x, 72, "black", height=17)
+        for x in (133, 248):
+            items += text("2", x, 45, "black", height=12.5)
+            items += text("km", x, 64.5, "black", height=12.5)
     return [*sign, *at(280, 0, sign), *items]
 
 
@@ -666,11 +891,171 @@ def route_arrow(x, y, direction) -> str:
     return polygon(placed(symmetric(half), x, y, direction), "white")
 
 
-def pointed_board(ground, inner, letters, label, width, line=None) -> list[str]:
-    pairs = [(5, 5), (213, 5), (234, 30), (213, 55), (5, 55)]
-    edge = [frame(1, 1, 238, 58, line, 1)] if line else []
-    lettering = text(label, 108, 39.5, letters, width=width, tracking=3.5)
-    return [rect(0, 0, 240, 60, ground), *edge, polygon(pairs, inner), *lettering]
+def pointed_board(board, inner, letters, h, corner, tip, edges, lettering) -> list[str]:
+    """A board of 240 by `h` that points right. `edges` are the layers of its border."""
+    (margin, *layers) = edges
+    x, y = margin
+    pairs = [(x, y), (corner, y), (tip, h / 2), (corner, h - y), (x, h - y)]
+    border = [inset(240, h, distance, fill) for distance, fill in layers]
+    words = spread(*lettering, letters, 2.6)
+    return at(0, (60 - h) / 2, [rect(0, 0, 240, h, board), *border, polygon(pairs, inner), *words])
+
+
+LIGHTS = "light-configuration"
+
+# What differs per scene. The numbers were measured in the rasters with the scores as a guide.
+# fmt: off
+SCENES: dict[str, tuple] = {
+    "N139": (fixed_bridge, 120, "prohibition", {
+        "sign": "red", "xs": (49, 190), "r": 10.5, "top": 3, "deck": 36, "foot": 17,
+        "inner": 37, "head": 21, "neck": 34, "ground": 111, "left": 4, "half": 10,
+        "lead": 8, "rise": 1.5, "gap": 4,
+    }),
+    "N140": (fixed_bridge, 120, "recommendation", {
+        "sign": "green", "xs": (46.5, 191.5), "y": 20, "r": 11.5, "top": 0, "deck": 33,
+        "bottom": 95, "foot": 16, "inner": 36, "head": 20, "neck": 32.5, "left": 4,
+        "half": 10, "lead": 6, "rise": 1.5, "first": 2.5, "gap": 4,
+    }),
+    "N141": (fixed_bridge, 120, "prohibition", {
+        "sign": "board", "xs": (119,), "y": 22, "r": 17, "height": 24, "top": 5.5,
+        "deck": 38, "bottom": 100, "foot": 16, "inner": 36.5, "head": 20, "neck": 33,
+        "ground": 110.5, "left": 3.5, "half": 10.5, "lead": 1, "rise": 1.5, "first": 1.5,
+        "gap": 4,
+    }),
+    "N142": (fixed_bridge, 120, "recommendation", {
+        "sign": "yellow", "xs": (121,), "y": 18, "r": 10.5, "top": 0, "deck": 33,
+        "bottom": 97, "foot": 16, "inner": 37, "head": 20, "neck": 33, "left": 3,
+        "half": 11, "lead": 10, "up": -1, "rise": 1.5, "first": 1.5, "gap": 4,
+    }),
+    "N143": (fixed_bridge, 120, "recommendation", {
+        "sign": "yellow", "xs": (106, 134), "y": 18, "top": 0, "deck": 34, "bottom": 100,
+        "foot": 14, "inner": 34, "head": 18, "neck": 31, "left": 0, "half": 8, "lead": 8,
+        "up": -1, "rise": 1.5, "first": 2.5, "gap": 4,
+    }),
+    "N144": (closed_bridge, 120, LIGHTS, {
+        "side": "red", "middle": (), "top": 11, "end": 24, "bottom": 112, "x0": 34,
+        "x2": 200, "x3": 226, "lamp1": 213, "line": 2.5, "half": 17, "lead": 10.5,
+        "rise": 3, "first": 3.5, "width": 2,
+    }),
+    "N145": (closed_bridge, 120, LIGHTS, {
+        "side": "red", "middle": (133,), "top": 12, "deck": 44, "end": 26, "bottom": 115,
+        "x0": 36, "x1": 62, "x3": 231, "y": 57, "r": 8.5, "lamp0": 49.5, "over": 49,
+        "line": 2.5, "half": 16.5, "lead": 1, "rise": 3.5, "first": 3.5,
+    }),
+    "N146": (closed_bridge, 120, LIGHTS, {
+        "side": "red", "middle": (121, 142.5), "top": 11.5, "deck": 44.5, "end": 24,
+        "bottom": 113, "x0": 36.5, "x1": 62.5, "x2": 203, "x3": 230, "y": 57, "r": 8,
+        "lamp0": 49, "lamp1": 216.5, "over": 46, "line": 2, "half": 17, "lead": 6.5,
+        "up": 1, "rise": 3, "first": 2.5, "width": 2,
+    }),
+    "N147": (closed_bridge, 120, LIGHTS, {
+        "side": "red green", "middle": (), "top": 11, "deck": 43, "end": 24, "bottom": 113,
+        "x0": 36, "x1": 62, "x3": 231, "y": 56, "step": 19, "lamp0": 48.5, "lamp1": 217,
+        "line": 2.5, "half": 17, "lead": 13, "rise": 3, "first": 2.5, "width": 2,
+    }),
+    "N150": (closed_bridge, 120, LIGHTS, {
+        "side": "red red", "middle": (), "top": 12, "deck": 44, "end": 26, "bottom": 114,
+        "x0": 37, "x1": 62, "x2": 203, "x3": 229, "y": 57, "step": 24, "lamp0": 49.5,
+        "lamp1": 216, "line": 2.5, "half": 17, "lead": 7.5, "up": -1, "rise": 3,
+        "first": 2.5, "width": 2,
+    }),
+    "N151": (closed_bridge, 120, LIGHTS, {
+        "side": "red red", "middle": (132,), "top": 10.5, "deck": 42.5, "end": 23.5,
+        "bottom": 113, "x0": 37, "x1": 63, "x2": 202.5, "x3": 228.5, "step": 22.5, "r": 8,
+        "lamp0": 49.5, "lamp1": 215, "over": 43, "line": 2, "half": 17.5, "lead": 16.5,
+        "up": -1, "rise": 2.5, "first": 2.5,
+    }),
+    "N152": (closed_bridge, 120, LIGHTS, {
+        "side": "red red", "middle": (122, 144), "deck": 42, "end": 23, "bottom": 115.5,
+        "x0": 36.5, "x1": 62.5, "x3": 231, "y": 57, "step": 22, "r": 8.5, "lamp0": 48.5,
+        "lamp1": 216.5, "line": 2.5, "half": 17, "lead": 6, "rise": 3.5, "first": 2.5,
+        "gap": 6.5,
+    }),
+    "N148": (open_bridge, 250, LIGHTS, {
+        "side": "green", "y": 185, "tip": (97, 3), "tip_end": (109, 16), "low": (4, 213),
+        "root": 225, "top": 168, "x0": 34, "x1": 61, "x2": 203, "line": 2.5, "up": -1,
+        "rise": 5.5, "first": 3.5,
+    }),
+    "N149": (open_bridge, 250, LIGHTS, {
+        "side": "red flicker", "y": 178, "step": 20, "r": 8.5, "tip": (101, 0),
+        "tip_end": (113, 6), "low": (6, 212), "root": 226, "top": 168, "x0": 35, "x1": 62,
+        "x2": 205, "x3": 232, "line": 2.5, "half": 18, "lead": 13.5, "rise": 3,
+        "first": 3.5, "width": 2,
+    }),
+    "N153": (open_bridge, 250, LIGHTS, {
+        "side": "green green", "y": 181, "step": 19, "tip": (94, 7), "tip_end": (105, 18),
+        "low": (4, 213), "root": 225, "top": 169, "x0": 33, "x1": 59, "x2": 203, "x3": 229,
+        "line": 2.5, "up": -1, "rise": 2.5,
+    }),
+    "N154": (weir, 80, LIGHTS, {
+        "side": "red red", "y": 17.5, "step": 26.5, "r": 6, "top": 5, "wall": 45,
+        "lamp_x": 25.5, "line": 2, "half": 13.5, "lead": 13.5, "rise": 2, "first": 2.5,
+        "gap": 5,
+    }),
+    "N155": (weir, 80, LIGHTS, {
+        "side": "red", "y": 20, "r": 6, "top": 7.5, "wall": 45, "lamp_x": 25.5, "line": 2,
+        "half": 13, "lead": 10.5, "rise": 3, "first": 2.5, "gap": 5,
+    }),
+    "N156": (weir, 80, LIGHTS, {
+        "side": "green", "y": 30, "r": 6, "top": 5.5, "bottom": 74.5, "wall": 45,
+        "lamp_x": 25, "half": 12.5, "lead": 12.5, "rise": 3.5, "first": 2.5, "gap": 5,
+    }),
+    "N157": (weir_bridge, 120, "prohibition", {
+        "sign": "board", "xs": (120,), "y": 23.5, "r": 19, "height": 29, "top": 6,
+        "deck": 41, "bottom": 111, "wall": 47, "left": 7, "half": 6, "lead": 3, "rise": 1.5,
+        "first": 1.5, "gap": 5,
+    }),
+    "N158": (weir_bridge, 120, "recommendation", {
+        "sign": "yellow", "xs": (120.5,), "y": 23.5, "r": 12.5, "top": 7.5, "deck": 42,
+        "wall": 47.5, "left": 8, "half": 13, "lead": 10.5, "up": -1, "rise": 2.5,
+        "first": 2.5, "gap": 5,
+    }),
+    "N159": (weir_bridge, 120, "recommendation", {
+        "sign": "yellow", "xs": (104, 137), "y": 23.5, "r": 13.5, "top": 5.5, "deck": 41.5,
+        "left": 5, "half": 12.5, "lead": 12.5, "up": -1, "gap": 5,
+    }),
+    "N160": (lock, 120, LIGHTS, {
+        "side": "red", "y": 31, "step": 21, "r": 8, "x0": 41, "x1": 204, "top": 16,
+        "bottom": 109, "lamp0": 27.5, "lamp1": 219, "left": 19, "right": 228, "line": 2.5,
+        "half": 16, "lead": 15, "up": -1, "rise": 3, "first": 3, "width": 2,
+    }),
+    "N161": (lock, 120, LIGHTS, {
+        "side": "red green", "y": 29.5, "step": 19, "r": 8, "x0": 37.5, "x1": 205.5,
+        "top": 16, "lamp0": 22.5, "lamp1": 222, "left": 12, "right": 231, "line": 2.5,
+        "half": 17, "lead": 3, "rise": 3.5, "first": 3.5, "width": 2,
+    }),
+    "N162": (lock, 120, LIGHTS, {
+        "side": "green", "y": 43, "step": 21, "r": 8, "x0": 42, "x1": 203, "top": 13,
+        "bottom": 110, "lamp0": 28.5, "lamp1": 217, "left": 18, "right": 230, "line": 2.5,
+        "half": 18, "lead": 14, "up": -1, "rise": 3, "first": 4, "width": 1,
+    }),
+    "N163": (lock, 120, LIGHTS, {
+        "side": "red red", "y": 38, "step": 24, "r": 8, "x0": 39, "x1": 208, "top": 11,
+        "bottom": 107, "lamp0": 24, "lamp1": 224, "left": 15, "right": 233, "line": 2.5,
+        "lead": 14.5, "up": -1, "rise": 3, "first": 4,
+    }),
+    "N164": (lock, 120, LIGHTS, {
+        "side": "green green", "y": 23.5, "step": 18.5, "r": 8, "x0": 40, "x1": 207,
+        "bottom": 103.5, "lamp0": 25.5, "lamp1": 222.5, "left": 16, "right": 231.5,
+        "line": 2, "half": 9, "lead": 4.5, "up": -1, "rise": 1, "first": 3, "width": 1,
+    }),
+    "N165": (lock_with_bridge, 160, LIGHTS, {
+        "side": "red green", "y": 58, "step": 18, "r": 8, "x0": 38, "x1": 205.5, "top": 12,
+        "end": 28.5, "right": 221.5, "bottom": 149, "lamp0": 24.5, "lamp1": 221, "line": 2,
+        "half": 18, "lead": 14, "up": -1, "rise": 4, "first": 3, "width": 1,
+    }),
+    "N166": (lock_with_bridge, 160, LIGHTS, {
+        "side": "green", "middle": (108, 127), "y": 74, "r": 8, "x0": 40, "x1": 202.5,
+        "top": 10, "deck": 42, "end": 26.5, "right": 218.5, "bottom": 145, "lamp0": 26,
+        "lamp1": 217, "over": 44.5, "line": 2, "half": 8, "lead": 1.5, "up": -1, "rise": 2,
+        "first": 3.5, "width": 1,
+    }),
+    "N167": (lock_with_open_bridge, 270, LIGHTS, {
+        "side": "green", "bottom": 260, "tip": (107, 14), "tip_end": (93, 4),
+        "low": (6, 205), "root": (29, 221), "hook": (39, 203), "half": 16, "lead": 16,
+    }),
+}
+# fmt: on
 
 
 # --- The figures ------------------------------------------------------------------------------
@@ -685,7 +1070,9 @@ class Drawing:
     text: str | None = None
     notes: str | None = None
     crop: tuple[float, float, float, float] | None = None
-    """For a part: x0, y0, x1, y1 as fractions of the source raster."""
+    """Where it is in the source raster: x0, y0, x1, y1 as fractions. Default: everywhere."""
+    ignore: list[dict[str, int]] = field(default_factory=list)
+    """Areas of the raster, in pixels, that do not belong to the figure."""
     parts: list[Drawing] = field(default_factory=list)
 
     def svg(self, title: str, desc: str, colors: dict[str, str]) -> str:
@@ -708,14 +1095,13 @@ def composite(size, *placed_parts: tuple[float, float, Drawing], extra=(), **kwa
     return Drawing(size, items, parts=[part for _, _, part in placed_parts], **kwargs)
 
 
-def of(x, y, label="of") -> list[str]:
-    return text(label, x, y, "black", height=14, weight=1.5)
+def of(x, y, height=11.0) -> list[str]:
+    return text("of", x, y, "black", height=height, weight=1.5)
 
 
 SQUARE, PORTRAIT, LANDSCAPE = (100, 100), (100, 150), (150, 100)
 SINGLE, DOUBLE, WIDE = (50, 50), (50, 100), (100, 50)
 SCENE, FLAG = (240, 120), (120, 80)
-LIGHTS = "light-configuration"
 OVERPRINT = "In de bron schijnt de rode baan door het zwarte symbool heen; dat is een drukeffect."
 
 
@@ -729,24 +1115,36 @@ def _signs() -> dict[str, Drawing]:
 
     # A: prohibitions
     fig["A01"] = Drawing(LANDSCAPE, striped_board(150, 100, "red"))
-    one = Drawing(SINGLE, box(50, 50, light(25, 25, "red")), LIGHTS, crop=(0, 0, 0.4, 1))
-    two = Drawing(
-        DOUBLE,
-        box(50, 100, light(25, 27, "red"), light(25, 73, "red")),
-        LIGHTS,
-        crop=(0.65, 0, 1, 1),
+    one = Drawing(
+        SINGLE, at(0, 1, box(50, 48, light(23, 21.5, "red", 16))), LIGHTS, crop=(0, 0, 0.4, 1)
     )
-    fig["N002"] = composite(
-        (240, 100), (10, 25, one), (180, 0, two), extra=of(120, 56), category=LIGHTS, text="of"
+    pair = box(50, 90, light(25.5, 21, "red", 16), light(25.5, 64, "red", 16))
+    two = Drawing(DOUBLE, at(0, 5, pair), LIGHTS, crop=(0.65, 0, 1, 1))
+    fig["N002"] = Drawing(
+        (240, 100),
+        [
+            *scaled(45, 30.5, 0.72, one.items),
+            *scaled(159, 14, 0.72, two.items),
+            *of(118, 54.5, height=11),
+        ],
+        LIGHTS,
+        "of",
+        parts=[one, two],
+    )
+    footnote = "De verwijzing naar een voetnoot in de bron is weggelaten."
+    mark = [{"x": 449, "y": 25, "width": 37, "height": 37}]
+    pennants = Drawing(
+        (80, 100), flag_part(True), "day-mark", None, footnote, (0.58, 0, 1, 1), mark
     )
     fig["N003"] = composite(
         (240, 100),
-        (0, 0, Drawing((80, 100), flag_part(), "day-mark", crop=(0, 0, 0.42, 1))),
-        (160, 0, Drawing((80, 100), flag_part(True), "day-mark", crop=(0.58, 0, 0.98, 1))),
-        extra=of(120, 56),
+        (23, 0, Drawing((80, 100), flag_part(), "day-mark", crop=(0, 0, 0.42, 1))),
+        (141, 0, pennants),
+        extra=of(126, 54, height=10.5),
         category="day-mark",
         text="of",
-        notes="De verwijzing naar een voetnoot in de bron is weggelaten.",
+        notes=footnote,
+        ignore=mark,
     )
     bar = "M4 40A47 47 0 0 0 4 60H96A47 47 0 0 0 96 40z"
     square("A01a", [circle(50, 50, 50, "red"), path(bar, w)])
@@ -756,8 +1154,10 @@ def _signs() -> dict[str, Drawing]:
     fig["A03"] = Drawing(PORTRAIT, red_sign(100, 150, *convoys, **no))
     arrows = [arrow(34, 129.5, 109, k, "down"), arrow(65, 20.5, 109, k)]
     fig["A04"] = Drawing(PORTRAIT, red_sign(100, 150, *arrows, **no), notes=OVERPRINT)
-    convoys = [polygon(placed(CONVOY_ARROW, *a), k) for a in ((34, 126, "down"), (67, 24, "up"))]
-    fig["A04_01"] = Drawing(PORTRAIT, red_sign(100, 150, *convoys, **no))
+    down, up = placed(convoy_arrow(51), 34, 126, "down"), placed(convoy_arrow(59), 68.5, 22)
+    slash = stroke("M5.5 0L100 151", "red", 10)
+    convoys = [slash, polygon(down, k), polygon(up, k)]
+    fig["A04_01"] = Drawing(PORTRAIT, red_sign(100, 150, *convoys, border=12))
     square("A05", red_sign(100, 100, parking(k), **no), text="P", notes=OVERPRINT)
     digits = text("20", 50.5, 69, k, width=67, tracking=2.5)
     square("A05_01", red_sign(100, 100, *digits, **no), text="20", notes=OVERPRINT)
@@ -766,26 +1166,30 @@ def _signs() -> dict[str, Drawing]:
     square("A07", red_sign(100, 100, *at(0, -1, [bollard(k)]), **no), notes=OVERPRINT)
     turn = group(turning(k), "translate(4.5 2.5) scale(0.91)")
     square("A08", red_sign(100, 100, *turn, **no), notes=OVERPRINT)
-    waves = "M13 44C28 44 30 32 50 32S72 44 87 44M13 67C28 67 30 55 50 55S72 67 87 67"
+    waves = "M12.5 44C28 44 33 32 50.5 32S73 44 88.5 44M12.5 73C28 73 33 61 50.5 61S73 73 88.5 73"
     wash = Drawing(
         SQUARE,
-        red_sign(100, 100, stroke(waves, k, 10), **no),
+        red_sign(100, 100, stroke(waves, k, 12), **no),
         notes=OVERPRINT,
         crop=(0, 0, 0.6, 1),
     )
-    pair = box(50, 100, light(25, 25, "red"), white_light(25, 75))
+    pair = at(
+        7,
+        0,
+        box(36, 100, light(18.5, 18.5, "red", 12), light(18.5, 82.5, "white", 11, 1.5), line=1),
+    )
     fig["A09"] = composite(
         (240, 100),
-        (0, 0, wash),
-        (190, 0, Drawing(DOUBLE, pair, LIGHTS, crop=(0.75, 0, 1, 1))),
-        extra=of(145, 56),
+        (28, 0, wash),
+        (164, 0, Drawing(DOUBLE, pair, LIGHTS, crop=(0.75, 0, 1, 1))),
+        extra=of(152.5, 52.5),
         text="of",
     )
-    fig["A10"] = Drawing(SCENE, limits("red", inner=False))
-    pair = box(50, 100, light(25, 27, "red"), light(25, 73, "green"))
-    fig["A11"] = Drawing(DOUBLE, pair, LIGHTS)
-    pair = box(50, 100, light(25, 27, "red"), *flicker(25, 73, "green"))
-    fig["A11_01"] = Drawing(DOUBLE, pair, LIGHTS)
+    fig["A10"] = Drawing(SCENE, limits("red", False, 113, 11, "11.5 10", "7 4"))
+    pair = box(50, 87, light(27.5, 20.5, "red", 16), light(28, 64, "green", 16))
+    fig["A11"] = Drawing(DOUBLE, at(0, 6.5, pair), LIGHTS)
+    pair = box(48, 100, light(25.5, 21, "red", 16), *flicker(24, 76, "green", 16))
+    fig["A11_01"] = Drawing(DOUBLE, at(1, 0, pair), LIGHTS)
     square("A12", red_sign(100, 100, *propeller(k), **no), notes=OVERPRINT)
     sport = text("sport", 50, 57, k, width=68, tracking=4)
     square("A13", red_sign(100, 100, *sport, **no), text="sport", notes=OVERPRINT)
@@ -811,12 +1215,12 @@ def _signs() -> dict[str, Drawing]:
     square("B06", red_sign(100, 100, *seven), text="7")
     square("B07", red_sign(100, 100, circle(50, 50, 25.5, k)))
     square("B08", red_sign(100, 100, standing))
-    through = rect(10, 37, 80, 26, k)
-    square("B09a", red_sign(100, 100, through, rect(41.5, 50, 17, 40, k)))
-    square("B09b", red_sign(100, 100, through, rect(41.5, 10, 17, 80, k)))
-    pair = box(50, 100, *flicker(25, 27, "yellow"), *flicker(25, 73, "yellow"))
-    fig["B10"] = Drawing(DOUBLE, pair, LIGHTS)
-    vhf = red_sign(100, 100, *text("VHF", 52, 60, k, width=62, tracking=4))
+    through = rect(10.5, 37, 79, 26, k)
+    square("B09a", red_sign(100, 100, through, rect(41.5, 50, 17, 39.5, k)))
+    square("B09b", red_sign(100, 100, through, rect(41.5, 10.5, 17, 79, k)))
+    pair = [i for y in (24, 64.5) for i in flicker(24.5, y, "yellow", start=0)]
+    fig["B10"] = Drawing(DOUBLE, at(0, 6, box(50, 88, *pair)), LIGHTS)
+    vhf = red_sign(100, 100, *text("VHF", 50, 60, k, width=62, tracking=4))
     square("B11a", vhf, text="VHF")
     channel = text("VHF", 50, 42, k, width=62, tracking=4) + text(
         "11", 49, 76, k, height=21, tracking=5
@@ -830,7 +1234,7 @@ def _signs() -> dict[str, Drawing]:
             Drawing(SQUARE, items, text=label, crop=(i / 2, 0, (i + 1) / 2, 1))
             for i, (items, label) in enumerate(pair_of)
         )
-        fig[name] = composite((220, 100), (0, 0, a), (120, 0, b), text=b.text)
+        fig[name] = composite((220, 100), (2.5, 0, a), (117.5, 0, b), text=b.text)
 
     depth = polygon([(50, 63), (74.5, 88), (25.5, 88)], k)
     height = polygon([(25.5, 12), (74.5, 12), (50, 37)], k)
@@ -857,33 +1261,46 @@ def _signs() -> dict[str, Drawing]:
     square("C05", red_sign(100, 100, point, *distance), text="12")
 
     # D: recommendations
-    def one_light(x, y):
-        return light(x, y, "yellow", 12)
+    def boards(name, size, diamonds, lights, placing, letters):
+        """Diamonds "of" lights. `placing` puts the two parts in the composite."""
+        a = Drawing(size, [diamond(*c, 24, "yellow") for c in diamonds], crop=(0, 0, 0.53, 1))
+        b = Drawing(size, [light(*c, "yellow", 12) for c in lights], LIGHTS, crop=(0.7, 0, 1, 1))
+        items = [
+            i for put, part in zip(placing, (a, b), strict=True) for i in scaled(*put, part.items)
+        ]
+        fig[name] = Drawing((240, 100), items + of(*letters), text="of", parts=[a, b])
 
-    def boards(name, x, y, size, centers):
-        crops = ((0, 0, 0.53, 1), (0.7, 0, 1, 1))
-        a = Drawing(size, [diamond(*c, 23.5, "yellow") for c in centers], crop=crops[0])
-        b = Drawing(size, [one_light(*c) for c in centers], LIGHTS, crop=crops[1])
-        left, right = 60 - size[0] / 2, 190 - size[0] / 2
-        fig[name] = composite((240, 100), (left, y, a), (right, y, b), extra=of(x, 56), text="of")
-
-    boards("D01a", 130, 25, SINGLE, [(25, 25)])
-    boards("D01b", 125, 25, WIDE, [(25, 25), (75, 25)])
-    boards("N054", 130, 0, DOUBLE, [(25, 25), (25, 75)])
-    fig["D02"] = Drawing(SCENE, limits("green", inner=True))
+    center = [(25, 25)]
+    boards("D01a", SINGLE, center, center, [(9, 15, 1.4), (187, 21, 1.16)], (145.5, 49.5, 11))
+    apart = [(34, 25), (66, 25)]
+    wide = [(24.5, 25), (75.5, 25)]
+    boards("D01b", WIDE, wide, apart, [(2, 19, 1.24), (159, 20, 1)], (151.5, 49, 9.5))
+    tall_pair = [(25, 24.5), (25, 75.5)], [(25, 36), (25, 64)]
+    boards("N054", DOUBLE, *tall_pair, [(42.5, 0, 1), (165, 10, 0.85)], (139, 51, 7.5))
+    fig["D02"] = Drawing(SCENE, limits("green", True, 116, 13, "11 4.5", "8.5 4"))
     pointer = symmetric([(0, 0), (21, 27.5), (21, 35), (6.5, 30.5), (6.5, 116.5)])
     white_arrow = polygon(placed(pointer, 133, 50, "right"), w)
     fig["D03a"] = Drawing(LANDSCAPE, blue_sign(white_arrow, w=150))
     fig["D03b"] = Drawing(PORTRAIT, blue_sign(polygon(placed(pointer, 50, 17), w), h=150))
-    fig["D03c"] = Drawing(WIDE, box(100, 50, white_light(25, 25), *isophase(75, 25)), LIGHTS)
+    fig["D03c"] = Drawing(WIDE, box(100, 50, white_light(23.5, 24.5), *isophase(76.5, 25)), LIGHTS)
 
     # E: information
     board = Drawing(LANDSCAPE, striped_board(150, 100, "green", True), crop=(0, 0, 1, 0.56))
-    one = Drawing(SINGLE, box(50, 50, light(25, 25, "green")), LIGHTS, crop=(0, 0.58, 0.4, 1))
-    pair = box(50, 100, light(25, 27, "green"), light(25, 73, "green"))
-    two = Drawing(DOUBLE, pair, LIGHTS, crop=(0.63, 0.58, 1, 1))
-    fig["E01"] = composite(
-        (150, 210), (0, 0, board), (5, 135, one), (95, 110, two), extra=of(75, 166), text="of"
+    one = Drawing(
+        SINGLE, box(50, 50, light(24, 26.5, "green", 16.5)), LIGHTS, crop=(0, 0.58, 0.4, 1)
+    )
+    pair = box(50, 90, light(23, 25, "green", 16), light(24.5, 67.5, "green", 16))
+    two = Drawing(DOUBLE, at(0, 5, pair), LIGHTS, crop=(0.63, 0.58, 1, 1))
+    fig["E01"] = Drawing(
+        (150, 175),
+        [
+            *board.items,
+            *scaled(20, 123, 0.7, one.items),
+            *scaled(99.5, 106.5, 0.7, two.items),
+            *of(77, 145.5),
+        ],
+        text="of",
+        parts=[board, one, two],
     )
     square("E02", blue_sign(lightning(w)))
     gate = "M1 25.5H22V37.5H78V25.5H99V82.5H1z"
@@ -915,7 +1332,7 @@ def _signs() -> dict[str, Drawing]:
     square("E05_14", berth("diamond", [34.5, 53.5]))
     square("E05_15", berth("diamond", [31.5, 46, 60.5], **small))
     square("E06", blue_sign(*anchor(w, "blue")))
-    square("E06_01", blue_sign(*spud_barge(w)))
+    square("E06_01", blue_sign(*spud_barge(w), edge=k))
     square("E07", blue_sign(bollard(w)))
     square("E07_01", blue_sign(*crane_and_car(w, "blue")))
     square("E08", blue_sign(*turning(w)))
@@ -932,12 +1349,15 @@ def _signs() -> dict[str, Drawing]:
 
     fig["E11"] = composite(
         (220, 150),
-        (0, 0, ending(100, 150, 7, 10.5, (0, 0, 0.5, 1))),
-        (120, 25, ending(100, 100, 8, 8, (0.5, 0, 1, 1))),
+        (2.5, 0, ending(100, 150, 7, 10.5, (0, 0, 0.5, 1))),
+        (117.5, 25, ending(100, 100, 8, 8, (0.5, 0, 1, 1))),
     )
-    fig["E12a"] = Drawing(WIDE, box(100, 50, white_light(25, 25), white_light(75, 25)), LIGHTS)
-    fig["E12b"] = Drawing(WIDE, box(100, 50, *isophase(25, 25), *isophase(75, 25)), LIGHTS)
-    fig["E12_01"] = Drawing(SINGLE, box(50, 50, *flicker(25, 25, "yellow")), LIGHTS)
+    rings = [light(x, 20, "white", 12.5, 1.5) for x in (24, 75.5)]
+    fig["E12a"] = Drawing(WIDE, at(0, 5, box(100, 40, *rings)), LIGHTS)
+    pair = [*isophase(24.5, 20, 13), *isophase(76, 20, 13)]
+    fig["E12b"] = Drawing(WIDE, at(0, 5, box(100, 40, *pair)), LIGHTS)
+    single = box(48, 50, *flicker(24, 25.5, "yellow", start=0))
+    fig["E12_01"] = Drawing(SINGLE, at(1, 0, single), LIGHTS)
     square("E13", blue_sign(tap(w)))
     square("E14", blue_sign(telephone(w)))
     square("E15", blue_sign(*propeller(w)))
@@ -988,32 +1408,27 @@ def _signs() -> dict[str, Drawing]:
     with_plate("N125", plated, red_sign(100, 100, circle(50, 50, 25.5, k)), long_blast, "mandatory")
     less = text("1,80", 50, 119.5, k, height=14)
     with_plate("N126", plated, red_sign(100, 100, height), less, "restriction", "1,80")
+    height_220 = spread("220", 6, 94, 129, 27, w, 2.6)
+    warning = red_sign(100, 95, polygon([(50, 52), (74.5, 76.5), (25.5, 76.5)], k))
     fig["N127"] = Drawing(
         tall,
-        [
-            *red_sign(100, 100, polygon([(50, 55), (74.5, 80), (25.5, 80)], k)),
-            rect(0, 101, 100, 39, k),
-            *text("220", 50, 134, w, width=84),
-        ],
+        at(0, 1, [*warning, rect(0, 96, 100, 42, k), *height_220]),
         "restriction",
         "220",
     )
-    rules = text("regeling", 50, 115, k, width=58, tracking=2.5) + text(
-        "scheepvaart", 50, 131, k, width=88, tracking=2.5
-    )
-    with_plate(
-        "N128", tall, red_sign(100, 100, standing), rules, "mandatory", "regeling scheepvaart"
-    )
+    rules = spread("regeling", 21, 80, 112.5, 10, k) + spread("scheepvaart", 6, 94.5, 126, 10, k)
+    control = [*red_sign(100, 98, *at(0, -1, [standing])), *plate(98, 100, 36, *rules)]
+    fig["N128"] = Drawing(tall, at(0, 3, control), "mandatory", "regeling scheepvaart")
     volts = text("400 V~", 50, 118, k, width=48)
-    with_plate("N129", plated, blue_sign(*plug(w)), volts, "information", "400 V~")
+    with_plate("N129", plated, blue_sign(*plug(w), edge=k), volts, "information", "400 V~")
     small_propeller = group(propeller(k), "translate(57.5 102.5) scale(0.35)")
     fig["N130"] = Drawing(
-        (150, 140), red_sign(150, 100, right) + plate(100, 150, 40, *small_propeller), "mandatory"
+        (150, 150), red_sign(150, 100, right) + plate(100, 150, 38, *small_propeller), "mandatory"
     )
     fig["N131"] = Drawing(
-        (150, 140),
-        blue_sign(white_arrow, w=150)
-        + plate(100, 150, 40, *text("sport", 75, 127, k, width=92, tracking=2.5)),
+        (150, 150),
+        blue_sign(white_arrow, w=150, edge=k)
+        + plate(100, 150, 50, *text("sport", 75, 132, k, width=118, tracking=4)),
         "recommendation",
         "sport",
     )
@@ -1022,54 +1437,13 @@ def _signs() -> dict[str, Drawing]:
     for name, color in (("N132", "red"), ("N134", "green"), ("N136", "yellow")):
         fig[name] = Drawing(SINGLE, [light(25, 25, color, 20, 3)], LIGHTS)
     fig["N138"] = Drawing(SINGLE, flicker(25, 25, "green", 21.5), LIGHTS)
-    fig["N133"] = Drawing((75, 50), small_board(4.5, 4, 66, 42, "red", line=3), "prohibition")
+    fig["N133"] = Drawing((75, 50), small_board(7.5, 2.5, 60, 45, "red", line=3), "prohibition")
     fig["N135"] = Drawing((75, 50), small_board(4.5, 4, 66, 42, "green", True, 3), "information")
     fig["N137"] = Drawing(SINGLE, [diamond(25, 25, 21, "yellow", width=3)], "recommendation")
 
     # Signs on bridges, weirs and locks
-    def scene(name, size, items, category=LIGHTS):
-        fig[name] = Drawing(size, items, category)
-
-    def on_bridge(color, inner):
-        left = 1 if inner else -1
-        return half_diamond(50, 21, 11.5, color, left, "black") + half_diamond(
-            190, 21, 11.5, color, -left, "black"
-        )
-
-    def yellow(*xs, y=21):
-        return [diamond(x, y, 11.5, "yellow") for x in xs]
-
-    scene("N139", SCENE, fixed_bridge(*on_bridge("red", False)), "prohibition")
-    scene("N140", SCENE, fixed_bridge(*on_bridge("green", True)), "recommendation")
-    scene("N141", SCENE, fixed_bridge(*small_board(104, 9, 32, 24, "red")), "prohibition")
-    scene("N142", SCENE, fixed_bridge(*yellow(120)), "recommendation")
-    scene("N143", SCENE, fixed_bridge(*yellow(106, 134)), "recommendation")
-    for name, side, middle in (
-        ("N144", "red", 0),
-        ("N145", "red", 1),
-        ("N146", "red", 2),
-        ("N147", "red green", 0),
-        ("N150", "red red", 0),
-        ("N151", "red red", 1),
-        ("N152", "red red", 2),
-    ):
-        scene(name, SCENE, closed_bridge(side, middle))
-    for name, side in (("N148", "green"), ("N149", "red flicker"), ("N153", "green green")):
-        scene(name, (240, 250), open_bridge(side))
-    scene("N154", (240, 80), weir("red red"))
-    scene("N155", (240, 80), weir("red"))
-    scene("N156", (240, 80), weir("green", 29))
-    scene("N157", SCENE, weir_bridge(*small_board(100, 9, 40, 27, "red")), "prohibition")
-    scene("N158", SCENE, weir_bridge(*yellow(120, y=22.5)), "recommendation")
-    scene("N159", SCENE, weir_bridge(*yellow(104, 136, y=22.5)), "recommendation")
-    scene("N160", SCENE, lock("red"))
-    scene("N161", SCENE, lock("red green"))
-    scene("N162", SCENE, lock("green", 40))
-    scene("N163", SCENE, lock("red red", 38, 25))
-    scene("N164", SCENE, lock("green green"))
-    scene("N165", (240, 160), lock_with_bridge("red green", 58))
-    scene("N166", (240, 160), lock_with_bridge("green", 77, (108, 129)))
-    scene("N167", (240, 270), lock_with_open_bridge("green"))
+    for name, (draw, height, category, arguments) in SCENES.items():
+        fig[name] = Drawing((240, height), draw(**arguments), category)
 
     # Height scales and height boards
     fig["N168"] = Drawing((100, 250), height_scale(), "information", "7 8 9 10 11")
@@ -1095,9 +1469,9 @@ def _signs() -> dict[str, Drawing]:
     height_board("N174", [(50, 66), (75, 91), (25, 91)], "2,40", 43, 80)
 
     # H: other signs
-    board = [frame(0, 0, 120, 90, k, 2, w), *text("20", 60, 70, k, width=86, tracking=2.5)]
+    board = [*box(120, 90), *text("20", 60, 70, k, width=86, tracking=2.5)]
     fig["H01a"] = Drawing((120, 90), board, text="20")
-    board = [frame(0, 0, 60, 100, k, 2, w), *text("4", 30, 57, k, width=36)]
+    board = [*box(60, 100), *text("4", 30, 57, k, width=36)]
     fig["H01b"] = Drawing((60, 100), board, text="4")
 
     def route(*items: str) -> list[str]:
@@ -1131,49 +1505,59 @@ def _signs() -> dict[str, Drawing]:
         "information",
         "'s-Hertogenbosch Rietveldhaven",
     )
-    for name, colors, label, width in (
-        ("N178", (w, "green", w), "Eindhoven", 182),
-        ("N180", (k, w, k), "Rietveldhaven", 192),
-        ("N181", (k, "orange", k), "Amsterdam", 180),
+    white_line = [(1.5, w)]
+    for name, *board in (
+        ("N178", "green", "green", w, 57, 211, 233, [(7, 6.5), *white_line])
+        + (("Eindhoven", 18.5, 199.5, 40.5, 23.5),),
+        ("N180", k, w, k, 43, 221, 236, [(3.5, 3.5)], ("Rietveldhaven", 12, 210, 30, 18.5)),
+        ("N181", k, "orange", k, 56, 212, 232, [(7, 8), *white_line, (3.5, k)])
+        + (("Amsterdam", 17.5, 201.5, 39.5, 22.5),),
     ):
-        line = {"N178": "green", "N181": w}.get(name)
-        items = pointed_board(*colors, label, width, line)
-        fig[name] = Drawing((240, 60), items, "information", label)
+        fig[name] = Drawing((240, 60), pointed_board(*board), "information", board[-1][0])
     fig["N182"] = Drawing(
         (240, 35),
         [
             rect(0, 0, 240, 35, w),
-            frame(1, 1, 238, 33, "blue", 1.5),
-            *text("Beneden-Merwede", 120, 24, "blue", width=208, tracking=3.5),
+            rect(0, 2, 240, 31, "blue"),
+            rect(1.5, 3.5, 237, 28, w),
+            *spread("Beneden-Merwede", 15.5, 224, 24.5, 15.5, "blue"),
         ],
         "information",
         "Beneden-Merwede",
     )
 
-    def sluicing(name, centers, kind, lights_end, flag_start):
-        dots = [light(x, y, "red", 11, 1) for x, y in centers]
+    def sluicing(name, centers, kind, crops, letters, flag_at, **flag):
+        dots = [light(x, y, "red", 10, 1) for x, y in centers]
         fig[name] = composite(
-            (300, 80),
-            (0, 0, Drawing(FLAG, dots, LIGHTS, crop=(0, 0, lights_end, 1))),
+            (240, 100),
+            (0, 0, Drawing(FLAG, dots, LIGHTS, crop=(0, 0, crops[0], 1))),
             (
-                180,
-                0,
-                Drawing(FLAG, sluice_flag(kind), "day-mark", kind, crop=(flag_start, 0, 1, 1)),
+                *flag_at,
+                Drawing(
+                    FLAG, sluice_flag(kind, **flag), "day-mark", kind, crop=(crops[1], 0, 1, 1)
+                ),
             ),
-            extra=text("en/of", 146, 45, k, height=12, weight=1.5),
+            extra=text("en/of", *letters, k, width=30, weight=1.5),
             category=LIGHTS,
             text=f"en/of {kind}",
         )
 
-    sluicing("H03a", [(60, 25), (40, 55), (80, 55)], "spuien", 0.3, 0.5)
-    sluicing("H03b", [(40, 25), (80, 25), (60, 55)], "inlaten", 0.27, 0.5)
-    sluicing("H03c", [(28, 40), (60, 40), (92, 40)], "spuien", 0.37, 0.56)
+    triangle = [(31, 13), (12, 38), (49.5, 38)]
+    flag = {"width": 83, "height": 31.5, "top": 5, "foot": 80}
+    sluicing("H03a", triangle, "spuien", (0.3, 0.5), (94, 43.5), (150, 17), **flag)
+    triangle = [(10, 37), (42, 37), (26, 58)]
+    flag = {"width": 105.5, "height": 30.5, "top": 6, "foot": 69}
+    sluicing("H03b", triangle, "inlaten", (0.27, 0.5), (81, 41), (127, 15.5), **flag)
+    row = [(11, 41), (41.5, 41), (72, 41)]
+    flag = {"width": 78.5, "height": 30.5, "top": 16, "foot": 80}
+    sluicing("H03c", row, "spuien", (0.37, 0.56), (122, 43.5), (154, 8), **flag)
     fig["N186"] = Drawing(
         FLAG,
-        sluice_flag("inlaten"),
+        sluice_flag("inlaten", 113, 32.5, 14, 80),
         "day-mark",
         "inlaten",
         "Het woord 'of' boven de wimpel hoort bij de vorige afbeelding en is weggelaten.",
+        crop=(0, 0.3, 1, 1),
     )
     return fig
 
@@ -1203,6 +1587,10 @@ def _meaning(caption: str) -> str:
     return _REFERENCES.sub("", caption).strip()
 
 
+MARGIN = 4
+"""Pixels around a figure that a crop includes."""
+
+
 def _content_box(path, crop) -> dict[str, int]:
     """The bounding box of what is drawn inside `crop`."""
     from PIL import Image
@@ -1216,6 +1604,9 @@ def _content_box(path, crop) -> dict[str, int]:
         boxes = [c.point(lambda v: 255 if v < 150 else 0).getbbox() for c in channels]
     left, top = min(b[0] for b in boxes if b), min(b[1] for b in boxes if b)
     right, bottom = max(b[2] for b in boxes if b), max(b[3] for b in boxes if b)
+    # A few pixels more, so that the outline is complete.
+    left, top = max(left - MARGIN, 0), max(top - MARGIN, 0)
+    right, bottom = min(right + MARGIN, x1 - x0), min(bottom + MARGIN, y1 - y0)
     return {"x": x0 + left, "y": y0 + top, "width": right - left, "height": bottom - top}
 
 
@@ -1272,8 +1663,15 @@ def seed(project: Project, laws: list[Law]) -> None:
             copy = json.loads(json.dumps(data))
             source = project.root / copy["source"]["sources_path"]
             copy["source"]["crop"] = _content_box(source, part.crop)
+            if part.ignore:
+                copy["source"]["ignore"] = part.ignore
             copy["commons"]["existing_files"] = []
             copy["relations"] = {"composite_parent": name, "composite_parts": []}
             write(part_name, copy, part, meaning, f" (deel {i} van {len(names)})")
         data["relations"]["composite_parts"] = names
+        if drawing.crop:
+            source = project.root / data["source"]["sources_path"]
+            data["source"]["crop"] = _content_box(source, drawing.crop)
+        if drawing.ignore:
+            data["source"]["ignore"] = drawing.ignore
         write(name, data, drawing, meaning)

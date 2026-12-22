@@ -47,8 +47,9 @@ No change to the core tooling, the schema or the folder layout should be needed.
 
 1. **Idealized intent beats pixel copying.** Draw what the law means: clean geometry, standard
    colors, symmetrical where the design is symmetrical. Do not copy scan artifacts, JPEG noise or
-   drawing errors. Fidelity is measured loosely (§7.2). It is there to catch wrong shapes or placement,
-   not to reward copying the pixels.
+   drawing errors. Shapes and placement do have to match the raster: the linter rejects an SVG with a
+   fidelity score below 0.95 (§7.2). That score ignores shades, noise and small shifts, so there is no need to copy
+   the pixels. If the two still clash, the clean drawing wins and gets a waiver (§7.2); never bend a shape for the score.
 2. **Simple, readable SVG.** Use primitives (`rect`, `circle`, `polygon`) before `path`, few nodes,
    and coordinates on a grid. Someone should be able to edit the file in a text editor.
 3. **Hand-authored.** The SVGs are maintained by hand. Scripts may *seed* a first draft
@@ -121,7 +122,9 @@ There is one `.json` file per SVG with the same basename, and it must validate a
 - **`legal`**: `law` (the prefix), `bwb_id`, `version_date` (latest version checked), `first_seen_version`,
   `location` (artikel / bijlage / section / paragraph), `official_id`, `caption_nl` (exact text
   from the law), `sequence` (order in the whole document), `appearances[]`, `removed_in` (§8).
-- **`source`**: `url`, `sha256`, `sources_path`, `pixel_size`, `crop` (a bbox for composite parts).
+- **`source`**: `url`, `sha256`, `sources_path`, `pixel_size`, `crop` (a bbox: the part of the
+  raster that the SVG draws), `ignore[]` (bboxes of what does not belong to the figure, such as a footnote
+  mark; `semantics.notes` says why).
 - **`semantics`**: `meaning_nl`, `meaning_en`, `category` (prohibition, mandatory, restriction,
   recommendation, information, light-configuration, day-mark, sound-signal, buoy, other),
   `colors[]` (palette names), `text_content` (the text that is drawn as outlines), `cevni_code`
@@ -131,7 +134,7 @@ There is one `.json` file per SVG with the same basename, and it must validate a
   | `related`, and `license`).
 - **`qa`**: `method` (`hand` | `seeded` | `imported`), `authors[]`, `review_status`
   (`draft` | `needs-review` | `reviewed` | `stale`), `last_lint`, `last_score` (values and the tool
-  version), `updated`.
+  version), `fidelity_waiver` (optional, §7.2), `updated`.
 - **`relations`**: `composite_parent`, `composite_parts[]`.
 
 All groups are always required. Fields that `wetsvg sync` cannot fill in for a new image (such as the
@@ -195,15 +198,15 @@ meanings, `category` and `qa.method`) may be left out until `review_status` is `
 ## 7. Tooling (`wetsvg`, Python)
 
 Libraries: `lxml` (parsing and linting), `resvg` (the reference renderer), `librsvg`/`rsvg-convert`
-(the Commons renderer, for the compatibility check), `numpy`, `scikit-image` (SSIM and contours),
-`scipy` (distance transforms), `jsonschema`, `requests`.
+(the Commons renderer, for the compatibility check), `numpy` and `scipy` (SSIM and distance transforms),
+`pillow`, `jsonschema`, `requests`.
 
 | Command | Purpose |
 |---------|---------|
 | `wetsvg sync [--law PREFIX]` | Fetch the latest consolidation of each law (or one law), update `sources/` and its manifest, find new, changed and removed images, and mark sidecars `stale` |
 | `wetsvg commons-match [--law PREFIX]` | Find candidate Commons files and record them in the sidecars |
 | `wetsvg lint [--law PREFIX] [files]` | Run the hard rules (§7.1). Exits non-zero if any fail |
-| `wetsvg score [--law PREFIX] [files]` | Compute the fidelity and simplicity scores (§7.2) and write them to `qa.last_score` |
+| `wetsvg score [--law PREFIX] [files]` | Compute the fidelity and simplicity scores (§7.2) and write them to `qa.last_score`. Exits non-zero if one is below its threshold without a waiver |
 | `wetsvg report [--law PREFIX]` | Build the HTML gallery and diff report (§7.3) |
 | `wetsvg seed [--law PREFIX] <family>` | Run a seed generator, without overwriting anything |
 
@@ -213,6 +216,8 @@ Libraries: `lxml` (parsing and linting), `resvg` (the reference renderer), `libr
   coordinate grid (§5.2), the filename grammar (§4.1).
 - **Complexity budget** (per class, in `budgets.json`): a maximum number of elements, path commands and
   decimals per coordinate, and a maximum file size. A warning is given when a `path` could be written as a primitive.
+- **Fidelity:** every fidelity score (§7.2) meets its threshold in `budgets.json`, which is 0.95. The linter
+  computes the scores itself and does not trust `qa.last_score`.
 - **Commons compatibility:** the file renders with librsvg without errors, librsvg and resvg give the same
   result within a tolerance, and it is valid against the SVG 1.1 schema.
 - **Sidecar:** it validates against the JSON Schema, and it agrees with the SVG (`colors[]` matches
@@ -223,20 +228,33 @@ Libraries: `lxml` (parsing and linting), `resvg` (the reference renderer), `libr
 
 The viewBox is the class grid, not the size of the source, so the render has to be **registered**
 before it is compared. Render the SVG, find the bounding box of the sign or figure in the
-source (via the crop and threshold), and do an affine fit, limited to scale and translation, of the
-render onto that box.
+source (via the crop and threshold), and do an affine fit, limited to scale, translation and a little skew, of the
+render onto that box. An edge moves by at most 5% of the figure, and the horizontal and vertical scales differ
+by at most 3%, and the render may turn by at most 2° (scans are often a little skewed). That is so little that a drawing with the wrong proportions does not fit.
+
+Both images are first reduced to color families (white, black, red, orange, yellow, green, blue). The palette is
+idealized, so another shade does not count as a difference, but another color does.
 
 - **Fidelity**
   - *Blurred SSIM:* the SVG is rendered at the source resolution, then both images are blurred with a
-    Gaussian (σ tuned so that anti-aliasing and JPEG noise disappear) and compared with SSIM.
+    Gaussian (σ = 1% of the diagonal of the figure, but at least 2 pixels) and compared with SSIM. Only the figure counts, not the
+    empty paper around it. At this σ a shift of 0.5% of the figure or half a degree of scan skew still passes,
+    while a missing or misplaced symbol normally does not.
   - *Shape distance:* edges are extracted from both images, then the symmetric chamfer distance and the
     95th-percentile Hausdorff distance are computed and normalized to the diagonal. This catches arrows or
     symbols that are in the wrong place or drawn at the wrong size.
 - **Simplicity:** a weighted score made from the element count, path-command count, distinct
   coordinate values, share of off-grid coordinates, and bytes, each normalized against the class budget.
 
-Thresholds live in `budgets.json` and are **calibrated on the first batch**. The fidelity thresholds are
-loose on purpose (idealized intent). A failing fidelity score is flagged for review and does not block on its own.
+Thresholds live in `budgets.json`. The three fidelity thresholds are 0.95 and **block**: they are a lint rule
+(§7.1). The threshold for simplicity is still to be calibrated.
+
+When a clean, regular drawing cannot reach 0.95, `qa.fidelity_waiver` in the sidecar says why. The error is then
+a warning, as long as the score is at least 0.90. A color that is missing, or that the raster does not have, is
+always an error.
+
+A small detail in a large drawing weighs little: one light of the wrong color on a bridge can still score above
+0.95. The scores do not replace the review (§6 step 6).
 
 ### 7.3 Report
 
@@ -276,7 +294,7 @@ separate decision.
   Appendix 3; `config/BPR/palette.json` records the choices.
 - The full list of image classes and their viewBox grids (comes out of the inventory). Bijlage 7 of
   the BPR is done, in `config/BPR/grids.json`; its stroke widths are still open.
-- The starting threshold values for the scores (to be calibrated on the first batch).
+- The threshold for the simplicity score, and the complexity budgets.
 - The RVV reference colors and canvas grids (road signs have their own geometry standards).
 - The final repo and package name (working names: repo `wetten-svg`, package `wetsvg`).
 - The GitHub organization and repository name.

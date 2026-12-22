@@ -2,6 +2,6 @@
   <title>Invaren haven enz. toegestaan (teken geplaatst langs een vaarweg nabij een daaraan gelegen haven of vertakking)</title>
   <desc>Invaren haven enz. toegestaan (teken geplaatst langs een vaarweg nabij een daaraan gelegen haven of vertakking).</desc>
   <rect x="0" y="0" width="100" height="100" fill="#000000"/>
-  <path d="M61 14L24 50L61 86" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="67" cy="50" r="11" fill="#00a650"/>
+  <path d="M59 14L22 50L59 86" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="65" cy="50" r="11" fill="#00a650"/>
 </svg>

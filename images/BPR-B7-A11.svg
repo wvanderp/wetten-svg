@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="50" height="100" viewBox="0 0 50 100">
   <title>A.11: In-, uit- of doorvaren, wordt aanstonds toegestaan (artikelen 6.26, lid 4c, 6.28a, lid 1c)</title>
   <desc>In-, uit- of doorvaren, wordt aanstonds toegestaan.</desc>
-  <rect x="0.5" y="0.5" width="49" height="99" fill="#ffffff" stroke="#000000" stroke-width="1"/>
-  <circle cx="25" cy="27" r="17" fill="#e8112d"/>
-  <circle cx="25" cy="73" r="17" fill="#00a650"/>
+  <rect x="0.5" y="5.5" width="48.5" height="88" fill="#000000"/>
+  <rect x="1.5" y="6.5" width="46.5" height="86" fill="#ffffff"/>
+  <circle cx="27" cy="25.5" r="16" fill="#e8112d"/>
+  <circle cx="28" cy="70" r="16" fill="#00a650"/>
 </svg>

@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100" height="50" viewBox="0 0 100 50">
   <title>E.12b: synchroon brandende isofase lichten: u kunt voorzichtig naderen</title>
   <desc>synchroon brandende isofase lichten: u kunt voorzichtig naderen.</desc>
-  <rect x="0.5" y="0.5" width="99" height="49" fill="#ffffff" stroke="#000000" stroke-width="1"/>
-  <circle cx="25" cy="25" r="17" fill="#000000"/>
-  <path d="M25 25L13.5 13.5A16 16 0 0 1 36.5 13.5zM25 25L36.5 36.5A16 16 0 0 1 13.5 36.5z" fill="#ffffff"/>
-  <circle cx="75" cy="25" r="17" fill="#000000"/>
-  <path d="M75 25L63.5 13.5A16 16 0 0 1 86.5 13.5zM75 25L86.5 36.5A16 16 0 0 1 63.5 36.5z" fill="#ffffff"/>
+  <g transform="scale(0.5)">
+    <rect x="0" y="9.5" width="199" height="80" fill="#000000"/>
+    <rect x="1.5" y="11" width="196" height="77" fill="#ffffff"/>
+    <circle cx="48.5" cy="49.5" r="26.5" fill="#000000"/>
+    <path d="M48 49 33 33.5A21.5 22.5 0 0 1 63 33.5zM48 50 63 65.5A21.5 22.5 0 0 1 33 65.5z" fill="#ffffff"/>
+    <circle cx="151.5" cy="50" r="26" fill="#000000"/>
+    <path d="M151 49.5 136 34A22 22.5 0 0 1 166 34zM151 50.5 166 66A22 22.5 0 0 1 136 66z" fill="#ffffff"/>
+  </g>
 </svg>

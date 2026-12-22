@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="120" viewBox="0 0 240 120">
   <title>verboden doorvaartopening</title>
   <desc>verboden doorvaartopening.</desc>
-  <path d="M4 4H236M4 38H236M22 38L18 98H40L37 38M218 38L222 98H200L203 38M40 98H200" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
-  <path d="M40 93q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M40 88q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M40 83q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M40 78q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0" fill="none" stroke="#000000" stroke-width="1"/>
-  <rect x="104" y="9" width="32" height="24" fill="#ffffff"/>
-  <rect x="104" y="9" width="32" height="8" fill="#bb1e10"/>
-  <rect x="104" y="25" width="32" height="8" fill="#bb1e10"/>
-  <path d="M104 17H136M104 25H136" fill="none" stroke="#000000" stroke-width="1"/>
-  <rect x="104" y="9" width="32" height="24" fill="none" stroke="#000000" stroke-width="1"/>
+  <path d="M3.5 5.5H236.5M3.5 38H236.5M3.5 110.5H236.5M20 38L16 100H36.5L33 38M220 38L224 100H203.5L207 38M36.5 100H203.5" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M36.5 98.5Q37 98.5 37.5 98.5Q43 100 48 98.5Q53 97 58.5 98.5Q64 100 69 98.5Q74 97 79.5 98.5Q85 100 90 98.5Q95 97 100.5 98.5Q106 100 111 98.5Q116 97 121.5 98.5Q127 100 132 98.5Q137 97 142.5 98.5Q148 100 153 98.5Q158 97 163.5 98.5Q169 100 174 98.5Q179 97 184.5 98.5Q190 100 195 98.5Q199 97.5 203.5 98.5M36.5 94.5Q37 94.5 37.5 94.5Q43 96 48 94.5Q53 93 58.5 94.5Q64 96 69 94.5Q74 93 79.5 94.5Q85 96 90 94.5Q95 93 100.5 94.5Q106 96 111 94.5Q116 93 121.5 94.5Q127 96 132 94.5Q137 93 142.5 94.5Q148 96 153 94.5Q158 93 163.5 94.5Q169 96 174 94.5Q179 93 184.5 94.5Q190 96 195 94.5Q199 93.5 203.5 94.5M36.5 90.5Q37 90.5 37.5 90.5Q43 92 48 90.5Q53 89 58.5 90.5Q64 92 69 90.5Q74 89 79.5 90.5Q85 92 90 90.5Q95 89 100.5 90.5Q106 92 111 90.5Q116 89 121.5 90.5Q127 92 132 90.5Q137 89 142.5 90.5Q148 92 153 90.5Q158 89 163.5 90.5Q169 92 174 90.5Q179 89 184.5 90.5Q190 92 195 90.5Q199 89.5 203.5 90.5M36.5 86.5Q37 86.5 37.5 86.5Q43 88 48 86.5Q53 85 58.5 86.5Q64 88 69 86.5Q74 85 79.5 86.5Q85 88 90 86.5Q95 85 100.5 86.5Q106 88 111 86.5Q116 85 121.5 86.5Q127 88 132 86.5Q137 85 142.5 86.5Q148 88 153 86.5Q158 85 163.5 86.5Q169 88 174 86.5Q179 85 184.5 86.5Q190 88 195 86.5Q199 85.5 203.5 86.5" fill="none" stroke="#000000" stroke-width="1.5"/>
+  <rect x="102" y="10" width="34" height="24" fill="#ffffff"/>
+  <rect x="102" y="10" width="34" height="8" fill="#bb1e10"/>
+  <rect x="102" y="26" width="34" height="8" fill="#bb1e10"/>
+  <path d="M102 18H136M102 26H136" fill="none" stroke="#000000" stroke-width="1"/>
+  <rect x="102" y="10" width="34" height="24" fill="none" stroke="#000000" stroke-width="1"/>
 </svg>

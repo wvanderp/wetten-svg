@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="80" viewBox="0 0 240 80">
   <title>doorvaart toegestaan</title>
   <desc>doorvaart toegestaan.</desc>
-  <path d="M4 4H44V76H4zM196 4H236V76H196zM44 76H196" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
-  <path d="M44 71q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M44 66q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M44 61q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M44 56q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0" fill="none" stroke="#000000" stroke-width="1"/>
-  <circle cx="24" cy="29" r="7.5" fill="#00a650" stroke="#000000" stroke-width="1"/>
-  <circle cx="216" cy="29" r="7.5" fill="#00a650" stroke="#000000" stroke-width="1"/>
+  <path d="M4 5.5H45V74.5H4zM195 5.5H236V74.5H195zM45 74.5H195" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M45 72Q51 68.5 57.5 72Q64 75.5 70 72Q76 68.5 82.5 72Q89 75.5 95 72Q101 68.5 107.5 72Q114 75.5 120 72Q126 68.5 132.5 72Q139 75.5 145 72Q151 68.5 157.5 72Q164 75.5 170 72Q176 68.5 182.5 72Q189 75.5 195 72M45 67Q51 63.5 57.5 67Q64 70.5 70 67Q76 63.5 82.5 67Q89 70.5 95 67Q101 63.5 107.5 67Q114 70.5 120 67Q126 63.5 132.5 67Q139 70.5 145 67Q151 63.5 157.5 67Q164 70.5 170 67Q176 63.5 182.5 67Q189 70.5 195 67M45 62Q51 58.5 57.5 62Q64 65.5 70 62Q76 58.5 82.5 62Q89 65.5 95 62Q101 58.5 107.5 62Q114 65.5 120 62Q126 58.5 132.5 62Q139 65.5 145 62Q151 58.5 157.5 62Q164 65.5 170 62Q176 58.5 182.5 62Q189 65.5 195 62M45 57Q51 53.5 57.5 57Q64 60.5 70 57Q76 53.5 82.5 57Q89 60.5 95 57Q101 53.5 107.5 57Q114 60.5 120 57Q126 53.5 132.5 57Q139 60.5 145 57Q151 53.5 157.5 57Q164 60.5 170 57Q176 53.5 182.5 57Q189 60.5 195 57" fill="none" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="25" cy="30" r="6" fill="#00a650" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="215" cy="30" r="6" fill="#00a650" stroke="#000000" stroke-width="1.5"/>
 </svg>

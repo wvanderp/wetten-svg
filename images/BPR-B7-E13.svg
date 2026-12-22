@@ -2,6 +2,7 @@
   <title>E.13: Drinkwater voor schepen</title>
   <desc>Drinkwater voor schepen.</desc>
   <rect x="0" y="0" width="100" height="100" fill="#005a8c"/>
-  <rect x="2" y="2" width="96" height="96" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <rect x="1.5" y="1.5" width="97" height="97" fill="#ffffff"/>
+  <rect x="3" y="3" width="94" height="94" fill="#005a8c"/>
   <path d="M43 21Q42.5 18 46 18.5Q62 21.5 78 18.5Q81.5 18 81 21V23.5Q81 26 78 25.5L64.5 24V32H66Q68 32 68 34V46.5Q72 47 72 50V56.5Q72 59.5 75 59.5H84.5V69.5H75C70 69.5 72.5 78 65 78H59C51.5 78 54 69.5 49 69.5H36C28 69.5 25 75 25 81.5H15C15 68 23 59.5 36 59.5H49Q52 59.5 52 56.5V50Q52 47 56 46.5V34Q56 32 58 32H59.5V24L46 25.5Q43 26 43 23.5z" fill="#ffffff"/>
 </svg>

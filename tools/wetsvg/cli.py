@@ -1,7 +1,7 @@
 """Command line interface (SPEC §7).
 
-Exit codes: 0 ok, 1 lint errors, 2 wrong usage or configuration, 3 not implemented yet,
-4 the source of the laws failed.
+Exit codes: 0 ok, 1 lint errors or a score below its threshold, 2 wrong usage or configuration,
+3 not implemented yet, 4 the source of the laws failed.
 """
 
 from __future__ import annotations
@@ -9,11 +9,15 @@ from __future__ import annotations
 import argparse
 import sys
 from collections.abc import Callable, Sequence
+from concurrent.futures import ProcessPoolExecutor
+from functools import cache, partial
+from multiprocessing import get_context
 from pathlib import Path
 
 from . import __version__, commons, lint, report, score, seed, sync
 from .bwb import SourceError
 from .config import ConfigError
+from .naming import InvalidName, parse_name
 from .project import Project
 
 
@@ -24,6 +28,23 @@ def _files(args: argparse.Namespace, project: Project) -> list[Path]:
         prefix = project.registry[args.law].prefix
         files = [f for f in files if f.name.startswith(f"{prefix}-")]
     return files
+
+
+def _map(function: Callable, files: list[Path], project: Project) -> list:
+    """``function(file, project)`` for every file, in several processes if that pays off."""
+    if len(files) < 20:
+        return [function(file, project) for file in files]
+    work = partial(_call, function, project.root)
+    with ProcessPoolExecutor(mp_context=get_context("spawn")) as pool:
+        return list(pool.map(work, files, chunksize=4))
+
+
+_project = cache(Project)
+"""One project per process and root, so that its config is read once."""
+
+
+def _call(function: Callable, root: Path, file: Path):
+    return function(file, _project(root))
 
 
 def _sync(args: argparse.Namespace, project: Project) -> int:
@@ -46,7 +67,7 @@ def _commons_match(args: argparse.Namespace, project: Project) -> int:
 
 def _lint(args: argparse.Namespace, project: Project) -> int:
     files = _files(args, project)
-    issues = [issue for file in files for issue in lint.lint_file(file, project)]
+    issues = [i for found in _map(lint.lint_file, files, project) for i in found]
     for issue in issues:
         print(issue)
     errors = sum(not issue.warning for issue in issues)
@@ -56,10 +77,19 @@ def _lint(args: argparse.Namespace, project: Project) -> int:
 
 
 def _score(args: argparse.Namespace, project: Project) -> int:
-    for file in _files(args, project):
-        if file.suffix == ".svg":
-            score.score_file(file, project)
-    return 0
+    files = [file for file in _files(args, project) if file.suffix == ".svg"]
+    below = 0
+    for file, values in zip(files, _map(score.score_file, files, project), strict=True):
+        config = project.registry.config(parse_name(file.stem, project.registry).law)
+        low = score.failures(values, config)
+        waived = min(values.values()) >= score.WAIVER_FLOOR and score.waiver(file)
+        below += bool(low) and not waived
+        note = "" if not low else "  WAIVED" if waived else "  BELOW"
+        numbers = "  ".join(f"{name} {value:.3f}" for name, value in values.items())
+        print(f"{file.stem}: {numbers}{note}")
+    print(f"{len(files)} SVGs, {below} below a threshold without a waiver")
+    print("note: simplicity is not implemented yet (SPEC §7.2)", file=sys.stderr)
+    return 1 if below else 0
 
 
 def _report(args: argparse.Namespace, project: Project) -> int:
@@ -88,7 +118,7 @@ def build_parser() -> argparse.ArgumentParser:
     add("commons-match", _commons_match, "find candidate Wikimedia Commons files [stub]")
     for name, run, help in (
         ("lint", _lint, "run the hard rules"),
-        ("score", _score, "compute fidelity and simplicity scores [stub]"),
+        ("score", _score, "compare SVGs with their rasters and record the scores"),
     ):
         command = add(name, run, help)
         command.add_argument("files", nargs="*", type=Path, help="default: everything in images/")
@@ -108,6 +138,6 @@ def main(argv: Sequence[str] | None = None) -> int:
     except SourceError as exc:
         print(f"wetsvg: {exc}", file=sys.stderr)
         return 4
-    except (ConfigError, FileNotFoundError) as exc:
+    except (ConfigError, InvalidName, FileNotFoundError) as exc:
         print(f"wetsvg: {exc}", file=sys.stderr)
         return 2

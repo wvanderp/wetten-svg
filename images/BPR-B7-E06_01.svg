@@ -2,9 +2,10 @@
   <title>E.6.1: Toestemming gebruik te maken van spudpalen aan de zijde van de vaarweg waar het bord is geplaatst (artikel 7.03, lid 3)</title>
   <desc>Toestemming gebruik te maken van spudpalen aan de zijde van de vaarweg waar het bord is geplaatst.</desc>
   <rect x="0" y="0" width="100" height="100" fill="#005a8c"/>
-  <rect x="2" y="2" width="96" height="96" fill="none" stroke="#ffffff" stroke-width="2"/>
-  <polygon points="17.5,51.5 29.5,51.5 29.5,39.5 45,39.5 45,51.5 83.5,51.5 76,65.5 21.5,65.5" fill="#ffffff"/>
-  <rect x="66.5" y="48" width="4" height="36.5" fill="#ffffff" rx="1.5"/>
-  <rect x="1" y="79.5" width="98" height="1.5" fill="#ffffff"/>
-  <path d="M1 59C6 60 7 55 12 55.5S16 57 20 58.5M80 58.5C86 60 87 54.5 92 55S96 57 99 57" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  <rect x="0.5" y="0.5" width="99" height="99" fill="#ffffff"/>
+  <rect x="3" y="3" width="94" height="94" fill="#005a8c"/>
+  <polygon points="18,51.5 30.5,51.5 30.5,39 45,39 45,51.5 83.5,51.5 76,65.5 22.5,65.5" fill="#ffffff"/>
+  <rect x="66.5" y="48" width="4" height="36" fill="#ffffff" rx="2"/>
+  <path d="M3 80.5H97" fill="none" stroke="#ffffff" stroke-width="1"/>
+  <path d="M3 59C8.5 60 9 55 14 55S18 56 20 57M80 59C86 61 88 54.5 93 54.5 95 54.5 96 55 97 55.5" fill="none" stroke="#ffffff" stroke-width="2"/>
 </svg>
