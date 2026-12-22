@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>A2: Einde maximumsnelheid</title>
+  <desc>Einde maximumsnelheid. Tekst: 50.</desc>
+  <circle cx="200" cy="200" r="200" fill="#000000"/>
+  <circle cx="200" cy="200" r="198.5" fill="#ffffff"/>
+  <path d="M174 128H71V189.5C87 182.5 99 182.5 113 182.5C164 182.5 178 201.5 178 234.5C178 255 160 275 116 275C95 275 79 271 55 260" fill="none" stroke="#8d948d" stroke-width="34"/>
+  <ellipse cx="288" cy="200" rx="61" ry="79" fill="none" stroke="#8d948d" stroke-width="34"/>
+  <g transform="translate(199 200) rotate(29.5)">
+    <path d="M-28.5-177V177M0-179V179M28.5-177V177" fill="none" stroke="#000000" stroke-width="16.5"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>C22f: Einde geslotenverklaring vanwege emissie-eisen (milieuzone of nul-emissiezone)</title>
+  <desc>Einde geslotenverklaring vanwege emissie-eisen (milieuzone of nul-emissiezone).</desc>
+  <circle cx="200" cy="200" r="200" fill="#000000"/>
+  <circle cx="200" cy="200" r="197.5" fill="#ffffff"/>
+  <g transform="translate(-26.5 49) scale(0.908 0.902)">
+    <path d="M131 131.5Q166 126.5 200 126.5T269 131.5L285 175L298 185V229L284.5 242.5V272.5L282 275H261L258.5 272.5V242.5H141.5V272.5L139 275H118L115.5 272.5V242.5L102 229V185L115 175zM138 142Q169 137 200 137T262 142L275 175.5Q238 172.5 200 172.5T125 175.5zM112.5 190H145Q147 190 148 193L153 209Q153 214 150 214H115L112.5 211zM287.5 190H255Q253 190 252 193L247 209Q247 214 250 214H285L287.5 211z" fill="#8d948d" fill-rule="evenodd"/>
+  </g>
+  <g transform="translate(-16 -26.5) scale(1.116)">
+    <path d="M234 151A9 9 0 0 1 237 133A9 9 0 0 1 252 126A10 10 0 0 1 270 122A13 13 0 0 1 292 124A10 10 0 0 1 307 134A8 8 0 0 1 309 153A9 9 0 0 1 298 164A15 15 0 0 1 275 165A12 12 0 0 1 254 164A10 10 0 0 1 240 158A6 6 0 0 1 234 151z" fill="#8d948d"/>
+  </g>
+  <g transform="translate(-2 -7.5) scale(1.056)">
+    <path d="M255 213A7 7 0 0 1 256 197A6 6 0 0 1 266 192A8 8 0 0 1 283 193A7 7 0 0 1 298 196A8 8 0 0 1 297 216A9 9 0 0 1 285 220A9 9 0 0 1 270 219A9 9 0 0 1 255 213z" fill="#8d948d"/>
+  </g>
+  <g transform="translate(-44 -41) scale(1.214)">
+    <path d="M248 253A5 5 0 0 1 248 243A8 8 0 0 1 263 239A6 6 0 0 1 270 248A5 5 0 0 1 267 256A7 7 0 0 1 256 256A6 6 0 0 1 248 253z" fill="#8d948d"/>
+  </g>
+  <g transform="translate(199 201) rotate(30)">
+    <path d="M-27-173.5V173.5M0-177V177M27-173.5V173.5" fill="none" stroke="#000000" stroke-width="18"/>
+  </g>
+</svg>

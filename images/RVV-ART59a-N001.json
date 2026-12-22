@@ -30,10 +30,23 @@
     "pixel_size": {
       "width": 782,
       "height": 806
+    },
+    "crop": {
+      "x": 30,
+      "y": 60,
+      "width": 692,
+      "height": 695
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "blue",
+      "white"
+    ],
+    "meaning_nl": "Pictogram dat aangeeft dat het dragen van de autogordel verplicht is",
+    "category": "mandatory",
+    "text_content": null,
+    "notes": "Het raster is een scan met doorschijnende tekst om het pictogram; die is niet getekend (source.crop)."
   },
   "commons": {
     "categories": [],
@@ -49,8 +62,18 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.98,
+        "chamfer": 0.997,
+        "hausdorff95": 0.981
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

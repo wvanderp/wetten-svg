@@ -33,7 +33,16 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "black",
+      "green",
+      "red",
+      "white"
+    ],
+    "meaning_nl": "Wegwijzer voor fietsers en bromfietsers (stapelbord), met interlokale doelen en een via een alternatieve route te bereiken doel (cursief)",
+    "category": "information",
+    "text_content": "Esbeek 2, Reusel 12, Esbeek 3, Middelbeers 8",
+    "notes": "Het groen is in het raster gedrukt als blauwe punten op geel."
   },
   "commons": {
     "categories": [],
@@ -49,8 +58,18 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.954,
+        "chamfer": 0.998,
+        "hausdorff95": 0.995
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

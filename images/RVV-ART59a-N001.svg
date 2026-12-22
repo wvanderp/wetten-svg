@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>Pictogram gordelplicht</title>
+  <desc>Pictogram: het dragen van de autogordel is verplicht.</desc>
+  <circle cx="200" cy="200" r="200" fill="#005a8c"/>
+  <circle cx="195.5" cy="62.5" r="34" fill="#ffffff"/>
+  <path d="M171.5 83C182 95 182 110 171.5 114.5L129.5 133C120.5 164 108.5 203 107 236L229.5 119C213.5 113 206 101 216.5 86z" fill="#ffffff"/>
+  <path d="M246 128Q260 132.5 264 140C275 176 291.5 215 281 261.5C236 237.5 182 231.5 130.5 246.5L129 241.5z" fill="#ffffff"/>
+  <path d="M284 68.5L296 81.5L246 128L229.5 119z" fill="#ffffff"/>
+  <path d="M107 236L50 293L63.5 306.5L113 276.5Q107 255.5 107 236z" fill="#ffffff"/>
+  <path d="M281 261.5L338 296L330 311.5L275 279.5z" fill="#ffffff"/>
+  <path d="M113 276.5C164 251 227 251 275 279.5C270.5 314 257 344 240.5 368Q224 370.5 207.5 370.5C222.5 347 231.5 320 238.5 293Q237.5 289.5 233 288.5Q195.5 284 156.5 288.5Q152 289.5 151.5 293C156.5 320 168.5 347 180.5 370.5Q164 371 149 368C134 344 119 314 113 276.5z" fill="#ffffff"/>
+</svg>

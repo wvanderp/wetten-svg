@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>F2: Einde verbod voor motorvoertuigen om elkaar onderling in te halen</title>
+  <desc>Einde verbod voor motorvoertuigen om elkaar onderling in te halen.</desc>
+  <circle cx="200" cy="200" r="200" fill="#000000"/>
+  <circle cx="200" cy="200" r="198" fill="#ffffff"/>
+  <g transform="translate(-49 41) scale(0.806 0.798)">
+    <path d="M131 131.5Q166 126.5 200 126.5T269 131.5L285 175L298 185V229L284.5 242.5V272.5L282 275H261L258.5 272.5V242.5H141.5V272.5L139 275H118L115.5 272.5V242.5L102 229V185L115 175zM138 142Q169 137 200 137T262 142L275 175.5Q238 172.5 200 172.5T125 175.5zM111 192H117V218H111zM289 192H283V218H289zM174.5 210H225.5V219H174.5z" fill="#8d948d" fill-rule="evenodd"/>
+  </g>
+  <g transform="translate(124 41) scale(0.806 0.798)">
+    <path d="M131 131.5Q166 126.5 200 126.5T269 131.5L285 175L298 185V229L284.5 242.5V272.5L282 275H261L258.5 272.5V242.5H141.5V272.5L139 275H118L115.5 272.5V242.5L102 229V185L115 175zM138 142Q169 137 200 137T262 142L275 175.5Q238 172.5 200 172.5T125 175.5zM111 192H117V218H111zM289 192H283V218H289zM174.5 210H225.5V219H174.5z" fill="#8d948d" fill-rule="evenodd"/>
+  </g>
+  <g transform="translate(199 200) rotate(29.5)">
+    <path d="M-27.5-176.5V176.5M0-179V179M27.5-176.5V176.5" fill="none" stroke="#000000" stroke-width="15.5"/>
+  </g>
+</svg>

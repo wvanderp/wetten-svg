@@ -33,7 +33,16 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "blue",
+      "green",
+      "red",
+      "white"
+    ],
+    "meaning_nl": "Hoge beslissingswegwijzer langs autosnelweg met rijstrookpaneel voor de doorgaande richting en aftakkingspaneel voor de afgaande richting, met interlokale doelen, routenummers autosnelwegen en Europese hoofdroutes",
+    "category": "information",
+    "text_content": "E 31, Rotterdam, A 15, E 311, Gorinchem, Schoonhoven, Utrecht, Breda, A 27",
+    "notes": "Het groen is in het raster gedrukt als blauwe punten op geel."
   },
   "commons": {
     "categories": [],
@@ -49,8 +58,18 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.989,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

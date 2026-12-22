@@ -30,10 +30,23 @@
     "pixel_size": {
       "width": 241,
       "height": 239
+    },
+    "crop": {
+      "x": 17,
+      "y": 20,
+      "width": 207,
+      "height": 202
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "blue",
+      "white"
+    ],
+    "meaning_nl": "Vluchthaven",
+    "category": "information",
+    "text_content": null,
+    "notes": "Het raster toont ook de witte buitenrand van het bord; die is niet getekend (source.crop)."
   },
   "commons": {
     "categories": [],
@@ -49,8 +62,18 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.976,
+        "chamfer": 0.998,
+        "hausdorff95": 0.996
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

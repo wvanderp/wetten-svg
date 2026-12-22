@@ -33,7 +33,17 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "black",
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "meaning_nl": "Verkeerslichten",
+    "category": "information",
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -55,8 +65,18 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.992,
+        "chamfer": 0.999,
+        "hausdorff95": 0.998
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

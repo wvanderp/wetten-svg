@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="350" viewBox="0 0 400 350">
+  <title>J32: Verkeerslichten</title>
+  <desc>Verkeerslichten.</desc>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10" stroke="#bb1e10" stroke-width="24" stroke-linejoin="round"/>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10" stroke="#ffffff" stroke-width="15" stroke-linejoin="round"/>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10"/>
+  <polygon points="200,85 326,302.5 74,302.5" fill="#ffffff"/>
+  <rect x="173.5" y="135" width="55.5" height="152.5" rx="27.5" fill="#000000"/>
+  <circle cx="201" cy="164.5" r="20.5" fill="#bb1e10"/>
+  <circle cx="201" cy="211.5" r="20.5" fill="#fad201"/>
+  <circle cx="201" cy="258.5" r="20.5" fill="#008351"/>
+</svg>
