@@ -1,0 +1,72 @@
+{
+  "legal": {
+    "law": "RVV",
+    "bwb_id": "BWBR0004825",
+    "version_date": "2026-07-01",
+    "first_seen_version": "2026-07-01",
+    "removed_in": null,
+    "location": {
+      "bijlage": "2"
+    },
+    "official_id": null,
+    "caption_nl": null,
+    "sequence": 192,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "2"
+        },
+        "sequence": 192,
+        "caption_nl": null
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/201058.png",
+    "sha256": "9be81f8e4513223a7ee5c10cbf11bc1023b33678715a480578a7ce3b0858c232",
+    "sources_path": "sources/RVV/9be81f8e4513.png",
+    "pixel_size": {
+      "width": 1820,
+      "height": 2324
+    },
+    "crop": {
+      "x": 140,
+      "y": 1872,
+      "width": 380,
+      "height": 373
+    }
+  },
+  "semantics": {
+    "colors": [
+      "black"
+    ],
+    "meaning_nl": "Stopteken zowel voor het verkeer dat de verkeersregelaar van voren, als voor het verkeer dat hem van achteren nadert",
+    "category": "other",
+    "text_content": null,
+    "notes": null
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.983,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
+  },
+  "relations": {
+    "composite_parent": "RVV-B2-N001",
+    "composite_parts": []
+  }
+}

@@ -31,7 +31,13 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "black"
+    ],
+    "meaning_nl": "Algemeen stopteken; Stopteken voor het verkeer, dat de verkeersregelaar van voren nadert; Stopteken voor het verkeer, dat de verkeersregelaar van achteren nadert; Stopteken zowel voor het verkeer dat de verkeersregelaar van voren, als voor het verkeer dat hem van achteren nadert",
+    "category": "other",
+    "text_content": "Aanwijzing, Omschrijving, 1 Algemeen stopteken, 2 Stopteken voor het verkeer, dat de verkeersregelaar van voren nadert, 3 Stopteken voor het verkeer, dat de verkeersregelaar van achteren nadert, 4 Stopteken zowel voor het verkeer dat de verkeersregelaar van voren, als voor het verkeer dat hem van achteren nadert",
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -40,11 +46,26 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.993,
+        "chamfer": 0.999,
+        "hausdorff95": 0.999
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [
+      "RVV-B2-N001-1",
+      "RVV-B2-N001-2",
+      "RVV-B2-N001-3",
+      "RVV-B2-N001-4"
+    ]
   }
 }
