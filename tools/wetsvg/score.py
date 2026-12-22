@@ -12,10 +12,11 @@ from __future__ import annotations
 import io
 import json
 import math
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 from dataclasses import dataclass
 from datetime import date
 from functools import cached_property
+from itertools import chain
 from pathlib import Path
 
 import numpy as np
@@ -37,6 +38,11 @@ MAX_STRETCH = 0.03
 """How much more registration may scale one direction than the other: a circle stays round."""
 MAX_SKEW = 2.0
 """How many degrees registration may turn the render: scans are often a little skewed."""
+MAX_SIDE = 1000
+"""A larger raster is shrunk to this many pixels first: the blur hides the difference."""
+SAMPLES, FEW_SAMPLES = 1.8, 1.0
+"""How many pixels per sigma of the blur registration compares, in each direction. A few are much
+faster and mostly do, but in some drawings they lead to a placement that is not the best one."""
 MIN_SPECK = 6
 """Areas of one color with fewer pixels than this are print or JPEG noise."""
 
@@ -69,17 +75,41 @@ _HUES = ((20, RED), (48, ORANGE), (75, YELLOW), (180, GREEN), (270, BLUE), (361,
 
 
 @dataclass(frozen=True)
+class _Target:
+    """A source as color families, with what every comparison with it needs."""
+
+    image: np.ndarray
+
+    @cached_property
+    def diagonal(self) -> float:
+        left, right, top, bottom = _bounds(self.image)
+        return float(np.hypot(right - left, bottom - top))
+
+    @cached_property
+    def sigma(self) -> float:
+        return max(BLUR * self.diagonal, MIN_BLUR)
+
+    @cached_property
+    def blurred(self) -> np.ndarray:
+        return _blur(self.image, self.sigma)
+
+
+@dataclass(frozen=True)
 class Comparison:
     """A source and the registered render, as maps of color families."""
 
-    source: np.ndarray
+    target: _Target
     render: np.ndarray
+
+    @property
+    def source(self) -> np.ndarray:
+        return self.target.image
 
     @cached_property
     def values(self) -> dict[str, float]:
         """The scores under the keys of ``qa.last_score.values`` in the sidecar schema."""
-        chamfer, hausdorff = shape_distance(self.render, self.source)
-        ssim = blurred_ssim(self.render, self.source)
+        chamfer, hausdorff = shape_distance(self.render, self.target)
+        ssim = blurred_ssim(self.render, self.target)
         return {"blurred_ssim": ssim, "chamfer": chamfer, "hausdorff95": hausdorff}
 
     @cached_property
@@ -280,30 +310,43 @@ def _place(render: np.ndarray, placement: _Placement, shape, step=1) -> np.ndarr
     down, right = ((v - w).astype(np.float32)[:, None] for v, w in ((y, top), (x, left)))
     corner = top * width + left
     pixels = render.reshape(height * width, -1)
-    upper = pixels[corner] * (1 - right) + pixels[corner + 1] * right
+    # The same as pixels[corner], but faster.
+    upper = pixels.take(corner, axis=0) * (1 - right) + pixels.take(corner + 1, axis=0) * right
     corner += width
-    lower = pixels[corner] * (1 - right) + pixels[corner + 1] * right
+    lower = pixels.take(corner, axis=0) * (1 - right) + pixels.take(corner + 1, axis=0) * right
     placed = np.ones((*inside.shape, 3), dtype=np.float32)  # Outside the render is paper.
     placed[inside] = upper * (1 - down) + lower * down
     return placed
 
 
-def register(render: np.ndarray, source: np.ndarray) -> np.ndarray:
-    """Fit the RGB render onto the figure in the source (SPEC §7.2), as color families.
+def register(
+    render: np.ndarray, target: _Target, accept: Callable[[Comparison], bool] | None = None
+) -> Comparison:
+    """Fit the RGB render onto the figure in the source (SPEC §7.2).
 
     Thin lines give the search many good placements that are not the best one, so the scores
-    decide between them.
+    decide between them. With `accept` the search ends at the first placement that is good enough:
+    the last ones take the most time. It then first tries with few samples.
     """
-    images = [families(_place(render, fit, source.shape)) for fit in _fits(render, source)]
-    return max(images, key=lambda image: blurred_ssim(image, source))
+    best, highest = None, -1.0
+    searches = (FEW_SAMPLES, SAMPLES) if accept else (SAMPLES,)
+    for fit in chain.from_iterable(_fits(render, target, samples) for samples in searches):
+        image = families(_place(render, fit, target.image.shape))
+        comparison = Comparison(target, without_specks(image))
+        if accept and accept(comparison):
+            return comparison
+        if (value := blurred_ssim(image, target)) > highest:
+            best, highest = comparison, value
+    return best
 
 
-def _fits(render: np.ndarray, source: np.ndarray) -> Iterator[_Placement]:
+def _fits(render: np.ndarray, target: _Target, samples: float) -> Iterator[_Placement]:
     """Find placements of the render that are close to the source, each finer than the last.
 
     Scale, translation and a little skew. It starts with the bounding boxes and then moves each edge
     by at most MAX_SHIFT, because one stray pixel can change a bounding box.
     """
+    source = target.image
     flat = without_specks(families(render))
     figure, start = _bounds(flat), _bounds(source)
     start = _unstretched(figure, start)
@@ -319,10 +362,11 @@ def _fits(render: np.ndarray, source: np.ndarray) -> Iterator[_Placement]:
     step = max(1.0, 0.02 * size.max())
     # First coarse, to find the place, then sharper: a strong blur hides the thin lines.
     for factor in (2, 1, 0.5):
-        blur = factor * _sigma(source)
+        blur = factor * target.sigma
         # Blurred images change slowly, so comparing some of the pixels will do.
-        skip = max(1, round(blur / 1.8))
-        ours, theirs = _blur(flat, blur), _blur(source, blur)[::skip, ::skip]
+        skip = max(1, round(blur / samples))
+        ours = _blur(flat, blur)
+        theirs = (target.blurred if factor == 1 else _blur(source, blur))[::skip, ::skip]
 
         def error(placement: _Placement, ours=ours, theirs=theirs, skip=skip) -> float:
             placed = _place(ours, placement, source.shape, skip)
@@ -371,33 +415,24 @@ def _unstretched(figure: np.ndarray, box: np.ndarray) -> np.ndarray:
     return np.array([x - w, x + w, y - h, y + h])
 
 
-def _diagonal(source: np.ndarray) -> float:
-    left, right, top, bottom = _bounds(source)
-    return float(np.hypot(right - left, bottom - top))
-
-
-def _sigma(source: np.ndarray) -> float:
-    return max(BLUR * _diagonal(source), MIN_BLUR)
-
-
 def _blur(image: np.ndarray, sigma: float) -> np.ndarray:
     window = (sigma, sigma, 0)
     return ndimage.gaussian_filter(_FAMILY_COLORS[image], window, mode="nearest", truncate=3)
 
 
-def blurred_ssim(registered: np.ndarray, source: np.ndarray) -> float:
+def blurred_ssim(registered: np.ndarray, target: _Target) -> float:
     """SSIM after a Gaussian blur that hides anti-aliasing and JPEG noise (SPEC §7.2).
 
     Only the figure counts, not the empty paper around it: otherwise a small figure on a
     large canvas would always score well.
     """
-    sigma = _sigma(source)
+    sigma = target.sigma
     # Blurred images change slowly, so some of the pixels will do.
     skip = max(1, int(sigma / 2))
-    a, b = (_blur(image, sigma)[::skip, ::skip] for image in (registered, source))
+    a, b = (image[::skip, ::skip] for image in (_blur(registered, sigma), target.blurred))
     # The window is as wide as the blur: a narrower one would only see the blurred slopes.
     similarity = _similarity(a, b, sigma / skip)
-    ink = (registered != WHITE) | (source != WHITE)
+    ink = (registered != WHITE) | (target.image != WHITE)
     if not ink.any():
         return 1.0
     figure = ndimage.distance_transform_edt(~ink) <= 3 * sigma
@@ -426,12 +461,12 @@ def _edges(image: np.ndarray) -> np.ndarray:
     return edges
 
 
-def shape_distance(registered: np.ndarray, source: np.ndarray) -> tuple[float, float]:
+def shape_distance(registered: np.ndarray, target: _Target) -> tuple[float, float]:
     """Scores from the symmetric chamfer and 95th-percentile Hausdorff distance (SPEC §7.2).
 
     Measured between edges and normalized to the diagonal.
     """
-    ours, theirs = _edges(registered), _edges(source)
+    ours, theirs = _edges(registered), _edges(target.image)
     if not ours.any() or not theirs.any():
         same = float(ours.any() == theirs.any())
         return same, same
@@ -439,7 +474,7 @@ def shape_distance(registered: np.ndarray, source: np.ndarray) -> tuple[float, f
     to_ours = ndimage.distance_transform_edt(~ours)[theirs]
     chamfer = (to_theirs.mean() + to_ours.mean()) / 2
     hausdorff = max(np.percentile(to_theirs, 95), np.percentile(to_ours, 95))
-    diagonal = _diagonal(source)
+    diagonal = target.diagonal
     return max(0.0, 1 - chamfer / diagonal), max(0.0, 1 - float(hausdorff) / diagonal)
 
 
@@ -470,14 +505,29 @@ def render_svg(svg: Path, width: int) -> Image.Image:
     return Image.open(io.BytesIO(bytes(png)))
 
 
-def compare(svg: Path, project: Project) -> Comparison:
-    """Register the render of an SVG on the raster its sidecar names."""
+def compare(
+    svg: Path, project: Project, accept: Callable[[Comparison], bool] | None = None
+) -> Comparison:
+    """Register the render of an SVG on the raster its sidecar names.
+
+    The best placement counts, or the first one that `accept` is happy with.
+    """
     sidecar = json.loads(svg.with_suffix(".json").read_bytes())
-    image = load_source(sidecar, project)
-    source = without_specks(families(without_screen(_rgb(image))))
+    # The dots of a halftone screen are gone when the raster is shrunk, so mix them before.
+    rgb = _shrunk(without_screen(_rgb(load_source(sidecar, project))))
+    target = _Target(without_specks(families(rgb)))
     # A render of about the size of the source keeps the anti-aliasing the same.
-    render = _rgb(render_svg(svg, image.width))
-    return Comparison(source, without_specks(register(render, source)))
+    return register(_rgb(render_svg(svg, rgb.shape[1])), target, accept)
+
+
+def _shrunk(rgb: np.ndarray) -> np.ndarray:
+    """An RGB image with values 0-1, at most MAX_SIDE pixels high and wide."""
+    scale = MAX_SIDE / max(rgb.shape)
+    if scale >= 1:
+        return rgb
+    size = (round(rgb.shape[1] * scale), round(rgb.shape[0] * scale))
+    image = Image.fromarray((rgb * 255).round().astype(np.uint8))
+    return np.asarray(image.resize(size, Image.Resampling.BOX), dtype=np.float32) / 255
 
 
 def fidelity_thresholds(config: LawConfig) -> dict[str, float]:

@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 191,
       "height": 254
+    },
+    "crop": {
+      "x": 1,
+      "y": 2,
+      "width": 187,
+      "height": 252
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Verkeerstunnel",
+    "category": "information",
+    "colors": [
+      "black",
+      "blue",
+      "white"
+    ],
+    "text_content": "17 km",
+    "notes": "Buiten de uitsnede ligt alleen de lichte rand van de scan."
   },
   "commons": {
     "categories": [],
@@ -55,8 +69,19 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "fidelity_waiver": "The raster is small and full of JPEG noise: gray smears and specks on the white panel, and colored fringes on the letters. A clean, regular drawing scores about 0.90; a higher score would mean copying the noise.",
+    "updated": "2026-12-22",
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.905,
+        "chamfer": 0.995,
+        "hausdorff95": 0.977
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

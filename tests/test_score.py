@@ -69,6 +69,34 @@ def test_a_wrong_drawing_is_rejected(project, figure, old, new):
     assert issues and not any(issue.warning for issue in issues)
 
 
+def test_the_search_ends_at_the_first_acceptable_placement(project, figure):
+    seen = []
+
+    def accept(comparison):
+        seen.append(comparison)
+        return len(seen) == 2
+
+    assert score.compare(figure, project, accept) is seen[1]
+    assert len(seen) == 2
+
+
+def test_a_rejected_drawing_gets_the_full_search(project, figure):
+    best = score.compare(figure, project).values["blurred_ssim"]
+    rejected = score.compare(figure, project, lambda comparison: False)
+    assert rejected.values["blurred_ssim"] >= best
+
+
+def test_a_large_raster_is_shrunk(project, figure):
+    path = (
+        project.root / json.loads(figure.with_suffix(".json").read_text())["source"]["sources_path"]
+    )
+    with Image.open(path) as image:
+        image.resize((1620, 1560)).save(path, format="PNG")
+    comparison = score.compare(figure, project)
+    assert comparison.source.shape == (963, 1000)
+    assert min(comparison.values.values()) > 0.97
+
+
 def test_a_waiver_excuses_a_near_miss_only(project, figure, monkeypatch):
     sidecar = figure.with_suffix(".json")
     data = json.loads(sidecar.read_text())

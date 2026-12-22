@@ -107,11 +107,18 @@ def lint_file(path: Path, project: Project) -> list[Issue]:
 
 
 def _lint_fidelity(path: Path, project: Project, config: LawConfig) -> Iterator[Issue]:
-    """The scores of SPEC §7.2, always computed again: the ones in the sidecar can be old."""
+    """The scores of SPEC §7.2, always computed again: the ones in the sidecar can be old.
+
+    They only have to be good enough here, so they can be lower than those of ``wetsvg score``.
+    """
     if not score.fidelity_thresholds(config):
         return
+
+    def passes(comparison: score.Comparison) -> bool:
+        return not comparison.wrong_colors and not score.failures(comparison.values, config)
+
     try:
-        comparison = score.compare(path, project)
+        comparison = score.compare(path, project, passes)
     except (OSError, ValueError, KeyError, TypeError) as exc:
         yield Issue(path, "fidelity", f"cannot be compared with its raster: {exc!r}")
         return

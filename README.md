@@ -6,9 +6,9 @@ Hand-authored, idealized SVG versions of the raster images in Dutch laws on
 
 **Status:** the official rasters are in `sources/`, and every one has a draft sidecar in `images/`.
 The signs of the BPR (Bijlage 7) have seeded SVGs, and all signs of the RVV
-but one (Bijlage 1, L13) have SVGs, cleaned from Wikimedia Commons or drawn from the raster. All of them still need review; the other images have none yet.
-The linter rejects an SVG that scores below 0.95 against its raster (SPEC §7.2). One SVG, `BPR-B7-E06_01`, has a
-waiver, because its raster is too small and blurry.
+have SVGs, cleaned from Wikimedia Commons or drawn from the raster. All of them still need review; the other images have none yet.
+The linter rejects an SVG that scores below 0.95 against its raster (SPEC §7.2). One SVG, `RVV-B1-L13`, has a
+waiver, because its raster is too small and noisy.
 `wetsvg sync`, `lint`, `score` and `seed` work; `commons-match` and `report` are stubs that exit with code 3.
 All budgets, and the stroke widths of the RVV grids, are still `TODO`.
 

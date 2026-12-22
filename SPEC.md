@@ -220,7 +220,8 @@ Libraries: `lxml` (parsing and linting), `resvg` (the reference renderer), `libr
 - **Complexity budget** (per class, in `budgets.json`): a maximum number of elements, path commands and
   decimals per coordinate, and a maximum file size. A warning is given when a `path` could be written as a primitive.
 - **Fidelity:** every fidelity score (§7.2) meets its threshold in `budgets.json`, which is 0.95. The linter
-  computes the scores itself and does not trust `qa.last_score`.
+  computes the scores itself and does not trust `qa.last_score`. It stops looking for a better fit once every
+  score passes, so only `wetsvg score` gives the best scores.
 - **Commons compatibility:** the file renders with librsvg without errors, librsvg and resvg give the same
   result within a tolerance, and it is valid against the SVG 1.1 schema.
 - **Sidecar:** it validates against the JSON Schema, and it agrees with the SVG (`colors[]` matches
