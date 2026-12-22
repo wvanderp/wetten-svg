@@ -1,0 +1,31 @@
+{
+  "$comment": "RVV image classes, merged over config/grids.json (SPEC §5.2). A round, square or triangular sign is 400 units wide in every class, so that symbols are drawn at the same scale; direction signs (Bijlage 1, K) have small lettering and get a larger grid of their own. Stroke widths are still to be decided.",
+  "classes": {
+    "square-sign": { "viewBox": "0 0 400 400", "stroke_widths": "TODO" },
+    "rectangular-sign": null,
+    "light-diagram": null,
+    "warning-triangle": { "viewBox": "0 0 400 350", "stroke_widths": "TODO" },
+    "portrait-sign": { "viewBox": "0 0 400 600", "stroke_widths": "TODO" },
+    "landscape-sign": { "viewBox": "0 0 600 400", "stroke_widths": "TODO" },
+    "lane-sign": { "viewBox": "0 0 500 400", "stroke_widths": "TODO" },
+    "lane-sign-wide": { "viewBox": "0 0 600 375", "stroke_widths": "TODO" },
+    "lane-sign-three": { "viewBox": "0 0 500 404", "stroke_widths": "TODO" },
+    "lane-sign-two": { "viewBox": "0 0 400 367", "stroke_widths": "TODO" },
+    "lane-sign-narrowed": { "viewBox": "0 0 400 372", "stroke_widths": "TODO" },
+    "emission-plate": { "viewBox": "0 0 400 146", "stroke_widths": "TODO" },
+    "name-board": { "viewBox": "0 0 600 175", "stroke_widths": "TODO" },
+    "path-board": { "viewBox": "0 0 600 200", "stroke_widths": "TODO" },
+    "direction-sign-k01": { "viewBox": "0 0 840 480", "stroke_widths": "TODO" },
+    "direction-sign-k02": { "viewBox": "0 0 840 1000", "stroke_widths": "TODO" },
+    "direction-sign-k03": { "viewBox": "0 0 800 681", "stroke_widths": "TODO" },
+    "direction-sign-k05": { "viewBox": "0 0 800 812", "stroke_widths": "TODO" },
+    "direction-sign-k06": { "viewBox": "0 0 800 767", "stroke_widths": "TODO" },
+    "direction-sign-k09": { "viewBox": "0 0 800 1048", "stroke_widths": "TODO" },
+    "direction-sign-k10": { "viewBox": "0 0 800 594", "stroke_widths": "TODO" },
+    "direction-sign-k11": { "viewBox": "0 0 800 449", "stroke_widths": "TODO" },
+    "direction-sign-k12": { "viewBox": "0 0 800 800", "stroke_widths": "TODO" },
+    "direction-sign-k13": { "viewBox": "0 0 800 749", "stroke_widths": "TODO" },
+    "direction-sign-k02-2010": { "viewBox": "0 0 800 898", "stroke_widths": "TODO" },
+    "direction-sign-k04-2010": { "viewBox": "0 0 1000 543", "stroke_widths": "TODO" }
+  }
+}
