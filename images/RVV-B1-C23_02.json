@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:Nederlands verkeersbord C23-02.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Nederlands_verkeersbord_C23-02.svg",
+        "relation": "equivalent",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

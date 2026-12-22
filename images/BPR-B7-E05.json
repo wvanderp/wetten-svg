@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:E.5 Erlaubnis zum Stillliegen auf der Seite der Wasserstraße, auf der das Zeichen steht.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/E.5_Erlaubnis_zum_Stillliegen_auf_der_Seite_der_Wasserstra%C3%9Fe%2C_auf_der_das_Zeichen_steht.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

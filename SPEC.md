@@ -127,7 +127,7 @@ There is one `.json` file per SVG with the same basename, and it must validate a
   `colors[]` (palette names), `text_content` (the text that is drawn as outlines), `cevni_code`
   (if there is one), `notes`.
 - **`commons`**: `target_title`, `categories[]`, `license_template`, `wikidata_qid`,
-  `existing_files[]` (each with `title`, `relation`: `imported-from` | `supersedes` | `equivalent`
+  `existing_files[]` (each with `title`, `url` (direct link to the file), `relation`: `imported-from` | `supersedes` | `equivalent`
   | `related`, and `license`).
 - **`qa`**: `method` (`hand` | `seeded` | `imported`), `authors[]`, `review_status`
   (`draft` | `needs-review` | `reviewed` | `stale`), `last_lint`, `last_score` (values and the tool

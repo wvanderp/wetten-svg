@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:E.14 Fernsprechstelle.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/E.14_Fernsprechstelle.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

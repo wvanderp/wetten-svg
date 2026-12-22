@@ -38,7 +38,20 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:Notice E.24 Water bikes permitted.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Notice_E.24_Water_bikes_permitted.svg",
+        "relation": "related",
+        "license": "CC0"
+      },
+      {
+        "title": "File:E Fahrerlaubnis für Wassermotorräder.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/E_Fahrerlaubnis_f%C3%BCr_Wassermotorr%C3%A4der.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

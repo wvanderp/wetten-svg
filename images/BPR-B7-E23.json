@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:E.21 Nautischer Informationsfunkdienst.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/E.21_Nautischer_Informationsfunkdienst.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

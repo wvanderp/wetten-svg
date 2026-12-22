@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:E.17 RL Wasserskistrecke.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/E.17_RL_Wasserskistrecke.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

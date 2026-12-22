@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:E.9a Einmündung.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/E.9a_Einm%C3%BCndung.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

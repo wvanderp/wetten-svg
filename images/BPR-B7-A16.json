@@ -36,7 +36,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:A.16 Fahrverbot.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/A.16_Fahrverbot.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

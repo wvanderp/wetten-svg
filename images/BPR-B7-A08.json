@@ -36,7 +36,20 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:Notice A.8. No turning.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Notice_A.8._No_turning.svg",
+        "relation": "related",
+        "license": "CC0"
+      },
+      {
+        "title": "File:A.8 Wendeverbot.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/A.8_Wendeverbot.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

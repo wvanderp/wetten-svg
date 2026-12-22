@@ -36,7 +36,20 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:Nederlands scheepvaartteken A.2.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nederlands_scheepvaartteken_A.2.svg",
+        "relation": "equivalent",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:A.2 Überholverbot allgemein.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/A.2_%C3%9Cberholverbot_allgemein.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:D.2 Empfehlung sich in dem durch die Tafeln begrenzten Raum zu halten.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/D.2_Empfehlung_sich_in_dem_durch_die_Tafeln_begrenzten_Raum_zu_halten.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

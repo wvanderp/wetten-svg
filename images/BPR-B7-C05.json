@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:C.5 Das Fahrwasser ist am rechten (linken) Ufer eingeengt; die Zahl auf dem Zeichen gibt den Abstand in Metern an, in dem sich die Fahrzeuge vom Tafelzeichen entfernt halten sollen.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/C.5_Das_Fahrwasser_ist_am_rechten_%28linken%29_Ufer_eingeengt%3B_die_Zahl_auf_dem_Zeichen_gibt_den_Abstand_in_Metern_an%2C_in_dem_sich_die_Fahrzeuge_vom_Tafelzeichen_entfernt_halten_sollen.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

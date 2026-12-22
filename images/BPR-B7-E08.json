@@ -38,7 +38,20 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:Notice E.8. Turning area.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Notice_E.8._Turning_area.svg",
+        "relation": "related",
+        "license": "CC0"
+      },
+      {
+        "title": "File:E.8 Hinweis auf eine Wendestelle.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/E.8_Hinweis_auf_eine_Wendestelle.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

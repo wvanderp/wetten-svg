@@ -36,7 +36,26 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:Nederlands scheepvaartteken A.5.1.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Nederlands_scheepvaartteken_A.5.1.svg",
+        "relation": "equivalent",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:Notice A.5.1. No berthing lateral limit.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Notice_A.5.1._No_berthing_lateral_limit.svg",
+        "relation": "related",
+        "license": "CC0"
+      },
+      {
+        "title": "File:A.5.1 Stillliegeverbot.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/A.5.1_Stillliegeverbot.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

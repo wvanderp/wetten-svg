@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:Nederlands verkeersbord C4 (rechts).svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Nederlands_verkeersbord_C4_%28rechts%29.svg",
+        "relation": "equivalent",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

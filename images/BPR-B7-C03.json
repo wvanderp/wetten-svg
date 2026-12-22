@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:C.3 Die Breite der Durchfahrtsöffnung oder des Fahrwassers ist begrenzt.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/C.3_Die_Breite_der_Durchfahrts%C3%B6ffnung_oder_des_Fahrwassers_ist_begrenzt.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

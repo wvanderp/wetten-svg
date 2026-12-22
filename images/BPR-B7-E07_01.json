@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:E.7.1 Erlaubnis zum Festmachen am Ufer für das sofortige Ein- oder Ausladen eines Kraftwagens.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/E.7.1_Erlaubnis_zum_Festmachen_am_Ufer_f%C3%BCr_das_sofortige_Ein-_oder_Ausladen_eines_Kraftwagens.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

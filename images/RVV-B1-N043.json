@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:NL-C22e8.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/NL-C22e8.svg",
+        "relation": "equivalent",
+        "license": "CC BY 4.0"
+      }
+    ]
   },
   "qa": {
     "authors": [],

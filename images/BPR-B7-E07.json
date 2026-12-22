@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:E.7 Erlaubnis zum Festmachen am Ufer auf der Seite der Wasserstraße, auf der das Tafelzeichen steht.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/E.7_Erlaubnis_zum_Festmachen_am_Ufer_auf_der_Seite_der_Wasserstra%C3%9Fe%2C_auf_der_das_Tafelzeichen_steht.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

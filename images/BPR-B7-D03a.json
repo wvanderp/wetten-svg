@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:D.3 Empfehlung in die Richtung des Pfeils zu fahren.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/D.3_Empfehlung_in_die_Richtung_des_Pfeils_zu_fahren.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

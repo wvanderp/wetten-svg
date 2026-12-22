@@ -36,7 +36,20 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:Notice A.12. Motorized craft prohibited.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Notice_A.12._Motorized_craft_prohibited.svg",
+        "relation": "related",
+        "license": "CC0"
+      },
+      {
+        "title": "File:A.12 Fahrverbot für Fahrzeuge mit Maschinenantrieb.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/A.12_Fahrverbot_f%C3%BCr_Fahrzeuge_mit_Maschinenantrieb.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

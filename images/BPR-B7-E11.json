@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:E.11 Ende eines Verbots oder eines Gebots.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/E.11_Ende_eines_Verbots_oder_eines_Gebots.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

@@ -36,7 +36,20 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:Notice A.9. No wash.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Notice_A.9._No_wash.svg",
+        "relation": "related",
+        "license": "CC0"
+      },
+      {
+        "title": "File:A.9 Vermeidung von Wellenschlag oder Sogwirkung.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/A.9_Vermeidung_von_Wellenschlag_oder_Sogwirkung.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

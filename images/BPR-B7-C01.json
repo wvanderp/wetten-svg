@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:C.1 Die Fahrwassertiefe ist begrenzt.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/C.1_Die_Fahrwassertiefe_ist_begrenzt.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

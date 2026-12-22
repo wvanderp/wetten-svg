@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:E Genehmigung Kleinfahrzeuge ins Wasser zulassen oder herauszuheben.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/E_Genehmigung_Kleinfahrzeuge_ins_Wasser_zulassen_oder_herauszuheben.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

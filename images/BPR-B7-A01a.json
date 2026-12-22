@@ -36,7 +36,20 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:Nederlands scheepvaartteken A.1a.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Nederlands_scheepvaartteken_A.1a.svg",
+        "relation": "equivalent",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:A.1a Gesperrte Wasserflächen.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/A.1a_Gesperrte_Wasserfl%C3%A4chen.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:E.20 Erlaubnis zum Segelsurfen.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/E.20_Erlaubnis_zum_Segelsurfen.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

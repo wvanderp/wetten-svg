@@ -306,6 +306,11 @@
                 "type": "string",
                 "minLength": 1
               },
+              "url": {
+                "type": "string",
+                "pattern": "^https://upload\\.wikimedia\\.org/",
+                "description": "Direct link to the original file."
+              },
               "relation": {
                 "enum": [
                   "imported-from",

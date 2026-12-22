@@ -36,7 +36,20 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:Nederlands scheepvaartteken A.7.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Nederlands_scheepvaartteken_A.7.svg",
+        "relation": "equivalent",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:A.7 Festmacheverbot.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/A.7_Festmacheverbot.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:NL verkeersbord D2.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/NL_verkeersbord_D2.svg",
+        "relation": "equivalent",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

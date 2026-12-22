@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:E.3 Hinweis auf ein Wehr.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/E.3_Hinweis_auf_ein_Wehr.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

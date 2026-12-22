@@ -36,7 +36,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:Nederlands scheepvaartteken A.4.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Nederlands_scheepvaartteken_A.4.svg",
+        "relation": "equivalent",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

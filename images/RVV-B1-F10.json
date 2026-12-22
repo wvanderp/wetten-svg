@@ -38,7 +38,20 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:Nederlands verkeersbord F10 2023.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Nederlands_verkeersbord_F10_2023.svg",
+        "relation": "equivalent",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:Nederlands verkeersbord F10.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Nederlands_verkeersbord_F10.svg",
+        "relation": "equivalent",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

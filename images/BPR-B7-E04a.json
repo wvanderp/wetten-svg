@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:E.4a Nicht frei fahrende Fähre.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/E.4a_Nicht_frei_fahrende_F%C3%A4hre.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],

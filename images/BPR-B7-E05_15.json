@@ -38,7 +38,14 @@
   "commons": {
     "categories": [],
     "license_template": "PD-NL-Gov",
-    "existing_files": []
+    "existing_files": [
+      {
+        "title": "File:E.5.15 Erlaubnis.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/E.5.15_Erlaubnis.svg",
+        "relation": "related",
+        "license": "Public domain"
+      }
+    ]
   },
   "qa": {
     "authors": [],
