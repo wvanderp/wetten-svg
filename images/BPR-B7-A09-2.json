@@ -1,0 +1,66 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7"
+    },
+    "official_id": "A.9",
+    "caption_nl": "Verboden hinderlijke waterbeweging te veroorzaken (artikel 6.20, lid 1 e)",
+    "sequence": 195,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7"
+        },
+        "sequence": 195,
+        "caption_nl": "Verboden hinderlijke waterbeweging te veroorzaken (artikel 6.20, lid 1 e)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65437.png",
+    "sha256": "70cee61d3b0818f2f1f3928bf619ff6883c9b8fef9be69babee45f010fb1dc2b",
+    "sources_path": "sources/BPR/70cee61d3b08.png",
+    "pixel_size": {
+      "width": 457,
+      "height": 263
+    },
+    "crop": {
+      "x": 356,
+      "y": 11,
+      "width": 85,
+      "height": 239
+    }
+  },
+  "semantics": {
+    "meaning_nl": "Verboden hinderlijke waterbeweging te veroorzaken",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-red",
+      "signal-white",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded"
+  },
+  "relations": {
+    "composite_parent": "BPR-B7-A09",
+    "composite_parts": []
+  }
+}

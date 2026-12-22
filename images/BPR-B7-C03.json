@@ -33,7 +33,15 @@
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Beperkte breedte van doorvaart of vaarwater; eventueel de beschikbare breedte aangegeven in meters",
+    "category": "restriction",
+    "colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "text_content": "12",
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -49,11 +57,15 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [
+      "BPR-B7-C03-1",
+      "BPR-B7-C03-2"
+    ]
   }
 }

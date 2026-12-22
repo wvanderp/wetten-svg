@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160">
+  <title>invaart sluis verboden, wordt aanstonds toegestaan</title>
+  <desc>invaart sluis verboden, wordt aanstonds toegestaan.</desc>
+  <path d="M8 10H228V29L36 45H8M36 45V152H212V31" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M36 147q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M36 142q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M36 137q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M36 132q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0" fill="none" stroke="#000000" stroke-width="1"/>
+  <circle cx="22" cy="58" r="7.5" fill="#e8112d" stroke="#000000" stroke-width="1"/>
+  <circle cx="22" cy="79" r="7.5" fill="#00a650" stroke="#000000" stroke-width="1"/>
+  <circle cx="226" cy="58" r="7.5" fill="#e8112d" stroke="#000000" stroke-width="1"/>
+  <circle cx="226" cy="79" r="7.5" fill="#00a650" stroke="#000000" stroke-width="1"/>
+</svg>

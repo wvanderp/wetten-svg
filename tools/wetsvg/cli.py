@@ -93,7 +93,7 @@ def build_parser() -> argparse.ArgumentParser:
         command = add(name, run, help)
         command.add_argument("files", nargs="*", type=Path, help="default: everything in images/")
     add("report", _report, "build the HTML gallery and diff report [stub]")
-    add("seed", _seed, "run a seed generator [stub]").add_argument("family")
+    add("seed", _seed, "run a seed generator").add_argument("family")
     return parser
 
 

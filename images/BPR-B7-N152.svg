@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="120" viewBox="0 0 240 120">
+  <title>doorvaart gesloten brug toegestaan, voor tegenliggende vaart verboden</title>
+  <desc>doorvaart gesloten brug toegestaan, voor tegenliggende vaart verboden.</desc>
+  <path d="M5 9H232V24L60 43H5M33 43V117H232V24M60 43V117M204 27V117" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M60 112q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M60 107q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M60 102q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M60 97q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0" fill="none" stroke="#000000" stroke-width="1"/>
+  <circle cx="46.5" cy="56" r="7.5" fill="#e8112d" stroke="#000000" stroke-width="1"/>
+  <circle cx="46.5" cy="77" r="7.5" fill="#e8112d" stroke="#000000" stroke-width="1"/>
+  <circle cx="218" cy="56" r="7.5" fill="#e8112d" stroke="#000000" stroke-width="1"/>
+  <circle cx="218" cy="77" r="7.5" fill="#e8112d" stroke="#000000" stroke-width="1"/>
+  <circle cx="122" cy="44" r="7.5" fill="#ffdd00" stroke="#000000" stroke-width="1"/>
+  <circle cx="142" cy="44" r="7.5" fill="#ffdd00" stroke="#000000" stroke-width="1"/>
+</svg>

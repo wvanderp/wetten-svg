@@ -272,8 +272,10 @@ separate decision.
 
 ## 11. Open questions
 
-- The palette hex values and the reference they come from (CEVNI edition, RAL numbers).
-- The full list of image classes and their viewBox grids (comes out of the inventory).
+- The hex values of the RVV palette. The BPR colors follow the RAL numbers in SIGNI (UNECE Resolution No. 90),
+  Appendix 3; `config/BPR/palette.json` records the choices.
+- The full list of image classes and their viewBox grids (comes out of the inventory). Bijlage 7 of
+  the BPR is done, in `config/BPR/grids.json`; its stroke widths are still open.
 - The starting threshold values for the scores (to be calibrated on the first batch).
 - The RVV reference colors and canvas grids (road signs have their own geometry standards).
 - The final repo and package name (working names: repo `wetten-svg`, package `wetsvg`).

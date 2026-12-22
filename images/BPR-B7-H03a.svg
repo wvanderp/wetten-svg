@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="80" viewBox="0 0 300 80">
+  <title>H.3a: Er wordt gespuid</title>
+  <desc>Er wordt gespuid. Tekst: en/of spuien.</desc>
+  <circle cx="60" cy="25" r="11" fill="#e8112d" stroke="#000000" stroke-width="1"/>
+  <circle cx="40" cy="55" r="11" fill="#e8112d" stroke="#000000" stroke-width="1"/>
+  <circle cx="80" cy="55" r="11" fill="#e8112d" stroke="#000000" stroke-width="1"/>
+  <g transform="translate(180 0)">
+    <rect x="10" y="6" width="84" height="32" fill="#005a8c"/>
+    <g transform="translate(18 28) scale(1.17)" fill="none" stroke="#ffffff" stroke-width="2">
+      <path d="M7-9H3a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H0.5"/>
+      <path d="M11 4V-10M11-5a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+      <path d="M23-10V-4.5a3.5 3.5 0 0 0 7 0M30-10V0"/>
+      <path d="M34 0V-10M34-14V-12"/>
+      <path d="M38-5H46a4 4 0 1 0-1 2.5"/>
+      <path d="M50 0V-10M50-5.5a3.5 3.5 0 0 1 7 0V0"/>
+    </g>
+    <rect x="4" y="1" width="12" height="3" fill="#000000"/>
+    <path d="M10 4V78" fill="none" stroke="#000000" stroke-width="1"/>
+  </g>
+  <g transform="translate(125 45) scale(0.86)" fill="none" stroke="#000000" stroke-width="1.5">
+    <path d="M1-5H9a4 4 0 1 0-1 2.5"/>
+    <path d="M13 0V-10M13-5.5a3.5 3.5 0 0 1 7 0V0"/>
+    <path d="M23.5 1L28-15"/>
+    <path d="M31.5-5a4 4 0 1 0 8 0a4 4 0 1 0-8 0z"/>
+    <path d="M45 0V-10.5a2.5 2.5 0 0 1 2.5-2.5H48.5M42.5-9H48.5"/>
+  </g>
+</svg>

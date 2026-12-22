@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50">
+  <title>E.12.1: Waarschuwing voor uitvarende of langsvarende schepen flikkerlicht</title>
+  <desc>Waarschuwing voor uitvarende of langsvarende schepen flikkerlicht.</desc>
+  <rect x="0.5" y="0.5" width="49" height="49" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <circle cx="25" cy="25" r="17" fill="#000000"/>
+  <path d="M25 25L36 15.5A14.5 14.5 0 0 1 39.5 25zM25 25L34.5 36A14.5 14.5 0 0 1 25 39.5zM25 25L14 34.5A14.5 14.5 0 0 1 10.5 25zM25 25L15.5 14A14.5 14.5 0 0 1 25 10.5z" fill="#ffdd00"/>
+</svg>

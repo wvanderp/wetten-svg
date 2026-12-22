@@ -5,9 +5,9 @@ Hand-authored, idealized SVG versions of the raster images in Dutch laws on
 [SPEC.md](SPEC.md) is the full specification.
 
 **Status:** the official rasters are in `sources/`, and every one has a draft sidecar in `images/`.
-There are no SVGs yet. `wetsvg sync` and `wetsvg lint` work; `commons-match`, `score`, `report` and
-`seed` are stubs that exit with code 3. The palette colors and most grids and
-budgets are still `TODO`, so for now the linter rejects every color.
+The signs of the BPR (Bijlage 7) have seeded SVGs that still need review; the other images have none yet.
+`wetsvg sync`, `lint` and `seed` work; `commons-match`, `score` and `report` are stubs that exit with code 3.
+The RVV palette and grids and all budgets are still `TODO`, so the linter rejects every color in an RVV image.
 
 | Prefix | Law |
 |--------|-----|

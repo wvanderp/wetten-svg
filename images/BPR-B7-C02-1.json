@@ -1,0 +1,67 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "C. BEPERKINGSTEKENS"
+    },
+    "official_id": "C.2",
+    "caption_nl": "Beperkte doorvaarthoogte; eventueel de beschikbare doorvaarthoogte aangegeven in meters*",
+    "sequence": 228,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "C. BEPERKINGSTEKENS"
+        },
+        "sequence": 228,
+        "caption_nl": "Beperkte doorvaarthoogte; eventueel de beschikbare doorvaarthoogte aangegeven in meters*"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65470.png",
+    "sha256": "4de6e008819772f805f428d7e8ecb0ca8b32bb323a79bd25e827fb65b39f1ea2",
+    "sources_path": "sources/BPR/4de6e0088197.png",
+    "pixel_size": {
+      "width": 521,
+      "height": 243
+    },
+    "crop": {
+      "x": 5,
+      "y": 4,
+      "width": 238,
+      "height": 233
+    }
+  },
+  "semantics": {
+    "meaning_nl": "Beperkte doorvaarthoogte; eventueel de beschikbare doorvaarthoogte aangegeven in meters*",
+    "category": "restriction",
+    "colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded"
+  },
+  "relations": {
+    "composite_parent": "BPR-B7-C02",
+    "composite_parts": []
+  }
+}

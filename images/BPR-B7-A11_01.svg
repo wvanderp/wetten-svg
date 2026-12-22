@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="100" viewBox="0 0 50 100">
+  <title>A.11.1: Doorvaren verboden, tenzij de doorvaartopening zo dicht is genaderd, dat stilhouden redelijkerwijs niet meer mogelijk is (artikel 6.26, lid 4f) groen flikkerlicht</title>
+  <desc>Doorvaren verboden, tenzij de doorvaartopening zo dicht is genaderd, dat stilhouden redelijkerwijs niet meer mogelijk is.</desc>
+  <rect x="0.5" y="0.5" width="49" height="99" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <circle cx="25" cy="27" r="17" fill="#e8112d"/>
+  <circle cx="25" cy="73" r="17" fill="#000000"/>
+  <path d="M25 73L36 63.5A14.5 14.5 0 0 1 39.5 73zM25 73L34.5 84A14.5 14.5 0 0 1 25 87.5zM25 73L14 82.5A14.5 14.5 0 0 1 10.5 73zM25 73L15.5 62A14.5 14.5 0 0 1 25 58.5z" fill="#00a650"/>
+</svg>

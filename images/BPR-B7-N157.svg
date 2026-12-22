@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="120" viewBox="0 0 240 120">
+  <title>verboden doorvaartopening (brug over stuw)</title>
+  <desc>verboden doorvaartopening (brug over stuw).</desc>
+  <path d="M4 5H236M7 40H233V112H7zM48 40V112M192 40V112" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M48 107q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M48 102q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M48 97q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M48 92q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0" fill="none" stroke="#000000" stroke-width="1"/>
+  <rect x="100" y="9" width="40" height="27" fill="#ffffff"/>
+  <rect x="100" y="9" width="40" height="9" fill="#bb1e10"/>
+  <rect x="100" y="27" width="40" height="9" fill="#bb1e10"/>
+  <path d="M100 18H140M100 27H140" fill="none" stroke="#000000" stroke-width="1"/>
+  <rect x="100" y="9" width="40" height="27" fill="none" stroke="#000000" stroke-width="1"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="150" viewBox="0 0 220 150">
+  <title>E.11: Einde van een verbod of een gebod geldend voor één richting of einde van een beperking</title>
+  <desc>Einde van een verbod of een gebod geldend voor één richting of einde van een beperking.</desc>
+  <rect x="0" y="0" width="100" height="150" fill="#005a8c"/>
+  <rect x="2" y="2" width="96" height="146" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <polygon points="2,2 9,2 98,137.5 98,148 91,148 2,12.5" fill="#ffffff"/>
+  <g transform="translate(120 25)">
+    <rect x="0" y="0" width="100" height="100" fill="#005a8c"/>
+    <rect x="2" y="2" width="96" height="96" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <polygon points="2,2 10,2 98,90 98,98 90,98 2,10" fill="#ffffff"/>
+  </g>
+</svg>

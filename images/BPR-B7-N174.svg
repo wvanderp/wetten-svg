@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <title>Bij sommige vaarwegen wordt de beschikbare waterdiepte aangegeven op een dieptebord</title>
+  <desc>Bij sommige vaarwegen wordt de beschikbare waterdiepte aangegeven op een dieptebord. Tekst: 2,40.</desc>
+  <rect x="0" y="0" width="100" height="100" fill="#fad201"/>
+  <rect x="4" y="4" width="92" height="92" fill="#000000"/>
+  <polygon points="50,66 75,91 25,91" fill="#fad201"/>
+  <g transform="translate(10 43) scale(2.03)" fill="none" stroke="#fad201" stroke-width="2">
+    <path d="M1-9a4 4 0 0 1 8 0c0 2-0.5 3-2 4L1-2.5V-1H10"/>
+    <path d="M13.5-2L12.5 3"/>
+    <path d="M23.5 0V-13L18-4H26.5" stroke-linejoin="bevel"/>
+    <path d="M29.5-7a4.5 6 0 1 0 9 0a4.5 6 0 1 0-9 0z"/>
+  </g>
+</svg>

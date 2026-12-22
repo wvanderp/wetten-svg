@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="150" viewBox="0 0 240 150">
+  <title>2.1a: Vooraanduiding (vóór een vertakking)</title>
+  <desc>Vooraanduiding (vóór een vertakking). Tekst: Tilburg Eindhoven Oosterhout Breda.</desc>
+  <rect x="0" y="0" width="240" height="150" fill="#008351"/>
+  <rect x="2" y="2" width="236" height="146" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M110 138V88M110 102H186M142.5 102V64" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <polygon points="193,102 181,112.5 176,112.5 183,102 176,91.5 181,91.5" fill="#ffffff"/>
+  <polygon points="142.5,54 153,66 153,71 142.5,64 132,71 132,66" fill="#ffffff"/>
+  <rect x="103" y="80" width="14" height="9" fill="#bb1e10"/>
+  <g transform="translate(135.5 27.5) scale(0.93)" fill="none" stroke="#ffffff" stroke-width="2">
+    <path d="M0-13H10M5-13V0"/>
+    <path d="M13 0V-10M13-14V-12"/>
+    <path d="M17 0V-14"/>
+    <path d="M21 0V-14M21-5a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+    <path d="M33-10V-4.5a3.5 3.5 0 0 0 7 0M40-10V0"/>
+    <path d="M44 0V-10M44-5.5a3.5 3.5 0 0 1 3.5-3.5H49"/>
+    <path d="M60-10V0a3.5 3.5 0 0 1-3.5 3.5H53M60-5a4 4 0 1 0-8 0a4 4 0 1 0 8 0"/>
+  </g>
+  <g transform="translate(135 47) scale(0.93)" fill="none" stroke="#ffffff" stroke-width="2">
+    <path d="M8-13H1V-1H8M1-7H7"/>
+    <path d="M11 0V-10M11-14V-12"/>
+    <path d="M15 0V-10M15-5.5a3.5 3.5 0 0 1 7 0V0"/>
+    <path d="M34 0V-14M34-5a4 4 0 1 0-8 0a4 4 0 1 0 8 0"/>
+    <path d="M38 0V-14M38-5.5a3.5 3.5 0 0 1 7 0V0"/>
+    <path d="M49-5a4 4 0 1 0 8 0a4 4 0 1 0-8 0z"/>
+    <path d="M60-10H62.5L64.5-3L66.5-10H69L65.5 0H63.5z" fill="#ffffff" stroke="none"/>
+    <path d="M72-5H80a4 4 0 1 0-1 2.5"/>
+    <path d="M84 0V-10M84-5.5a3.5 3.5 0 0 1 7 0V0"/>
+  </g>
+  <g transform="translate(16 71) scale(0.93)" fill="none" stroke="#ffffff" stroke-width="2">
+    <path d="M1-7a6 6 0 1 0 12 0a6 6 0 1 0-12 0z"/>
+    <path d="M17-5a4 4 0 1 0 8 0a4 4 0 1 0-8 0z"/>
+    <path d="M35-9H31a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H28.5"/>
+    <path d="M40.5-13V-3.5a2.5 2.5 0 0 0 2.5 2.5H44.5M38-9H44.5"/>
+    <path d="M47.5-5H55.5a4 4 0 1 0-1 2.5"/>
+    <path d="M59.5 0V-10M59.5-5.5a3.5 3.5 0 0 1 3.5-3.5H64.5"/>
+    <path d="M67.5 0V-14M67.5-5.5a3.5 3.5 0 0 1 7 0V0"/>
+    <path d="M78.5-5a4 4 0 1 0 8 0a4 4 0 1 0-8 0z"/>
+    <path d="M90.5-10V-4.5a3.5 3.5 0 0 0 7 0M97.5-10V0"/>
+    <path d="M103-13V-3.5a2.5 2.5 0 0 0 2.5 2.5H107M100.5-9H107"/>
+  </g>
+  <g transform="translate(151 131.5) scale(0.93)" fill="none" stroke="#ffffff" stroke-width="2">
+    <path d="M1-7H5.5a3 3 0 0 0 0-6H1V-1H5.5a3 3 0 0 0 0-6"/>
+    <path d="M12.5 0V-10M12.5-5.5a3.5 3.5 0 0 1 3.5-3.5H17.5"/>
+    <path d="M20.5-5H28.5a4 4 0 1 0-1 2.5"/>
+    <path d="M40.5 0V-14M40.5-5a4 4 0 1 0-8 0a4 4 0 1 0 8 0"/>
+    <path d="M45.5-9H48a3 3 0 0 1 3 3V0M51-6H47a2.5 2.5 0 0 0 0 5H48a3 3 0 0 0 3-3"/>
+  </g>
+</svg>

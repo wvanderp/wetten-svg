@@ -33,7 +33,15 @@
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Het vaarwater bevindt zich op enige afstand van de oever; het op het bord voorkomende getal geeft in meters de afstand aan die de schepen uit de oever dienen te blijven, gerekend vanaf het bord",
+    "category": "restriction",
+    "colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "text_content": "12",
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -49,8 +57,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

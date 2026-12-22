@@ -29,7 +29,7 @@ def test_wrong_usage(project, tmp_path):
     assert run(project, "lint", str(tmp_path / "missing.svg")) == 2
 
 
-@pytest.mark.parametrize("command", [["commons-match"], ["score"], ["report"], ["seed", "frame"]])
+@pytest.mark.parametrize("command", [["commons-match"], ["score"], ["report"]])
 def test_stubs_fail_and_accept_law(project, command, capsys):
     assert run(project, *command, "--law", "RVV") == 3
     assert "SPEC §" in capsys.readouterr().err
@@ -50,3 +50,22 @@ def test_seed_never_overwrites_an_svg(project):
     expected = json.loads(before[1])
     expected["qa"]["method"] = "seeded"
     assert json.loads(sidecar.read_text()) == expected
+
+
+def test_seed_runs_a_family(project):
+    family = project.seeders / "frame.py"
+    family.parent.mkdir(parents=True, exist_ok=True)
+    (family.parent / "helper.py").write_text("NAME = 'seeded'\n")
+    family.write_text(
+        "import helper\n"
+        "def seed(project, laws):\n"
+        "    names = ' '.join(law.prefix for law in laws)\n"
+        "    (project.root / helper.NAME).write_text(names)\n"
+    )
+    assert run(project, "seed", "frame", "--law", "RVV") == 0
+    assert (project.root / "seeded").read_text() == "RVV"
+
+
+def test_seed_unknown_family(project):
+    assert run(project, "seed", "nope") == 2
+    assert run(project, "seed", "../frame") == 2

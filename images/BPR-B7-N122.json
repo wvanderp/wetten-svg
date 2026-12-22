@@ -33,7 +33,16 @@
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Invaren haven enz. (nog) verboden, wordt aanstonds toegestaan (teken geplaatst langs een vaarweg, nabij een daaraan gelegen haven of vertakking)",
+    "category": "prohibition",
+    "colors": [
+      "black",
+      "signal-green",
+      "signal-red",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +51,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

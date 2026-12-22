@@ -1,0 +1,67 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "C. BEPERKINGSTEKENS"
+    },
+    "official_id": "C.3",
+    "caption_nl": "Beperkte breedte van doorvaart of vaarwater; eventueel de beschikbare breedte aangegeven in meters",
+    "sequence": 230,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "C. BEPERKINGSTEKENS"
+        },
+        "sequence": 230,
+        "caption_nl": "Beperkte breedte van doorvaart of vaarwater; eventueel de beschikbare breedte aangegeven in meters"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65471.png",
+    "sha256": "abed9f717838f301efb3e47b4e5a701bd0490c9da575f513db01a2e2caa66648",
+    "sources_path": "sources/BPR/abed9f717838.png",
+    "pixel_size": {
+      "width": 522,
+      "height": 249
+    },
+    "crop": {
+      "x": 6,
+      "y": 6,
+      "width": 238,
+      "height": 232
+    }
+  },
+  "semantics": {
+    "meaning_nl": "Beperkte breedte van doorvaart of vaarwater; eventueel de beschikbare breedte aangegeven in meters",
+    "category": "restriction",
+    "colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded"
+  },
+  "relations": {
+    "composite_parent": "BPR-B7-C03",
+    "composite_parts": []
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="100" viewBox="0 0 150 100">
+  <title>B.1a: Verplichting te varen in de richting aangegeven door de pijl (artikel 6.12)</title>
+  <desc>Verplichting te varen in de richting aangegeven door de pijl.</desc>
+  <rect x="0" y="0" width="150" height="100" fill="#ffffff"/>
+  <rect x="5" y="5" width="140" height="90" fill="none" stroke="#bb1e10" stroke-width="10"/>
+  <polygon points="130,50 110,65 105.5,65 108,55.5 21,55.5 21,44.5 108,44.5 105.5,35 110,35" fill="#000000"/>
+</svg>

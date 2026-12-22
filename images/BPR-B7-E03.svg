@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <title>E.3: Stuw</title>
+  <desc>Stuw.</desc>
+  <rect x="0" y="0" width="100" height="100" fill="#005a8c"/>
+  <rect x="2" y="2" width="96" height="96" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M1 25.5H22V37.5H78V25.5H99V82.5H1z" fill="#ffffff"/>
+  <rect x="22" y="45" width="8" height="29.5" fill="#005a8c"/>
+  <rect x="38" y="45" width="8" height="29.5" fill="#005a8c"/>
+  <rect x="54" y="45" width="8" height="29.5" fill="#005a8c"/>
+  <rect x="70" y="45" width="8" height="29.5" fill="#005a8c"/>
+</svg>

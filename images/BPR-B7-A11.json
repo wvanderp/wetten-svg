@@ -31,7 +31,16 @@
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "In-, uit- of doorvaren, wordt aanstonds toegestaan",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-green",
+      "signal-red",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -40,8 +49,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

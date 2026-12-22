@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="60" viewBox="0 0 240 60">
+  <title>2.1b: Beslissingsaanduiding (ter plaatse van een vertakking)</title>
+  <desc>Beslissingsaanduiding (ter plaatse van een vertakking). Tekst: Eindhoven.</desc>
+  <rect x="0" y="0" width="240" height="60" fill="#ffffff"/>
+  <rect x="1.5" y="1.5" width="237" height="57" fill="none" stroke="#008351" stroke-width="1"/>
+  <polygon points="5,5 213,5 234,30 213,55 5,55" fill="#008351"/>
+  <g transform="translate(17 39.5) scale(1.75)" fill="none" stroke="#ffffff" stroke-width="2">
+    <path d="M8-13H1V-1H8M1-7H7"/>
+    <path d="M12.5 0V-10M12.5-14V-12"/>
+    <path d="M18 0V-10M18-5.5a3.5 3.5 0 0 1 7 0V0"/>
+    <path d="M38.5 0V-14M38.5-5a4 4 0 1 0-8 0a4 4 0 1 0 8 0"/>
+    <path d="M44 0V-14M44-5.5a3.5 3.5 0 0 1 7 0V0"/>
+    <path d="M56.5-5a4 4 0 1 0 8 0a4 4 0 1 0-8 0z"/>
+    <path d="M69-10H71.5L73.5-3L75.5-10H78L74.5 0H72.5z" fill="#ffffff" stroke="none"/>
+    <path d="M82.5-5H90.5a4 4 0 1 0-1 2.5"/>
+    <path d="M96 0V-10M96-5.5a3.5 3.5 0 0 1 7 0V0"/>
+  </g>
+</svg>

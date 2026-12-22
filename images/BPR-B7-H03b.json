@@ -33,7 +33,16 @@
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Er wordt ingelaten",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "blue",
+      "signal-red",
+      "white"
+    ],
+    "text_content": "en/of inlaten",
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,11 +51,15 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [
+      "BPR-B7-H03b-1",
+      "BPR-B7-H03b-2"
+    ]
   }
 }

@@ -1,0 +1,66 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "E. AANWIJZINGSTEKENS"
+    },
+    "official_id": "E.1",
+    "caption_nl": "In-, uit- of doorvaren toegestaan (algemeen teken) (artikelen 6.08, onder b, 6.16, lid 10, onder a, 6.26, leden 4 en 6, 6.27, lid 2, 6.28a)",
+    "sequence": 240,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "E. AANWIJZINGSTEKENS"
+        },
+        "sequence": 240,
+        "caption_nl": "In-, uit- of doorvaren toegestaan (algemeen teken) (artikelen 6.08, onder b, 6.16, lid 10, onder a, 6.26, leden 4 en 6, 6.27, lid 2, 6.28a)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65544.png",
+    "sha256": "f584d9b8a001f3c13203513ce7a9b107319997eed9157bd41bfde3e40d0d3df8",
+    "sources_path": "sources/BPR/f584d9b8a001.png",
+    "pixel_size": {
+      "width": 383,
+      "height": 447
+    },
+    "crop": {
+      "x": 14,
+      "y": 8,
+      "width": 358,
+      "height": 237
+    }
+  },
+  "semantics": {
+    "meaning_nl": "In-, uit- of doorvaren toegestaan (algemeen teken)",
+    "category": "information",
+    "colors": [
+      "green",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded"
+  },
+  "relations": {
+    "composite_parent": "BPR-B7-E01",
+    "composite_parts": []
+  }
+}

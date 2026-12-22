@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="210" viewBox="0 0 150 210">
+  <title>E.1: In-, uit- of doorvaren toegestaan (algemeen teken) (artikelen 6.08, onder b, 6.16, lid 10, onder a, 6.26, leden 4 en 6, 6.27, lid 2, 6.28a)</title>
+  <desc>In-, uit- of doorvaren toegestaan (algemeen teken). Tekst: of.</desc>
+  <rect x="0.5" y="0.5" width="149" height="99" fill="#ffffff" stroke="#008351" stroke-width="1"/>
+  <rect x="3" y="3" width="57" height="94" fill="#008351"/>
+  <rect x="90" y="3" width="57" height="94" fill="#008351"/>
+  <g transform="translate(5 135)">
+    <rect x="0.5" y="0.5" width="49" height="49" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+    <circle cx="25" cy="25" r="17" fill="#00a650"/>
+  </g>
+  <g transform="translate(95 110)">
+    <rect x="0.5" y="0.5" width="49" height="99" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+    <circle cx="25" cy="27" r="17" fill="#00a650"/>
+    <circle cx="25" cy="73" r="17" fill="#00a650"/>
+  </g>
+  <g transform="translate(66 166) scale(1)" fill="none" stroke="#000000" stroke-width="1.5">
+    <path d="M1-5a4 4 0 1 0 8 0a4 4 0 1 0-8 0z"/>
+    <path d="M14.5 0V-10.5a2.5 2.5 0 0 1 2.5-2.5H18M12-9H18"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="100" viewBox="0 0 240 100">
+  <title>A.9: Verboden hinderlijke waterbeweging te veroorzaken (artikel 6.20, lid 1 e)</title>
+  <desc>Verboden hinderlijke waterbeweging te veroorzaken. Tekst: of.</desc>
+  <rect x="0" y="0" width="100" height="100" fill="#ffffff"/>
+  <path d="M5 5L95 95" fill="none" stroke="#bb1e10" stroke-width="10"/>
+  <rect x="5" y="5" width="90" height="90" fill="none" stroke="#bb1e10" stroke-width="10"/>
+  <path d="M13 44C28 44 30 32 50 32S72 44 87 44M13 67C28 67 30 55 50 55S72 67 87 67" fill="none" stroke="#000000" stroke-width="10"/>
+  <g transform="translate(190 0)">
+    <rect x="0.5" y="0.5" width="49" height="99" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+    <circle cx="25" cy="25" r="17" fill="#e8112d"/>
+    <circle cx="25" cy="75" r="16" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  </g>
+  <g transform="translate(136 56) scale(1)" fill="none" stroke="#000000" stroke-width="1.5">
+    <path d="M1-5a4 4 0 1 0 8 0a4 4 0 1 0-8 0z"/>
+    <path d="M14.5 0V-10.5a2.5 2.5 0 0 1 2.5-2.5H18M12-9H18"/>
+  </g>
+</svg>

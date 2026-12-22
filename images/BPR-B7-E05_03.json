@@ -33,7 +33,14 @@
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Toestemming ligplaats te nemen (ankeren en meren) met ten hoogste het aangegeven aantal schepen langszijde van elkaar, aan de zijde van de vaarweg waar het bord is geplaatst",
+    "category": "information",
+    "colors": [
+      "blue",
+      "white"
+    ],
+    "text_content": "IV",
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -55,8 +62,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

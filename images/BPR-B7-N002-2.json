@@ -1,0 +1,65 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7"
+    },
+    "official_id": "A.1",
+    "caption_nl": "In-, uit-, of doorvaren verboden (algemeen teken) (artikelen 6.08, onder a, 6.16, lid 9, onder a, 6.22, lid 1, 6.25 lid 1, 6.26, leden 4 en 5, 6.27, lid 1, 6.28a)",
+    "sequence": 183,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7"
+        },
+        "sequence": 183,
+        "caption_nl": "In-, uit-, of doorvaren verboden (algemeen teken) (artikelen 6.08, onder a, 6.16, lid 9, onder a, 6.22, lid 1, 6.25 lid 1, 6.26, leden 4 en 5, 6.27, lid 1, 6.28a)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65426.png",
+    "sha256": "ee20bc74d3169819b16f546934894b2abde05b1eec3487450e870cb1f3077164",
+    "sources_path": "sources/BPR/ee20bc74d316.png",
+    "pixel_size": {
+      "width": 389,
+      "height": 204
+    },
+    "crop": {
+      "x": 288,
+      "y": 30,
+      "width": 85,
+      "height": 151
+    }
+  },
+  "semantics": {
+    "meaning_nl": "In-, uit-, of doorvaren verboden (algemeen teken)",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-red",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded"
+  },
+  "relations": {
+    "composite_parent": "BPR-B7-N002",
+    "composite_parts": []
+  }
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <title>E.17: Waterskiën toegestaan</title>
+  <desc>Waterskiën toegestaan.</desc>
+  <rect x="0" y="0" width="100" height="100" fill="#005a8c"/>
+  <rect x="2" y="2" width="96" height="96" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="82" cy="26.5" r="4.5" fill="#ffffff"/>
+  <path d="M52 33.5L83.5 32V36L80.5 49C80 52.5 78 54 74.5 55L59.5 58L51 72H46L55.5 53L69 48.5L71 40V37.5H56.5z" fill="#ffffff"/>
+  <path d="M16 35.5L48 34" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M26.5 62Q28 68 32 69L70 78.5" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+</svg>

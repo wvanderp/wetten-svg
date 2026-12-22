@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75" height="50" viewBox="0 0 75 50">
+  <title>hetzij rood-wit-rode rechthoekige borden</title>
+  <desc>hetzij rood-wit-rode rechthoekige borden.</desc>
+  <rect x="4.5" y="4" width="66" height="42" fill="#ffffff"/>
+  <rect x="4.5" y="4" width="66" height="14" fill="#bb1e10"/>
+  <rect x="4.5" y="32" width="66" height="14" fill="#bb1e10"/>
+  <path d="M4.5 18H70.5M4.5 32H70.5" fill="none" stroke="#000000" stroke-width="3"/>
+  <rect x="4.5" y="4" width="66" height="42" fill="none" stroke="#000000" stroke-width="3"/>
+</svg>

@@ -33,7 +33,15 @@
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "doorvaart uit de tegengestelde richting toegestaan",
+    "category": "recommendation",
+    "colors": [
+      "black",
+      "signal-yellow",
+      "yellow"
+    ],
+    "text_content": "of",
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,11 +50,15 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [
+      "BPR-B7-D01a-1",
+      "BPR-B7-D01a-2"
+    ]
   }
 }

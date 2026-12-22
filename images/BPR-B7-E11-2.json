@@ -1,0 +1,66 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "E. AANWIJZINGSTEKENS"
+    },
+    "official_id": "E.11",
+    "caption_nl": "Einde van een verbod of een gebod geldend voor één richting of einde van een beperking",
+    "sequence": 281,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "E. AANWIJZINGSTEKENS"
+        },
+        "sequence": 281,
+        "caption_nl": "Einde van een verbod of een gebod geldend voor één richting of einde van een beperking"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65585.png",
+    "sha256": "9fc95afe2b1d84c4974942d3a017cbcc9a591f34e4e5d5e74209e5d00b58a947",
+    "sources_path": "sources/BPR/9fc95afe2b1d.png",
+    "pixel_size": {
+      "width": 527,
+      "height": 375
+    },
+    "crop": {
+      "x": 280,
+      "y": 71,
+      "width": 242,
+      "height": 240
+    }
+  },
+  "semantics": {
+    "meaning_nl": "Einde van een verbod of een gebod geldend voor één richting of einde van een beperking",
+    "category": "information",
+    "colors": [
+      "blue",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded"
+  },
+  "relations": {
+    "composite_parent": "BPR-B7-E11",
+    "composite_parts": []
+  }
+}

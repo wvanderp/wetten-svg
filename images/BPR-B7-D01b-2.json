@@ -1,0 +1,65 @@
+{
+  "legal": {
+    "law": "BPR",
+    "bwb_id": "BWBR0003628",
+    "version_date": "2026-06-17",
+    "first_seen_version": "2026-06-17",
+    "removed_in": null,
+    "location": {
+      "bijlage": "7",
+      "section": "D. AANBEVELINGSTEKENSTEKENS"
+    },
+    "official_id": "D.1b",
+    "caption_nl": "doorvaart uit de tegengestelde richting verboden ((artikelen 6.25, lid 2, 6.26, lid 4, 6.27, lid 3)",
+    "sequence": 234,
+    "appearances": [
+      {
+        "location": {
+          "bijlage": "7",
+          "section": "D. AANBEVELINGSTEKENSTEKENS"
+        },
+        "sequence": 234,
+        "caption_nl": "doorvaart uit de tegengestelde richting verboden ((artikelen 6.25, lid 2, 6.26, lid 4, 6.27, lid 3)"
+      }
+    ]
+  },
+  "source": {
+    "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003628/2026-06-17_0/xml/65512.png",
+    "sha256": "854cbd61590ab50f4ca5b8062f3f1fe78db656050f37701767645d028244507c",
+    "sources_path": "sources/BPR/854cbd61590a.png",
+    "pixel_size": {
+      "width": 619,
+      "height": 193
+    },
+    "crop": {
+      "x": 449,
+      "y": 55,
+      "width": 128,
+      "height": 55
+    }
+  },
+  "semantics": {
+    "meaning_nl": "doorvaart uit de tegengestelde richting verboden",
+    "category": "light-configuration",
+    "colors": [
+      "signal-yellow"
+    ],
+    "text_content": null,
+    "notes": null
+  },
+  "commons": {
+    "categories": [],
+    "license_template": "PD-NL-Gov",
+    "existing_files": []
+  },
+  "qa": {
+    "authors": [],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "seeded"
+  },
+  "relations": {
+    "composite_parent": "BPR-B7-D01b",
+    "composite_parts": []
+  }
+}

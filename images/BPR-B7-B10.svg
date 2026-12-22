@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="100" viewBox="0 0 50 100">
+  <title>B.10: Verplichting zonodig koers en snelheid te wijzigen ten behoeve van uitvarende schepen (geen verwijzing)</title>
+  <desc>Verplichting zonodig koers en snelheid te wijzigen ten behoeve van uitvarende schepen.</desc>
+  <rect x="0.5" y="0.5" width="49" height="99" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <circle cx="25" cy="27" r="17" fill="#000000"/>
+  <path d="M25 27L36 17.5A14.5 14.5 0 0 1 39.5 27zM25 27L34.5 38A14.5 14.5 0 0 1 25 41.5zM25 27L14 36.5A14.5 14.5 0 0 1 10.5 27zM25 27L15.5 16A14.5 14.5 0 0 1 25 12.5z" fill="#ffdd00"/>
+  <circle cx="25" cy="73" r="17" fill="#000000"/>
+  <path d="M25 73L36 63.5A14.5 14.5 0 0 1 39.5 73zM25 73L34.5 84A14.5 14.5 0 0 1 25 87.5zM25 73L14 82.5A14.5 14.5 0 0 1 10.5 73zM25 73L15.5 62A14.5 14.5 0 0 1 25 58.5z" fill="#ffdd00"/>
+</svg>

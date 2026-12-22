@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <title>Invaren haven enz. (nog) verboden, wordt aanstonds toegestaan (teken geplaatst langs een vaarweg, nabij een daaraan gelegen haven of vertakking)</title>
+  <desc>Invaren haven enz. (nog) verboden, wordt aanstonds toegestaan (teken geplaatst langs een vaarweg, nabij een daaraan gelegen haven of vertakking).</desc>
+  <rect x="0" y="0" width="100" height="100" fill="#000000"/>
+  <path d="M51 14L88 50L51 86" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="29" cy="32" r="11" fill="#e8112d"/>
+  <circle cx="29" cy="68" r="11" fill="#00a650"/>
+</svg>

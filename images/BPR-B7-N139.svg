@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="120" viewBox="0 0 240 120">
+  <title>verboden buiten de aangegeven begrenzing te varen (A.10)</title>
+  <desc>verboden buiten de aangegeven begrenzing te varen (A.10).</desc>
+  <path d="M4 4H236M4 38H236M22 38L18 98H40L37 38M218 38L222 98H200L203 38M40 98H200" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M40 93q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M40 88q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M40 83q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0M40 78q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0" fill="none" stroke="#000000" stroke-width="1"/>
+  <polygon points="50,9.5 61.5,21 50,32.5 38.5,21" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <polygon points="50,9.5 38.5,21 50,32.5" fill="#bb1e10"/>
+  <polygon points="190,9.5 201.5,21 190,32.5 178.5,21" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <polygon points="190,9.5 201.5,21 190,32.5" fill="#bb1e10"/>
+</svg>

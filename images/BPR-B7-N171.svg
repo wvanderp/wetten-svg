@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="120" viewBox="0 0 240 120">
+  <title>het teken D.2 dan dienen deze als referentietekens.</title>
+  <desc>Referentietekens bij een hoogteschaal: tekens D.2 die de vaargeulbreedte begrenzen.</desc>
+  <polygon points="52,24 88,60 52,96 16,60" fill="#ffffff" stroke="#008351" stroke-width="1"/>
+  <polygon points="52,24 88,60 52,96" fill="#008351"/>
+  <polygon points="188,24 224,60 188,96 152,60" fill="#ffffff" stroke="#008351" stroke-width="1"/>
+  <polygon points="188,24 152,60 188,96" fill="#008351"/>
+</svg>

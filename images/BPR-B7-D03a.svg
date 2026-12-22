@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="100" viewBox="0 0 150 100">
+  <title>D.3a: de pijl</title>
+  <desc>Aanbeveling te varen in de richting aangegeven door de pijl.</desc>
+  <rect x="0" y="0" width="150" height="100" fill="#005a8c"/>
+  <rect x="2" y="2" width="146" height="96" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <polygon points="133,50 105.5,71 98,71 102.5,56.5 16.5,56.5 16.5,43.5 102.5,43.5 98,29 105.5,29" fill="#ffffff"/>
+</svg>
