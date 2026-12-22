@@ -50,12 +50,11 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "fidelity_waiver": "The raster is small and blurry. A clean, regular drawing scores 0.945; a higher score would mean copying its blur.",
     "updated": "2026-12-22",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.945,
+        "blurred_ssim": 0.982,
         "chamfer": 0.999,
         "hausdorff95": 0.996
       },
