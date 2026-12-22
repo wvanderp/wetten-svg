@@ -1,0 +1,23 @@
+<?xml version="1.0" standalone="no"?>
+<svg id="Nederlands_scheepvaartteken_A.1a" width="600" height="600" viewBox="0 0 200 200"
+xmlns="http://www.w3.org/2000/svg" version="1.1">
+    <circle
+       id="cirkel_rood"
+       style="fill:#c1121c"
+       cx="100"
+       cy="100"
+       r="100" />
+    <rect
+       id="streep_wit"
+       style="fill:#f7fbf5"
+       width="194"
+       height="40"
+       x="3"
+       y="80" />
+    <circle
+       style="fill:none;stroke:#c1121c;stroke-width:4"
+       id="rand_rood"
+       cx="100"
+       cy="100"
+       r="98" />
+</svg>

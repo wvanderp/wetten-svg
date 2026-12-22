@@ -43,4 +43,5 @@ In all config files the string `"TODO"` marks a value that is not decided yet.
 
 ## License
 
-`images/` and `sources/` are [CC0-1.0](LICENSE). `tools/` is [MIT](LICENSE-tools).
+`images/` and `sources/` are [CC0-1.0](LICENSE). The files in `commons/` keep their own licenses
+([commons/README.md](commons/README.md)). `tools/` is [MIT](LICENSE-tools).

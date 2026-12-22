@@ -71,6 +71,9 @@ No change to the core tooling, the schema or the folder layout should be needed.
 │   └── <PREFIX>/
 │       ├── manifest.json   # url, sha256, first/last seen version date, all appearances
 │       └── <sha256-prefix>.<ext>
+├── commons/                # unmodified Wikimedia Commons files, each under its own license
+│   ├── manifest.json       # title, sha1, author, license, where it was downloaded
+│   └── <Commons title>.svg
 ├── schema/
 │   └── sidecar.schema.json
 ├── config/
@@ -279,6 +282,7 @@ CI publishes it as an artifact (and optionally on GitHub Pages).
 
 - The images in the laws are public domain (Auteurswet art. 11). `images/` and `sources/` are
   released under **CC0-1.0**, and their Commons license template will be PD-NL-Gov (or a similar template).
+- `commons/` holds unmodified copies of Commons files; each keeps the license given in its manifest.
 - `tools/` is licensed under **MIT**.
 - Commons files are imported only if they are PD or CC0 (§6.3).
 

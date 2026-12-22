@@ -1,0 +1,19 @@
+<?xml version="1.0" standalone="no"?>
+<svg id="Nederlands_scheepvaartteken_A.5" width="600" height="600" viewBox="0 0 600 600"
+xmlns="http://www.w3.org/2000/svg" version="1.1">
+  <rect
+     id="bord_wit_met_rode_rand"
+     style="fill:#f7fbf5;stroke:#c1121c;stroke-width:60"
+     width="540"
+     height="540"
+     x="30"
+     y="30" />
+  <path
+     id="streep_rood"
+     style="fill:none;stroke:#c1121c;stroke-width:60px"
+     d="M 30,30 570,570" />
+  <path
+     id="letter_P_zwart"
+     style="fill:none;stroke:#2a2d2f;stroke-width:80px"
+     d="m 160,500 v -360 h 180 a 100,100 0 0,1 0,200 h -180" />
+</svg>

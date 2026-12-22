@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="Notice_A6" width="300" height="300" viewBox="0 0 300 300">
+	<rect id="border" x="2" y="2" rx="10" ry="10" width="296" height="296" style="fill:red;stroke:black;stroke-width:4"></rect>
+	<polygon id="f_left" points="30,50 250,270 30,270" style="fill:white"></polygon>
+	<polygon id="f_right" points="50,30 270,30 270,250" style="fill:white"></polygon>
+	<path d=" M 50, 100 A 100 30 0 0 1 250 100 A 90 50 0 0 0 50, 100 Z" style="fill:black"></path>
+	<polygon points="46,102 68,48 96,92" style="fill:black"></polygon>
+	<polygon points="254,102 232,48 204,92" style="fill:black"></polygon>
+	<rect x="140" y="70" width="20" height="170" style="fill:black"></rect>
+	<rect x="110" y="232" width="80" height="10" style="fill:black"></rect>
+	<circle cx="150" cy="250" r="12" stroke="black" stroke-width="8" fill="none"></circle>
+</svg>

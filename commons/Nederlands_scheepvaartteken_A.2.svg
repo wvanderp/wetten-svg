@@ -1,0 +1,23 @@
+<?xml version="1.0" standalone="no"?>
+<svg id="Nederlands_scheepvaartteken_A.2" width="600" height="900" viewBox="0 0 100 150"
+xmlns="http://www.w3.org/2000/svg" version="1.1">
+  <rect
+     id="bord_wit_met_rode_rand"
+     style="fill:#f7fbf5;stroke:#c1121c;stroke-width:10"
+     width="90"
+     height="140"
+     x="5"
+     y="5" />
+  <path
+     id="streep_rood"
+     style="fill:none;stroke:#c1121c;stroke-width:10px"
+     d="M 10,10 90,140" />
+  <path
+     id="pijlkop1_zwart"
+     style="fill:#2a2d2f"
+     d="m 60,70 v -27 l -10,2 v -5 l 15,-20 15,20 v 5 l -10,-2 v 27 z" />
+  <use
+     id="pijlkop2_zwart"
+     xlink:href="#pijlkop1_zwart"
+     transform="translate(-30,60)" />
+</svg>

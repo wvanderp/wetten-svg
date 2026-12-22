@@ -1,0 +1,39 @@
+<?xml version="1.0" standalone="no"?>
+<svg id="Nederlands_scheepvaartteken_A.6" width="600" height="600" viewBox="0 0 600 600"
+xmlns="http://www.w3.org/2000/svg" version="1.1">
+  <rect
+     id="bord_wit_met_rode_rand"
+     style="fill:#f7fbf5;stroke:#c1121c;stroke-width:60"
+     width="540"
+     height="540"
+     x="30"
+     y="30" />
+  <path
+     id="streep_rood"
+     style="fill:none;stroke:#c1121c;stroke-width:60px"
+     d="M 30,30 570,570" />
+  <circle
+     id="cirkel_zwart"
+     style="fill:none;stroke:#2a2d2f;stroke-width:30"
+     cx="300"
+     cy="455"
+     r="30" />
+  <rect
+     style="fill:#2a2d2f;stroke-width:0.979796"
+     id="horizontale_balk_zwart"
+     width="200"
+     height="48"
+     x="200"
+     y="392" />
+  <path
+     id="kromming_zwart"
+     style="fill:#2a2d2f"
+     d="M 136.38554,189.63855 C 171.91555,176.65423 201.45501,165.61254 230,160 c 13.87645,-2.7284 30,13.43146 30,30 h 80 c 0,-16.56854 15.97518,-31.81779 30,-30 35.97409,4.6627 63.1315,20.34155 95.06024,29.27711 26.90893,7.53072 34.00289,-16.33858 6.75183,-37.63944 C 424.14949,114.38209 361.19256,99.958779 300,100 c -53.36843,0.0359 -137.46797,15.17823 -177.00249,56.75322 -32.738144,34.42782 8.59375,34.63738 13.38803,32.88533 z" />
+  <rect
+     id="verticale_balk_zwart"
+     style="fill:#2a2d2f"
+     width="80"
+     height="300"
+     x="260"
+     y="120" />
+</svg>
