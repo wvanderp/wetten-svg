@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>F5: Verbod voor bestuurders door te gaan bij nadering van verkeer uit tegengestelde richting</title>
+  <desc>Verbod voor bestuurders door te gaan bij nadering van verkeer uit tegengestelde richting.</desc>
+  <circle cx="200" cy="200" r="200" fill="#bb1e10"/>
+  <circle cx="200" cy="200" r="197" fill="#ffffff"/>
+  <circle cx="200" cy="200" r="186.5" fill="#bb1e10"/>
+  <circle cx="200" cy="200" r="148" fill="#ffffff"/>
+  <path d="M130.5 99V225.5L102 218.5C95 216 89.5 219.5 93.5 226L137 289C141 294.5 144 294.5 148 289L192 226C195.5 219.5 190.5 216 183.5 218.5L154.5 225.5V99z" fill="#000000"/>
+  <path d="M268 299.5V173L296.5 180C303.5 182.5 309 179 305 172.5L261.5 109.5C257.5 104 254.5 104 250.5 109.5L206.5 172.5C203 179 208 182.5 215 180L244 173V299.5z" fill="#bb1e10"/>
+</svg>

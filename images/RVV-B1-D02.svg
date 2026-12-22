@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>D2: Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft</title>
+  <desc>Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft.</desc>
+  <circle cx="200" cy="200" r="200" fill="#005a8c"/>
+  <circle cx="200" cy="200" r="189.5" fill="none" stroke="#ffffff" stroke-width="9"/>
+  <path d="M81 123L159.5 201.5L98 240C81.5 247 78 263 96.5 268L282 301C298.5 304 304.5 298 301.5 281.5L268.5 96C263.5 77.5 247.5 81 240.5 98L202 159L123.5 80.5z" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>E2: Verbod stil te staan</title>
+  <desc>Verbod stil te staan.</desc>
+  <circle cx="200" cy="200" r="200" fill="#bb1e10"/>
+  <circle cx="200" cy="200" r="197" fill="#ffffff"/>
+  <circle cx="200" cy="200" r="186.5" fill="#bb1e10"/>
+  <circle cx="200" cy="200" r="148" fill="#ffffff"/>
+  <circle cx="200" cy="200" r="139.5" fill="#005a8c"/>
+  <path d="M102 99.5L301 298.5" fill="none" stroke="#ffffff" stroke-width="40"/>
+  <path d="M102 298.5L301 99.5" fill="none" stroke="#ffffff" stroke-width="40"/>
+  <path d="M79 76.5L324 321.5" fill="none" stroke="#bb1e10" stroke-width="26"/>
+  <path d="M79 321.5L324 76.5" fill="none" stroke="#bb1e10" stroke-width="26"/>
+</svg>

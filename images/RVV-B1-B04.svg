@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="350" viewBox="0 0 400 350">
+  <title>B4: Voorrangskruispunt Zijweg links</title>
+  <desc>Voorrangskruispunt Zijweg links.</desc>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10" stroke="#bb1e10" stroke-width="24" stroke-linejoin="round"/>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10" stroke="#ffffff" stroke-width="15" stroke-linejoin="round"/>
+  <polygon points="200,12 388,338 12,338" fill="#bb1e10"/>
+  <polygon points="200,85 326,302.5 74,302.5" fill="#ffffff"/>
+  <polygon points="179,292.5 179,154.5 200,118 221,154.5 221,292.5 200,272" fill="#000000"/>
+  <rect x="139.5" y="198" width="60.5" height="18" fill="#000000"/>
+</svg>

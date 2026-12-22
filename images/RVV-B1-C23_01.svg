@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="400" viewBox="0 0 500 400">
+  <title>C23-01: Spitsstrook open</title>
+  <desc>Spitsstrook open.</desc>
+  <rect x="0" y="0" width="500" height="400" fill="#005a8c"/>
+  <rect x="11.5" y="11.5" width="477" height="377" rx="46" fill="none" stroke="#ffffff" stroke-width="9"/>
+  <path d="M203 344.5V113L178.5 119C172.5 121 168 118 171 112.5L208.5 60C212 55 214.5 55 218 60L255 112.5C258.5 118 254 121 248 119L223.5 113V344.5z" fill="#ffffff"/>
+  <path d="M389 344V113.5L364.5 119C358.5 121.5 353.5 118.5 357 113L395 59C398.5 54.5 401 54.5 404.5 59L442.5 113C446 118.5 441 121.5 435 119L410.5 113.5V344z" fill="#ffffff"/>
+  <path d="M99 343.5V114.5L73.5 120C67.5 122.5 62.5 119.5 66 113.5L105 58.5C108.5 53.5 111.5 53.5 115 58.5L154 113.5C157.5 119.5 153 122.5 146.5 120L121 114.5V343.5z" fill="#ffffff"/>
+  <path d="M310.5 42V360" fill="none" stroke="#ffffff" stroke-width="8.5"/>
+</svg>

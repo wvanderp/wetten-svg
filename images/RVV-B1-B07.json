@@ -33,7 +33,15 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "meaning_nl": "Stop; verleen voorrang aan bestuurders op de kruisende weg",
+    "category": "mandatory",
+    "text_content": "STOP",
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,15 +50,27 @@
       {
         "title": "File:Nederlands verkeersbord B7.svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Nederlands_verkeersbord_B7.svg",
-        "relation": "equivalent",
+        "relation": "imported-from",
         "license": "Public domain"
       }
     ]
   },
   "qa": {
-    "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "authors": [
+      "Bouwe Brouwer"
+    ],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "imported",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.951,
+        "chamfer": 0.997,
+        "hausdorff95": 0.993
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

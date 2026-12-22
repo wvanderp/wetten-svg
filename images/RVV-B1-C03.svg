@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>C3: Eenrichtingsweg</title>
+  <desc>Eenrichtingsweg.</desc>
+  <rect x="0" y="0" width="400" height="400" fill="#005a8c"/>
+  <rect x="11" y="11" width="378" height="378" rx="11" fill="none" stroke="#ffffff" stroke-width="10"/>
+  <path d="M230.5 339V227.5L300.5 244C318 250.5 331 242 321.5 225.5L214 71C204.5 57 196 57 186.5 71L79 225.5C69.5 242 82.5 250.5 100 244L170 227.5V339z" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <title>E8: Parkeergelegenheid alleen bestemd voor de voertuigcategorie of groep voertuigen die op het bord is aangegeven</title>
+  <desc>Parkeergelegenheid alleen bestemd voor de voertuigcategorie of groep voertuigen die op het bord is aangegeven. Tekst: P.</desc>
+  <rect x="0" y="0" width="400" height="600" fill="#005a8c"/>
+  <rect x="13" y="13" width="374.5" height="574.5" rx="26" fill="none" stroke="#ffffff" stroke-width="9.5"/>
+  <path d="M150.5 341.5H101V63H214.5C268.5 63 299.5 99 299.5 146.5 299.5 187.5 273.5 231.5 214.5 231.5H150.5zM199.5 186C244.5 186 253.5 164.5 253.5 148 253.5 130 246 108.5 199.5 108.5H150V186z" fill="#ffffff"/>
+  <path d="M117 537C129.5 537 140 527 140 514.5 140 502 129.5 491.5 117 491.5 104 491.5 93.5 502 93.5 514.5 93.5 527 104 537 117 537zM295 536.5C308 536.5 318.5 526.5 318.5 514 318.5 501.5 308 491 295 491 282 491 272 501.5 272 514 272 526.5 282 536.5 295 536.5zM56 480L138 462L180.5 424.5H266L304.5 461L346.5 469.5V505.5L327.5 510.5C325 501 317 483.5 293 483.5 269.5 483.5 262.5 504.5 261 516L150 516.5C150 506.5 142 483 117 483 89.5 483 84.5 510 84.5 510L56 504.5zM144.5 462.5H228V429H183.5zM237 462.5H299L264 429H237z" fill="#ffffff"/>
+</svg>

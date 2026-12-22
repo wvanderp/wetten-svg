@@ -33,7 +33,15 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "meaning_nl": "Einde onverplicht fietspad",
+    "category": "information",
+    "text_content": "fietspad",
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -48,15 +56,27 @@
       {
         "title": "File:Nederlands verkeersbord G14.svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Nederlands_verkeersbord_G14.svg",
-        "relation": "equivalent",
+        "relation": "imported-from",
         "license": "Public domain"
       }
     ]
   },
   "qa": {
-    "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "authors": [
+      "Bouwe Brouwer"
+    ],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "imported",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.994,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

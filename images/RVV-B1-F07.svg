@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>F7: Keerverbod</title>
+  <desc>Keerverbod.</desc>
+  <circle cx="200" cy="200" r="200" fill="#bb1e10"/>
+  <circle cx="200" cy="200" r="197" fill="#ffffff"/>
+  <circle cx="200" cy="200" r="186.5" fill="#bb1e10"/>
+  <circle cx="200" cy="200" r="148" fill="#ffffff"/>
+  <path d="M162 147.5V184L197.5 175.5C206 172.5 212.5 176.5 207.5 185L154 262C149 269 145 269 140.5 262L86.5 185C82 176.5 88.5 172.5 97 175.5L132 184V147.5C132 59 275.5 60 275.5 147.5V289.5H244.5V147.5C244.5 100 162 100 162 147.5z" fill="#000000"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>F12: Einde verplicht gebruik passeerbaan of passeerstrook (rijbaan of -strook om ingehaald te kunnen worden), uitsluitend bestemd voor landbouw- en bosbouwtrekkers, motorrijtuigen met beperkte snelheid en mobiele machines</title>
+  <desc>Einde verplicht gebruik passeerbaan of passeerstrook (rijbaan of -strook om ingehaald te kunnen worden), uitsluitend bestemd voor landbouw- en bosbouwtrekkers, motorrijtuigen met beperkte snelheid en mobiele machines.</desc>
+  <circle cx="200" cy="200" r="200" fill="#005a8c"/>
+  <circle cx="200" cy="200" r="186" fill="none" stroke="#ffffff" stroke-width="9"/>
+  <circle cx="121" cy="263.5" r="30.5" fill="#ffffff"/>
+  <circle cx="121" cy="263.5" r="13" fill="#005a8c"/>
+  <circle cx="267.5" cy="238" r="56" fill="#ffffff"/>
+  <circle cx="267.5" cy="238" r="32.5" fill="#005a8c"/>
+  <circle cx="267.5" cy="238" r="24.5" fill="#ffffff"/>
+  <path d="M311.5 194C300.5 183 285 176 267.5 176 233.5 176 205.5 203.5 205.5 238 205.5 242.5 206 246.5 207 250.5H154C149 237.5 136 228.5 121 228.5 111.5 228.5 103 232 96.5 238H83.5V182C83.5 175 91 175 91 175H186L200.5 110.5L199 96H297V162.5L319 186.5z" fill="#ffffff"/>
+  <polygon points="196.5,175 211,110.5 282.5,110.5 282.5,162.5 223.5,162.5 213.5,175" fill="#005a8c"/>
+  <path d="M65 335L335 65" fill="none" stroke="#ffffff" stroke-width="54"/>
+  <path d="M71 329L329 71" fill="none" stroke="#bb1e10" stroke-width="41"/>
+</svg>

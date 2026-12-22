@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>D5: Gebod tot het volgen van de rijrichting die op het bord is aangegeven</title>
+  <desc>Gebod tot het volgen van de rijrichting die op het bord is aangegeven.</desc>
+  <circle cx="200" cy="200" r="200" fill="#005a8c"/>
+  <circle cx="200" cy="200" r="189.5" fill="none" stroke="#ffffff" stroke-width="9"/>
+  <path d="M200.5 156H244L234 198C230 208 235.5 216 245 210.5L337 146.5C345.5 140.5 345.5 135.5 337 130L245 65.5C235.5 60 230 68 234 78L245 118.5H201C126.5 118.5 127 193 127 193V340H164V193C164 156.5 200.5 156 200.5 156z" fill="#ffffff"/>
+</svg>

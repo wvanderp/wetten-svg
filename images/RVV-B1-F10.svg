@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>F10: Stop. In het bord kan worden aangegeven door wie of waarom het bord wordt toegepast</title>
+  <desc>Stop. In het bord kan worden aangegeven door wie of waarom het bord wordt toegepast.</desc>
+  <circle cx="200" cy="200" r="200" fill="#bb1e10"/>
+  <circle cx="200" cy="200" r="197" fill="#ffffff"/>
+  <circle cx="200" cy="200" r="186.5" fill="#bb1e10"/>
+  <circle cx="200" cy="200" r="148" fill="#ffffff"/>
+  <path d="M294.5 179A21 21 0 0 1 294.5 221H105.5A21 21 0 0 1 105.5 179z" fill="#000000"/>
+</svg>

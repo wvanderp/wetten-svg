@@ -33,7 +33,15 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "meaning_nl": "Gesloten voor personenauto’s, bedrijfsauto’s, vrachtauto’s of autobussen vanwege emissie-eisen (milieuzone of nul-emissiezone)",
+    "category": "prohibition",
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,15 +50,27 @@
       {
         "title": "File:Nederlands verkeersbord C22e 2026.svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Nederlands_verkeersbord_C22e_2026.svg",
-        "relation": "equivalent",
+        "relation": "imported-from",
         "license": "Public domain"
       }
     ]
   },
   "qa": {
-    "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "authors": [
+      "LxH526"
+    ],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "imported",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.966,
+        "chamfer": 0.998,
+        "hausdorff95": 0.994
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

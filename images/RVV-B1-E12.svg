@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <title>E12: Parkeergelegenheid ten behoeve van overstappers op het openbaar vervoer</title>
+  <desc>Parkeergelegenheid ten behoeve van overstappers op het openbaar vervoer. Tekst: P+R.</desc>
+  <rect x="0" y="0" width="400" height="600" fill="#005a8c"/>
+  <rect x="12.5" y="12.5" width="375" height="575" rx="24.5" fill="none" stroke="#ffffff" stroke-width="10"/>
+  <rect x="60.5" y="61" width="277.5" height="279" rx="26" fill="#ffffff"/>
+  <path d="M331.5 113C331.5 97 315.5 84.5 296 84.5H113.5C93.5 84.5 78 97 78 113z" fill="#000000"/>
+  <path d="M331 286.5C331 303.5 315.5 317 295.5 317H114C94.5 317 78.5 303.5 78.5 286.5z" fill="#000000"/>
+  <path d="M82 141C109 144 139.5 130.5 152.5 163.5 156.5 174.5 155.5 187.5 149.5 197.5 136.5 219 119.5 212.5 99.5 213.5V258H82zM99.5 160.5V194C112 193 136.5 201 138 177 137 153.5 111.5 161 99.5 160.5" fill="#000000" stroke="#000000" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M191.5 179H203V198.5H222.5V209.5H203V229H191.5V209.5H172V198.5H191.5V179" fill="#000000" stroke="#000000" stroke-width="9.5" stroke-linejoin="round"/>
+  <path d="M262.5 161.5H290.5L295.5 163L299.5 166L302.5 171.5L303.5 177.5C303 201.5 274.5 193.5 262.5 194zM247 259H262.5V213H287L304 259H320L302.5 210C312 204 318.5 190.5 318.5 178.5 316.5 131.5 278.5 141.5 247 142V259" fill="#000000" stroke="#000000" stroke-width="3.5" stroke-linejoin="round"/>
+</svg>

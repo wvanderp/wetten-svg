@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <title>E5: Taxistandplaats</title>
+  <desc>Taxistandplaats. Tekst: P taxi.</desc>
+  <rect x="0" y="0" width="400" height="600" fill="#005a8c"/>
+  <rect x="13" y="13" width="374.5" height="574.5" rx="25" fill="none" stroke="#ffffff" stroke-width="9.5"/>
+  <path d="M149.5 342H100V63.5H213C267 63.5 298 99.5 298 147 298 188 272 232 213.5 232H149.5zM198.5 186.5C243 186.5 252 165 252 148.5 252 130.5 245 109 198.5 109H149V186.5z" fill="#ffffff"/>
+  <path d="M94 519.5V474.5H113V458.5H94V431L73.5 436.5V458.5H59V474.5H73.5C73.5 495 58 555 111 538L114.5 520L108 524L102 526L98.5 525.5L96 524.5L94 519.5" fill="#ffffff" stroke="#005a8c" stroke-width="0.5"/>
+  <path d="M181 522C144 543 143 484 181 504zM182.5 540H200.5V482L200 476.5L198 472L195.5 468L191.5 464.5C175 454 152.5 458.5 136 466L144 479C158.5 472.5 182.5 467.5 181 488 111 469 120.5 560.5 181 537L182.5 540" fill="#ffffff" stroke="#005a8c" stroke-width="0.5"/>
+  <path d="M294.5 540.5H271L258 516L245.5 540.5H222.5L247 499L223.5 459H246.5L259 482.5L271 459H293.5L270 499L294.5 540.5" fill="#ffffff" stroke="#005a8c" stroke-width="0.5"/>
+  <path d="M337 540H317V458.5H337zM338 441C337 452 317.5 452.5 316.5 441 317.5 429.5 337 429.5 338 441" fill="#ffffff" stroke="#005a8c" stroke-width="0.5"/>
+</svg>

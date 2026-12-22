@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>C10: Gesloten voor motorvoertuigen met aanhangwagen</title>
+  <desc>Gesloten voor motorvoertuigen met aanhangwagen.</desc>
+  <circle cx="200" cy="200" r="200" fill="#bb1e10"/>
+  <circle cx="200" cy="200" r="197" fill="#ffffff"/>
+  <circle cx="200" cy="200" r="186.5" fill="#bb1e10"/>
+  <circle cx="200" cy="200" r="148" fill="#ffffff"/>
+  <path d="M109.5 148V245H72.5V247.5H173A25.5 25.5 0 0 1 198.5 222A25.5 25.5 0 0 1 224 247.5H290.5V148zM198.5 224A23.5 23.5 0 0 0 175 247.5A23.5 23.5 0 0 0 198.5 271A23.5 23.5 0 0 0 222 247.5A23.5 23.5 0 0 0 198.5 224z" fill="#000000"/>
+</svg>

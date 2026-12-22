@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <title>G2: Einde Autosnelweg</title>
+  <desc>Einde Autosnelweg.</desc>
+  <rect x="0" y="0" width="400" height="600" fill="#005a8c"/>
+  <rect x="13.5" y="13.5" width="373" height="573" rx="44.5" fill="none" stroke="#ffffff" stroke-width="10"/>
+  <rect x="0.5" y="1" width="399" height="598.5" fill="#005a8c"/>
+  <polygon points="145.5,187 186,52 194.5,52 185.5,187" fill="#ffffff"/>
+  <polygon points="181,256.5 162.5,541 39.5,541 124.5,256.5" fill="#ffffff"/>
+  <polygon points="254.5,187 214,52 205.5,52 214.5,187" fill="#ffffff"/>
+  <polygon points="219,256.5 237.5,541 360.5,541 275.5,256.5" fill="#ffffff"/>
+  <polygon points="304.5,222 304.5,256.5 329,256.5 329,222 359.5,222 359.5,204.5 40.5,204.5 40.5,222 71,222 71,256.5 95.5,256.5 95.5,222" fill="#ffffff"/>
+  <rect x="16.5" y="16.5" width="367" height="567" rx="32" fill="none" stroke="#ffffff" stroke-width="13.5"/>
+  <path d="M18.5 516L339.5 18.5H337A44.5 44.5 0 0 1 381.5 63V84L60.5 581.5H63A44.5 44.5 0 0 1 18.5 537z" fill="#ffffff"/>
+  <path d="M18.5 541L355.5 18.5H337A44.5 44.5 0 0 1 381.5 63V59L44.5 581.5H63A44.5 44.5 0 0 1 18.5 537z" fill="#bb1e10"/>
+</svg>

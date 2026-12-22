@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>E4: Parkeergelegenheid</title>
+  <desc>Parkeergelegenheid. Tekst: P.</desc>
+  <rect x="0" y="0" width="400" height="400" fill="#005a8c"/>
+  <rect x="11" y="11" width="378" height="378" rx="11" fill="none" stroke="#ffffff" stroke-width="10"/>
+  <path d="M200 186.5C243.5 186.5 252.5 165.5 252.5 149 252.5 131 245.5 109.5 200 109.5H152V186.5zM152 332.5H101.5V60H217C272 60 303.5 97.5 303.5 147.5 303.5 190 277.5 234 217.5 234H152z" fill="#ffffff"/>
+</svg>

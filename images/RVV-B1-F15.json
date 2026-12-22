@@ -33,7 +33,14 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "blue",
+      "white"
+    ],
+    "meaning_nl": "Rijbaan of -strook uitsluitend ten behoeve van trams",
+    "category": "mandatory",
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,15 +49,27 @@
       {
         "title": "File:Nederlands verkeersbord F15.svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Nederlands_verkeersbord_F15.svg",
-        "relation": "equivalent",
+        "relation": "imported-from",
         "license": "Public domain"
       }
     ]
   },
   "qa": {
-    "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "authors": [
+      "Fry1989"
+    ],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "imported",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.956,
+        "chamfer": 0.998,
+        "hausdorff95": 0.993
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

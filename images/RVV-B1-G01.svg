@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <title>G1: Autosnelweg</title>
+  <desc>Autosnelweg.</desc>
+  <rect x="0" y="0" width="400" height="600" fill="#005a8c"/>
+  <rect x="12.5" y="12.5" width="375" height="575" rx="25" fill="none" stroke="#ffffff" stroke-width="9"/>
+  <polygon points="145.5,188 185.5,53.5 194,53.5 185.5,188" fill="#ffffff"/>
+  <polygon points="181,257.5 162.5,541 39.5,541 124.5,257.5" fill="#ffffff"/>
+  <polygon points="254,188 214,53.5 205.5,53.5 214,188" fill="#ffffff"/>
+  <polygon points="218.5,257.5 237,541 360,541 275,257.5" fill="#ffffff"/>
+  <polygon points="304,222.5 304,257.5 328.5,257.5 328.5,222.5 359,222.5 359,205.5 40.5,205.5 40.5,222.5 71,222.5 71,257.5 95.5,257.5 95.5,222.5" fill="#ffffff"/>
+</svg>

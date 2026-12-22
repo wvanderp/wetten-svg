@@ -33,7 +33,15 @@
     }
   },
   "semantics": {
-    "colors": []
+    "colors": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "meaning_nl": "Einde trambaan of -strook",
+    "category": "information",
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,15 +50,27 @@
       {
         "title": "File:Nederlands verkeersbord F16.svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Nederlands_verkeersbord_F16.svg",
-        "relation": "equivalent",
+        "relation": "imported-from",
         "license": "Public domain"
       }
     ]
   },
   "qa": {
-    "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "authors": [
+      "Fry1989"
+    ],
+    "review_status": "needs-review",
+    "updated": "2026-12-22",
+    "method": "imported",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.965,
+        "chamfer": 0.998,
+        "hausdorff95": 0.994
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-22"
+    }
   },
   "relations": {
     "composite_parent": null,

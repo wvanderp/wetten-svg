@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="400" viewBox="0 0 500 400">
+  <title>C23-02: Spitsstrook vrijmaken</title>
+  <desc>Spitsstrook vrijmaken.</desc>
+  <rect x="0" y="0" width="500" height="400" fill="#005a8c"/>
+  <rect x="11" y="11" width="478.5" height="378.5" rx="48" fill="none" stroke="#ffffff" stroke-width="9.5"/>
+  <path d="M203 344V111L179.5 116.5C173.5 118.5 169 115.5 172.5 110.5L208.5 59C212 54.5 214.5 54.5 218 59L254 110.5C257.5 115.5 253 118.5 247 116.5L223.5 111V344z" fill="#ffffff"/>
+  <path d="M99 344V112.5L74.5 118C68.5 120.5 64 117.5 67.5 112L105 58.5C108 54 111 54 114.5 58.5L152 112C155.5 117.5 150.5 120.5 144.5 118L120 112.5V344z" fill="#ffffff"/>
+  <path d="M310 41V359" fill="none" stroke="#ffffff" stroke-width="9"/>
+  <path d="M397 209.5L417.5 196.5C423 194.5 424 189 418 187.5L355.5 176.5C350 175.5 348 177.5 349 183L360 244.5C362 250.5 367 249.5 369.5 244L382.5 223.5L414.5 255V343.5H434.5V246.5z" fill="#ffffff"/>
+</svg>

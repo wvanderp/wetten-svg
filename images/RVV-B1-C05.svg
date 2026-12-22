@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>C5: Inrijden toegestaan</title>
+  <desc>Inrijden toegestaan.</desc>
+  <rect x="0" y="0" width="400" height="400" fill="#005a8c"/>
+  <rect x="11" y="11" width="378" height="378" rx="11" fill="none" stroke="#ffffff" stroke-width="10"/>
+  <path d="M102.5 61V242L61.5 232.5C51.5 228.5 43.5 233.5 49 243L112 333C117.5 341 122 341 128 333L190.5 243C196 233.5 188.5 228.5 178.5 232.5L137.5 242V61z" fill="#ffffff"/>
+  <path d="M298 337V156L339 165.5C349 169.5 357 164.5 351.5 155L288.5 65C283 57 278.5 57 272.5 65L210 155C204.5 164.5 212 169.5 222 165.5L263 156V337z" fill="#ffffff"/>
+</svg>

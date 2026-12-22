@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>G8: Einde voetpad</title>
+  <desc>Einde voetpad.</desc>
+  <circle cx="200" cy="200" r="200" fill="#005a8c"/>
+  <circle cx="200" cy="200" r="189.5" fill="none" stroke="#ffffff" stroke-width="9"/>
+  <circle cx="164" cy="75.5" r="20.5" fill="#ffffff"/>
+  <circle cx="273.5" cy="188.5" r="15" fill="#ffffff"/>
+  <path d="M163.5 102.5H177C192 103 202 127.5 202 127.5L230.5 184L222 189.5L187 136L186.5 184L212.5 333.5H199.5L163.5 221.5L128 333.5H115L141 184L139.5 135.5L117.5 196.5L107.5 193.5L125.5 127.5C125.5 127.5 129 102.5 150.5 102.5z" fill="#ffffff"/>
+  <path d="M226.5 194L233 190L248 207H273.5C281 207 285 212.5 285 212.5L318 246.5L311.5 253.5L287.5 230.5L282.5 254.5L311 322L302 326L272.5 276L251 332.5H242.5L257.5 252.5V222L242.5 218.5z" fill="#ffffff"/>
+  <path d="M65 335L335 65" fill="none" stroke="#ffffff" stroke-width="54"/>
+  <path d="M71 329L329 71" fill="none" stroke="#bb1e10" stroke-width="33.5"/>
+</svg>
