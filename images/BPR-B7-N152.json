@@ -53,6 +53,7 @@
     "review_status": "needs-review",
     "updated": "2026-12-22",
     "method": "seeded",
+    "fidelity_waiver": "The printed scene is drawn by hand: its lines wobble and its waves are uneven. Drawn with straight lines and even waves, they differ by about a unit.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.968,

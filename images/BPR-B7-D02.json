@@ -60,6 +60,7 @@
     "review_status": "needs-review",
     "updated": "2026-12-22",
     "method": "seeded",
+    "fidelity_waiver": "The printed dashes and arrowheads are uneven and partly faded. Drawn as regular dashes, they differ by about a unit.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.97,

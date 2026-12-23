@@ -36,7 +36,15 @@
       "y": 6,
       "width": 620,
       "height": 471
-    }
+    },
+    "ignore": [
+      {
+        "x": 142,
+        "y": 401,
+        "width": 13,
+        "height": 16
+      }
+    ]
   },
   "semantics": {
     "meaning_nl": "Artikel 3.09, lid 4: Laatste lengte van een sleep bestaande uit meer dan twee langszijde van elkaar vastgemaakte schepen",
@@ -47,7 +55,7 @@
       "yellow"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
     "categories": [],
@@ -58,7 +66,8 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "In the scan the water rises 3 units from left to right. Drawn level, with straight lines and even waves, the lines and the frame differ from the scan by a few units at most."
   },
   "relations": {
     "composite_parent": null,

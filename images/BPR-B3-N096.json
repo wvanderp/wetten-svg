@@ -32,10 +32,10 @@
       "height": 490
     },
     "crop": {
-      "x": 4,
-      "y": 3,
-      "width": 640,
-      "height": 484
+      "x": 8,
+      "y": 7,
+      "width": 632,
+      "height": 476
     }
   },
   "semantics": {
@@ -59,6 +59,7 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
+    "fidelity_waiver": "The top edge of the net is interrupted in the print and drawn as a full line here.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.963,

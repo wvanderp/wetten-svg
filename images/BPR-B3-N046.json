@@ -32,10 +32,10 @@
       "height": 471
     },
     "crop": {
-      "x": 6,
-      "y": 7,
-      "width": 596,
-      "height": 457
+      "x": 8,
+      "y": 9,
+      "width": 592,
+      "height": 453
     }
   },
   "semantics": {
@@ -60,7 +60,8 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "In the scan the water drops 4 units from left to right. Drawn level, with straight lines and even waves, the lines differ from the scan by a few units at most."
   },
   "relations": {
     "composite_parent": null,

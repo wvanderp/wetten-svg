@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="120" height="90" viewBox="0 0 120 90">
   <title>H.1a: Kilometeraanduiding</title>
   <desc>Kilometeraanduiding. Tekst: 20.</desc>
-  <rect x="0" y="1" width="119" height="89" fill="#000000"/>
-  <rect x="2.5" y="3.5" width="114" height="84" fill="#ffffff"/>
+  <rect x="0" y="0" width="120" height="90" fill="#000000"/>
+  <rect x="2.5" y="2.5" width="115" height="85" fill="#ffffff"/>
   <g transform="translate(0 0)" fill="none" stroke="#000000" stroke-width="8">
     <path d="M22 32C24 25.5 26.5 23.5 34 23.5 41 23.5 46.5 28.5 46.5 35 46.5 44.5 32 54 23 67H51.5"/>
     <path d="M64 45a17 22.5 0 1 0 34 0 17 22.5 0 1 0-34 0z"/>

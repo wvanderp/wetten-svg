@@ -79,7 +79,8 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "Pieces are missing from the red flags and the yellow buoy in the print. They are drawn whole. The seabed, chain and anchor are the same shapes as in the other figures of this ship; the print varies by about a unit."
   },
   "relations": {
     "composite_parent": null,

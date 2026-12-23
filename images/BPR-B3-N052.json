@@ -32,10 +32,10 @@
       "height": 473
     },
     "crop": {
-      "x": 7,
-      "y": 5,
-      "width": 600,
-      "height": 463
+      "x": 9,
+      "y": 7,
+      "width": 596,
+      "height": 459
     }
   },
   "semantics": {
@@ -61,6 +61,7 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
+    "fidelity_waiver": "The print is blurred and its lines are not quite straight. Drawn with straight lines and even waves, the lines differ from the scan by a few units at most.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.96,

@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="100" viewBox="0 0 380 100">
   <title>Ligplaats nemen verboden op het gedeelte tussen de borden (over 2 km)</title>
   <desc>Ligplaats nemen verboden op het gedeelte tussen de borden (over 2 km). Tekst: P 2 km 2 km P.</desc>
-  <rect x="1" y="0" width="100" height="100" fill="#bb1e10"/>
-  <rect x="11" y="10" width="80" height="81" fill="#ffffff"/>
+  <rect x="0" y="0" width="100" height="100" fill="#bb1e10"/>
+  <rect x="10" y="10" width="80" height="80" fill="#ffffff"/>
   <path d="M5 5L95 95" fill="none" stroke="#bb1e10" stroke-width="10"/>
-  <path d="M27.5 81.5V21.5H57a17 17 0 0 1 0 34H27.5" fill="none" stroke="#000000" stroke-width="12"/>
+  <path d="M27 82V22H56.5a17 17 0 0 1 0 34H27" fill="none" stroke="#000000" stroke-width="12"/>
   <g transform="translate(280 0)">
     <rect x="0" y="0" width="100" height="100" fill="#bb1e10"/>
     <rect x="10" y="10" width="80" height="80" fill="#ffffff"/>
     <path d="M5 5L95 95" fill="none" stroke="#bb1e10" stroke-width="10"/>
-    <path d="M27.5 81.5V21.5H57a17 17 0 0 1 0 34H27.5" fill="none" stroke="#000000" stroke-width="12"/>
+    <path d="M28 81.5V21.5H57.5a17 17 0 0 1 0 34H28" fill="none" stroke="#000000" stroke-width="12"/>
   </g>
-  <polygon points="100,1 135,1 184,50 135,99 100,99" fill="#ffffff" stroke="#000000" stroke-width="1"/>
-  <polygon points="280,1 245,1 196,50 245,99 280,99" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <polygon points="100.5,1 135.5,1 184.5,50 135.5,99 100.5,99" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <polygon points="279.5,1 244.5,1 195.5,50 244.5,99 279.5,99" fill="#ffffff" stroke="#000000" stroke-width="1"/>
   <g transform="translate(128.5 45) scale(0.89)" fill="none" stroke="#000000" stroke-width="2">
     <path d="M1-9a4 4 0 0 1 8 0C9-5 1.5-5 1.5-1H10"/>
   </g>
-  <g transform="translate(122 64.5) scale(0.89)" fill="none" stroke="#000000" stroke-width="2">
+  <g transform="translate(122 63.5) scale(0.91)" fill="none" stroke="#000000" stroke-width="2">
     <path d="M1 0V-14M7.5-10L1.5-4.5M3.5-6.5L7.5 0"/>
     <path d="M11.5 0V-10M11.5-6a3 3 0 0 1 6 0V0M17.5-6a3 3 0 0 1 6 0V0"/>
   </g>
   <g transform="translate(243.5 45) scale(0.89)" fill="none" stroke="#000000" stroke-width="2">
     <path d="M1-9a4 4 0 0 1 8 0C9-5 1.5-5 1.5-1H10"/>
   </g>
-  <g transform="translate(237 64.5) scale(0.89)" fill="none" stroke="#000000" stroke-width="2">
-    <path d="M1 0V-14M7.5-10L1.5-4.5M3.5-6.5L7.5 0"/>
+  <g transform="translate(237.5 64) scale(0.89)" fill="none" stroke="#000000" stroke-width="2">
+    <path d="M0.5 0V-14M7-10L1-4.5M3-6.5L7 0"/>
     <path d="M11.5 0V-10M11.5-6a3 3 0 0 1 6 0V0M17.5-6a3 3 0 0 1 6 0V0"/>
   </g>
 </svg>

@@ -6,6 +6,6 @@
   <rect x="4" y="4" width="92" height="92" fill="#005a8c"/>
   <circle cx="82" cy="23.5" r="4.5" fill="#ffffff"/>
   <path d="M52 31.5 83.5 30V34L80.5 47C80 50.5 78 52 74.5 53L59.5 56 51 70H46L55.5 51 69 46.5 71 38V35.5H56.5z" fill="#ffffff"/>
-  <path d="M14 33.5 41 32" fill="none" stroke="#ffffff" stroke-width="1.5"/>
-  <path d="M24.5 62Q26 68 30 69L68 78.5" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+  <path d="M14.5 33.5 41.5 32" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M24.5 62.5Q26 68.5 30 69.5L68 79" fill="none" stroke="#ffffff" stroke-width="2.5"/>
 </svg>

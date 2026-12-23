@@ -9,7 +9,7 @@
   <polygon points="47.5,47 56.5,56 56.5,62 47.5,57.5 38,62 38,56" fill="#ffffff"/>
   <polygon points="100,97 91,106 85,106 89.5,97 85,88 91,88" fill="#ffffff"/>
   <rect x="63" y="108.5" width="142.5" height="24" fill="#ffffff"/>
-  <g transform="translate(0 39) scale(0.9)" fill="none" stroke="#ffffff" stroke-width="2">
+  <g transform="translate(0.5 39) scale(0.9)" fill="none" stroke="#ffffff" stroke-width="2.4">
     <path d="M45-14V-10"/>
     <path d="M57.5-9H53a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H50.5"/>
     <path d="M62-5H66"/>
@@ -18,22 +18,22 @@
     <path d="M99 0V-10M99-5.5a2.5 3.5 0 0 1 2.5-3.5H102.5"/>
     <path d="M109-13V-3.5a2 2.5 0 0 0 2 2.5H112M107-9H112"/>
     <path d="M117-5a3.5 4 0 1 0 7.5 0 3.5 4 0 1 0-7.5 0z"/>
-    <path d="M137-10V0a3.5 3.5 0 0 1-3.5 3.5H130.5M137-5a3.5 4 0 1 0-7.5 0 3.5 4 0 1 0 7.5 0"/>
+    <path d="M135.5-10V0a3.5 3.5 0 0 1-3.5 3.5H129M135.5-5a3.5 4 0 1 0-7.5 0 3.5 4 0 1 0 7.5 0"/>
     <path d="M142-5H149.5a3.5 4 0 1 0-1 2.5"/>
     <path d="M155 0V-10M155-5.5a3 3.5 0 0 1 6.5 0V0"/>
     <path d="M167 0V-14M167-5a3.5 4 0 1 0 7 0 3.5 4 0 1 0-7 0"/>
     <path d="M179.5-5a3.5 4 0 1 0 7.5 0 3.5 4 0 1 0-7.5 0z"/>
     <path d="M197.5-9H194a1.5 2 0 0 0 0 4h1.5a1.5 2 0 0 1 0 4H192"/>
-    <path d="M208.5-7.5a4 4 0 1 0 0 5"/>
+    <path d="M209-7.5a4 4 0 1 0 0 5"/>
     <path d="M215 0V-14M215-5.5a3.5 3.5 0 0 1 7.5 0V0"/>
   </g>
-  <g transform="translate(0 125.5) scale(0.85)" fill="none" stroke="#000000" stroke-width="2">
-    <path d="M80.5 0V-13H86.5a4 3 0 0 1 0 6H80.5M85.5-7 90 0"/>
+  <g transform="translate(0 124.5) scale(0.85)" fill="none" stroke="#000000" stroke-width="2">
+    <path d="M79.5 0V-13H85.5a4 3 0 0 1 0 6H79.5M84.5-7 89 0"/>
     <path d="M96.5 0V-10M96.5-14V-12"/>
     <path d="M102-5H111a4.5 4 0 1 0-1 2.5"/>
     <path d="M118-13V-3.5a2 2.5 0 0 0 2 2.5H121.5M115.5-9H121.5"/>
     <path d="M126-10H129L131-3 133.5-10H136.5L132.5 0H130z" fill="#000000" stroke="none"/>
-    <path d="M140.5-5H149a4.5 4 0 1 0-1 2.5"/>
+    <path d="M140-5H148.5a4.5 4 0 1 0-1 2.5"/>
     <path d="M154 0V-14"/>
     <path d="M166.5 0V-14M166.5-5a3.5 4 0 1 0-7.5 0 3.5 4 0 1 0 7.5 0"/>
     <path d="M173.5 0V-14M173.5-5.5a3.5 3.5 0 0 1 7.5 0V0"/>

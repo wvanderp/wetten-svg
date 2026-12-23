@@ -32,10 +32,10 @@
       "height": 476
     },
     "crop": {
-      "x": 5,
-      "y": 6,
-      "width": 605,
-      "height": 466
+      "x": 7,
+      "y": 8,
+      "width": 601,
+      "height": 462
     }
   },
   "semantics": {
@@ -59,7 +59,8 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "The scene is slightly turned in the scan. The seabed, chain and anchor are the same shapes as in the other figures of this ship; the print varies by about a unit."
   },
   "relations": {
     "composite_parent": null,

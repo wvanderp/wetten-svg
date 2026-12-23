@@ -32,10 +32,10 @@
       "height": 480
     },
     "crop": {
-      "x": 8,
-      "y": 7,
-      "width": 612,
-      "height": 469
+      "x": 10,
+      "y": 9,
+      "width": 608,
+      "height": 465
     }
   },
   "semantics": {
@@ -60,7 +60,8 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "The print is blurred and its lines are not quite straight. Drawn with straight lines and even waves, the lines differ from the scan by a few units at most."
   },
   "relations": {
     "composite_parent": null,

@@ -57,7 +57,8 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "The only difference is a black speck of a few pixels in the middle of the stepped digital image, where the sectors meet."
   },
   "relations": {
     "composite_parent": null,

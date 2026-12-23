@@ -17,5 +17,5 @@
     <use xlink:href="#wave" y="463.5"/>
     <use xlink:href="#wave" y="478"/>
   </g>
-  <rect x="3" y="2" width="634" height="478.5" fill="none" stroke="#000000" stroke-width="4"/>
+  <rect x="2" y="2" width="636" height="479" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

@@ -32,10 +32,10 @@
       "height": 476
     },
     "crop": {
-      "x": 5,
-      "y": 7,
-      "width": 608,
-      "height": 465
+      "x": 7,
+      "y": 9,
+      "width": 604,
+      "height": 461
     }
   },
   "semantics": {

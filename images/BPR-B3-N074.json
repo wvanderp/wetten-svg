@@ -32,10 +32,10 @@
       "height": 474
     },
     "crop": {
-      "x": 4,
-      "y": 6,
-      "width": 610,
-      "height": 464
+      "x": 6,
+      "y": 8,
+      "width": 606,
+      "height": 460
     },
     "ignore": [
       {
@@ -66,7 +66,8 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "In the scan the water drops 4 units from left to right. Drawn level, with straight lines and even waves, the lines differ from the scan by a few units at most. The red light has a ragged edge in the scan."
   },
   "relations": {
     "composite_parent": null,

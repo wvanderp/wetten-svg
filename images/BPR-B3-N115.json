@@ -32,10 +32,10 @@
       "height": 474
     },
     "crop": {
-      "x": 4,
-      "y": 6,
-      "width": 419,
-      "height": 464
+      "x": 6,
+      "y": 8,
+      "width": 415,
+      "height": 460
     }
   },
   "semantics": {
@@ -59,7 +59,8 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "The mast leans by about a unit in the print. It is drawn upright, in the middle of the ship."
   },
   "relations": {
     "composite_parent": null,

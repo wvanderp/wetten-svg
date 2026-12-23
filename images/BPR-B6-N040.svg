@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="178" height="36" viewBox="0 0 178 36">
   <title>Schip, duwstel of gekoppeld samenstel dat in het vaarwater of in de nabijheid daarvan op een gevaarlijke plaats stilligt of is vastgevaren, wanneer het per marifoon verneemt dat andere schepen naderen of wanneer en zolang het het geluidssein van een naderend schip hoort</title>
   <desc>Schip, duwstel of gekoppeld samenstel dat in het vaarwater of in de nabijheid daarvan op een gevaarlijke plaats stilligt of is vastgevaren, wanneer het per marifoon verneemt dat andere schepen naderen of wanneer en zolang het het geluidssein van een naderend schip hoort.</desc>
-  <path d="M8.5 28C13.5 25 14.5 22 14.5 16C14.5 9 18.5 5 24.5 5C30.5 5 34.5 9 34.5 16C34.5 22 35.5 25 40.5 28zM19.5 29a5 5 0 0 0 10 0M2.5 1L11.5 10M0.5 14L9.5 14M0.5 27L9.5 18M46.5 1L37.5 10M48.5 14L39.5 14M48.5 27L39.5 18" fill="none" stroke="#000000" stroke-width="2.5" stroke-linejoin="round"/>
-  <rect x="21" y="0" width="7" height="5" fill="#000000"/>
+  <path d="M6.5 28.5C12 26.5 13.5 23.5 13.5 17.5C13.5 11 18 7 24.5 7C31 7 35.5 11 35.5 17.5C35.5 23.5 37 26.5 42.5 28.5zM20 29.5a4.5 3 0 0 0 9 0M2.5 1L11.5 10M0.5 14L9.5 14M0.5 27L9.5 18M46.5 1L37.5 10M48.5 14L39.5 14M48.5 27L39.5 18" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="21" y="0" width="7" height="6" fill="#000000"/>
   <rect x="65" y="12" width="3" height="3" fill="#000000"/>
   <rect x="73.5" y="12" width="3" height="3" fill="#000000"/>
   <rect x="82" y="12" width="3" height="3" fill="#000000"/>
@@ -10,6 +10,6 @@
   <rect x="99" y="12" width="3" height="3" fill="#000000"/>
   <rect x="107.5" y="12" width="3" height="3" fill="#000000"/>
   <rect x="116" y="12" width="3" height="3" fill="#000000"/>
-  <path d="M136 28C141 25 142 22 142 16C142 9 146 5 152 5C158 5 162 9 162 16C162 22 163 25 168 28zM147 29a5 5 0 0 0 10 0M130 1L139 10M128 14L137 14M128 27L137 18M174 1L165 10M176 14L167 14M176 27L167 18" fill="none" stroke="#000000" stroke-width="2.5" stroke-linejoin="round"/>
-  <rect x="148.5" y="0" width="7" height="5" fill="#000000"/>
+  <path d="M134 28.5C139.5 26.5 141 23.5 141 17.5C141 11 145.5 7 152 7C158.5 7 163 11 163 17.5C163 23.5 164.5 26.5 170 28.5zM147.5 29.5a4.5 3 0 0 0 9 0M130 1L139 10M128 14L137 14M128 27L137 18M174 1L165 10M176 14L167 14M176 27L167 18" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="148.5" y="0" width="7" height="6" fill="#000000"/>
 </svg>
