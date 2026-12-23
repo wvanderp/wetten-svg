@@ -1,7 +1,7 @@
 import pytest
 
 from wetsvg.lint import lint_file, lint_svg
-from wetsvg.pathdata import path_coordinates
+from wetsvg.pathdata import path_coordinates, path_outlines
 
 VALID = ["BPR-B7-A01a", "RVV-B1-C22a", "TST-H2-A01"]
 
@@ -70,13 +70,13 @@ def test_colors_are_checked_against_the_palette_of_the_law(lint_with):
         ("</style>", "@import 'x.css';</style>", "style"),
         ("#fefefe;", "#fefefe; filter: url(https://example.org/a#b);", "external-reference"),
         ("</style>", "</style><style/>", "style"),
-        ('x="2.5"', 'x="2.25"', "grid"),
+        ('height="95"', 'height="95" rx="2.25"', "grid"),
         ('x="2.5"', 'x="2.5px"', "grid"),
         ("translate(10 10.5)", "translate(10 10.1)", "grid"),
         ("rotate(45 20 20)", "rotate(45 20.2 20)", "grid"),
         ("rotate(45 20 20)", "matrix(1 0 0 1 0 0)", "transform"),
         ("h20.5", "h20.3", "grid"),
-        ('stroke-width="5"', 'stroke-width="3"', "stroke-width"),
+        ("<path", '<path stroke-width="3"', "stroke-width"),
         ('width="100"', 'width="50"', "viewbox"),
         ("<svg", "<!DOCTYPE svg><svg", "external-reference"),
         ("</svg>", "<g></svg>", "xml"),
@@ -118,3 +118,101 @@ def test_path_coordinates():
     for malformed in ("10 10", "M10", "M1 1 L2 2 3", "M0 0 A5 5 0 2 1 9 9", "M0 0 X"):
         with pytest.raises(ValueError):
             list(path_coordinates(malformed))
+
+
+def test_path_outlines():
+    (square,) = path_outlines("m1 1h2v2h-2z")
+    assert square.points == [(1, 1), (3, 1), (3, 3), (1, 3)]
+    assert square.closed
+    first, second = path_outlines("M0 0L1 0zl0 5")
+    assert (first.closed, second.closed, second.points) == (True, False, [(0, 0), (0, 5)])
+    (half,) = path_outlines("M0 5A5 5 0 0 1 10 5")  # over the top
+    assert min(y for _, y in half.points) == pytest.approx(0)
+    (half,) = path_outlines("M0 5A5 5 0 0 0 10 5")
+    assert max(y for _, y in half.points) == pytest.approx(10)
+    (wave,) = path_outlines("M0 0Q5 10 10 0T20 0")
+    assert min(y for _, y in wave.points) == pytest.approx(-5)
+    assert wave.points[-1] == (20, 0)
+    with pytest.raises(ValueError):
+        path_outlines("L1 1")
+
+
+FRAME = (
+    '<rect class="white" x="2.5" y="2.5" width="95" height="95" stroke="#aa0000" stroke-width="5"/>'
+)
+
+
+@pytest.mark.parametrize(
+    "drawing",
+    [
+        '<rect width="100" height="100" fill="#aa0000"/>',
+        '<rect width="100" height="100" rx="8" fill="#aa0000"/>',
+        # The frame is what surrounds the rest: a line inside the sign is free.
+        '<rect width="100" height="100" fill="#aa0000"/>'
+        '<path d="M5 5H95V95H5z" fill="none" stroke="#fefefe" stroke-width="5"/>',
+        '<polygon points="50,0 100,50 50,100 0,50" fill="#aa0000"/>',
+        '<g transform="translate(-10 -10)"><path d="M10 10h100v100h-100z" fill="#aa0000"/></g>',
+        '<path d="M45 5Q50 -5 55 5L95 45Q105 50 95 55L55 95Q50 105 45 95L5 55Q-5 50 5 45z" '
+        'fill="#aa0000"/>',
+        # Not frames: a round sign, a triangle, a sharp diamond, a diamond of lines, a small part.
+        '<circle cx="50" cy="50" r="45" fill="#aa0000"/>',
+        '<polygon points="50,5 95,95 5,95" fill="#aa0000"/>',
+        '<polygon points="50,5 80,50 50,95 20,50" fill="#aa0000"/>',
+        '<path d="M50 5L95 50L50 95L5 50z" fill="none" stroke="#aa0000" stroke-width="5"/>',
+        '<rect x="10" y="10" width="20" height="20" fill="#aa0000"/>'
+        '<circle cx="50" cy="50" r="5" fill="#aa0000"/>',
+        # The flagpole sticks out, so the flag does not surround the drawing.
+        '<rect x="5" width="95" height="90" fill="#aa0000"/>'
+        '<rect width="5" height="100" fill="#aa0000"/>',
+    ],
+)
+def test_good_frame(lint_with, drawing):
+    assert lint_with(FRAME, drawing) == []
+
+
+@pytest.mark.parametrize(
+    ("drawing", "message"),
+    [
+        ('<rect width="100" height="99.5" fill="#aa0000"/>', "0.5 from the bottom edge"),
+        ('<rect x="2" width="98" height="100" rx="8" fill="#aa0000"/>', "2 from the left edge"),
+        # White paper is not a frame.
+        (
+            '<rect class="white" width="100" height="100"/>'
+            '<rect y="3" width="100" height="97" fill="#aa0000"/>',
+            "3 from the top edge",
+        ),
+        # A small sign that holds everything else.
+        ('<rect x="5" width="95" height="50" fill="#aa0000"/>', "from the left edge"),
+        (
+            '<rect width="100" height="100" fill="none" stroke="#aa0000" stroke-width="5"/>',
+            "cut off: 2.5 past the left edge",
+        ),
+        ('<polygon points="0,0 100,1 100,100 0,100" fill="#aa0000"/>', "90 degrees, not"),
+        # Rounded corners: the straight sides count.
+        (
+            '<path d="M10 0H92A8 8 0 0 1 100 8V92A8 8 0 0 1 92 100H8A8 8 0 0 1 0 92L2 8A8 8 0 0 1 '
+            '10 0z" fill="#aa0000"/>',
+            "90 degrees, not",
+        ),
+        (
+            '<polygon class="white" points="50,1 99,48 50,99 1,48" stroke="#aa0000"/>',
+            "90 degrees, not",
+        ),
+        # Turned signs: on the edge, square, and also when there are two of them.
+        ('<polygon points="50,2 98,50 50,98 2,50" fill="#aa0000"/>', "2 from the left edge"),
+        ('<polygon points="50,0 100,48 50,100 0,48" fill="#aa0000"/>', "90 degrees, not"),
+        (
+            '<polygon points="25,0 50,24 25,48 0,24" fill="#aa0000"/>'
+            '<polygon points="75,0 100,24 75,48 50,24" fill="#aa0000"/>',
+            "90 degrees, not",
+        ),
+        (
+            '<g transform="translate(1 0)"><path d="M0 0h99v100h-99z" fill="#aa0000"/></g>',
+            "1 from the left edge",
+        ),
+    ],
+)
+def test_bad_frame(lint_with, drawing, message):
+    issues = lint_with(FRAME, drawing)
+    assert rules(issues) == {"frame"}
+    assert any(message in issue.message for issue in issues)
