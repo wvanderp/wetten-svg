@@ -4,6 +4,7 @@ import json
 import numpy as np
 import pytest
 from PIL import Image, ImageFilter
+from scipy import ndimage
 
 from wetsvg import score
 from wetsvg.cli import main
@@ -314,3 +315,34 @@ def test_a_dark_rim_is_part_of_the_color_and_an_outline_is_not():
     assert (score.families(image)[:, 20] == score.RED).all()
     image[:, 20] = (0.1, 0.1, 0.1)
     assert (score.families(image)[:, 20] == score.BLACK).all()
+
+
+@pytest.mark.parametrize("size", [3, 5, 7])
+def test_fast_morphology_is_the_same_as_that_of_scipy(size):
+    noise = np.random.default_rng(size).random((60, 47))
+    mask = ndimage.uniform_filter(noise, 4) > 0.5
+    square = np.ones((size, size))
+    assert (score._dilated(mask, size) == ndimage.binary_dilation(mask, square)).all()
+    assert (score._opened(mask, size) == ndimage.binary_opening(mask, square)).all()
+
+
+def test_a_dark_drawing_has_no_white_line_along_its_edge():
+    render = np.zeros((40, 60, 3), dtype=np.float32)
+    figure = np.array([0, 60, 0, 40], dtype=float)
+    placement = score._Placement(figure, figure + 0.3)
+    assert score._place(render, placement, (40, 60)).max() == 0
+
+
+def test_registration_finds_the_place_of_the_figure(figure, project):
+    # The fixture puts the drawing of 230 pixels at (25, 12) in a raster of 270 pixels wide.
+    box = score.compare(figure, project).placement.box
+    assert box == pytest.approx([25, 255, 12, 242], abs=0.3)
+
+
+def test_a_missing_part_does_not_pull_the_rest_out_of_place(figure, project):
+    figure.write_text(
+        SIGN.replace('<rect x="25" y="65" width="50" height="10" fill="#aa0000"/>', "")
+    )
+    comparison = score.compare(figure, project, lambda comparison: False)
+    assert comparison.placement.box == pytest.approx([25, 255, 12, 242], abs=0.3)
+    assert len(comparison.differences) == 1

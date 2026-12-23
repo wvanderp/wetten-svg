@@ -221,7 +221,9 @@ Libraries: `lxml` (parsing and linting), `resvg` (the reference renderer), `libr
   decimals per coordinate, and a maximum file size. A warning is given when a `path` could be written as a primitive.
 - **Fidelity:** every fidelity score (§7.2) meets its threshold in `budgets.json`, which is 0.95. The linter
   computes the scores itself and does not trust `qa.last_score`. It stops looking for a better fit once every
-  score passes, so only `wetsvg score` gives the best scores.
+  score passes, so only `wetsvg score` gives the best scores. The result of a drawing is kept, outside the project, under
+  a hash of everything it depends on (drawing, sidecar, raster, config, linter and libraries), so that the next run only
+  compares what changed. `--no-cache` compares everything again.
 - **Commons compatibility:** the file renders with librsvg without errors, librsvg and resvg give the same
   result within a tolerance, and it is valid against the SVG 1.1 schema.
 - **Sidecar:** it validates against the JSON Schema, and it agrees with the SVG (`colors[]` matches
@@ -235,6 +237,7 @@ before it is compared. Render the SVG, find the bounding box of the sign or figu
 source (via the crop and threshold), and do an affine fit, limited to scale, translation and a little skew, of the
 render onto that box. An edge moves by at most 5% of the figure, and the horizontal and vertical scales differ
 by at most 3%, and the render may turn by at most 2° (scans are often a little skewed). That is so little that a drawing with the wrong proportions does not fit.
+The linter fits a drawing that has differences in shape again without those places, because a wrong part pulls the rest out of place.
 
 Both images are first reduced to color families (white, black, gray, red, orange, yellow, green, blue). The
 palette is idealized, so another shade does not count as a difference, but another color does. Old prints need three
