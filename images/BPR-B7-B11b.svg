@@ -3,13 +3,13 @@
   <desc>Verplichting gebruik te maken van marifoon overeenkomstig de daartoe bij algemene regeling vastgestelde voorschriften, dan wel zich te melden op het aangegeven marifoonkanaal. Tekst: VHF 11.</desc>
   <rect x="0" y="0" width="100" height="100" fill="#bb1e10"/>
   <rect x="10.5" y="10.5" width="79" height="79" fill="#ffffff"/>
-  <g transform="translate(17 42) scale(1.59)" fill="none" stroke="#000000" stroke-width="2">
+  <g transform="translate(17 42) scale(1.59)" fill="none" stroke="#000000" stroke-width="2.2">
     <path d="M0-14H2.5L6-3.5L9.5-14H12L7 0H5z" fill="#000000" stroke="none"/>
-    <path d="M17 0V-14M26 0V-14M17-7H26"/>
-    <path d="M39-13H32V0M32-7H38"/>
+    <path d="M16.5 0V-14M25.5 0V-14M16.5-7H25.5"/>
+    <path d="M39.5-13H32.5V0M32.5-7H38.5"/>
   </g>
-  <g transform="translate(38 75) scale(1.47)" fill="none" stroke="#000000" stroke-width="2">
-    <path d="M0.5-10.5L4-12.5V0"/>
+  <g transform="translate(38 75.5) scale(1.45)" fill="none" stroke="#000000" stroke-width="2">
+    <path d="M-0.5-10.5L3-12.5V0"/>
     <path d="M10.5-10.5L14-12.5V0"/>
   </g>
 </svg>

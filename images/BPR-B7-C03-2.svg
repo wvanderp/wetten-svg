@@ -4,8 +4,8 @@
   <rect x="0" y="0" width="100" height="100" fill="#bb1e10"/>
   <rect x="10.5" y="10.5" width="79" height="79" fill="#ffffff"/>
   <polygon points="11,42 33.5,65 11,88" fill="#000000"/>
-  <polygon points="87,42 64.5,65 87,88" fill="#000000"/>
-  <g transform="translate(25.5 50) scale(2.34)" fill="none" stroke="#000000" stroke-width="2">
+  <polygon points="86.5,42 64,65 86.5,88" fill="#000000"/>
+  <g transform="translate(25 50) scale(2.36)" fill="none" stroke="#000000" stroke-width="2">
     <path d="M0.5-10.5L4-12.5V0"/>
     <path d="M9-10C9.5-12 11-12.5 12.5-12.5C15.5-12.5 16.5-11 16.5-9.5C16.5-7 12-4.5 9.5-1H18"/>
   </g>

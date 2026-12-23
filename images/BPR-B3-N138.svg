@@ -6,6 +6,7 @@
     <clipPath id="water"><rect x="11" y="590" width="618" height="87"/></clipPath>
   </defs>
   <rect width="640" height="684" fill="#ffffff"/>
+  <g transform="scale(1.018) translate(-6 -7)">
   <!-- The ship from ahead -->
   <g fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round">
     <path d="M170 604L163.5 553.5L329 519.5L495 553.5L488.5 599.5M329 519.5V604"/>
@@ -26,5 +27,6 @@
     <use xlink:href="#wave" y="660"/>
     <use xlink:href="#wave" y="679"/>
   </g>
-  <rect x="7" y="8.5" width="626" height="668" fill="none" stroke="#000000" stroke-width="2.5"/>
+  </g>
+  <rect x="1" y="1" width="638" height="682" fill="none" stroke="#000000" stroke-width="2"/>
 </svg>

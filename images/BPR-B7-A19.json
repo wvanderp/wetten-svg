@@ -51,6 +51,7 @@
     "review_status": "needs-review",
     "updated": "2026-12-22",
     "method": "seeded",
+    "fidelity_waiver": "The source is a small digital image with stepped edges. Drawn with straight and smooth edges, the shapes differ by about a unit.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.96,

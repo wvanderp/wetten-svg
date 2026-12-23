@@ -32,10 +32,10 @@
       "height": 478
     },
     "crop": {
-      "x": 4,
-      "y": 7,
-      "width": 613,
-      "height": 467
+      "x": 6,
+      "y": 9,
+      "width": 609,
+      "height": 463
     }
   },
   "semantics": {
@@ -60,7 +60,8 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "The yellow ink is printed slightly beside the buoy. The seabed, chain and anchor are the same shapes as in the other figures of this ship; the print varies by about a unit."
   },
   "relations": {
     "composite_parent": null,

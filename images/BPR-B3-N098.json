@@ -102,7 +102,8 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "Pieces are missing from the green diamonds in the print, and the printed frame is uneven. The diamonds are drawn whole and equal."
   },
   "relations": {
     "composite_parent": null,

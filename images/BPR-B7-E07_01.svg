@@ -8,7 +8,7 @@
   <path d="M46.5 12V43.5C49.5 46 49 50 46.5 50Q45 50 44.5 49" fill="none" stroke="#ffffff" stroke-width="1"/>
   <path d="M26 69L29 67L33.5 57.5Q48 54 62.5 57.5L67 67L70 69L68.5 77C56 81 40 81 27.5 77zM31 66.5Q48 63.5 65 66.5L61 58.5Q48 55.5 35 58.5z" fill="#ffffff" fill-rule="evenodd"/>
   <circle cx="31" cy="71" r="2.5" fill="#005a8c"/>
-  <circle cx="65" cy="71" r="2.5" fill="#005a8c"/>
+  <circle cx="64" cy="71" r="2.5" fill="#005a8c"/>
   <rect x="30.5" y="77" width="2.5" height="6" fill="#ffffff"/>
   <rect x="63" y="77" width="2.5" height="6" fill="#ffffff"/>
 </svg>

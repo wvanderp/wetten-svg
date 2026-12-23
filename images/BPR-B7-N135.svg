@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="75" height="50" viewBox="0 0 75 50">
   <title>hetzij groen-wit-groene rechthoekige borden</title>
   <desc>hetzij groen-wit-groene rechthoekige borden.</desc>
-  <rect x="4.5" y="4" width="66" height="42" fill="#ffffff"/>
-  <rect x="4.5" y="4" width="22" height="42" fill="#008351"/>
-  <rect x="48.5" y="4" width="22" height="42" fill="#008351"/>
-  <path d="M26.5 4V46M48.5 4V46" fill="none" stroke="#000000" stroke-width="3"/>
-  <rect x="4.5" y="4" width="66" height="42" fill="none" stroke="#000000" stroke-width="3"/>
+  <rect x="1.5" y="1.5" width="72" height="47" fill="#ffffff"/>
+  <rect x="1.5" y="1.5" width="24" height="47" fill="#008351"/>
+  <rect x="49.5" y="1.5" width="24" height="47" fill="#008351"/>
+  <path d="M25.5 1.5V48.5M49.5 1.5V48.5" fill="none" stroke="#000000" stroke-width="3"/>
+  <rect x="1.5" y="1.5" width="72" height="47" fill="none" stroke="#000000" stroke-width="3"/>
 </svg>

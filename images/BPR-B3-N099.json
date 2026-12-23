@@ -32,10 +32,10 @@
       "height": 473
     },
     "crop": {
-      "x": 5,
-      "y": 3,
-      "width": 618,
-      "height": 466
+      "x": 7,
+      "y": 5,
+      "width": 614,
+      "height": 462
     },
     "ignore": [
       {
@@ -67,7 +67,8 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "The green ink is printed about three units beside the white lamps. The lamps are drawn on their line. The seabed, chain and anchor are the same shapes as in the other figures of this ship; the print varies by about a unit."
   },
   "relations": {
     "composite_parent": null,

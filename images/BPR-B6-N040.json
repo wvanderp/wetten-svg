@@ -54,7 +54,8 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "The note is small and blurred in the scan. Drawn with sharp, regular shapes, its edges differ by about a unit."
   },
   "relations": {
     "composite_parent": null,

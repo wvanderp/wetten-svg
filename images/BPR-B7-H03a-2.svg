@@ -2,12 +2,12 @@
   <title>H.3a: Er wordt gespuid (deel 2 van 2)</title>
   <desc>Er wordt gespuid. Tekst: spuien.</desc>
   <rect x="6" y="5" width="83" height="31.5" fill="#005a8c"/>
-  <g transform="translate(12 25.5) scale(0.99)" fill="none" stroke="#ffffff" stroke-width="2.8">
-    <path d="M9-9H5a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H2.5"/>
-    <path d="M16 4V-10M16-5a4 4 0 1 0 8 0 4 4 0 1 0-8 0"/>
-    <path d="M28.5-10V-4.5a3.5 3.5 0 0 0 7 0M35.5-10V0"/>
+  <g transform="translate(12 25.5) scale(0.99)" fill="none" stroke="#ffffff" stroke-width="3">
+    <path d="M8.5-9H4.5a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H2"/>
+    <path d="M15.5 4V-10M15.5-5a4 4 0 1 0 8 0 4 4 0 1 0-8 0"/>
+    <path d="M29-10V-4.5a3.5 3.5 0 0 0 7 0M36-10V0"/>
     <path d="M42.5 0V-10M42.5-14V-12"/>
-    <path d="M49.5-5H57.5a4 4 0 1 0-1 2.5"/>
+    <path d="M50-5H58a4 4 0 1 0-1 2.5"/>
     <path d="M64 0V-10M64-5.5a3.5 3.5 0 0 1 7 0V0"/>
   </g>
   <rect x="0.5" y="0.5" width="11" height="4" fill="#000000"/>

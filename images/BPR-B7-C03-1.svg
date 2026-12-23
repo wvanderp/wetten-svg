@@ -3,6 +3,6 @@
   <desc>Beperkte breedte van doorvaart of vaarwater; eventueel de beschikbare breedte aangegeven in meters.</desc>
   <rect x="0" y="0" width="100" height="100" fill="#bb1e10"/>
   <rect x="10.5" y="10.5" width="79" height="79" fill="#ffffff"/>
-  <polygon points="12.5,25 34,50 12.5,75" fill="#000000"/>
-  <polygon points="86.5,25 65,50 86.5,75" fill="#000000"/>
+  <polygon points="12.5,25.5 34,50.5 12.5,75.5" fill="#000000"/>
+  <polygon points="86.5,25.5 65,50.5 86.5,75.5" fill="#000000"/>
 </svg>

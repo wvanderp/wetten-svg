@@ -51,6 +51,7 @@
     "review_status": "needs-review",
     "updated": "2026-12-22",
     "method": "seeded",
+    "fidelity_waiver": "The source is a retouched image with an uneven frame and diagonal. Drawn square with a straight diagonal from corner to corner, the lines differ by about a unit.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.97,

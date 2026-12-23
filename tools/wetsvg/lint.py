@@ -1,8 +1,8 @@
 """Hard lint rules (SPEC §7.1).
 
 Implemented: filename grammar (§4.1), sidecar schema (§4.2), structure (§5.3), palette-only
-colors (§5.1), viewBox, coordinate grid and stroke widths (§5.2), and fidelity to the raster:
-the scores and every difference in shape (§7.2).
+colors (§5.1), viewBox, coordinate grid, stroke widths and frames (§5.2), and fidelity to
+the raster: the scores and every difference in shape (§7.2).
 `NOT_IMPLEMENTED` lists what §7.1 still asks for.
 
 A shape without any fill is painted black by the renderer. The color rule only sees colors
@@ -22,6 +22,7 @@ from lxml import etree
 
 from . import score
 from .config import HEX_RE, KEBAB_RE, LawConfig
+from .frames import frame_faults
 from .naming import InvalidName, parse_name
 from .pathdata import NUMBER, path_coordinates
 from .project import Project
@@ -301,6 +302,7 @@ class _SvgLinter:
     def check_config(self, config: LawConfig) -> None:
         self._check_colors(config)
         self._check_grid(config)
+        self._check_frame(config)
 
     def _check_colors(self, config: LawConfig) -> None:
         for element in self.elements:
@@ -352,6 +354,21 @@ class _SvgLinter:
                 elif function == "rotate":  # the angle is free, the center is a coordinate
                     self._on_grid(function, numbers[1:], config.coordinate_step, element)
         self._check_stroke_widths(classes)
+
+    def _check_frame(self, config: LawConfig) -> None:
+        rules = [rule for style in self.styles for rule in _css_rules(style)]
+
+        def value(element: etree._Element, name: str) -> str | None:
+            found = element.get(name)
+            classes = {f".{token}" for token in element.get("class", "").split()}
+            for selector, declarations in rules:  # CSS wins from attributes
+                if classes & {part.strip() for part in selector.split(",")}:
+                    found = dict(declarations).get(name, found)
+            return found
+
+        white = config.colors.get("white")
+        for message, element in frame_faults(self.root, self.elements, value, white):
+            self.report("frame", message, element)
 
     def _check_coordinates(self, element: etree._Element, step: Decimal) -> None:
         for name in sorted(LENGTH_ATTRIBUTES & set(element.attrib)):

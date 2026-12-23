@@ -32,10 +32,10 @@
       "height": 473
     },
     "crop": {
-      "x": 4,
-      "y": 4,
-      "width": 606,
-      "height": 465
+      "x": 6,
+      "y": 6,
+      "width": 602,
+      "height": 461
     },
     "ignore": [
       {
@@ -78,7 +78,8 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "The green ink is printed slightly beside the lamps, and the line between two lamps is lost in it."
   },
   "relations": {
     "composite_parent": null,

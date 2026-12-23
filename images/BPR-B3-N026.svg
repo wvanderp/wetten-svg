@@ -2,26 +2,29 @@
   <title>8: Artikel 3.09, lid 3 onder a: Gesleept schip langer dan 110 m.</title>
   <desc>Artikel 3.09, lid 3 onder a: Gesleept schip langer dan 110 m.</desc>
   <defs>
-    <path id="wave" d="M-41.5 -3.5C-28 -3.5 -18 3.5 -4.5 3.5C8.5 3.5 18.5 -3.5 32 -3.5C45.5 -3.5 55.5 3.5 68.5 3.5C82 3.5 92 -3.5 105.5 -3.5C118.5 -3.5 128.5 3.5 142 3.5C155.5 3.5 165.5 -3.5 178.5 -3.5C192 -3.5 202 3.5 215.5 3.5C228.5 3.5 238.5 -3.5 252 -3.5C265 -3.5 275 3.5 288.5 3.5C302 3.5 312 -3.5 325 -3.5C338.5 -3.5 348.5 3.5 362 3.5C375 3.5 385 -3.5 398.5 -3.5C412 -3.5 422 3.5 435 3.5C448.5 3.5 458.5 -3.5 472 -3.5C485 -3.5 495 3.5 508.5 3.5C522 3.5 532 -3.5 545 -3.5C558.5 -3.5 568.5 3.5 581.5 3.5C595 3.5 605 -3.5 618.5 -3.5C631.5 -3.5 641.5 3.5 655 3.5"/>
-    <clipPath id="water"><rect x="2" y="2" width="636" height="480"/></clipPath>
+    <path id="wave" d="M-39 -3.5C-25.5 -3.5 -15.5 3.5 -2 3.5C11 3.5 21 -3.5 34.5 -3.5C48 -3.5 58 3.5 71.5 3.5C85 3.5 95 -3.5 108 -3.5C121.5 -3.5 131.5 3.5 145 3.5C158.5 3.5 168.5 -3.5 181.5 -3.5C195 -3.5 205 3.5 218.5 3.5C232 3.5 242 -3.5 255.5 -3.5C268.5 -3.5 278.5 3.5 292 3.5C305.5 3.5 315.5 -3.5 329 -3.5C342 -3.5 352 3.5 365.5 3.5C379 3.5 389 -3.5 402.5 -3.5C416 -3.5 426 3.5 439 3.5C452.5 3.5 462.5 -3.5 476 -3.5C489.5 -3.5 499.5 3.5 512.5 3.5C526 3.5 536 -3.5 549.5 -3.5C563 -3.5 573 3.5 586.5 3.5C599.5 3.5 609.5 -3.5 623 -3.5C636.5 -3.5 646.5 3.5 660 3.5"/>
+    <clipPath id="water"><rect x="3" y="3" width="634" height="479"/></clipPath>
   </defs>
   <rect width="640" height="485" fill="#ffffff"/>
-  <!-- The water behind the hull, the hull, and the water in front of it -->
+  <!-- The water behind the ship, the ship, and the water in front of it -->
   <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="396.5"/>
-    <use xlink:href="#wave" y="410"/>
-    <use xlink:href="#wave" y="423.5"/>
+    <use xlink:href="#wave" y="398"/>
+    <use xlink:href="#wave" y="411.5"/>
+    <use xlink:href="#wave" y="424.5"/>
   </g>
-  <path d="M103 294.5H522L577 347L523 442H65L52 396Z" fill="#ffffff"/>
+  <path d="M102.5 295.5H523.5L578 345.5 527 434H65L51.5 396.5Z" fill="#ffffff"/>
   <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="437"/>
-    <use xlink:href="#wave" y="450.5"/>
-    <use xlink:href="#wave" y="464"/>
-    <use xlink:href="#wave" y="477.5"/>
+    <use xlink:href="#wave" y="438"/>
+    <use xlink:href="#wave" y="451.5"/>
+    <use xlink:href="#wave" y="464.5"/>
+    <use xlink:href="#wave" y="478"/>
   </g>
-  <!-- The ship, the tow lines, the mast and the day mark -->
-  <path d="M65 439L52 396L103 294.5H522L577 347L524.5 439M52 396H493L577 347M2 342.5Q30 349 78 342.5M577 347Q610 353 638 347M436.5 346V70H480.5V83" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
-  <circle cx="480.5" cy="114.5" r="32" fill="#fad201" stroke="#000000" stroke-width="2"/>
-  <path d="M449 112.5Q480.5 134 512 112.5M480.5 82.5Q500.5 114.5 480.5 146.5" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
-  <rect x="2" y="2" width="636" height="480" fill="none" stroke="#000000" stroke-width="4"/>
+  <g fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round">
+    <path d="M64 432 51.5 396.5 102.5 295.5H523.5L578 345.5 527 432M51.5 396.5H494.5L578 345.5"/>
+    <path d="M436.5 345V69.5H480V82M6 345.5Q45 349 77 344M579 347Q610 351 634 346.5"/>
+  </g>
+  <!-- The day marks -->
+  <circle cx="480" cy="114" r="32" fill="#fad201" stroke="#000000" stroke-width="2"/>
+  <path d="M450 114Q480 132.5 510.5 114M480 83Q501.5 114 480 144.5" fill="none" stroke="#000000" stroke-width="2"/>
+  <rect x="1.5" y="1.5" width="637" height="482" fill="none" stroke="#000000" stroke-width="3"/>
 </svg>

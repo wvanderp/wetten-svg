@@ -167,6 +167,10 @@ meanings, `category` and `qa.method`) may be left out until `review_status` is `
 - Each image class has its own fixed viewBox in `config/grids.json` (or the per-law override) (e.g. square signs
   `0 0 100 100`, and fixed grids for rectangular signs and light diagrams).
 - Coordinates are integers or multiples of 0.5. Stroke widths come from a short list for each class.
+- The *frame* is the edge of a squarish sign, or the border around a whole image. The sign may be turned (a
+  diamond) and its corners may be rounded, but its straight sides are at exactly 90° to each other. This also holds
+  for each sign of several in one image. A frame that surrounds the image lies on the edge of the viewBox: no white or
+  transparent margin around it, and no part cut off. With a stroke, the outside of the stroke counts.
 - Set `width`/`height` to match the viewBox. Do not set `preserveAspectRatio` unless it is needed.
 
 ### 5.3 Structure
@@ -216,7 +220,7 @@ Libraries: `lxml` (parsing and linting), `resvg` (the reference renderer), `libr
 ### 7.1 Lint rules (pass or fail)
 
 - **Structural hygiene:** the rules in §5.3, palette-only colors for the file's law (§5.1), the viewBox matches the class grid, the
-  coordinate grid (§5.2), the filename grammar (§4.1).
+  coordinate grid and the frame (§5.2), the filename grammar (§4.1).
 - **Complexity budget** (per class, in `budgets.json`): a maximum number of elements, path commands and
   decimals per coordinate, and a maximum file size. A warning is given when a `path` could be written as a primitive.
 - **Fidelity:** every fidelity score (§7.2) meets its threshold in `budgets.json`, which is 0.95. The linter
