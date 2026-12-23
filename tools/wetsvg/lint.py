@@ -1,8 +1,8 @@
 """Hard lint rules (SPEC §7.1).
 
 Implemented: filename grammar (§4.1), sidecar schema (§4.2), structure (§5.3), palette-only
-colors (§5.1), viewBox, coordinate grid and stroke widths (§5.2), and fidelity to the raster
-(§7.2).
+colors (§5.1), viewBox, coordinate grid and stroke widths (§5.2), and fidelity to the raster:
+the scores and every difference in shape (§7.2).
 `NOT_IMPLEMENTED` lists what §7.1 still asks for.
 
 A shape without any fill is painted black by the renderer. The color rule only sees colors
@@ -49,6 +49,9 @@ COLOR_PROPERTIES = {"fill", "stroke", "stop-color", "flood-color", "lighting-col
 GEOMETRY_ELEMENTS = {"rect", "circle", "ellipse", "line", "polyline", "polygon", "path", "use"}
 LENGTH_ATTRIBUTES = set("x y width height cx cy r rx ry x1 y1 x2 y2".split())
 TRANSFORM_FUNCTIONS = {"translate", "rotate", "scale"}
+
+MAX_DIFFERENCES = 10
+"""How many differences in shape are written out for one drawing."""
 
 _NUMBER = re.compile(NUMBER)
 _NUMBER_LIST = re.compile(rf"\s*(?:{NUMBER}(?:[\s,]+|(?=[+-])|$))*")
@@ -115,7 +118,12 @@ def _lint_fidelity(path: Path, project: Project, config: LawConfig) -> Iterator[
         return
 
     def passes(comparison: score.Comparison) -> bool:
-        return not comparison.wrong_colors and not score.failures(comparison.values, config)
+        # The differences take the most time, so they come last.
+        return not (
+            comparison.wrong_colors
+            or score.failures(comparison.values, config)
+            or comparison.differences
+        )
 
     try:
         comparison = score.compare(path, project, passes)
@@ -125,13 +133,35 @@ def _lint_fidelity(path: Path, project: Project, config: LawConfig) -> Iterator[
     for message in comparison.wrong_colors:
         yield Issue(path, "fidelity", message)
     failures = score.failures(comparison.values, config)
-    waiver = score.waiver(path) if failures else None
+    waiver = score.waiver(path) if failures or comparison.differences else None
     for name, (value, threshold) in failures.items():
         message = f"{name} is {score.shown(value)}, below {threshold}: too far from the raster"
         waived = waiver is not None and value >= score.WAIVER_FLOOR
         if waived:
             message += f" (waived: {waiver})"
         yield Issue(path, "fidelity", message, warning=waived)
+    for message in _shape_messages(path, comparison):
+        if waiver is not None:
+            message += f" (waived: {waiver})"
+        yield Issue(path, "shape", message, warning=waiver is not None)
+
+
+def _shape_messages(path: Path, comparison: score.Comparison) -> Iterator[str]:
+    """What differs, and where in the drawing: in the units of its viewBox."""
+    differences = comparison.differences
+    if not differences:
+        return
+    view_box = etree.parse(path).getroot().get("viewBox", "")
+    x, y, width, _ = (float(n) for n in _NUMBER.findall(view_box))
+    scale = width / comparison.source.shape[1]
+    for difference in differences[:MAX_DIFFERENCES]:
+        left, top, right, bottom = (scale * edge for edge in difference.box)
+        yield (
+            f"{difference.raster} in the raster is {difference.drawing} in the drawing, in the "
+            f"area x {x + left:.0f} to {x + right:.0f}, y {y + top:.0f} to {y + bottom:.0f}"
+        )
+    if (more := len(differences) - MAX_DIFFERENCES) > 0:
+        yield f"{more} smaller differences in shape"
 
 
 def _lint_sidecar(path: Path, project: Project, config: LawConfig | None) -> Iterator[Issue]:

@@ -1,8 +1,9 @@
+import io
 import json
 
 import numpy as np
 import pytest
-from PIL import Image
+from PIL import Image, ImageFilter
 
 from wetsvg import score
 from wetsvg.cli import main
@@ -210,6 +211,20 @@ def test_ignored_areas_count_as_paper(project, figure):
     assert (after[175:200, 110:170] == score.WHITE).all()
 
 
+def test_ignored_areas_take_the_background_color(project, figure):
+    sidecar = figure.with_suffix(".json")
+    data = json.loads(sidecar.read_text())
+    path = project.root / data["source"]["sources_path"]
+    with Image.open(path) as image:
+        image.paste((0, 0, 0), (0, 0, 270, 260))
+        image.paste((255, 255, 255), (100, 100, 106, 106))
+        image.save(path, format="PNG")
+    data["source"]["ignore"] = [{"x": 98, "y": 98, "width": 10, "height": 10}]
+    sidecar.write_text(json.dumps(data))
+    image = score.load_source(data, project)
+    assert np.asarray(image.convert("RGB"))[96:110, 96:110].max() == 0
+
+
 def test_a_missing_raster_is_an_error(project, figure):
     sidecar = json.loads(figure.with_suffix(".json").read_text())
     (project.root / sidecar["source"]["sources_path"]).unlink()
@@ -229,3 +244,73 @@ def test_score_command_records_the_scores(project, figure, capsys):
     assert main(command) == 1
     assert "BELOW" in capsys.readouterr().out
     assert lint_file(figure.with_suffix(".json"), project) == []
+
+
+def shapes(project, svg):
+    return [issue for issue in lint_file(svg, project) if issue.rule == "shape"]
+
+
+@pytest.mark.parametrize(
+    ("old", "new"),
+    [
+        # A small part is missing, moved, larger or cut off.
+        ("</svg>", '<rect x="80" y="20" width="4" height="4" fill="#aa0000"/></svg>'),
+        ('cy="40" r="15"', 'cy="42" r="15"'),
+        ('r="15"', 'r="16.5"'),
+        ('width="50" height="10"', 'width="47" height="10"'),
+        ('width="50" height="10"', 'width="50" height="10" rx="5"'),
+    ],
+)
+def test_a_small_difference_in_shape_is_reported(project, figure, old, new):
+    text = figure.read_text()
+    assert shapes(project, figure) == []
+    figure.write_text(text.replace(old, new))
+    issues = shapes(project, figure)
+    assert issues and not any(issue.warning for issue in issues)
+
+
+def test_a_difference_is_located_in_the_drawing(project, figure):
+    small = '<rect x="80" y="20" width="4" height="4" fill="#aa0000"/></svg>'
+    figure.write_text(figure.read_text().replace("</svg>", small))
+    (difference,) = score.compare(figure, project).differences
+    assert (difference.raster, difference.drawing) == ("white", "red")
+    scale = 100 / score.compare(figure, project).source.shape[1]
+    assert [scale * edge for edge in difference.box] == pytest.approx([80, 20, 84, 24], abs=1)
+    (issue,) = shapes(project, figure)
+    assert "white in the raster is red in the drawing" in issue.message
+
+
+def test_a_waiver_makes_differences_in_shape_warnings(project, figure):
+    sidecar = figure.with_suffix(".json")
+    data = json.loads(sidecar.read_text())
+    data["qa"]["fidelity_waiver"] = "The raster is blurry; bending the drawing would be worse."
+    sidecar.write_text(json.dumps(data))
+    figure.write_text(figure.read_text().replace('r="15"', 'r="16.5"'))
+    issues = shapes(project, figure)
+    assert issues and all(issue.warning for issue in issues)
+
+
+@pytest.mark.parametrize("quality", [40, 75])
+def test_scan_and_jpeg_artifacts_are_not_differences(project, figure, quality):
+    """Skew, blur, the halo of sharpening, dust and JPEG blocks."""
+    path = (
+        project.root / json.loads(figure.with_suffix(".json").read_text())["source"]["sources_path"]
+    )
+    with Image.open(path) as image:
+        scan = image.convert("RGB").rotate(0.6, Image.Resampling.BICUBIC, fillcolor=(247, 243, 236))
+    scan = scan.filter(ImageFilter.GaussianBlur(0.8)).filter(ImageFilter.UnsharpMask(2, 80, 0))
+    for x, y in ((60, 60), (130, 100), (200, 190)):
+        scan.paste((60, 60, 60), (x, y, x + 2, y + 2))
+    data = io.BytesIO()
+    scan.save(data, "JPEG", quality=quality)
+    Image.open(data).save(path, format="PNG")
+    assert shapes(project, figure) == []
+
+
+def test_a_dark_rim_is_part_of_the_color_and_an_outline_is_not():
+    image = np.full((40, 40, 3), 1.0, dtype=np.float32)
+    image[:, 20:] = (0.75, 0.1, 0.1)
+    image[:, 20] = (0.34, 0.02, 0.03)
+    assert (score.families(image)[:, 20] == score.RED).all()
+    image[:, 20] = (0.1, 0.1, 0.1)
+    assert (score.families(image)[:, 20] == score.BLACK).all()

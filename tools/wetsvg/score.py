@@ -58,6 +58,18 @@ SCREEN_DOTS = 100
 
 MIN_COLOR = 0.02
 """A color family with at least this share of a figure must be in the other image as well."""
+EDGE_SHIFT = 0.003
+"""How far an edge may be off, as a share of the diagonal, before it is another shape: paper
+stretches and a scanner is not exact."""
+MIN_EDGE_SHIFT = 2.0
+"""The least of that, in pixels: an edge in a scan is hardly more exact than its pixels."""
+FAINT = 0.15
+"""The least contrast, 0-1, of a line that is too thin or too pale to have a color family."""
+SHADE = 0.25
+"""How far a color must be from every color around it in the other image, 0-1, after the inks of
+the scan are fitted to those of the drawing. Less is another shade, not another shape."""
+MIN_DIFFERENCE = 8
+"""A smaller difference in shape, in pixels, is noise."""
 WAIVER_FLOOR = 0.90
 """Below this score a ``qa.fidelity_waiver`` does not help."""
 
@@ -79,6 +91,7 @@ class _Target:
     """A source as color families, with what every comparison with it needs."""
 
     image: np.ndarray
+    rgb: np.ndarray
 
     @cached_property
     def diagonal(self) -> float:
@@ -95,11 +108,26 @@ class _Target:
 
 
 @dataclass(frozen=True)
+class Difference:
+    """A place where the drawing has another shape than the raster."""
+
+    raster: str
+    drawing: str
+    area: int
+    """In pixels of the raster."""
+    box: tuple[float, float, float, float]
+    """Left, top, right and bottom, in pixels of the render."""
+
+
+@dataclass(frozen=True)
 class Comparison:
     """A source and the registered render, as maps of color families."""
 
     target: _Target
     render: np.ndarray
+    rgb: np.ndarray
+    """The registered render in its own colors."""
+    placement: _Placement
 
     @property
     def source(self) -> np.ndarray:
@@ -111,6 +139,11 @@ class Comparison:
         chamfer, hausdorff = shape_distance(self.render, self.target)
         ssim = blurred_ssim(self.render, self.target)
         return {"blurred_ssim": ssim, "chamfer": chamfer, "hausdorff95": hausdorff}
+
+    @cached_property
+    def differences(self) -> list[Difference]:
+        """Every place where the shapes differ, the largest first (SPEC §7.2)."""
+        return shape_differences(self)
 
     @cached_property
     def wrong_colors(self) -> list[str]:
@@ -140,7 +173,8 @@ def families(rgb: np.ndarray) -> np.ndarray:
         [high == r, high == g], [((g - b) / safe) % 6, (b - r) / safe + 2], (r - g) / safe + 4
     )
     hue = hue * 60
-    result = np.select([hue < limit for limit, _ in _HUES], [family for _, family in _HUES])
+    hues = np.select([hue < limit for limit, _ in _HUES], [family for _, family in _HUES])
+    result = hues
     # Greens and blues are less saturated than the warm colors, in print and in the palettes.
     # Dark blue is still blue; other dark colors are black with another ink over or under it.
     pale = np.select(
@@ -165,6 +199,12 @@ def families(rgb: np.ndarray) -> np.ndarray:
     faint = (result == BLACK) & (chroma > 0.1) & (hue >= 180) & (hue < 300)
     around = ndimage.uniform_filter((result == BLUE).astype(np.float32), 5)
     result[faint & (around > 0.3)] = BLUE
+    # Resampling and JPEG leave a dark rim along the edge of red. It is still a little red; a real
+    # black outline has black without a hue in it.
+    black = result == BLACK
+    rim = black & (hues == RED) & (chroma > 0.3)
+    rim &= ~ndimage.binary_dilation(black & ~rim, np.ones((5, 5)))
+    result[rim & ndimage.binary_dilation(result == RED, np.ones((3, 3)))] = RED
     # In the same way a thin white line on blue is light blue in a raster. But the edge of a white
     # shape is not a line, and a larger area of light blue is water.
     light = (result == BLUE) & (lightness > 0.5)
@@ -283,19 +323,24 @@ class _Placement:
     box: np.ndarray
     skew: float = 0.0
 
+    @cached_property
+    def transform(self) -> tuple[np.ndarray, np.ndarray]:
+        """The matrix and offset that take a (row, column) of the source to one of the render."""
+        figure, box = self.figure, self.box
+        fx = (figure[1] - figure[0]) / (box[1] - box[0])
+        fy = (figure[3] - figure[2]) / (box[3] - box[2])
+        angle = np.radians(self.skew)
+        turn = np.array([[np.cos(angle), np.sin(angle)], [-np.sin(angle), np.cos(angle)]])
+        matrix = np.diag([fy, fx]) @ turn
+        center = np.array([box[2] + box[3], box[0] + box[1]]) / 2
+        middle = np.array([figure[2] + figure[3], figure[0] + figure[1]]) / 2
+        # Pixel centers are at +0.5.
+        return matrix, middle - 0.5 - matrix @ (center - 0.5)
+
 
 def _place(render: np.ndarray, placement: _Placement, shape, step=1) -> np.ndarray:
     """An RGB image on a canvas of `shape`; with a `step`, only every step-th row and column."""
-    figure, box = placement.figure, placement.box
-    fx = (figure[1] - figure[0]) / (box[1] - box[0])
-    fy = (figure[3] - figure[2]) / (box[3] - box[2])
-    angle = np.radians(placement.skew)
-    turn = np.array([[np.cos(angle), np.sin(angle)], [-np.sin(angle), np.cos(angle)]])
-    matrix = np.diag([fy, fx]) @ turn
-    center = np.array([box[2] + box[3], box[0] + box[1]]) / 2
-    middle = np.array([figure[2] + figure[3], figure[0] + figure[1]]) / 2
-    # Pixel centers are at +0.5.
-    offset = middle - 0.5 - matrix @ (center - 0.5)
+    matrix, offset = placement.transform
     # Bilinear, all channels at once: several times faster than ndimage.affine_transform.
     rows = np.arange(0, shape[0], step)[:, None]
     columns = np.arange(0, shape[1], step)[None, :]
@@ -330,9 +375,14 @@ def register(
     """
     best, highest = None, -1.0
     searches = (FEW_SAMPLES, SAMPLES) if accept else (SAMPLES,)
-    for fit in chain.from_iterable(_fits(render, target, samples) for samples in searches):
-        image = families(_place(render, fit, target.image.shape))
-        comparison = Comparison(target, without_specks(image))
+    flat = without_specks(families(render))
+    starts = _starts(flat, target.image)
+    for fit in chain.from_iterable(
+        _fits(flat, start, target, samples) for samples in searches for start in starts
+    ):
+        placed = _place(render, fit, target.image.shape)
+        image = families(placed)
+        comparison = Comparison(target, without_specks(image), placed, fit)
         if accept and accept(comparison):
             return comparison
         if (value := blurred_ssim(image, target)) > highest:
@@ -340,16 +390,26 @@ def register(
     return best
 
 
-def _fits(render: np.ndarray, target: _Target, samples: float) -> Iterator[_Placement]:
+def _starts(flat: np.ndarray, source: np.ndarray) -> list[np.ndarray]:
+    """Boxes in the source where the figure of the render may be."""
+    figure, box = _bounds(flat), _bounds(source)
+    # A pale frame can be missing from the bounding box of the source. Then the place of the figure
+    # on its canvas is the better start.
+    scale = np.repeat([source.shape[1] / flat.shape[1], source.shape[0] / flat.shape[0]], 2)
+    canvas = figure * scale
+    far = np.abs(canvas - box).max() > 0.01 * max(source.shape)
+    return [_unstretched(figure, start) for start in ([box, canvas] if far else [box])]
+
+
+def _fits(
+    flat: np.ndarray, start: np.ndarray, target: _Target, samples: float
+) -> Iterator[_Placement]:
     """Find placements of the render that are close to the source, each finer than the last.
 
-    Scale, translation and a little skew. It starts with the bounding boxes and then moves each edge
-    by at most MAX_SHIFT, because one stray pixel can change a bounding box.
+    Scale, translation and a little skew. It begins at `start` and then moves each edge by at most
+    MAX_SHIFT, because one stray pixel can change a bounding box.
     """
-    source = target.image
-    flat = without_specks(families(render))
-    figure, start = _bounds(flat), _bounds(source)
-    start = _unstretched(figure, start)
+    source, figure = target.image, _bounds(flat)
     size = np.repeat([start[1] - start[0], start[3] - start[2]], 2)
     limit = np.maximum(MAX_SHIFT * size, 1)
     # The four edges, both shifts, the size and the skew. The last one moves the ends of the
@@ -478,6 +538,115 @@ def shape_distance(registered: np.ndarray, target: _Target) -> tuple[float, floa
     return max(0.0, 1 - chamfer / diagonal), max(0.0, 1 - float(hausdorff) / diagonal)
 
 
+@dataclass(frozen=True)
+class _Layer:
+    """One of the two images, as color families and in its own colors."""
+
+    image: np.ndarray
+    rgb: np.ndarray
+
+    @cached_property
+    def thin(self) -> np.ndarray:
+        """The pixels of lines and tips that are less than MIN_AREA wide."""
+        return ~np.any([_wide(self.image == f) for f in np.unique(self.image)], axis=0)
+
+
+def _fitted(target: _Target, render: np.ndarray, rgb: np.ndarray) -> np.ndarray:
+    """The scan with its paper and inks as close as possible to the colors of the drawing.
+
+    Only the places where both have the same color family count. Otherwise the fit would paint over
+    what is missing in the drawing.
+    """
+    same = target.image == render
+    inks = np.concatenate([target.rgb, np.ones_like(rgb[..., :1])], axis=2)
+    known, wanted, family = inks[same], (rgb - target.rgb)[same], render[same]
+    # Most of an image is paper: without weights the fit would only be good there.
+    weight = (1 / np.sqrt(np.maximum(np.bincount(family, minlength=1), 1))[family])[:, None]
+    known, wanted = known * weight, wanted * weight
+    # A little ridge keeps the inks that both do not share as they are.
+    change = np.linalg.solve(known.T @ known + 0.01 * np.eye(4), known.T @ wanted)
+    return (target.rgb + inks @ change).clip(0, 1)
+
+
+def _unexplained(ours: _Layer, theirs: _Layer, reach: float) -> np.ndarray:
+    """The pixels of one image that nothing within `reach` in the other explains.
+
+    A color counts as explained when it lies between the colors around the same place in the other
+    image: that is what a shifted or blurred edge looks like. Both the color families and the
+    colors themselves have to be unexplained: the families alone make a large difference of a
+    small one in shade, near the limit between two of them.
+    """
+    result = ours.image != theirs.image
+    # At the edge of the raster half of the evidence is cut off.
+    radius, edge = int(reach), math.ceil(reach)
+    inside = np.zeros_like(result)
+    inside[edge:-edge, edge:-edge] = True
+    # Where both have the same color nothing is wrong: only look around the other pixels.
+    places = np.flatnonzero(result & inside)
+    y, x = np.mgrid[-radius : radius + 1, -radius : radius + 1]
+    near = (y * result.shape[1] + x)[x * x + y * y <= reach * reach]
+
+    def around(image: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+        colors = image.reshape(-1, 3)
+        low = high = colors[places]
+        for step in near:
+            color = colors[places + step]
+            low, high = np.minimum(low, color), np.maximum(high, color)
+        return low, high
+
+    low, high = around(_FAMILY_COLORS[theirs.image])
+    family = _FAMILY_COLORS[ours.image.ravel()[places]]
+    even = (low == high).all(axis=1)
+    wrong = ((family < low) | (family > high)).any(axis=1)
+    places, even = places[wrong], even[wrong]
+    low, high = around(theirs.rgb)
+    color = ours.rgb.reshape(-1, 3)[places]
+    wrong = ((color < low - SHADE) | (color > high + SHADE)).any(axis=1)
+    places, even = places[wrong], even[wrong]
+    # A very thin line is pale, and can be missing from the color families. It is there if the
+    # colors vary.
+    low, high = around(ndimage.gaussian_filter(theirs.rgb, (0.5, 0.5, 0)))
+    pale = (even | ours.thin.ravel()[places]) & ((high - low).max(axis=1) > FAINT)
+    result[:] = False
+    result.flat[places[~pale]] = True
+    return result
+
+
+def shape_differences(comparison: Comparison) -> list[Difference]:
+    """Where one image has a shape that the other does not have, the largest first (SPEC §7.2).
+
+    The scores are averages: in a large drawing a small wrong shape hardly changes them. Here each
+    place counts for itself.
+    """
+    target, render = comparison.target, comparison.render
+    reach = max(EDGE_SHIFT * target.diagonal, MIN_EDGE_SHIFT)
+    scan = _Layer(target.image, _fitted(target, render, comparison.rgb))
+    drawing = _Layer(render, comparison.rgb)
+    wrong = _unexplained(scan, drawing, reach) | _unexplained(drawing, scan, reach)
+    # The remains of one wrong shape lie close together: report them once.
+    areas, _ = ndimage.label(ndimage.binary_dilation(wrong, _disk(math.ceil(reach))))
+    areas[~wrong] = 0
+    matrix, offset = comparison.placement.transform
+    result = []
+    for index, where in enumerate(ndimage.find_objects(areas), 1):
+        if where is None:
+            continue
+        part = areas[where] == index
+        if (area := int(part.sum())) < MIN_DIFFERENCE:
+            continue
+        pairs = target.image[where][part] * len(_FAMILY_NAMES) + render[where][part]
+        theirs, ours = divmod(int(np.bincount(pairs).argmax()), len(_FAMILY_NAMES))
+        rows, columns = where
+        ends = np.array(
+            [[r, c] for r in (rows.start, rows.stop) for c in (columns.start, columns.stop)]
+        )
+        corners = (ends - 0.5) @ matrix.T + offset + 0.5
+        (top, left), (bottom, right) = corners.min(axis=0), corners.max(axis=0)
+        box = (float(left), float(top), float(right), float(bottom))
+        result.append(Difference(_FAMILY_NAMES[theirs], _FAMILY_NAMES[ours], area, box))
+    return sorted(result, key=lambda difference: -difference.area)
+
+
 def _rgb(image: Image.Image) -> np.ndarray:
     """An image on white paper, as values 0-1."""
     image = image.convert("RGBA")
@@ -490,13 +659,24 @@ def load_source(sidecar: dict, project: Project) -> Image.Image:
     source = sidecar["source"]
     with Image.open(project.root / source["sources_path"]) as file:
         image = file.convert("RGBA")
+    # What is ignored becomes background: paper, or the dark of a night scene.
+    background = _background(image) if source.get("ignore") else None
     for area in source.get("ignore", []):
         x, y = area["x"], area["y"]
-        image.paste("white", (x, y, x + area["width"], y + area["height"]))
+        image.paste(background, (x, y, x + area["width"], y + area["height"]))
     if crop := source.get("crop"):
         x, y = crop["x"], crop["y"]
         image = image.crop((x, y, x + crop["width"], y + crop["height"]))
     return image
+
+
+def _background(image: Image.Image) -> tuple[int, ...]:
+    """The most common color of a raster: the paper, or the dark of a night scene."""
+    pixels = np.asarray(image).reshape(-1, len(image.getbands()))
+    bins = pixels[:, :3].astype(np.int32) // 32
+    keys = bins[:, 0] * 64 + bins[:, 1] * 8 + bins[:, 2]
+    common = np.bincount(keys).argmax()
+    return tuple(int(v) for v in np.median(pixels[keys == common], axis=0))
 
 
 def render_svg(svg: Path, width: int) -> Image.Image:
@@ -515,7 +695,7 @@ def compare(
     sidecar = json.loads(svg.with_suffix(".json").read_bytes())
     # The dots of a halftone screen are gone when the raster is shrunk, so mix them before.
     rgb = _shrunk(without_screen(_rgb(load_source(sidecar, project))))
-    target = _Target(without_specks(families(rgb)))
+    target = _Target(without_specks(families(rgb)), rgb)
     # A render of about the size of the source keeps the anti-aliasing the same.
     return register(_rgb(render_svg(svg, rgb.shape[1])), target, accept)
 

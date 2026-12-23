@@ -253,6 +253,12 @@ extra rules, for how the source was printed:
   - *Shape distance:* edges are extracted from both images, then the symmetric chamfer distance and the
     95th-percentile Hausdorff distance are computed and normalized to the diagonal. This catches arrows or
     symbols that are in the wrong place or drawn at the wrong size.
+  - *Differences in shape:* the scores are averages, so in a large drawing a small wrong shape hardly changes them.
+    Therefore every place counts for itself as well. A pixel is wrong if its color does not lie between the colors
+    that the other image has within 0.3% of the diagonal (at least 2 pixels): an edge in a scan is no more exact
+    than that. This must hold for the color families and also for the colors themselves, after the inks of the scan are
+    fitted to the palette. Pale thin lines, the dark rims that resampling leaves, and places with fewer than 8 wrong
+    pixels do not count. Every place that is left is a lint error of the rule `shape`, with its position in the drawing.
 - **Simplicity:** a weighted score made from the element count, path-command count, distinct
   coordinate values, share of off-grid coordinates, and bytes, each normalized against the class budget.
 
@@ -260,11 +266,11 @@ Thresholds live in `budgets.json`. The three fidelity thresholds are 0.95 and **
 (§7.1). The threshold for simplicity is still to be calibrated.
 
 When a clean, regular drawing cannot reach 0.95, `qa.fidelity_waiver` in the sidecar says why. The error is then
-a warning, as long as the score is at least 0.90. A color that is missing, or that the raster does not have, is
+a warning, as long as the score is at least 0.90. A waiver also makes the differences in shape warnings. A color that is missing, or that the raster does not have, is
 always an error.
 
-A small detail in a large drawing weighs little: one light of the wrong color on a bridge can still score above
-0.95. The scores do not replace the review (§6 step 6).
+A small detail in a large drawing weighs little in the scores; the differences in shape are there to find it. But a part
+that is off by less than the tolerance is not reported. The checks do not replace the review (§6 step 6).
 
 ### 7.3 Report
 
