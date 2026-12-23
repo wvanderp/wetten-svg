@@ -10,11 +10,11 @@ import argparse
 import sys
 from collections.abc import Callable, Sequence
 from concurrent.futures import ProcessPoolExecutor
-from functools import cache, partial
+from functools import lru_cache, partial
 from multiprocessing import get_context
 from pathlib import Path
 
-from . import __version__, commons, lint, report, score, seed, sync
+from . import __version__, cache, commons, lint, report, score, seed, sync
 from .bwb import SourceError
 from .config import ConfigError
 from .naming import InvalidName, parse_name
@@ -39,7 +39,7 @@ def _map(function: Callable, files: list[Path], project: Project) -> list:
         return list(pool.map(work, files, chunksize=4))
 
 
-_project = cache(Project)
+_project = lru_cache(Project)
 """One project per process and root, so that its config is read once."""
 
 
@@ -67,7 +67,11 @@ def _commons_match(args: argparse.Namespace, project: Project) -> int:
 
 def _lint(args: argparse.Namespace, project: Project) -> int:
     files = _files(args, project)
-    issues = [i for found in _map(lint.lint_file, files, project) for i in found]
+    if args.no_cache:
+        found = _map(lint.lint_file, files, project)
+    else:
+        found = cache.LintCache(project).lint(files, partial(_map, lint.lint_file))
+    issues = [issue for issues in found for issue in issues]
     for issue in issues:
         print(issue)
     errors = sum(not issue.warning for issue in issues)
@@ -122,6 +126,9 @@ def build_parser() -> argparse.ArgumentParser:
     ):
         command = add(name, run, help)
         command.add_argument("files", nargs="*", type=Path, help="default: everything in images/")
+        if name == "lint":
+            note = "also compare the drawings again that did not change since the last run"
+            command.add_argument("--no-cache", action="store_true", help=note)
     add("report", _report, "build the HTML gallery and diff report [stub]")
     add("seed", _seed, "run a seed generator").add_argument("family")
     return parser

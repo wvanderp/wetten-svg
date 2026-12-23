@@ -28,6 +28,7 @@ uv run ruff check && uv run ruff format --check
 uv run wetsvg sync              # fetch the latest version of every law
 uv run wetsvg lint              # everything in images/
 uv run wetsvg lint --law BPR    # one law
+uv run wetsvg lint --no-cache   # also compare the drawings that did not change since the last run
 uv run wetsvg score             # compare every SVG with its raster and record the scores
 ```
 
