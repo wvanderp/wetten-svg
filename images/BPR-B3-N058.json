@@ -30,10 +30,31 @@
     "pixel_size": {
       "width": 621,
       "height": 479
-    }
+    },
+    "crop": {
+      "x": 5,
+      "y": 5,
+      "width": 611,
+      "height": 470
+    },
+    "ignore": [
+      {
+        "x": 183,
+        "y": 128,
+        "width": 9,
+        "height": 8
+      }
+    ]
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.14, lid 2: Bijkomende tekens van schepen die bepaalde voor de gezondheid schadelijke stoffen vervoeren als bedoeld in het ADN en die geen deel uitmaken van een duwstel of een gekoppeld samenstel.",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "white"
+    ],
+    "text_content": null,
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
     "categories": [],
@@ -42,8 +63,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

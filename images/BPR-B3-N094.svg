@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="495" viewBox="0 0 640 495">
+  <title>52: Artikel 3.23: Stilliggend drijvend voorwerp of drijvende inrichting.</title>
+  <desc>Artikel 3.23: Stilliggend drijvend voorwerp of drijvende inrichting.</desc>
+  <defs>
+    <path id="wave" d="M-16.5 3C-3 3 7 -3 20.5 -3C34 -3 44 3 57.5 3C71 3 81 -3 94.5 -3C108 -3 118 3 131.5 3C145 3 155 -3 168.5 -3C182 -3 192 3 205.5 3C219 3 229 -3 242.5 -3C256 -3 266 3 279.5 3C293 3 303 -3 316.5 -3C330 -3 340 3 353.5 3C367 3 377 -3 390.5 -3C404 -3 414 3 427.5 3C441 3 451 -3 464.5 -3C478 -3 488 3 501.5 3C515 3 525 -3 538.5 -3C552 -3 562 3 575.5 3C589 3 599 -3 612.5 -3C626 -3 636 3 649.5 3"/>
+    <clipPath id="water"><rect y="257.5" width="640" height="237.5"/></clipPath>
+  </defs>
+  <rect width="640" height="495" fill="#000000"/>
+  <!-- The water, and the hull in front of it -->
+  <g fill="none" stroke="#ffffff" stroke-width="6" clip-path="url(#water)">
+    <use xlink:href="#wave" y="265.5"/>
+    <use xlink:href="#wave" y="279.5"/>
+    <use xlink:href="#wave" y="294"/>
+    <use xlink:href="#wave" y="308"/>
+    <use xlink:href="#wave" y="322"/>
+    <use xlink:href="#wave" y="336.5"/>
+    <use xlink:href="#wave" y="350.5"/>
+    <use xlink:href="#wave" y="364.5"/>
+    <use xlink:href="#wave" y="379"/>
+    <use xlink:href="#wave" y="393"/>
+    <use xlink:href="#wave" y="407.5"/>
+    <use xlink:href="#wave" y="421.5"/>
+    <use xlink:href="#wave" y="435.5"/>
+    <use xlink:href="#wave" y="450"/>
+    <use xlink:href="#wave" y="464"/>
+    <use xlink:href="#wave" y="478.5"/>
+    <use xlink:href="#wave" y="492.5"/>
+  </g>
+  <polygon points="208.5,245 558,245 558,284.5 403.5,436 54.5,436 54.5,399" fill="#000000" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M54.5 399H403.5V436M403.5 399L558 245" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+  <!-- The quay with two bollards, and the mooring lines -->
+  <path d="M0 189H640M0 257.5H196.5M558 258H640M13.5 189V257.5M46 189V220M78.5 189V257.5M111 189V220M143 189V257.5M175.5 189V220M208 189V245M240.5 189V220M273 189V245M305.5 189V220M337.5 189V245M370.5 189V220M402.5 189V245M435 189V220M467.5 189V245M500 189V220M532.5 189V245M565 189V220M597 189V257.5M629.5 189V220" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M133.5 188.5V180.5M146 188.5V180.5M623 188.5V180.5M636 188.5V180.5M145.5 179.5L208.5 245M623 182.5L558 245" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  <g fill="#000000" stroke="#ffffff" stroke-width="2">
+    <ellipse cx="139.5" cy="180.5" rx="6.5" ry="3"/>
+    <ellipse cx="629.5" cy="180.5" rx="6.5" ry="3"/>
+  </g>
+  <!-- The three lights on their masts -->
+  <path d="M54.5 308.5V399M227.5 308.5V399M403 308.5V399" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <g fill="#ffffff">
+    <circle cx="54.5" cy="309" r="27.5"/>
+    <circle cx="227.5" cy="309" r="27.5"/>
+    <circle cx="403" cy="309" r="27.5"/>
+  </g>
+</svg>

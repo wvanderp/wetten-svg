@@ -28,10 +28,22 @@
     "pixel_size": {
       "width": 361,
       "height": 81
+    },
+    "crop": {
+      "x": 5,
+      "y": 15,
+      "width": 321,
+      "height": 31
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Verzoek om medische hulp",
+    "category": "sound-signal",
+    "colors": [
+      "black"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -40,8 +52,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

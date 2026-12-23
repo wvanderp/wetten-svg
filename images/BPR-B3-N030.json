@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 630,
       "height": 477
+    },
+    "crop": {
+      "x": 3,
+      "y": 4,
+      "width": 625,
+      "height": 470
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.09, lid 4: Laatste lengte van een sleep.",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "white",
+      "yellow"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +56,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

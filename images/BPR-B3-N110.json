@@ -30,10 +30,45 @@
     "pixel_size": {
       "width": 620,
       "height": 476
-    }
+    },
+    "crop": {
+      "x": 3,
+      "y": 3,
+      "width": 616,
+      "height": 472
+    },
+    "ignore": [
+      {
+        "x": 270,
+        "y": 55,
+        "width": 10,
+        "height": 5
+      },
+      {
+        "x": 150,
+        "y": 76,
+        "width": 10,
+        "height": 5
+      },
+      {
+        "x": 433,
+        "y": 307,
+        "width": 9,
+        "height": 11
+      }
+    ]
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.26, lid 4: In bedrijf zijnd drijvend werktuig waarvan de ankers een gevaar voor de scheepvaart kunnen vormen.",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "text_content": null,
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
     "categories": [],
@@ -42,8 +77,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

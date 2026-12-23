@@ -30,10 +30,26 @@
     "pixel_size": {
       "width": 612,
       "height": 473
+    },
+    "crop": {
+      "x": 7,
+      "y": 5,
+      "width": 600,
+      "height": 463
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.13, lid 5: Klein zeilschip waarbij de boordlichten en het heklicht in één lantaarn aan de top van de mast verenigd zijn.",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-green",
+      "signal-red",
+      "signal-white",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +58,18 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.96,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-23"
+    }
   },
   "relations": {
     "composite_parent": null,

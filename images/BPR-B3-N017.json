@@ -30,10 +30,25 @@
     "pixel_size": {
       "width": 500,
       "height": 388
+    },
+    "crop": {
+      "x": 7,
+      "y": 7,
+      "width": 485,
+      "height": 367
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.08, lid 4: Snel schip.",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-red",
+      "signal-yellow",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +57,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

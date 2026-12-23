@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 500,
       "height": 379
+    },
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 498,
+      "height": 377
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.15: Varend passagiersschip waarvan de maximale lengte van de romp minder is dan 20 m.",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "white",
+      "yellow"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +56,18 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.844,
+        "chamfer": 0.998,
+        "hausdorff95": 0.996
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-23"
+    }
   },
   "relations": {
     "composite_parent": null,

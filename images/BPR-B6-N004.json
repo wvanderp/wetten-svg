@@ -28,10 +28,22 @@
     "pixel_size": {
       "width": 201,
       "height": 71
+    },
+    "crop": {
+      "x": 18,
+      "y": 2,
+      "width": 50,
+      "height": 57
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Sein met de scheepsklok",
+    "category": "sound-signal",
+    "colors": [
+      "black"
+    ],
+    "text_content": null,
+    "notes": "Op de scan is de linkerkant van de klok onderbroken en de ring bovenaan deels weggevallen; de tekening maakt beide heel. Daardoor blijft de score onder de grens."
   },
   "commons": {
     "categories": [],
@@ -40,8 +52,18 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.879,
+        "chamfer": 0.992,
+        "hausdorff95": 0.966
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-23"
+    }
   },
   "relations": {
     "composite_parent": null,

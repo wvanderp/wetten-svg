@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="316" height="20" viewBox="0 0 316 20">
+  <title>Verzoek om medische hulp</title>
+  <desc>Verzoek om medische hulp.</desc>
+  <rect x="0" y="0" width="33" height="20" fill="#000000"/>
+  <rect x="54" y="0" width="33" height="20" fill="#000000"/>
+  <rect x="108" y="0" width="33" height="20" fill="#000000"/>
+  <rect x="162" y="0" width="33" height="20" fill="#000000"/>
+  <rect x="216" y="0" width="100" height="20" fill="#000000"/>
+</svg>

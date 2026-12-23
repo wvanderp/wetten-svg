@@ -35,10 +35,22 @@
     "pixel_size": {
       "width": 265,
       "height": 71
+    },
+    "crop": {
+      "x": 15,
+      "y": 18,
+      "width": 184,
+      "height": 28
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Varende veerpont die met de andere schepen geen marifooncontact tot stand kan brengen",
+    "category": "sound-signal",
+    "colors": [
+      "black"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -47,8 +59,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

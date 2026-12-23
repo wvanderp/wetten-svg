@@ -30,10 +30,34 @@
     "pixel_size": {
       "width": 633,
       "height": 495
-    }
+    },
+    "crop": {
+      "x": 13,
+      "y": 15,
+      "width": 609,
+      "height": 468
+    },
+    "ignore": [
+      {
+        "x": 498,
+        "y": 139,
+        "width": 5,
+        "height": 11
+      }
+    ]
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.12: Groot zeilschip",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-green",
+      "signal-red",
+      "signal-white",
+      "white"
+    ],
+    "text_content": null,
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
     "categories": [],
@@ -42,8 +66,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

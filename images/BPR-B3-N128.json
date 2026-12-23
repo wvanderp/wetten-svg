@@ -30,10 +30,34 @@
     "pixel_size": {
       "width": 640,
       "height": 511
-    }
+    },
+    "crop": {
+      "x": 16,
+      "y": 22,
+      "width": 607,
+      "height": 466
+    },
+    "ignore": [
+      {
+        "x": 221,
+        "y": 251,
+        "width": 6,
+        "height": 7
+      }
+    ]
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.34, lid 2: Beperkt manoeuvreerbaar schip; vaarwater slechts aan één zijde vrij.",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-green",
+      "signal-red",
+      "signal-white",
+      "white"
+    ],
+    "text_content": null,
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
     "categories": [],
@@ -42,8 +66,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

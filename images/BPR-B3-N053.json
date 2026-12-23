@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 611,
       "height": 479
+    },
+    "crop": {
+      "x": 8,
+      "y": 6,
+      "width": 597,
+      "height": 467
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.13, lid 5: Klein zeilschip korter dan 7 m. Het tweede licht uitsluitend te tonen bij het naderen van een ander schip bij gevaar voor aanvaring.",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-white",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +56,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

@@ -30,10 +30,48 @@
     "pixel_size": {
       "width": 226,
       "height": 228
-    }
+    },
+    "crop": {
+      "x": 31,
+      "y": 28,
+      "width": 167,
+      "height": 168
+    },
+    "ignore": [
+      {
+        "x": 169,
+        "y": 64,
+        "width": 4,
+        "height": 5
+      },
+      {
+        "x": 184,
+        "y": 90,
+        "width": 3,
+        "height": 34
+      },
+      {
+        "x": 171,
+        "y": 154,
+        "width": 4,
+        "height": 5
+      },
+      {
+        "x": 143,
+        "y": 180,
+        "width": 3,
+        "height": 3
+      }
+    ]
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "facultatief licht",
+    "category": "other",
+    "colors": [
+      "black"
+    ],
+    "text_content": null,
+    "notes": "De genegeerde vlakjes zijn blauwe kleurranden van de scan langs de zwarte lijnen."
   },
   "commons": {
     "categories": [],
@@ -42,8 +80,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

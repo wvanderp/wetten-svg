@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="493" viewBox="0 0 640 493">
+  <title>64: Artikel 3.30 Schip dat in nood verkeert en hulp wenst te ontvangen.</title>
+  <desc>Artikel 3.30 Schip dat in nood verkeert en hulp wenst te ontvangen.</desc>
+  <defs>
+    <path id="wave" d="M-29.5 2.5C-16 2.5 -6 -3.5 7.5 -3.5C21.5 -3.5 31.5 2.5 45 2.5C58.5 2.5 68.5 -3.5 82 -3.5C95.5 -3.5 105.5 2.5 119 2.5C132.5 2.5 143 -3.5 156.5 -3.5C170 -3.5 180 2.5 193.5 2.5C207 2.5 217 -3 230.5 -3C244 -3 254 3 267.5 3C281 3 291.5 -3 305 -3C318.5 -3 328.5 3 342 3C355.5 3 365.5 -3 379 -3C392.5 -3 402.5 3 416 3C429.5 3 440 -2.5 453.5 -2.5C467 -2.5 477 3.5 490.5 3.5C504 3.5 514 -2.5 527.5 -2.5C541 -2.5 551.5 3.5 565 3.5C578.5 3.5 588.5 -2.5 602 -2.5C615.5 -2.5 625.5 3.5 639 3.5C652.5 3.5 662.5 -2.5 676 -2.5"/>
+    <polygon id="star" points="0,-5 1,-1.5 5,-1.5 2,0.5 3,4 0,2 -3,4 -2,0.5 -5,-1.5 -1,-1.5"/>
+    <polygon id="star-medium" points="0,-4.5 1,-1.5 4.5,-1.5 2,0.5 2.5,3.5 0,2 -2.5,3.5 -2,0.5 -4.5,-1.5 -1,-1.5"/>
+    <polygon id="star-small" points="0,-3.5 1,-1 3.5,-1 1.5,0.5 2,3 0,1.5 -2,3 -1.5,0.5 -3.5,-1 -1,-1"/>
+  </defs>
+  <rect width="640" height="493" fill="#000000"/>
+  <!-- The water behind the hull, the hull, and the water in front of it -->
+  <g fill="none" stroke="#ffffff" stroke-width="7">
+    <use xlink:href="#wave" y="395"/>
+    <use xlink:href="#wave" y="409"/>
+  </g>
+  <path d="M42.5 382V402L37.5 418H550L524 380Z" fill="#000000"/>
+  <g fill="none" stroke="#ffffff" stroke-width="7">
+    <use xlink:href="#wave" y="423.5"/>
+    <use xlink:href="#wave" y="437.5"/>
+    <use xlink:href="#wave" y="451.5"/>
+    <use xlink:href="#wave" y="466"/>
+    <use xlink:href="#wave" y="480"/>
+    <use xlink:href="#wave" y="494"/>
+  </g>
+  <!-- The ship and its searchlight -->
+  <path d="M215 261L265.5 270L205 340L155 331.5ZM155 331.5L141.5 409M205 340L191 418L252.5 345.5M265.5 270L255 332.5L341.5 347.5M358 350.5L379 355M401 359L524 380.5L550.5 419M42 395L107.5 314.5Q112.5 308.5 119.5 308.5L130.5 310.5M42 395Q44 402 50 405L140.5 420M130.5 312L124.5 312.5L66.5 383.5L63 396L191 418M66.5 383.5L144 397M40 407L38 420M128 313.5L109 353Q112.5 361 125.5 365Q138.5 368 147 362.5L146 315.5M146.5 313L168 317M145.5 316L165 319.5M467.5 388L466 404M530.5 28L483 301.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="137.5" cy="313.5" rx="8.5" ry="4" fill="#000000" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M530.5 28L483 301.5" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- The parachute flare -->
+  <path d="M129.5 183.5L90.5 132.5C90.5 108.5 108.5 93.5 129.5 93.5C153 93.5 172 110.5 173 131.5ZM129.5 183.5L104.5 132.5C104.5 115.5 114.5 102.5 129.5 93.5C143.5 100.5 155 114.5 155 131.5ZM129.5 93.5V183.5M90.5 132.5Q97.5 126.5 104.5 132.5Q117.5 125.5 130 132.5Q142.5 125.5 155 131.5Q165 126.5 173 131.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="129.5" cy="209" r="24.5" fill="#e8112d"/>
+  <!-- The rocket with its stars -->
+  <path d="M201 77Q207 60.5 218 48L214 69.5Z" fill="#e8112d"/>
+  <path d="M210 60.5Q246 -2 325.5 18M211 62.5Q263.5 8 320.5 46.5M211 66.5Q246 34 286.5 53M209 70.5Q241 47 278.5 68" fill="none" stroke="#e8112d" stroke-width="4"/>
+  <g fill="none" stroke="#ffdd00" stroke-width="1">
+    <use xlink:href="#star" x="333.5" y="19.5"/>
+    <use xlink:href="#star" x="365" y="45.5"/>
+    <use xlink:href="#star" x="328" y="49.5"/>
+    <use xlink:href="#star" x="296.5" y="57.5"/>
+    <use xlink:href="#star" x="287" y="74.5"/>
+    <use xlink:href="#star" x="305.5" y="97.5"/>
+  </g>
+  <g fill="#ffdd00">
+    <use xlink:href="#star-medium" x="358" y="22.5"/>
+    <use xlink:href="#star-medium" x="347.5" y="55.5"/>
+    <use xlink:href="#star-medium" x="329" y="69"/>
+    <use xlink:href="#star-medium" x="306.5" y="76"/>
+    <use xlink:href="#star-medium" x="310.5" y="116"/>
+    <use xlink:href="#star-small" x="324" y="32"/>
+    <use xlink:href="#star-small" x="343" y="37"/>
+    <use xlink:href="#star-small" x="313" y="62"/>
+    <use xlink:href="#star-small" x="350.5" y="79.5"/>
+    <use xlink:href="#star-small" x="318" y="85"/>
+    <use xlink:href="#star-small" x="288.5" y="89"/>
+  </g>
+  <path d="M342 24.5L360 37.5M304.5 64L315 79.5M295.5 80L302.5 90.5M338 61.5L345.5 73.5M308.5 106.5L310 109.5" fill="none" stroke="#ffdd00" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- The man who swings a red light -->
+  <path d="M315 247L326.5 279.5M332.5 294.5L334.5 301.5M329.5 208Q356 188 391 192M301 254.5Q293.5 301.5 329.5 332M425 206.5C464.5 241 465.5 286.5 436 321.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M328.5 286L347.5 285.5L370 266L380 263.5L380.5 261.5Q388 260 397 261L397.5 265.5L406 270.5L423 295.5L419 324.5Q418 330 413 330L409 330Q405 328.5 405.5 323.5L409.5 317.5L415 318.5M409.5 317.5L411.5 298.5L404 288L397 314Q379 314.5 367.5 309L365 277M332.5 294.5Q335.5 298.5 349.5 298.5L365 287.5M367.5 309L344.5 335.5L337.5 374Q324.5 375 323 378Q327.5 381 341.5 380.5Q345.5 383 351.5 383L358 349.5Q359 344.5 377 329L379 355L400 381Q398 387 391 389.5L403 390.5L409 382L416 374L401 359Q396 354 396 349.5L397 314M397 261Q404 251 405 239M380.5 261.5L375.5 256.5L377 251L372.5 248L378.5 239M369 238.5Q376 235 387 238.5Q376 241 369 238.5ZM378 237.5Q392 237 404 242M377.5 236L377.5 232Q374 228 380 227Q394 224 408 232Q413 237 407 237.5L392 234" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="328.5" cy="286.5" rx="6" ry="8" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  <polygon points="391,188.5 408,196.5 390.5,196.5" fill="#ffffff"/>
+  <circle cx="305.5" cy="223" r="26" fill="#e8112d"/>
+  <!-- The fire and the smoke -->
+  <path d="M260.5 384.5L260.5 393L258 400L259.5 405L257 410.5Q263.5 415 275.5 415L279.5 405L280.5 397L283.5 386ZM260.5 390L277.5 392M263.5 393L274.5 396M266.5 401L279.5 404M265.5 404L278.5 407" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M261.5 384Q246 360 252.5 335.5L257.5 334.5Q257.5 340.5 260 343.5Q263.5 332.5 273.5 324.5Q280.5 317.5 279.5 310.5Q282.5 315.5 283 319.5Q295.5 312.5 298 301Q304.5 313.5 291.5 331.5L290 340.5Q298.5 328.5 312 328.5Q301.5 336.5 300.5 354Q305.5 349.5 313.5 348Q310.5 359 302.5 373Q292.5 383 279.5 385Z" fill="#e8112d"/>
+  <path d="M268.5 384Q266.5 376 263.5 368L266.5 367Q265.5 347.5 275 336L276.5 340.5L281.5 336.5Q281.5 354 284.5 363.5L292.5 354L291.5 365L299 364.5Q292.5 373 280.5 378L279 385Z" fill="#ffdd00"/>
+  <path d="M429 395.5L447 398.5Q449 403 445 405.5L429 402.5Q425 399 429 395.5ZM428 402.5L444 405.5Q445 410 440 412L426 410Q423 406 428 402.5ZM426 410L440 412Q442 417 438 419L424 417.5Q419 413 426 410Z" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#8d948d">
+    <circle cx="448" cy="370.5" r="26"/>
+    <circle cx="482.5" cy="339.5" r="38"/>
+    <circle cx="509.5" cy="326.5" r="31.5"/>
+    <circle cx="520.5" cy="302.5" r="30.5"/>
+    <circle cx="552.5" cy="292.5" r="29.5"/>
+    <circle cx="584" cy="290" r="18"/>
+  </g>
+</svg>

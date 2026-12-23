@@ -30,10 +30,32 @@
     "pixel_size": {
       "width": 620,
       "height": 475
-    }
+    },
+    "crop": {
+      "x": 5,
+      "y": 5,
+      "width": 611,
+      "height": 466
+    },
+    "ignore": [
+      {
+        "x": 231,
+        "y": 116,
+        "width": 10,
+        "height": 6
+      }
+    ]
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.21 Bijkomende tekens van stilliggende duwstellen die bepaalde gevaarlijke stoffen vervoeren.",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-blue",
+      "white"
+    ],
+    "text_content": null,
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
     "categories": [],
@@ -42,8 +64,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

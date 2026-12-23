@@ -30,10 +30,35 @@
     "pixel_size": {
       "width": 633,
       "height": 493
-    }
+    },
+    "crop": {
+      "x": 12,
+      "y": 10,
+      "width": 609,
+      "height": 468
+    },
+    "ignore": [
+      {
+        "x": 271,
+        "y": 343,
+        "width": 12,
+        "height": 5
+      }
+    ]
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.11, lid 2: Gekoppeld samenstel dat wordt geassisteerd.",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-blue",
+      "signal-green",
+      "signal-red",
+      "signal-white",
+      "white"
+    ],
+    "text_content": null,
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
     "categories": [],
@@ -42,8 +67,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

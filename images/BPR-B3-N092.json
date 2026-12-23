@@ -30,10 +30,25 @@
     "pixel_size": {
       "width": 649,
       "height": 467
+    },
+    "crop": {
+      "x": 4,
+      "y": 5,
+      "width": 642,
+      "height": 455
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.22, lid 1: Op zijn aanlegplaats stilliggende niet-vrijvarende veerpont.",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-green",
+      "signal-white",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +57,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

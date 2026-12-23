@@ -30,10 +30,32 @@
     "pixel_size": {
       "width": 625,
       "height": 477
-    }
+    },
+    "crop": {
+      "x": 2,
+      "y": 4,
+      "width": 622,
+      "height": 472
+    },
+    "ignore": [
+      {
+        "x": 387,
+        "y": 318,
+        "width": 12,
+        "height": 13
+      }
+    ]
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.25, lid 1 onder c en d: In bedrijf zijnd drijvend werktuig, vastgevaren of gezonken schip dat in het vaarwater werken uitvoert; doorvaart slechts aan één zijde vrij. Tevens verplichting hinderlijke waterbeweging te vermijden.",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "text_content": null,
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
     "categories": [],
@@ -42,8 +64,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

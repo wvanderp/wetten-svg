@@ -30,10 +30,31 @@
     "pixel_size": {
       "width": 646,
       "height": 499
-    }
+    },
+    "crop": {
+      "x": 10,
+      "y": 11,
+      "width": 621,
+      "height": 474
+    },
+    "ignore": [
+      {
+        "x": 356,
+        "y": 55,
+        "width": 6,
+        "height": 8
+      }
+    ]
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.37: Vissersschip.",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "white"
+    ],
+    "text_content": null,
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
     "categories": [],
@@ -42,8 +63,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

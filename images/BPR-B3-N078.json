@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 620,
       "height": 481
+    },
+    "crop": {
+      "x": 6,
+      "y": 7,
+      "width": 608,
+      "height": 468
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.19 Varend drijvend voorwerp of drijvende inrichting.",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-white",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +56,19 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.956,
+        "chamfer": 0.998,
+        "hausdorff95": 0.997
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-23"
+    },
+    "fidelity_waiver": "The scan is slightly slanted: the water slopes and the upper right light sits lower. Drawn level, with the lights of a row at one height, a few places differ by a few pixels."
   },
   "relations": {
     "composite_parent": null,

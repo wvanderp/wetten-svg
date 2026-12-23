@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 625,
       "height": 478
+    },
+    "crop": {
+      "x": 4,
+      "y": 4,
+      "width": 617,
+      "height": 473
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.26, leden 2 en 3: Drijvend voorwerp of drijvende inrichtingen waarvan de ankers een gevaar voor de scheepvaart kunnen vormen",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "white",
+      "yellow"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +56,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

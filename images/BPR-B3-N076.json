@@ -30,10 +30,32 @@
     "pixel_size": {
       "width": 643,
       "height": 493
-    }
+    },
+    "crop": {
+      "x": 15,
+      "y": 12,
+      "width": 609,
+      "height": 467
+    },
+    "ignore": [
+      {
+        "x": 483,
+        "y": 161,
+        "width": 6,
+        "height": 11
+      }
+    ]
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.18, lid 1: Bijkomende tekens van schepen die onmanoeuvreerbaar worden.",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-red",
+      "white"
+    ],
+    "text_content": null,
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
     "categories": [],
@@ -42,8 +64,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

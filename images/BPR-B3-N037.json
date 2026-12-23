@@ -30,10 +30,25 @@
     "pixel_size": {
       "width": 631,
       "height": 481
+    },
+    "crop": {
+      "x": 4,
+      "y": 3,
+      "width": 623,
+      "height": 475
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.10, lid 2: Duwstel dat wordt geassisteerd.",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "green",
+      "white",
+      "yellow"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +57,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

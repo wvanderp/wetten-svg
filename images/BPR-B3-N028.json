@@ -30,10 +30,32 @@
     "pixel_size": {
       "width": 622,
       "height": 471
-    }
+    },
+    "crop": {
+      "x": 3,
+      "y": 4,
+      "width": 617,
+      "height": 464
+    },
+    "ignore": [
+      {
+        "x": 214,
+        "y": 18,
+        "width": 7,
+        "height": 9
+      }
+    ]
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.09, lid 3 onder b: Lengte in een sleep bestaande uit meer dan twee langszijde van elkaar vastgemaakte schepen.",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "white",
+      "yellow"
+    ],
+    "text_content": null,
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
     "categories": [],
@@ -42,8 +64,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

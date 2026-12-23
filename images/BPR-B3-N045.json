@@ -30,10 +30,23 @@
     "pixel_size": {
       "width": 627,
       "height": 478
+    },
+    "crop": {
+      "x": 2,
+      "y": 5,
+      "width": 624,
+      "height": 471
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "De artikelen 3.08, lid 5, en 3.13, lid 7: Schip dat onder zeil vaart en tegelijkertijd zijn mechanische middelen tot voortbeweging gebruikt.",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +55,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

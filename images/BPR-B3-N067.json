@@ -30,10 +30,32 @@
     "pixel_size": {
       "width": 592,
       "height": 467
-    }
+    },
+    "crop": {
+      "x": 6,
+      "y": 7,
+      "width": 583,
+      "height": 455
+    },
+    "ignore": [
+      {
+        "x": 197,
+        "y": 83,
+        "width": 11,
+        "height": 10
+      }
+    ]
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.14, lid 5: Bijkomende tekens van een duwstel dat door twee duwboten naast elkaar wordt voortbewogen en dat gevaarlijke stoffen vervoert als bedoeld in het ADN.",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-blue",
+      "white"
+    ],
+    "text_content": null,
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
     "categories": [],
@@ -42,8 +64,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

@@ -30,10 +30,26 @@
     "pixel_size": {
       "width": 623,
       "height": 478
+    },
+    "crop": {
+      "x": 7,
+      "y": 8,
+      "width": 610,
+      "height": 466
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.13, lid 1: Alleenvarend klein motorschip dat de boordlichten onmiddellijk naast elkaar of in één lantaarn verenigd aan of nabij de boeg voert.",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-green",
+      "signal-red",
+      "signal-white",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +58,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

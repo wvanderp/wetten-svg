@@ -28,10 +28,22 @@
     "pixel_size": {
       "width": 304,
       "height": 61
+    },
+    "crop": {
+      "x": 11,
+      "y": 17,
+      "width": 247,
+      "height": 29
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Ik ga stuurboord uit",
+    "category": "sound-signal",
+    "colors": [
+      "black"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -40,8 +52,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

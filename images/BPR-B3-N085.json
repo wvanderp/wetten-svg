@@ -30,10 +30,23 @@
     "pixel_size": {
       "width": 643,
       "height": 493
+    },
+    "crop": {
+      "x": 11,
+      "y": 9,
+      "width": 623,
+      "height": 475
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.20, lid 4: Geankerd klein schip.",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +55,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

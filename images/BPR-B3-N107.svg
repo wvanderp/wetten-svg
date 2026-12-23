@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="487" viewBox="0 0 640 487">
+  <title>59: Artikel 3.26, leden 2 en 3: Drijvend voorwerp of drijvende inrichtingen waarvan de ankers een gevaar voor de scheepvaart kunnen vormen</title>
+  <desc>Artikel 3.26, leden 2 en 3: Drijvend voorwerp of drijvende inrichtingen waarvan de ankers een gevaar voor de scheepvaart kunnen vormen.</desc>
+  <defs>
+    <path id="wave" d="M-2 2.5C12 2.5 22 -5 35.5 -5C49 -5 59 2.5 72.5 2.5C86 2.5 96 -4.5 110 -4.5C123.5 -4.5 133.5 3 147 3C160.5 3 170.5 -4 184 -4C197.5 -4 207.5 3.5 221.5 3.5C235 3.5 245 -4 258.5 -4C272 -4 282 3.5 295.5 3.5C309 3.5 319.5 -3.5 333 -3.5C346.5 -3.5 356.5 4 370 4C383.5 4 393.5 -3.5 407 -3.5C420.5 -3.5 431 4 444.5 4C458 4 468 -3 481.5 -3C495 -3 505 4.5 518.5 4.5C532 4.5 542.5 -2.5 556 -2.5C569.5 -2.5 579.5 5 593 5C606.5 5 616.5 -2.5 630 -2.5C643.5 -2.5 654 5 667.5 5"/>
+    <clipPath id="water"><rect y="217.5" width="640" height="269.5"/></clipPath>
+  </defs>
+  <rect width="640" height="487" fill="#000000"/>
+  <!-- The water behind the hull, the hull, and the water in front of it -->
+  <g fill="none" stroke="#ffffff" stroke-width="6.5" clip-path="url(#water)">
+    <use xlink:href="#wave" y="224.5"/>
+    <use xlink:href="#wave" y="238.5"/>
+    <use xlink:href="#wave" y="252.5"/>
+    <use xlink:href="#wave" y="266.5"/>
+    <use xlink:href="#wave" y="281"/>
+    <use xlink:href="#wave" y="295"/>
+    <use xlink:href="#wave" y="309"/>
+    <use xlink:href="#wave" y="323"/>
+    <use xlink:href="#wave" y="337"/>
+    <use xlink:href="#wave" y="351"/>
+    <use xlink:href="#wave" y="365"/>
+    <use xlink:href="#wave" y="379.5"/>
+  </g>
+  <path d="M68 351L214 207H545.5V243L399 387H68Z" fill="#000000"/>
+  <g fill="none" stroke="#ffffff" stroke-width="6.5" clip-path="url(#water)">
+    <use xlink:href="#wave" y="393.5"/>
+    <use xlink:href="#wave" y="407.5"/>
+    <use xlink:href="#wave" y="421.5"/>
+    <use xlink:href="#wave" y="435.5"/>
+    <use xlink:href="#wave" y="449.5"/>
+    <use xlink:href="#wave" y="463.5"/>
+    <use xlink:href="#wave" y="477.5"/>
+    <use xlink:href="#wave" y="492"/>
+  </g>
+  <!-- The quay with two bollards, and the floating object moored to it -->
+  <path d="M0 153H640M0 217.5H203M545.5 219H640M29 153V217.5M91 153V217.5M153 153V217.5M214.5 153V207M276 153V207M337.5 153V207M398.5 153V351.5M459.5 153V207M521 153V207M582.5 153V218.5M60 153.5V183.5M121.5 153.5V183.5M183 153.5V183.5M244.5 153.5V183.5M306 153.5V183.5M367.5 153.5V183.5M429 153.5V183.5M490.5 153.5V183.5M552 153.5V183.5M613.5 153.5V183.5M139.5 153V145H151V153M139.5 145Q145 138 151 145M607.5 153V145H619V153M607.5 145Q613 138 619 145M151 146L214 207M607 147L399 351.5M214 207H545.5V243L399 387H68V351L214 207M68 351H399V387M68 351V267M231 351V268" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- The lights -->
+  <g fill="#ffffff">
+    <circle cx="67.5" cy="267.5" r="25.5"/>
+    <circle cx="231" cy="268" r="25.5"/>
+    <circle cx="398.5" cy="268" r="25.5"/>
+    <circle cx="398.5" cy="192" r="25.5"/>
+  </g>
+  <!-- The anchor chain and the buoy with its light -->
+  <path d="M399 351.5L463.5 416" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#000000" stroke="#ffffff" stroke-width="2">
+    <circle cx="411" cy="364" r="6.5"/>
+    <circle cx="428.5" cy="381.5" r="6"/>
+    <circle cx="446" cy="399" r="6"/>
+    <circle cx="463" cy="416" r="6"/>
+  </g>
+  <polygon points="494,317 462,352 494,384 528,351" fill="#ffffff"/>
+  <path d="M494 318V384M465 354.5L530 353L494 342Z" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="494.5,383.5 525,431 494.5,450 463.5,430.5" fill="#ffdd00"/>
+</svg>

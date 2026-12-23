@@ -3,36 +3,373 @@
   "classes": {
     "rectangular-sign": null,
     "light-diagram": null,
-    "landscape-sign": { "viewBox": "0 0 150 100", "stroke_widths": "TODO" },
-    "portrait-sign": { "viewBox": "0 0 100 150", "stroke_widths": "TODO" },
-    "wide-sign": { "viewBox": "0 0 225 100", "stroke_widths": "TODO" },
-    "sign-pair": { "viewBox": "0 0 220 100", "stroke_widths": "TODO" },
-    "sign-pair-mixed": { "viewBox": "0 0 220 150", "stroke_widths": "TODO" },
-    "facing-sign-pair": { "viewBox": "0 0 380 100", "stroke_widths": "TODO" },
-    "sign-with-plate": { "viewBox": "0 0 100 125", "stroke_widths": "TODO" },
-    "sign-with-tall-plate": { "viewBox": "0 0 100 140", "stroke_widths": "TODO" },
-    "landscape-sign-with-plate": { "viewBox": "0 0 150 150", "stroke_widths": "TODO" },
-    "light-single": { "viewBox": "0 0 50 50", "stroke_widths": "TODO" },
-    "light-pair-vertical": { "viewBox": "0 0 50 100", "stroke_widths": "TODO" },
-    "light-pair-horizontal": { "viewBox": "0 0 100 50", "stroke_widths": "TODO" },
-    "legend-board": { "viewBox": "0 0 75 50", "stroke_widths": "TODO" },
-    "sign-or-light": { "viewBox": "0 0 240 100", "stroke_widths": "TODO" },
-    "board-with-lights": { "viewBox": "0 0 150 175", "stroke_widths": "TODO" },
-    "flag-tilted": { "viewBox": "0 0 80 100", "stroke_widths": "TODO" },
-    "flag": { "viewBox": "0 0 120 80", "stroke_widths": "TODO" },
-    "scene": { "viewBox": "0 0 240 120", "stroke_widths": "TODO" },
-    "scene-low": { "viewBox": "0 0 240 80", "stroke_widths": "TODO" },
-    "scene-tall": { "viewBox": "0 0 240 160", "stroke_widths": "TODO" },
-    "scene-open-bridge": { "viewBox": "0 0 240 250", "stroke_widths": "TODO" },
-    "scene-open-bridge-lock": { "viewBox": "0 0 240 270", "stroke_widths": "TODO" },
-    "height-scale": { "viewBox": "0 0 100 250", "stroke_widths": "TODO" },
-    "height-scale-mark": { "viewBox": "0 0 100 200", "stroke_widths": "TODO" },
-    "clearance-mark": { "viewBox": "0 0 100 110", "stroke_widths": "TODO" },
-    "clearance-mark-pair": { "viewBox": "0 0 100 240", "stroke_widths": "TODO" },
-    "kilometer-board": { "viewBox": "0 0 120 90", "stroke_widths": "TODO" },
-    "hectometer-board": { "viewBox": "0 0 60 100", "stroke_widths": "TODO" },
-    "route-board": { "viewBox": "0 0 240 150", "stroke_widths": "TODO" },
-    "direction-board": { "viewBox": "0 0 240 60", "stroke_widths": "TODO" },
-    "name-board": { "viewBox": "0 0 240 35", "stroke_widths": "TODO" }
+    "landscape-sign": {
+      "viewBox": "0 0 150 100",
+      "stroke_widths": "TODO"
+    },
+    "portrait-sign": {
+      "viewBox": "0 0 100 150",
+      "stroke_widths": "TODO"
+    },
+    "wide-sign": {
+      "viewBox": "0 0 225 100",
+      "stroke_widths": "TODO"
+    },
+    "sign-pair": {
+      "viewBox": "0 0 220 100",
+      "stroke_widths": "TODO"
+    },
+    "sign-pair-mixed": {
+      "viewBox": "0 0 220 150",
+      "stroke_widths": "TODO"
+    },
+    "facing-sign-pair": {
+      "viewBox": "0 0 380 100",
+      "stroke_widths": "TODO"
+    },
+    "sign-with-plate": {
+      "viewBox": "0 0 100 125",
+      "stroke_widths": "TODO"
+    },
+    "sign-with-tall-plate": {
+      "viewBox": "0 0 100 140",
+      "stroke_widths": "TODO"
+    },
+    "landscape-sign-with-plate": {
+      "viewBox": "0 0 150 150",
+      "stroke_widths": "TODO"
+    },
+    "light-single": {
+      "viewBox": "0 0 50 50",
+      "stroke_widths": "TODO"
+    },
+    "light-pair-vertical": {
+      "viewBox": "0 0 50 100",
+      "stroke_widths": "TODO"
+    },
+    "light-pair-horizontal": {
+      "viewBox": "0 0 100 50",
+      "stroke_widths": "TODO"
+    },
+    "legend-board": {
+      "viewBox": "0 0 75 50",
+      "stroke_widths": "TODO"
+    },
+    "sign-or-light": {
+      "viewBox": "0 0 240 100",
+      "stroke_widths": "TODO"
+    },
+    "board-with-lights": {
+      "viewBox": "0 0 150 175",
+      "stroke_widths": "TODO"
+    },
+    "flag-tilted": {
+      "viewBox": "0 0 80 100",
+      "stroke_widths": "TODO"
+    },
+    "flag": {
+      "viewBox": "0 0 120 80",
+      "stroke_widths": "TODO"
+    },
+    "scene": {
+      "viewBox": "0 0 240 120",
+      "stroke_widths": "TODO"
+    },
+    "scene-low": {
+      "viewBox": "0 0 240 80",
+      "stroke_widths": "TODO"
+    },
+    "scene-tall": {
+      "viewBox": "0 0 240 160",
+      "stroke_widths": "TODO"
+    },
+    "scene-open-bridge": {
+      "viewBox": "0 0 240 250",
+      "stroke_widths": "TODO"
+    },
+    "scene-open-bridge-lock": {
+      "viewBox": "0 0 240 270",
+      "stroke_widths": "TODO"
+    },
+    "height-scale": {
+      "viewBox": "0 0 100 250",
+      "stroke_widths": "TODO"
+    },
+    "height-scale-mark": {
+      "viewBox": "0 0 100 200",
+      "stroke_widths": "TODO"
+    },
+    "clearance-mark": {
+      "viewBox": "0 0 100 110",
+      "stroke_widths": "TODO"
+    },
+    "clearance-mark-pair": {
+      "viewBox": "0 0 100 240",
+      "stroke_widths": "TODO"
+    },
+    "kilometer-board": {
+      "viewBox": "0 0 120 90",
+      "stroke_widths": "TODO"
+    },
+    "hectometer-board": {
+      "viewBox": "0 0 60 100",
+      "stroke_widths": "TODO"
+    },
+    "route-board": {
+      "viewBox": "0 0 240 150",
+      "stroke_widths": "TODO"
+    },
+    "direction-board": {
+      "viewBox": "0 0 240 60",
+      "stroke_widths": "TODO"
+    },
+    "name-board": {
+      "viewBox": "0 0 240 35",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-100x20": {
+      "viewBox": "0 0 100 20",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-122x20": {
+      "viewBox": "0 0 122 20",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-131x20": {
+      "viewBox": "0 0 131 20",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-141x20": {
+      "viewBox": "0 0 141 20",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-167x20": {
+      "viewBox": "0 0 167 20",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-176x20": {
+      "viewBox": "0 0 176 20",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-178x36": {
+      "viewBox": "0 0 178 36",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-18x20": {
+      "viewBox": "0 0 18 20",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-195x20": {
+      "viewBox": "0 0 195 20",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-197x20": {
+      "viewBox": "0 0 197 20",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-212x20": {
+      "viewBox": "0 0 212 20",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-239x20": {
+      "viewBox": "0 0 239 20",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-266x20": {
+      "viewBox": "0 0 266 20",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-279x20": {
+      "viewBox": "0 0 279 20",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-30x20": {
+      "viewBox": "0 0 30 20",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-316x20": {
+      "viewBox": "0 0 316 20",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-334x66": {
+      "viewBox": "0 0 334 66",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-396x128": {
+      "viewBox": "0 0 396 128",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-400x202": {
+      "viewBox": "0 0 400 202",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-42x46": {
+      "viewBox": "0 0 42 46",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-50x20": {
+      "viewBox": "0 0 50 20",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-87x20": {
+      "viewBox": "0 0 87 20",
+      "stroke_widths": "TODO"
+    },
+    "sound-signal-95x20": {
+      "viewBox": "0 0 95 20",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-106x221": {
+      "viewBox": "0 0 106 221",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-142x240": {
+      "viewBox": "0 0 142 240",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-148x240": {
+      "viewBox": "0 0 148 240",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-148x241": {
+      "viewBox": "0 0 148 241",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-149x274": {
+      "viewBox": "0 0 149 274",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-169x168": {
+      "viewBox": "0 0 169 168",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-170x170": {
+      "viewBox": "0 0 170 170",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-218x242": {
+      "viewBox": "0 0 218 242",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-220x242": {
+      "viewBox": "0 0 220 242",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-232x232": {
+      "viewBox": "0 0 232 232",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-302x360": {
+      "viewBox": "0 0 302 360",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x427": {
+      "viewBox": "0 0 640 427",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x454": {
+      "viewBox": "0 0 640 454",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x481": {
+      "viewBox": "0 0 640 481",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x482": {
+      "viewBox": "0 0 640 482",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x483": {
+      "viewBox": "0 0 640 483",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x484": {
+      "viewBox": "0 0 640 484",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x485": {
+      "viewBox": "0 0 640 485",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x486": {
+      "viewBox": "0 0 640 486",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x487": {
+      "viewBox": "0 0 640 487",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x488": {
+      "viewBox": "0 0 640 488",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x489": {
+      "viewBox": "0 0 640 489",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x490": {
+      "viewBox": "0 0 640 490",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x491": {
+      "viewBox": "0 0 640 491",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x492": {
+      "viewBox": "0 0 640 492",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x493": {
+      "viewBox": "0 0 640 493",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x494": {
+      "viewBox": "0 0 640 494",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x495": {
+      "viewBox": "0 0 640 495",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x496": {
+      "viewBox": "0 0 640 496",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x498": {
+      "viewBox": "0 0 640 498",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x499": {
+      "viewBox": "0 0 640 499",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x500": {
+      "viewBox": "0 0 640 500",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x501": {
+      "viewBox": "0 0 640 501",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x684": {
+      "viewBox": "0 0 640 684",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x701": {
+      "viewBox": "0 0 640 701",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x706": {
+      "viewBox": "0 0 640 706",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-640x709": {
+      "viewBox": "0 0 640 709",
+      "stroke_widths": "TODO"
+    },
+    "vessel-figure-668x268": {
+      "viewBox": "0 0 668 268",
+      "stroke_widths": "TODO"
+    }
   }
 }

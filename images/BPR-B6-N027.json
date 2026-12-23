@@ -28,10 +28,22 @@
     "pixel_size": {
       "width": 201,
       "height": 71
+    },
+    "crop": {
+      "x": 4,
+      "y": 24,
+      "width": 58,
+      "height": 28
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Opgelopene: «Akkoord, u kunt mij aan stuurboord voorbijlopen»",
+    "category": "sound-signal",
+    "colors": [
+      "black"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -40,8 +52,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

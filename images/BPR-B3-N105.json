@@ -30,10 +30,25 @@
     "pixel_size": {
       "width": 619,
       "height": 473
+    },
+    "crop": {
+      "x": 5,
+      "y": 4,
+      "width": 610,
+      "height": 464
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.26, leden 1 en 3: Schip, waarvan de ankers een gevaar voor de scheepvaart kunnen vormen",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-white",
+      "signal-yellow",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +57,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

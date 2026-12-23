@@ -30,10 +30,23 @@
     "pixel_size": {
       "width": 150,
       "height": 150
+    },
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 150,
+      "height": 150
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "flikkerlicht",
+    "category": "other",
+    "colors": [
+      "black",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +55,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

@@ -30,10 +30,38 @@
     "pixel_size": {
       "width": 622,
       "height": 470
-    }
+    },
+    "crop": {
+      "x": 5,
+      "y": 2,
+      "width": 615,
+      "height": 466
+    },
+    "ignore": [
+      {
+        "x": 461,
+        "y": 248,
+        "width": 6,
+        "height": 10
+      },
+      {
+        "x": 213,
+        "y": 249,
+        "width": 6,
+        "height": 11
+      }
+    ]
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.14, lid 2: Bijkomende tekens van schepen die bepaalde voor de gezondheid schadelijke stoffen vervoeren als bedoeld in het ADN en die geen deel uitmaken van een duwstel of een gekoppeld samenstel.",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "blue",
+      "white"
+    ],
+    "text_content": null,
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
     "categories": [],
@@ -42,8 +70,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

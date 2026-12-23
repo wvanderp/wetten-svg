@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="684" viewBox="0 0 640 684">
+  <title>75: Artikel 6.04a en 6.05: Ontmoeten stuurboord op stuurboord.</title>
+  <desc>Artikel 6.04a en 6.05: Ontmoeten stuurboord op stuurboord.</desc>
+  <defs>
+    <path id="wave" d="M-52 4C-34 4 -20.5 -4 -2 -4C16 -4 29.5 4 47.5 4C65.5 4 79 -4 97 -4C115.5 -4 129 4 147 4C165 4 178.5 -4 197 -4C215 -4 228.5 4 246.5 4C264.5 4 278 -4 296 -4C314.5 -4 328 4 346 4C364 4 377.5 -4 396 -4C414 -4 427.5 4 445.5 4C463.5 4 477 -4 495 -4C513.5 -4 527 4 545 4C563 4 576.5 -4 595 -4C613 -4 626.5 4 644.5 4"/>
+    <clipPath id="water"><rect x="11" y="590" width="618" height="87"/></clipPath>
+  </defs>
+  <rect width="640" height="684" fill="#ffffff"/>
+  <!-- The ship from ahead -->
+  <g fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round">
+    <path d="M170 604L163.5 553.5L329 519.5L495 553.5L488.5 599.5M329 519.5V604"/>
+    <path d="M104.5 347.5H414V537M244 347.5V537M244 449.5H414"/>
+    <rect x="262" y="364.5" width="134" height="67"/>
+    <rect x="121.5" y="347.5" width="103.5" height="103.5"/>
+  </g>
+  <!-- The blue board with the scintillating light -->
+  <rect x="131.5" y="358.5" width="87.5" height="86.5" fill="#005a8c"/>
+  <circle cx="174.5" cy="401" r="35.5" fill="#ffffff"/>
+  <path d="M174.5 401L174.5 365.5A35.5 35.5 0 0 1 199.5 376ZM174.5 401L210 401A35.5 35.5 0 0 1 199.5 426ZM174.5 401L174.5 436.5A35.5 35.5 0 0 1 149.5 426ZM174.5 401L139 401A35.5 35.5 0 0 1 149.5 376Z" fill="#000000"/>
+  <circle cx="174.5" cy="401" r="35.5" fill="none" stroke="#000000" stroke-width="2"/>
+  <!-- The water and the frame -->
+  <g fill="none" stroke="#000000" stroke-width="5.5" clip-path="url(#water)">
+    <use xlink:href="#wave" y="602.5"/>
+    <use xlink:href="#wave" y="622"/>
+    <use xlink:href="#wave" y="641"/>
+    <use xlink:href="#wave" y="660"/>
+    <use xlink:href="#wave" y="679"/>
+  </g>
+  <rect x="7" y="8.5" width="626" height="668" fill="none" stroke="#000000" stroke-width="2.5"/>
+</svg>

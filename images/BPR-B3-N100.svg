@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="483" viewBox="0 0 640 483">
+  <title>55: Artikel 3.25, lid 1 onder a en b: In bedrijf zijnd drijvend werktuig of schip dat in het vaarwater werken uitvoert; doorvaart aan één zijde vrij.</title>
+  <desc>Artikel 3.25, lid 1 onder a en b: In bedrijf zijnd drijvend werktuig of schip dat in het vaarwater werken uitvoert; doorvaart aan één zijde vrij.</desc>
+  <defs>
+    <path id="wave" d="M0 1
+      C6 2 12.5 3.5 18.5 4 C25 4.5 31 4 37 3 C43.5 1.5 49.5 0 56 -0.5 C62 -1.5 68.5 -1 74.5 0.5
+      C80.5 1.5 87 3 93 3.5 C99.5 4 105.5 3.5 112 2.5 C118 1 124 -0.5 130.5 -1 C136.5 -1.5 143 -1 149 0
+      C155 1 161.5 2.5 167.5 3 C174 3.5 180 3 186 2 C192.5 0.5 198.5 -1 205 -1.5 C211 -2 217.5 -1.5 223.5 -0.5
+      C229.5 0.5 236 2 242 2.5 C248.5 3.5 254.5 2.5 261 1.5 C267 0 273 -1.5 279.5 -2 C285.5 -2.5 292 -2 298 -1
+      C304 0 310.5 1.5 316.5 2.5 C323 3 329 2 335 1 C341.5 0 347.5 -2 354 -2.5 C360 -3 366.5 -2.5 372.5 -1.5
+      C378.5 -0.5 385 1.5 391 2 C397.5 2.5 403.5 2 410 0.5 C416 -0.5 422 -2.5 428.5 -3 C434.5 -3.5 441 -3 447 -2
+      C453 -0.5 459.5 1 465.5 1.5 C472 2 478 1.5 484 0 C490.5 -1 496.5 -2.5 503 -3.5 C509 -4 515.5 -3.5 521.5 -2.5
+      C527.5 -1 534 0.5 540 1 C546.5 1.5 552.5 1 559 -0.5 C565 -1.5 571 -3 577.5 -4 C583.5 -4.5 590 -4 596 -3
+      C602 -1.5 608.5 0 614.5 0.5 C621 1 627 0.5 633 -1 C635.5 -1 638 -1.5 640 -2"/>
+    <clipPath id="water">
+      <path d="M1 323 H639 V483 H389 Q371 470 352 465 Q334 456 321 448
+        Q298 445 282 435 Q260 432 245 425 Q218 414 199 407 Q175 410 156 392
+        Q139 390 121 388 Q101 378 78 371 Q65 365 49 360 Q33 350 17 352 L1 342 Z"/>
+    </clipPath>
+  </defs>
+  <rect width="640" height="483" fill="#ffffff"/>
+  <g fill="none" stroke="#000000" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M210 326 L208 297 L321.5 272.5 L436 297.5 L431 326
+      M264.5 284.5 V154 H379 V285 M264.5 224.5 H379"/>
+    <rect x="276" y="166" width="91.5" height="46.5" rx="1"/>
+    <path d="M321.5 331 V18 M224 293 V33 H419 V294" stroke-width="2.5"/>
+  </g>
+  <g clip-path="url(#water)" fill="none" stroke="#000000" stroke-width="5">
+    <use xlink:href="#wave" y="331"/>
+    <use xlink:href="#wave" y="344"/>
+    <use xlink:href="#wave" y="359.5"/>
+    <use xlink:href="#wave" y="373.5"/>
+    <use xlink:href="#wave" y="387.5"/>
+    <use xlink:href="#wave" y="403"/>
+    <use xlink:href="#wave" y="416.5"/>
+    <use xlink:href="#wave" y="430"/>
+    <use xlink:href="#wave" y="443.5"/>
+    <use xlink:href="#wave" y="457.5"/>
+    <use xlink:href="#wave" y="472"/>
+  </g>
+  <!-- Seabed and anchor -->
+  <path d="M1 342 L17 352 Q33 350 49 360 Q65 365 78 371 Q101 378 121 388
+    Q139 390 156 392 Q175 410 199 407 Q218 414 245 425 Q260 432 282 435
+    Q298 445 321 448 Q334 456 352 465 Q371 470 389 483"
+    fill="none" stroke="#000000" stroke-width="3.5"/>
+  <path d="M1 375 Q10 382 17 371 Q21 363 31 374 Q37 378 44 378
+    Q47 381 48 388 Q50 395 58 394 Q63 386 73 392 L80 394
+    Q84 402 94 399 Q99 400 103 405 Q108 406 115 408
+    Q120 410 124 416 Q135 427 143 419 M177 429 L187 438
+    Q203 431 207 429 Q211 427 212 435 Q216 440 220 438 Q222 436 218.5 432
+    Q222 432 225 437 Q229 432 235 436 Q242 439 245 449 Q248 455 253 451
+    Q259 442 263 451 Q269 454 273 451 Q278 447 283 457 L303 469 Q306 468 312 476
+    L321 478 V483" fill="none" stroke="#000000" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126 352 Q128 363 135 373 L132 380 Q133 390 141 393
+    L190 369 L201 382 L148 406 Q151 417 164 423 L164 414
+    Q173 413 188 429 Q177 432 161 435 L158 425
+    Q139 424 130 407 Q122 393 121 378 L115 379 Q118 365 126 352 Z" fill="#000000"/>
+  <path d="M197 370 L303.5 299" fill="none" stroke="#000000" stroke-width="4"/>
+  <g fill="#ffffff" stroke="#000000" stroke-width="3.5">
+    <circle cx="197" cy="370" r="5.5"/>
+    <circle cx="222.5" cy="351.5" r="5"/>
+    <circle cx="240" cy="340.5" r="5"/>
+    <circle cx="260.5" cy="326.5" r="5"/>
+    <circle cx="281.5" cy="314" r="5.5"/>
+    <circle cx="303.5" cy="299" r="5.5"/>
+  </g>
+  <!-- Day marks -->
+  <g stroke="#000000" stroke-width="3.5" stroke-linejoin="round">
+    <circle cx="225.5" cy="78" r="32" fill="#bb1e10"/>
+    <path d="M222 46.5 C204 62 199 92 218.5 109
+      M196 86 C214 98 238 102 253.5 89" fill="none"/>
+    <polygon points="418.5,45 439,82 418.5,118 397,82" fill="#008351"/>
+    <polygon points="418.5,130 439,168 418.5,204 397,168" fill="#008351"/>
+  </g>
+  <path d="M1 1.5 L638.5 0.5 V481 L1 482 Z" fill="none" stroke="#000000" stroke-width="2"/>
+</svg>

@@ -29,6 +29,10 @@
       "hex": "#e15501",
       "reference": "RAL 2009 traffic orange, from the same RAL traffic series; SIGNI does not list orange"
     },
+    "gray": {
+      "hex": "#8d948d",
+      "reference": "RAL 7042 traffic grey A, the same gray as in the RVV palette; SIGNI does not list gray. For the smoke in Bijlage 3, sketch 64"
+    },
     "signal-red": {
       "hex": "#e8112d",
       "reference": "Display choice, no hex in the reference. SIGNI asks for CIE signal-light colors, which have no exact sRGB value"

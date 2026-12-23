@@ -30,10 +30,27 @@
     "pixel_size": {
       "width": 624,
       "height": 480
+    },
+    "crop": {
+      "x": 8,
+      "y": 8,
+      "width": 611,
+      "height": 467
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.10, lid 2: Duwstel dat wordt geassisteerd.",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-green",
+      "signal-red",
+      "signal-white",
+      "signal-yellow",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +59,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

@@ -30,10 +30,33 @@
     "pixel_size": {
       "width": 629,
       "height": 473
-    }
+    },
+    "crop": {
+      "x": 5,
+      "y": 3,
+      "width": 618,
+      "height": 466
+    },
+    "ignore": [
+      {
+        "x": 240,
+        "y": 77,
+        "width": 6,
+        "height": 9
+      }
+    ]
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.25, lid 1 onder a en b: In bedrijf zijnd drijvend werktuig of schip dat in het vaarwater werken uitvoert; doorvaart aan één zijde vrij.",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-green",
+      "signal-red",
+      "white"
+    ],
+    "text_content": null,
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
     "categories": [],
@@ -42,8 +65,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

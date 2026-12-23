@@ -30,10 +30,31 @@
     "pixel_size": {
       "width": 646,
       "height": 493
-    }
+    },
+    "crop": {
+      "x": 14,
+      "y": 12,
+      "width": 623,
+      "height": 468
+    },
+    "ignore": [
+      {
+        "x": 304,
+        "y": 88,
+        "width": 8,
+        "height": 8
+      }
+    ]
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.20, lid 3: Geankerd duwstel.",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "white"
+    ],
+    "text_content": null,
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
     "categories": [],
@@ -42,8 +63,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

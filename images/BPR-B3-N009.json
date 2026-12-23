@@ -30,10 +30,22 @@
     "pixel_size": {
       "width": 730,
       "height": 296
+    },
+    "crop": {
+      "x": 45,
+      "y": 19,
+      "width": 667,
+      "height": 262
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "kegel",
+    "category": "other",
+    "colors": [
+      "black"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,11 +54,15 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [
+      "BPR-B3-N009-1",
+      "BPR-B3-N009-2"
+    ]
   }
 }

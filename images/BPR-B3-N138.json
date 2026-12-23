@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 451,
       "height": 477
+    },
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 451,
+      "height": 477
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 6.04a en 6.05: Ontmoeten stuurboord op stuurboord.",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "blue",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +56,19 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.951,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-23"
+    },
+    "fidelity_waiver": "The scan is slightly slanted, so the water rises to the right. Drawn level, the wave crests at the right differ by a few pixels."
   },
   "relations": {
     "composite_parent": null,

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="485" viewBox="0 0 640 485">
+  <title>36a: Artikel 3.15: Varend passagiersschip waarvan de maximale lengte van de romp minder is dan 20 m.</title>
+  <desc>Artikel 3.15: Varend passagiersschip waarvan de maximale lengte van de romp minder is dan 20 m.</desc>
+  <defs>
+    <path id="wave" d="M-10.5 -1.5C3 -1.5 13.5 4.5 27 4.5C40.5 4.5 50.5 -2 64.5 -2C78 -2 88 4.5 101.5 4.5C115 4.5 125.5 -2.5 139 -2.5C152.5 -2.5 162.5 4 176.5 4C190 4 200 -3 213.5 -3C227.5 -3 237.5 3.5 251 3.5C264.5 3.5 275 -3 288.5 -3C302 -3 312 3 326 3C339.5 3 349.5 -3.5 363 -3.5C376.5 -3.5 387 3 400.5 3C414 3 424.5 -4 438 -4C451.5 -4 461.5 2.5 475 2.5C489 2.5 499 -4 512.5 -4C526 -4 536.5 2 550 2C563.5 2 573.5 -4.5 587.5 -4.5C601 -4.5 611 2 624.5 2C638.5 2 648.5 -5 662 -5"/>
+    <clipPath id="water"><rect x="7" y="3.5" width="631" height="480"/></clipPath>
+  </defs>
+  <rect width="640" height="485" fill="#ffffff"/>
+  <!-- The water behind the hull, the hull, and the water in front of it -->
+  <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
+    <use xlink:href="#wave" y="376"/>
+    <use xlink:href="#wave" y="390"/>
+    <use xlink:href="#wave" y="403.5"/>
+    <use xlink:href="#wave" y="417"/>
+  </g>
+  <path d="M70 375L62 388V400L68 428H528L566 370L579 347Q540 300 511 297.5H378.5L342 256.5H191L171 297H109Z" fill="#ffffff"/>
+  <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
+    <use xlink:href="#wave" y="431"/>
+    <use xlink:href="#wave" y="444.5"/>
+    <use xlink:href="#wave" y="458"/>
+    <use xlink:href="#wave" y="472"/>
+  </g>
+  <!-- The boat, the mast and the day mark -->
+  <path d="M70 375L109 297H171M133 395.5L146 352L191 256.5H342L378.5 297.5L330 395.5L293.5 355.5L342 256.5M144 355.5H293.5M378.5 297.5H511C545 302 565 325 579 347C558 368 520 392 490 396H62M70 375L62 388V400L68 428M579 347L566 370L528 428M477.5 344V83H526.5V102" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="526.5,102 548.5,135 526.5,168.5 504.5,135" fill="#fad201" stroke="#000000" stroke-width="1.5"/>
+  <path d="M7.5 483.5V4H638V483.5Z" fill="none" stroke="#000000" stroke-width="2.5"/>
+</svg>

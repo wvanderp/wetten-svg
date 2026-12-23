@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 652,
       "height": 499
+    },
+    "crop": {
+      "x": 15,
+      "y": 11,
+      "width": 622,
+      "height": 473
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.08, lid 3: Groot motorschip dat wordt geassisteerd.",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "white",
+      "yellow"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +56,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

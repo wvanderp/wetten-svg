@@ -30,10 +30,26 @@
     "pixel_size": {
       "width": 621,
       "height": 478
+    },
+    "crop": {
+      "x": 4,
+      "y": 7,
+      "width": 613,
+      "height": 467
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.26, lid 4: In bedrijf zijnd drijvend werktuig waarvan de ankers een gevaar voor de scheepvaart kunnen vormen.",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-red",
+      "signal-white",
+      "signal-yellow",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +58,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,

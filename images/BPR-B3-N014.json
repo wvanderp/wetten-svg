@@ -30,10 +30,34 @@
     "pixel_size": {
       "width": 616,
       "height": 474
-    }
+    },
+    "crop": {
+      "x": 5,
+      "y": 4,
+      "width": 608,
+      "height": 466
+    },
+    "ignore": [
+      {
+        "x": 352,
+        "y": 248,
+        "width": 5,
+        "height": 13
+      }
+    ]
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Artikel 3.08, lid 2: Alleenvarend groot motorschip dat een tweede toplicht voert.",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-green",
+      "signal-red",
+      "signal-white",
+      "white"
+    ],
+    "text_content": null,
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
     "categories": [],
@@ -42,8 +66,9 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-23",
+    "method": "seeded"
   },
   "relations": {
     "composite_parent": null,
