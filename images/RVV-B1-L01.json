@@ -59,16 +59,17 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "method": "imported",
+    "fidelity_waiver": "There is a speck of a few pixels in the blue of the scan.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.968,
-        "chamfer": 0.998,
-        "hausdorff95": 0.993
+        "blurred_ssim": 0.99,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
       },
       "tool_version": "0.1.0",
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     }
   },
   "relations": {

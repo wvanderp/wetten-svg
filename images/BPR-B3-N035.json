@@ -32,10 +32,10 @@
       "height": 477
     },
     "crop": {
-      "x": 10,
-      "y": 8,
-      "width": 609,
-      "height": 462
+      "x": 13,
+      "y": 11,
+      "width": 603,
+      "height": 456
     }
   },
   "semantics": {
@@ -60,7 +60,17 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "One wave touches the ship's edge in the print, in a spot of a few pixels. The waves are drawn evenly.",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.963,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-23"
+    }
   },
   "relations": {
     "composite_parent": null,

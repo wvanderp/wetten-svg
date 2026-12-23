@@ -15,12 +15,12 @@
     <use xlink:href="#wave" y="693"/>
   </g>
   <g fill="none" stroke="#000000" stroke-width="2.5" stroke-linejoin="round">
-    <path d="M122 628.5 116 579.5 282.5 544.5 447.5 579.5 440 628.5M282.5 183.5V626M196.5 562V372H368.5V562M196.5 473.5H368.5M216 388.5H349V456H216Z"/>
-    <path d="M134 190.5H429V577"/>
+    <path d="M122 628.5 116 579.5 282.5 544.5 447.5 579.5 440 628.5M282.5 176V372M282.5 544.5V626M196.5 562V372H368.5V562M196.5 473.5H368.5M216 388.5H349V456H216Z"/>
+    <path d="M137.5 192.5H427.5V576.5"/>
   </g>
   <!-- The day marks -->
-  <rect x="429" y="205" width="106.5" height="36.5" fill="#bb1e10"/>
-  <rect x="429" y="205" width="106.5" height="72" fill="none" stroke="#000000" stroke-width="1.5"/>
-  <path d="M429 241.5H535.5" stroke="#000000" stroke-width="1.5"/>
+  <rect x="427.5" y="207" width="106.5" height="35.5" fill="#bb1e10"/>
+  <rect x="427.5" y="207" width="106.5" height="71" fill="none" stroke="#000000" stroke-width="1.5"/>
+  <path d="M427.5 242.5H534" stroke="#000000" stroke-width="1.5"/>
   <rect x="1.5" y="1.5" width="637" height="703" fill="none" stroke="#000000" stroke-width="3"/>
 </svg>

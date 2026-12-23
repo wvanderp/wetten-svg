@@ -30,6 +30,12 @@
     "pixel_size": {
       "width": 993,
       "height": 301
+    },
+    "crop": {
+      "x": 11,
+      "y": 11,
+      "width": 965,
+      "height": 277
     }
   },
   "semantics": {
@@ -66,16 +72,17 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "method": "imported",
+    "fidelity_waiver": "The top of the letter d differs by a few pixels where it meets the diagonal bar. The letter has the same shape as on sign H1.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.955,
-        "chamfer": 0.998,
-        "hausdorff95": 0.995
+        "blurred_ssim": 0.993,
+        "chamfer": 0.999,
+        "hausdorff95": 0.998
       },
       "tool_version": "0.1.0",
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     }
   },
   "relations": {

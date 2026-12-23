@@ -71,13 +71,29 @@
   <path d="M264 378Q251 357 260 333L263 348Q267 333 276 324Q282 317 282 308Q286 312 285 316Q296 312 300 299Q306 312 298 326Q291 334 292 343Q297 327 313 326.5Q303 336 302 352Q308 347 315.5 346Q312 357 303 366L304 371Q293 378 281 380Z" fill="#bb1e10" stroke="#000000" stroke-width="1.5"/>
   <path d="M270 379Q266 372 263.5 361L267 363Q266 343 280 325L280.5 335Q287 327 293 319Q282 339 288.5 357L296 349L295 361L302 359Q297 371 281 380Z" fill="#fad201" stroke="#000000" stroke-width="1.5"/>
   <path d="M427.5 391L445.5 394Q447.5 398.5 443.5 401L427.5 398Q423.5 394.5 427.5 391ZM426.5 398L442.5 401Q443.5 405.5 438.5 407.5L424.5 405.5Q421.5 401.5 426.5 398ZM424.5 405.5L438.5 407.5Q440.5 412.5 436.5 414.5L422.5 413Q417.5 408.5 424.5 405.5Z" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <g fill="#8d948d" stroke="#000000" stroke-width="1">
-    <circle cx="505" cy="323" r="32"/>
-    <circle cx="549" cy="291" r="28.5"/>
-    <circle cx="580" cy="288" r="17"/>
+  <!-- One cloud: the outlines first, then the lobes over them, then the folds -->
+  <g fill="#8d948d" stroke="#000000" stroke-width="3">
+    <circle cx="581" cy="288" r="17"/>
+    <circle cx="551" cy="286.5" r="24.5"/>
+    <circle cx="543" cy="292" r="27.5"/>
     <circle cx="518" cy="301" r="30"/>
-    <circle cx="478" cy="337" r="36"/>
+    <circle cx="506" cy="324" r="31"/>
+    <circle cx="477" cy="334" r="33"/>
+    <circle cx="475" cy="340.5" r="32.5"/>
+    <circle cx="437" cy="383" r="10"/>
     <circle cx="445" cy="367" r="24.5"/>
   </g>
+  <g fill="#8d948d">
+    <circle cx="581" cy="288" r="17"/>
+    <circle cx="551" cy="286.5" r="24.5"/>
+    <circle cx="543" cy="292" r="27.5"/>
+    <circle cx="518" cy="301" r="30"/>
+    <circle cx="506" cy="324" r="31"/>
+    <circle cx="477" cy="334" r="33"/>
+    <circle cx="475" cy="340.5" r="32.5"/>
+    <circle cx="437" cy="383" r="10"/>
+    <circle cx="445" cy="367" r="24.5"/>
+  </g>
+  <path d="M530.5 273Q536 276 539 281M571 273.5Q567.5 276 566 280M490 303Q495 305 498 308.5M526.5 311.5Q530 315.5 535 318M504.5 335Q507 344 502.5 353M445 342.5Q454 343.5 459 350M463 363Q466.5 366 467.5 370" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round"/>
   <rect x="2" y="2" width="636" height="485" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

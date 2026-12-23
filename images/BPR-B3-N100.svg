@@ -33,22 +33,22 @@
       <path d="M-58.5 11.5V-117.5H58.5V11.5M-58.5 -48.5H58.5"/>
       <path d="M-46 -106H46V-60H-46Z"/>
       <path d="M-112 23 -108.5 56.5M112 23 108.5 56.5"/>
-      <path d="M0 -248V56.5"/>
-      <path d="M-97 19.5V-236.5H97V19.5"/>
+      <path d="M0 -254V56.5"/>
+      <path d="M-97 19.5V-240H97V19.5"/>
     </g>
-    <circle cx="-97" cy="-191.5" r="31" fill="#bb1e10" stroke="#000000" stroke-width="3.5"/>
-    <path d="M-125.5 -183Q-97 -162 -68 -183M-97 -222.5Q-132.5 -191.5 -97 -160.5" fill="none" stroke="#000000" stroke-width="3.5"/>
-    <polygon points="97,-222 118,-186.5 97,-151 76,-186.5" fill="#008351" stroke="#000000" stroke-width="3.5"/>
-    <polygon points="97,-138 118,-102.5 97,-67 76,-102.5" fill="#008351" stroke="#000000" stroke-width="3.5"/>
+    <circle cx="-96" cy="-195" r="31" fill="#bb1e10" stroke="#000000" stroke-width="3.5"/>
+    <path d="M-126 -190Q-79 -167 -66.5 -182.5M-100 -225.5Q-128.5 -196 -103 -165" fill="none" stroke="#000000" stroke-width="3.5"/>
+    <polygon points="97,-227 118,-191.5 97,-156 76,-191.5" fill="#008351" stroke="#000000" stroke-width="3.5"/>
+    <polygon points="97,-140.5 118,-105 97,-69.5 76,-105" fill="#008351" stroke="#000000" stroke-width="3.5"/>
   </g>
   <!-- The anchor chain and the anchor -->
   <g fill="none" stroke="#000000" stroke-width="3.5" stroke-linejoin="round">
     <path d="M128.5 352 118.5 372H126Q126 390 134 404.5Q143 417.5 155 425L157.5 434.5 187 429.5 166 412 164.5 420.5Q153 413.5 146.5 403.5L196 374.5 191 369 142.5 398.5Q133 385 132 371.5H137.5Z" fill="#000000" stroke-width="1"/>
     <circle cx="199" cy="369" r="8.5" fill="#ffffff" stroke-width="6"/>
-    <path d="M295.5 303.5L287 309M277 315.5L268.5 321.5M258.5 328L246.5 336M236.5 343L229.5 348.5M219.5 355.5L208.5 363"/>
-    <circle cx="300.5" cy="300" r="6" fill="#ffffff"/>
-    <circle cx="282" cy="312" r="6" fill="#ffffff"/>
-    <circle cx="263.5" cy="325" r="6" fill="#ffffff"/>
+    <path d="M297 302.5L287 309M277 315.5L268.5 321.5M258.5 328L246.5 336M236.5 343L229.5 348.5M219.5 355.5L208.5 363"/>
+    <circle cx="302" cy="299" r="6" fill="#ffffff"/>
+    <circle cx="281.5" cy="313" r="6" fill="#ffffff"/>
+    <circle cx="262" cy="326" r="6" fill="#ffffff"/>
     <circle cx="241.5" cy="339.5" r="6" fill="#ffffff"/>
     <circle cx="224.5" cy="352.5" r="6" fill="#ffffff"/>
   </g>

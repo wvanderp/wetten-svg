@@ -66,7 +66,17 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "The thin line of the seabed is uneven and partly faded in the print. Drawn whole, it differs by about a unit.",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.957,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-23"
+    }
   },
   "relations": {
     "composite_parent": null,

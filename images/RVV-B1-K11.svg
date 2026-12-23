@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="449" viewBox="0 0 800 449">
   <title>K11: Voorsorteren op niet-autosnelweg. Bord met interlokale doelen, routenummers en verwijzing naar autosnelweg</title>
   <desc>Voorsorteren op niet-autosnelweg. Bord met interlokale doelen, routenummers en verwijzing naar autosnelweg. Tekst: Den Haag (A 12), Woerden, N 212, Utrecht, A 12.</desc>
-  <rect x="0" y="0" width="500" height="449" fill="#005a8c"/>
-  <rect x="507" y="0" width="293" height="449" fill="#005a8c"/>
-  <rect x="10" y="10" width="480" height="429" rx="19.5" fill="none" stroke="#ffffff" stroke-width="4"/>
-  <rect x="517" y="10" width="273" height="429" rx="19.5" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <rect x="0" y="0" width="800" height="449" fill="#005a8c"/>
+  <rect x="10" y="10" width="490" height="429" rx="19.5" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <rect x="511.5" y="10" width="278.5" height="429" rx="19.5" fill="none" stroke="#ffffff" stroke-width="4"/>
   <polygon points="177.5,244.5 174,243 173,241.5 173,179.5 174,178 176,176.5 336,176.5 338.5,179.5 339,181.5 339,239.5 338.5,241.5 337.5,243 336,244 334,244.5" fill="#ffffff"/>
   <polygon points="354,118 354,120 357.5,118 362.5,117.5 366.5,119 370,123 371.5,127 371.5,146.5 365,146.5 365,129.5 364.5,127.5 363,125.5 361.5,124.5 359.5,124 355.5,125.5 354,129.5 354,146.5 347.5,146.5 347.5,118" fill="#ffffff"/>
   <polygon points="177,108.5 170.5,146.5 164,146.5 157.5,121.5 151,146.5 144.5,146.5 138,108.5 144,108.5 148.5,132.5 154.5,108.5 160.5,108.5 166.5,132.5 171,108.5" fill="#ffffff"/>

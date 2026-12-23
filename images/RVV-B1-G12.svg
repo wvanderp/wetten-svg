@@ -10,6 +10,6 @@
   <path d="M280.5 111.5V123L232 122.5C223.5 122.5 223.5 111.5 232 111.5z" fill="#ffffff"/>
   <path d="M233.5 224.5C233.5 193 259 167 291 167 322.5 167 348.5 193 348.5 224.5 348.5 256 322.5 282 291 282 259 282 233.5 256 233.5 224.5zM291 268C315 268 334 248.5 334 224.5 334 200.5 315 181 291 181 267 181 247.5 200.5 247.5 224.5 247.5 248.5 267 268 291 268z" fill="#ffffff"/>
   <polygon points="216.5,228.5 267,121 254.5,115 203.5,223" fill="#ffffff"/>
-  <path d="M65 335L335 65" fill="none" stroke="#ffffff" stroke-width="54"/>
-  <path d="M71 329L329 71" fill="none" stroke="#bb1e10" stroke-width="33.5"/>
+  <path d="M65 335L335 65" fill="none" stroke="#ffffff" stroke-width="53"/>
+  <path d="M70 330L330 70" fill="none" stroke="#bb1e10" stroke-width="34.5"/>
 </svg>

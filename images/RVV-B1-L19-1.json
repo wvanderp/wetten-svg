@@ -70,16 +70,17 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "method": "seeded",
+    "fidelity_waiver": "The source is a very coarse digital image with large stepped pixels. Drawn with straight and smooth edges, the shapes differ by a few units.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.97,
+        "blurred_ssim": 0.968,
         "chamfer": 0.998,
-        "hausdorff95": 0.994
+        "hausdorff95": 0.992
       },
       "tool_version": "0.1.0",
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     }
   },
   "relations": {

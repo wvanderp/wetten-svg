@@ -32,10 +32,10 @@
       "height": 475
     },
     "crop": {
-      "x": 6,
-      "y": 5,
-      "width": 599,
-      "height": 464
+      "x": 9,
+      "y": 8,
+      "width": 593,
+      "height": 458
     },
     "ignore": [
       {
@@ -67,7 +67,17 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "In the scan the water drops 4 units from left to right, and a notch is missing from the green light. Drawn level and whole, those places differ by a few units at most.",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.976,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-23"
+    }
   },
   "relations": {
     "composite_parent": null,

@@ -32,10 +32,10 @@
       "height": 467
     },
     "crop": {
-      "x": 4,
-      "y": 5,
-      "width": 642,
-      "height": 455
+      "x": 6,
+      "y": 7,
+      "width": 638,
+      "height": 451
     }
   },
   "semantics": {
@@ -59,7 +59,17 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "The posts of the quay are printed at uneven distances and widths. They are drawn evenly.",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.962,
+        "chamfer": 0.999,
+        "hausdorff95": 0.998
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-23"
+    }
   },
   "relations": {
     "composite_parent": null,

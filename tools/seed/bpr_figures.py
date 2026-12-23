@@ -13,9 +13,22 @@ from __future__ import annotations
 import json
 import math
 from datetime import date
+from itertools import pairwise
 
 import strokefont as font
-from bpr_signs import Drawing, _content_box, _meaning, _sector, at, circle, n, path, polygon, rect, stroke
+from bpr_signs import (
+    Drawing,
+    _content_box,
+    _meaning,
+    _sector,
+    at,
+    circle,
+    n,
+    path,
+    polygon,
+    rect,
+    stroke,
+)
 
 from wetsvg.config import Law
 from wetsvg.naming import parse_name
@@ -24,7 +37,6 @@ from wetsvg.seed import write_seed
 
 ONLY: set[str] | None = None
 """Names without the law prefix, such as ``B6-N001``: seed only these. For development."""
-
 
 
 def letters(content: str, centers: list[float], baseline, height, color="black", weight=1.75):
@@ -93,12 +105,17 @@ def _symbols() -> dict[str, Drawing]:
     figures = {
         "N001": fit(
             (0, 0, 148, 240),
-            [circle(91, 57, 55, "white", f' stroke="@{k}" stroke-width="3"'), line("M1.5 240V57H36")],
+            [
+                circle(91, 57, 55, "white", f' stroke="@{k}" stroke-width="3"'),
+                line("M1.5 240V57H36"),
+            ],
         ),
         "N002": fit(
             (0, 0, 148, 241),
-            [rect(36.5, 1.5, 109.5, 110.5, "white", f' stroke="@{k}" stroke-width="3"'),
-             line("M1.5 241V57H36")],
+            [
+                rect(36.5, 1.5, 109.5, 110.5, "white", f' stroke="@{k}" stroke-width="3"'),
+                line("M1.5 241V57H36"),
+            ],
         ),
         "N003": fit(
             (0, 0, 150, 150),
@@ -113,13 +130,25 @@ def _symbols() -> dict[str, Drawing]:
                 line(
                     "".join(
                         arc(113.5, 111.5, 76, a, b)
-                        for a, b in ((-18, 17), (30, 65), (79, 117), (137, 170), (190, 228),
-                                     (250, 284), (298, 327))
+                        for a, b in (
+                            (-18, 17),
+                            (30, 65),
+                            (79, 117),
+                            (137, 170),
+                            (190, 228),
+                            (250, 284),
+                            (298, 327),
+                        )
                     ),
                     6,
                 )
             ],
-            ignore=[box(169, 64, 4, 5), box(184, 90, 3, 34), box(171, 154, 4, 5), box(143, 180, 3, 3)],
+            ignore=[
+                box(169, 64, 4, 5),
+                box(184, 90, 3, 34),
+                box(171, 154, 4, 5),
+                box(143, 180, 3, 3),
+            ],
             notes=FRINGE,
         ),
         "N005": fit((0, 0, 149, 274), [line("M146 0V274M146 16.5H1.5V163.5H146")]),
@@ -143,7 +172,11 @@ def _symbols() -> dict[str, Drawing]:
         "N010": fit((0, 0, 142, 240), [line("M71 1.5L140.5 120L71 238.5L1.5 120z", 2.5)]),
         "N011": fit(
             (15, 18, 247, 250),
-            [line("M129 24L240 134L131 243L21 134zM21 134H240M130 24V134M30 129L130 94L232 129", 7)],
+            [
+                line(
+                    "M129 24L240 134L131 243L21 134zM21 134H240M130 24V134M30 129L130 94L232 129", 7
+                )
+            ],
         ),
     }
     point_down = "M500 48H704L602 248zM602 48V22"
@@ -171,7 +204,12 @@ def _sine(w: dict, k: int, xa: float, xb: float, s: float, fx: float, fy: float)
     P, A, ph = w["P"], w["A"], w["ph"]
 
     def y(x):
-        return w["y0"] + k * w["dy"] + w["b"] * (x - w["x0"]) + A * math.sin(2 * math.pi * (x - ph) / P)
+        return (
+            w["y0"]
+            + k * w["dy"]
+            + w["b"] * (x - w["x0"])
+            + A * math.sin(2 * math.pi * (x - ph) / P)
+        )
 
     def slope(x):
         return w["b"] + A * 2 * math.pi / P * math.cos(2 * math.pi * (x - ph) / P)
@@ -181,9 +219,13 @@ def _sine(w: dict, k: int, xa: float, xb: float, s: float, fx: float, fy: float)
 
     q = P / 4
     first = ph + math.floor((xa - ph) / q) * q
-    xs = [xa] + [first + i * q for i in range(1, int((xb - first) / q) + 1) if first + i * q < xb] + [xb]
+    xs = (
+        [xa]
+        + [first + i * q for i in range(1, int((xb - first) / q) + 1) if first + i * q < xb]
+        + [xb]
+    )
     d = f"M{pt(xa, y(xa))}"
-    for a, b in zip(xs, xs[1:]):
+    for a, b in pairwise(xs):
         h = (b - a) / 3
         d += f"C{pt(a + h, y(a) + slope(a) * h)} {pt(b - h, y(b) - slope(b) * h)} {pt(b, y(b))}"
     return d
@@ -215,7 +257,8 @@ def scene(spec: dict) -> Drawing:
             for k, (lo, hi) in w["rows"].items()
         )
         items.append(
-            f'<path d="{d}" fill="none" stroke="@{ink}" stroke-width="{n(w["t"] * s)}" clip-path="url(#water)"/>'
+            f'<path d="{d}" fill="none" stroke="@{ink}" stroke-width="{n(w["t"] * s)}" '
+            f'clip-path="url(#water)"/>'
         )
         for poly in spec.get("occluders", []):
             items.append(polygon([((x - fx0) * s, (y - fy0) * s) for x, y in poly], paper))
@@ -229,17 +272,25 @@ def scene(spec: dict) -> Drawing:
         items += _light(light, s, fx0, fy0, night)
     sides = spec.get("sides", "tblr") if b else ""
     if sides == "tblr":
-        items.append(f'<rect x="{n(b / 2)}" y="{n(b / 2)}" width="{n(fw - b)}" height="{n(fh - b)}" '
-                     f'fill="none" stroke="@black" stroke-width="{n(b)}"/>')
+        items.append(
+            f'<rect x="{n(b / 2)}" y="{n(b / 2)}" width="{n(fw - b)}" height="{n(fh - b)}" '
+            f'fill="none" stroke="@black" stroke-width="{n(b)}"/>'
+        )
     elif sides:
-        edges = {"t": f"M0 {n(b / 2)}H{n(fw)}", "b": f"M0 {n(fh - b / 2)}H{n(fw)}",
-                 "l": f"M{n(b / 2)} 0V{n(fh)}", "r": f"M{n(fw - b / 2)} 0V{n(fh)}"}
+        edges = {
+            "t": f"M0 {n(b / 2)}H{n(fw)}",
+            "b": f"M0 {n(fh - b / 2)}H{n(fw)}",
+            "l": f"M{n(b / 2)} 0V{n(fh)}",
+            "r": f"M{n(fw - b / 2)} 0V{n(fh)}",
+        }
         items.append(stroke("".join(edges[e] for e in sides), "black", b))
     W, H = spec["size"]
     crop = (fx0 / W, fy0 / H, fx1 / W, fy1 / H)
     notes = "De genegeerde vlakjes zijn stofjes op de scan." if spec.get("specks") else None
     category = "light-configuration" if night else "day-mark"
-    return Drawing(size, items, category=category, crop=crop, ignore=spec.get("specks", []), notes=notes)
+    return Drawing(
+        size, items, category=category, crop=crop, ignore=spec.get("specks", []), notes=notes
+    )
 
 
 def _light(b: dict, s: float, fx: float, fy: float, night: bool) -> list[str]:
@@ -254,18 +305,30 @@ def _light(b: dict, s: float, fx: float, fy: float, night: bool) -> list[str]:
     shape = b["shape"]
     if shape == "flicker":
         r = (w + h) / 4
-        d = "".join(_blade_path(cx, cy, r * 0.2, r, b["start"] + turn) for turn in (0, 90, 180, 270))
+        d = "".join(
+            _blade_path(cx, cy, r * 0.2, r, b["start"] + turn) for turn in (0, 90, 180, 270)
+        )
         return [path(d, fill)]
     if shape == "circle":
         items = [circle(cx, cy, (w + h) / 4, fill)]
     elif shape == "square":
         items = [rect(cx - w / 2, cy - h / 2, w, h, fill)]
     elif shape == "diamond":
-        items = [polygon([(cx, cy - h / 2), (cx + w / 2, cy), (cx, cy + h / 2), (cx - w / 2, cy)], fill)]
+        items = [
+            polygon([(cx, cy - h / 2), (cx + w / 2, cy), (cx, cy + h / 2), (cx - w / 2, cy)], fill)
+        ]
     elif shape == "up":
-        items = [polygon([(cx, cy - h * 2 / 3), (cx + w / 2, cy + h / 3), (cx - w / 2, cy + h / 3)], fill)]
+        items = [
+            polygon(
+                [(cx, cy - h * 2 / 3), (cx + w / 2, cy + h / 3), (cx - w / 2, cy + h / 3)], fill
+            )
+        ]
     else:
-        items = [polygon([(cx, cy + h * 2 / 3), (cx + w / 2, cy - h / 3), (cx - w / 2, cy - h / 3)], fill)]
+        items = [
+            polygon(
+                [(cx, cy + h * 2 / 3), (cx + w / 2, cy - h / 3), (cx - w / 2, cy - h / 3)], fill
+            )
+        ]
     if "hole" in b:
         hx, hy, r = b["hole"]
         items.append(circle((hx - fx) * s, (hy - fy) * s, max(r * s, 1.5), "black"))
@@ -274,6 +337,7 @@ def _light(b: dict, s: float, fx: float, fy: float, night: bool) -> list[str]:
 
 def _blade_path(x, y, near, far, start, width=42) -> str:
     """One blade of a flickering light: a sector of a ring."""
+
     def point(radius, degrees):
         a = math.radians(degrees)
         return f"{n(x + radius * math.cos(a))} {n(y + radius * math.sin(a))}"
@@ -314,6 +378,7 @@ def bell(x: float, y: float) -> list[str]:
 
 def ringing_bell(cx: float, y: float) -> list[str]:
     """A small bell with rays on both sides, the knob at the top in (cx, y)."""
+
     def p(dx, dy):
         return f"{n(cx + dx)} {n(y + dy)}"
 
@@ -376,7 +441,12 @@ def _sound_signals() -> dict[str, Drawing]:
         [
             *(rect(27 * i, 0, 17, 20, "black") for i in range(8)),
             *dashes(217, 4.5, 5),
-            *letters("(reeks)", centers("51-58 66-77 81-100 105-123 129-145 149-166 172-179", 10), 59.5, 28),
+            *letters(
+                "(reeks)",
+                centers("51-58 66-77 81-100 105-123 129-145 149-166 172-179", 10),
+                59.5,
+                28,
+            ),
         ],
         text="(reeks)",
     )

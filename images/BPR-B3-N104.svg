@@ -30,13 +30,13 @@
       <path d="M-59 12V-118H59V12M-59 -48.5H59"/>
       <path d="M-46.5 -107H46.5V-60.5H-46.5Z"/>
       <path d="M-112.5 23 -103 93M112.5 23 103 93"/>
-      <path d="M0 -290.5V93"/>
-      <path d="M-94 -278.5H96"/>
+      <path d="M0 -294V93"/>
+      <path d="M-94 -282H96"/>
     </g>
-    <rect x="-94" y="-278.5" width="71.5" height="40.5" fill="#bb1e10" stroke="#000000" stroke-width="1.5"/>
-    <rect x="24.5" y="-278.5" width="71.5" height="21" fill="#bb1e10"/>
-    <rect x="24.5" y="-278.5" width="71.5" height="40.5" fill="none" stroke="#000000" stroke-width="1.5"/>
-    <path d="M24.5 -257.5H96" stroke="#000000" stroke-width="1.5"/>
+    <rect x="-94" y="-282" width="71.5" height="40.5" fill="#bb1e10" stroke="#000000" stroke-width="1.5"/>
+    <rect x="24.5" y="-282" width="71.5" height="21" fill="#bb1e10"/>
+    <rect x="24.5" y="-282" width="71.5" height="40.5" fill="none" stroke="#000000" stroke-width="1.5"/>
+    <path d="M24.5 -261H96" stroke="#000000" stroke-width="1.5"/>
   </g>
   <rect x="1.5" y="1.5" width="637" height="483" fill="none" stroke="#000000" stroke-width="3"/>
 </svg>

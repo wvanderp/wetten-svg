@@ -53,8 +53,9 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "method": "seeded",
+    "fidelity_waiver": "One line of the trousers is broken in the print. It is drawn as a full line.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.983,

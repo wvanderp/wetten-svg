@@ -32,10 +32,10 @@
       "height": 496
     },
     "crop": {
-      "x": 12,
-      "y": 20,
-      "width": 608,
-      "height": 462
+      "x": 17,
+      "y": 25,
+      "width": 598,
+      "height": 452
     }
   },
   "semantics": {
@@ -58,7 +58,17 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "The scene is turned by up to a degree in the scan, and the meshes of the net are uneven and partly run together. Drawn level, with a regular net, the lines differ by a few units at most.",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.957,
+        "chamfer": 0.998,
+        "hausdorff95": 0.997
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-23"
+    }
   },
   "relations": {
     "composite_parent": null,

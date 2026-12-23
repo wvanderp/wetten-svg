@@ -32,10 +32,10 @@
       "height": 474
     },
     "crop": {
-      "x": 6,
-      "y": 6,
-      "width": 606,
-      "height": 464
+      "x": 8,
+      "y": 8,
+      "width": 602,
+      "height": 460
     },
     "ignore": [
       {
@@ -75,11 +75,12 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "hand",
+    "fidelity_waiver": "A piece is missing from the green light in the print, and the thin lines are uneven. The light is drawn whole and the lines straight.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.96,
+        "blurred_ssim": 0.95,
         "chamfer": 0.999,
-        "hausdorff95": 0.998
+        "hausdorff95": 0.997
       },
       "tool_version": "0.1.0",
       "date": "2026-12-23"

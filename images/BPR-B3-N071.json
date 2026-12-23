@@ -32,10 +32,10 @@
       "height": 475
     },
     "crop": {
-      "x": 4,
-      "y": 7,
-      "width": 611,
-      "height": 464
+      "x": 7,
+      "y": 10,
+      "width": 605,
+      "height": 458
     }
   },
   "semantics": {
@@ -58,7 +58,17 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "The boat is slightly tilted in the scan. It is drawn level and symmetrical, so its ends differ by a few units.",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.979,
+        "chamfer": 0.998,
+        "hausdorff95": 0.997
+      },
+      "tool_version": "0.1.0",
+      "date": "2026-12-23"
+    }
   },
   "relations": {
     "composite_parent": null,

@@ -57,9 +57,9 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.879,
-        "chamfer": 0.992,
-        "hausdorff95": 0.966
+        "blurred_ssim": 0.846,
+        "chamfer": 0.99,
+        "hausdorff95": 0.967
       },
       "tool_version": "0.1.0",
       "date": "2026-12-23"

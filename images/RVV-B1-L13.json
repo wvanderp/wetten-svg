@@ -32,10 +32,10 @@
       "height": 254
     },
     "crop": {
-      "x": 1,
-      "y": 2,
-      "width": 187,
-      "height": 252
+      "x": 2,
+      "y": 3,
+      "width": 186,
+      "height": 249
     }
   },
   "semantics": {
@@ -71,16 +71,16 @@
     "authors": [],
     "review_status": "needs-review",
     "fidelity_waiver": "The raster is small and full of JPEG noise: gray smears and specks on the white panel, and colored fringes on the letters. A clean, regular drawing scores about 0.90; a higher score would mean copying the noise.",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.905,
-        "chamfer": 0.995,
+        "blurred_ssim": 0.906,
+        "chamfer": 0.996,
         "hausdorff95": 0.977
       },
       "tool_version": "0.1.0",
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     }
   },
   "relations": {

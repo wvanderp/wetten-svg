@@ -19,6 +19,6 @@
   <path d="M254 205V212H223.5C218 212 218 205 223.5 205z" fill="#ffffff"/>
   <path d="M224.5 276C224.5 256 240.5 240 260.5 240 280.5 240 296.5 256 296.5 276 296.5 296 280.5 312 260.5 312 240.5 312 224.5 296 224.5 276zM260.5 303.5C275.5 303.5 287.5 291 287.5 276 287.5 261 275.5 248.5 260.5 248.5 245.5 248.5 233 261 233 276 233 291 245.5 303.5 260.5 303.5z" fill="#ffffff"/>
   <polygon points="213.5,278.5 245.5,211 237.5,207 205.5,275" fill="#ffffff"/>
-  <path d="M65 335L335 65" fill="none" stroke="#ffffff" stroke-width="54"/>
-  <path d="M71 329L329 71" fill="none" stroke="#bb1e10" stroke-width="33.5"/>
+  <path d="M63.5 333L333 63.5" fill="none" stroke="#ffffff" stroke-width="54"/>
+  <path d="M68.5 328L328 68.5" fill="none" stroke="#bb1e10" stroke-width="34.5"/>
 </svg>

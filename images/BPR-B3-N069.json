@@ -32,10 +32,10 @@
       "height": 379
     },
     "crop": {
-      "x": 0,
-      "y": 0,
-      "width": 498,
-      "height": 377
+      "x": 12,
+      "y": 10,
+      "width": 478,
+      "height": 360
     }
   },
   "semantics": {
@@ -59,9 +59,10 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
+    "fidelity_waiver": "The thin lines and the waves are drawn by hand and unevenly printed; they are drawn straight and level here. The yellow diamond (named in the law) is printed so warm that it reads as orange.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.844,
+        "blurred_ssim": 0.897,
         "chamfer": 0.998,
         "hausdorff95": 0.996
       },

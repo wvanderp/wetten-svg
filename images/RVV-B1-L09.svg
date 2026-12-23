@@ -3,6 +3,7 @@
   <desc>Vooraanduiding doodlopende weg.</desc>
   <rect x="0" y="0" width="400" height="600" fill="#005a8c"/>
   <rect x="12.5" y="12.5" width="375" height="575" rx="26" fill="none" stroke="#ffffff" stroke-width="10"/>
-  <path d="M120.5 80C118 80 115 82.5 111.5 86.5L43 179C37 189 45.5 194 56.5 190L101.5 180.5V521H140V365H313V328.5H140V180.5L185 190C195.5 194 204.5 189 198 179L129.5 86.5C126.5 82.5 123.5 80 120.5 80z" fill="#ffffff"/>
+  <path d="M101.5 521V176.5L55.5 187Q42.5 189 51 173L112 86Q120.5 73 129 86L190 173Q198.5 189 185.5 187L139.5 176.5V521z" fill="#ffffff"/>
+  <rect x="139.5" y="328.5" width="141" height="36.5" fill="#ffffff"/>
   <rect x="280.5" y="276" width="72" height="144" fill="#bb1e10"/>
 </svg>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="224" viewBox="0 0 1400 224">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="218" viewBox="0 0 1400 218">
   <title>L19: Dichtstbijzijnde uitgang of twee dichtstbijzijnde uitgangen in de op het bord aangegeven richting en afstand</title>
   <desc>Dichtstbijzijnde uitgang of twee dichtstbijzijnde uitgangen in de op het bord aangegeven richting en afstand. Tekst: 50 m, 50 m.</desc>
     <rect x="0" y="0" width="602" height="218" fill="#000000"/>
@@ -14,19 +14,19 @@
     <polygon points="152,145 230.5,106 230.5,126.5 345,126.5 345,163.5 230.5,163.5 230.5,184" fill="#ffffff"/>
     <circle cx="450" cy="31" r="22.5" fill="#ffffff"/>
     <polygon points="382.5,82 425.5,82 437.5,52 524,52 547,76.5 547,97 532,97 505,68 525,97 525,142 569.5,142 569.5,154.5 562.5,164 503,164 495,156 495,127.5 487.5,127.5 472.5,156 450,186.5 450,194 428,194 420.5,185 420.5,171.5 450,134 465,112 465,97 452.5,82 442.5,97 382.5,97" fill="#ffffff"/>
-  <g transform="translate(798 6)">
+  <g transform="translate(798 0)">
     <rect x="0" y="0" width="602" height="218" fill="#000000"/>
     <rect x="15" y="15" width="572" height="188" fill="#008351"/>
-    <rect x="481" y="25.5" width="82" height="165" fill="#ffffff"/>
-    <g transform="translate(230 74.5) scale(4.2 4.071)" fill="none" stroke="#ffffff" stroke-width="3.9">
-      <path d="M8.5-13H2.5V-8H5a3.5 3.5 0 0 1 0 7H1"/>
+    <rect x="481" y="29.5" width="82.5" height="164.5" fill="#ffffff"/>
+    <g transform="translate(230 79) scale(4.2 3.95)" fill="none" stroke="#ffffff" stroke-width="3.9">
+      <path d="M8-13H1.5V-8H4a3.5 3.5 0 0 1 0 7H0"/>
       <path d="M12.5-7a4.5 6 0 1 0 9 0a4.5 6 0 1 0-9 0z"/>
     </g>
-    <g transform="translate(358 74.5) scale(4.25 4.071)" fill="none" stroke="#ffffff" stroke-width="3.9">
+    <g transform="translate(358 79) scale(4.25 3.95)" fill="none" stroke="#ffffff" stroke-width="3.9">
       <path d="M1 0V-10M1-6a3 3 0 0 1 6 0V0M7-6a3 3 0 0 1 6 0V0"/>
     </g>
-    <polygon points="426.5,146 354.5,106.5 354.5,130.5 241,130.5 241,161.5 354.5,161.5 354.5,185.5" fill="#ffffff"/>
-    <circle cx="143" cy="34" r="22" fill="#ffffff"/>
-    <polygon points="209.5,84.5 167,84.5 155,55 69.5,55 46.5,79.5 46.5,99.5 61.5,99.5 88,71 68.5,99.5 68.5,144 24.5,144 24.5,156.5 31,166 90.5,166 98,158 98,129.5 105.5,129.5 120.5,158 143,188.5 143,195.5 164.5,195.5 172,186.5 172,173 143,136.5 127.5,114.5 127.5,99.5 140,84.5 150,99.5 209.5,99.5" fill="#ffffff"/>
+    <polygon points="426.5,148.5 354.5,110 354.5,133.5 241,133.5 241,163.5 354.5,163.5 354.5,186.5" fill="#ffffff"/>
+    <circle cx="143" cy="39.5" r="22" fill="#ffffff"/>
+    <polygon points="203,88.5 167,88.5 155,60 66,60 38,88 38,103.5 61,103.5 89,76.5 69,103.5 69,149 22,149 22,158 29,165 91,165 98,158 98,133.5 107,133.5 122,163 148,193 148,200.5 166,200.5 173,191 173,177.5 144,139.5 127.5,116.5 127.5,103 140,88.5 150,103.5 203,103.5" fill="#ffffff"/>
   </g>
 </svg>
