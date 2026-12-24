@@ -3,5 +3,5 @@
   <desc>Verplichting bijzonder op te letten.</desc>
   <rect x="0" y="0" width="100" height="100" fill="#bb1e10"/>
   <rect x="10.5" y="10.5" width="79" height="79" fill="#ffffff"/>
-  <rect x="41.5" y="19.5" width="17" height="61" fill="#000000" rx="8.5"/>
+  <rect x="41.5" y="20" width="17" height="60" fill="#000000" rx="8.5"/>
 </svg>

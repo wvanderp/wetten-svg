@@ -20,7 +20,7 @@
     <use xlink:href="#wave" y="480"/>
     <use xlink:href="#wave" y="494"/>
   </g>
-  <g fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round">
+  <g fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round">
     <path d="M133.5 441.5 121.5 401 156.5 356C270 346.5 399.5 345.5 516 377L498.5 441.5M121.5 401C240.5 414 359.5 405 516 377"/>
     <path d="M173.5 405.5V341.5L219 287.5H276V352L230.5 406.5Z" fill="#000000" stroke="none"/>
     <path d="M173.5 405.5V341.5L219 287.5H276V352L230.5 406.5V341.5H173.5M230.5 341.5 276 287.5"/>
@@ -29,5 +29,5 @@
   <!-- The lights; those with a dot are hidden from the viewer -->
   <circle cx="224" cy="245.5" r="26.5" fill="#ffdd00"/>
   <path d="M224 245.5L224 219A26.5 26.5 0 0 1 242.5 227ZM224 245.5L250.5 245.5A26.5 26.5 0 0 1 242.5 264ZM224 245.5L224 272A26.5 26.5 0 0 1 205.5 264ZM224 245.5L197.5 245.5A26.5 26.5 0 0 1 205.5 227Z" fill="#000000"/>
-  <circle cx="224" cy="245.5" r="26.5" fill="none" stroke="#ffdd00" stroke-width="1.5"/>
+  <circle cx="224" cy="245.5" r="26.5" fill="none" stroke="#ffdd00" stroke-width="2"/>
 </svg>

@@ -2,10 +2,10 @@
   <title>E.21: Snel varen voor kleine motorschepen toegestaan</title>
   <desc>Snel varen voor kleine motorschepen toegestaan.</desc>
   <rect x="0" y="0" width="100" height="100" fill="#005a8c"/>
-  <rect x="1.5" y="1.5" width="97" height="97" fill="#ffffff"/>
-  <rect x="3.5" y="3.5" width="93" height="93" fill="#005a8c"/>
+  <rect x="1" y="1" width="98" height="98" fill="#ffffff"/>
+  <rect x="3" y="3" width="94" height="94" fill="#005a8c"/>
   <circle cx="51" cy="32" r="3.5" fill="#ffffff"/>
-  <path d="M10 60.5L36.5 50L45.5 35.5L57 38L62.5 35L68 39L93 32C92 43 83 51.5 64 56.5C55.5 50 46.5 49.5 41 53.5L22 66.5C16 69 13 67.5 10 60.5zM46.5 45L54.5 39.5L50 39z" fill="#ffffff" fill-rule="evenodd"/>
+  <path d="M10 60L36.5 50L45.5 35.5L57 38L62.5 35L68 40L93 33C92 43.5 83 51.5 64 57C55.5 50 46.5 49.5 41 53.5L22 65C16 68 13 67 10 60zM46.5 45L54.5 40L50 39z" fill="#ffffff" fill-rule="evenodd"/>
   <polygon points="6.5,56 12.5,53 14,55.5 7.5,58" fill="#ffffff"/>
-  <path d="M7 68.5C20.5 74 31.5 60.5 45.5 56.5C54.5 53.5 58 58 63.5 62C72.5 57 79.5 65 92 63.5" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+  <path d="M7 69C20.5 75.5 31.5 60.5 45.5 56.5C54.5 54 58 58.5 63.5 62.5C72.5 57.5 79.5 65.5 92 64" fill="none" stroke="#ffffff" stroke-width="2.5"/>
 </svg>

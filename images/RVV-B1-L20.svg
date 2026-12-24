@@ -2,7 +2,7 @@
   <title>L20: Uitwijkplaats rechts van de weg</title>
   <desc>Uitwijkplaats rechts van de weg.</desc>
   <rect x="0" y="0" width="400" height="400" rx="12" fill="#005a8c"/>
-  <rect x="15" y="15" width="370" height="370" rx="13" fill="none" stroke="#ffffff" stroke-width="10"/>
+  <rect x="15" y="15" width="370" height="370" rx="13" fill="none" stroke="#ffffff" stroke-width="9.5"/>
   <path d="M163.5 43V203" fill="#ffffff" stroke="#ffffff" stroke-width="26.5"/>
   <polygon points="115.5,189.5 163.5,259 211.5,189.5 163.5,200" fill="#ffffff" stroke="#ffffff" stroke-width="10.5" stroke-linejoin="round"/>
   <path d="M242.5 101.5V128C253.5 128 262.5 137 262.5 148V240C262.5 248.5 257 255.5 250 258.5L178 288C162 295.5 150.5 312 150.5 331V357.5H177V331C177 322.5 182 315.5 189 312.5L260.5 283C276.5 276 288.5 260.5 289 241.5V148C289 122.5 268 101.5 242.5 101.5z" fill="#ffffff"/>

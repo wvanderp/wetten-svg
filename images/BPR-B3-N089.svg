@@ -2,12 +2,12 @@
   <title>48: Artikel 3.21 Bijkomende tekens van stilliggende duwstellen die bepaalde gevaarlijke stoffen vervoeren.</title>
   <desc>Artikel 3.21 Bijkomende tekens van stilliggende duwstellen die bepaalde gevaarlijke stoffen vervoeren.</desc>
   <defs>
-    <path id="wave" d="M-49.5 -3C-36 -3 -26.5 3 -13 3C0.5 3 10.5 -3 23.5 -3C37 -3 47 3 60 3C73.5 3 83.5 -3 97 -3C110 -3 120 3 133.5 3C146.5 3 156.5 -3 170 -3C183 -3 193 3 206.5 3C220 3 230 -3 243 -3C256.5 -3 266.5 3 279.5 3C293 3 303 -3 316 -3C329.5 -3 339.5 3 353 3C366 3 376 -3 389.5 -3C402.5 -3 412.5 3 426 3C439.5 3 449 -3 462.5 -3C476 -3 486 3 499 3C512.5 3 522.5 -3 535.5 -3C549 -3 559 3 572.5 3C585.5 3 595.5 -3 609 -3C622 -3 632 3 645.5 3"/>
+    <path id="wave" d="M-47.5 -3C-34 -3 -24.5 3 -11 3C2.5 3 12.5 -3 25.5 -3C39 -3 49 3 62 3C75.5 3 85.5 -3 99 -3C112 -3 122 3 135.5 3C148.5 3 158.5 -3 172 -3C185 -3 195 3 208.5 3C222 3 232 -3 245 -3C258.5 -3 268.5 3 281.5 3C295 3 305 -3 318 -3C331.5 -3 341.5 3 355 3C368 3 378 -3 391.5 -3C404.5 -3 414.5 3 428 3C441.5 3 451 -3 464.5 -3C478 -3 488 3 501 3C514.5 3 524.5 -3 537.5 -3C551 -3 561 3 574.5 3C587.5 3 597.5 -3 611 -3C624 -3 634 3 647.5 3"/>
     <clipPath id="water"><rect x="3" y="3" width="634" height="480"/></clipPath>
   </defs>
   <rect width="640" height="486" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
-  <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
+  <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="300"/>
     <use xlink:href="#wave" y="313.5"/>
     <use xlink:href="#wave" y="327.5"/>
@@ -18,7 +18,7 @@
     <use xlink:href="#wave" y="396"/>
     <use xlink:href="#wave" y="410"/>
     <use xlink:href="#wave" y="423.5"/>
-    <use xlink:href="#wave" y="437.5"/>
+    <use xlink:href="#wave" y="437"/>
     <use xlink:href="#wave" y="451"/>
     <use xlink:href="#wave" y="465"/>
     <use xlink:href="#wave" y="478.5"/>
@@ -26,7 +26,7 @@
   <path d="M172.5 451.5H453L486.5 423.5 559.5 285H247.5L172.5 423.5Z" fill="#ffffff"/>
   <path d="M134.5 290.5H247V438.5H71.5V410.5Z" fill="#ffffff"/>
   <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
-    <path d="M172.5 451.5H453L486.5 423.5H172.5ZM486.5 423.5 559.5 285H247.5L172.5 423.5M213.5 349H524.5M402.5 285 328 423.5V451.5"/>
+    <path d="M172.5 451.5H453L486.5 423.5H172.5ZM486.5 423.5 559.5 285H247.5L172.5 423.5M213.5 349.5H524.5M402.5 285 328 423.5V451.5"/>
     <path d="M149.5 290.5H134.5L71.5 410.5V438.5H174M71.5 410.5H180M233.5 290.5H246"/>
     <path d="M150.5 241 183 178.5H246.5L232.5 245.5 230 306 198 368.5V378.5H150.5Z" fill="#ffffff" stroke="none"/>
     <path d="M150.5 241 183 178.5H246.5L214 241ZM150.5 241V378.5H198V310.5H150.5M214 241 197.5 310.5 232.5 245.5M246.5 178.5 232.5 245.5V312"/>
@@ -45,6 +45,6 @@
     <path d="M203 209V94.5H253V104.5"/>
   </g>
   <!-- The day marks -->
-  <polygon points="222.5,105 283.5,105 253,167" fill="#005a8c"/>
+  <polygon points="222.5,105 283.5,105 253,167" fill="#005a8c" stroke="#000000" stroke-width="2"/>
   <rect x="1.5" y="1.5" width="637" height="483" fill="none" stroke="#000000" stroke-width="3"/>
 </svg>

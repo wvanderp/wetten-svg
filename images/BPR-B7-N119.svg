@@ -2,13 +2,13 @@
   <title>Ligplaats nemen toegestaan op het gedeelte tussen de borden</title>
   <desc>Ligplaats nemen toegestaan op het gedeelte tussen de borden. Tekst: P P.</desc>
   <rect x="0" y="0" width="100" height="100" fill="#005a8c"/>
-  <rect x="1.5" y="1.5" width="97" height="97" fill="#ffffff"/>
+  <rect x="1" y="1" width="98" height="98" fill="#ffffff"/>
   <rect x="3" y="3" width="94" height="94" fill="#005a8c"/>
-  <path d="M27.5 82V22H57a17 17 0 0 1 0 34H27.5" fill="none" stroke="#ffffff" stroke-width="12"/>
+  <path d="M27.5 82V22H57a17 17 0 0 1 0 34H27.5" fill="none" stroke="#ffffff" stroke-width="12.5"/>
   <rect x="280" y="0" width="100" height="100" fill="#005a8c"/>
   <rect x="281.5" y="1.5" width="97" height="97" fill="#ffffff"/>
   <rect x="283" y="3" width="94" height="94" fill="#005a8c"/>
-  <path d="M307.5 81.5V21.5H337a17 17 0 0 1 0 34H307.5" fill="none" stroke="#ffffff" stroke-width="12"/>
-  <polygon points="100.5,1 140,1 184.5,50 140,99 100.5,99" fill="#ffffff" stroke="#000000" stroke-width="1"/>
-  <polygon points="279.5,1 243.5,1 199,50 243.5,99 279.5,99" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <path d="M307.5 81.5V21.5H337a17 17 0 0 1 0 34H307.5" fill="none" stroke="#ffffff" stroke-width="12.5"/>
+  <polygon points="102,1 135,1 183.5,50 135,99 102,99" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <polygon points="278,1 245,1 196.5,50 245,99 278,99" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
 </svg>

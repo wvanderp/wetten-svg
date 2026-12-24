@@ -8,26 +8,26 @@
   <rect width="640" height="488" fill="#000000"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
   <g fill="none" stroke="#ffffff" stroke-width="6" clip-path="url(#water)">
-    <use xlink:href="#wave" y="296"/>
-    <use xlink:href="#wave" y="310"/>
-    <use xlink:href="#wave" y="324"/>
-    <use xlink:href="#wave" y="338"/>
-    <use xlink:href="#wave" y="352.5"/>
-    <use xlink:href="#wave" y="366.5"/>
-    <use xlink:href="#wave" y="380.5"/>
-    <use xlink:href="#wave" y="394.5"/>
-    <use xlink:href="#wave" y="408.5"/>
-    <use xlink:href="#wave" y="422.5"/>
-    <use xlink:href="#wave" y="436.5"/>
-    <use xlink:href="#wave" y="450.5"/>
-    <use xlink:href="#wave" y="464.5"/>
-    <use xlink:href="#wave" y="478.5"/>
-    <use xlink:href="#wave" y="492.5"/>
+    <use xlink:href="#wave" y="294.5"/>
+    <use xlink:href="#wave" y="308.5"/>
+    <use xlink:href="#wave" y="322.5"/>
+    <use xlink:href="#wave" y="336.5"/>
+    <use xlink:href="#wave" y="351"/>
+    <use xlink:href="#wave" y="365"/>
+    <use xlink:href="#wave" y="379"/>
+    <use xlink:href="#wave" y="393"/>
+    <use xlink:href="#wave" y="407"/>
+    <use xlink:href="#wave" y="421"/>
+    <use xlink:href="#wave" y="435"/>
+    <use xlink:href="#wave" y="449"/>
+    <use xlink:href="#wave" y="463"/>
+    <use xlink:href="#wave" y="477"/>
+    <use xlink:href="#wave" y="491"/>
   </g>
-  <path d="M174 444.5H460L494 415.5 568.5 272.5H250L174 415.5Z" fill="#000000"/>
+  <path d="M174 444H460L494 415.5 568.5 272.5H250L174 415.5Z" fill="#000000"/>
   <path d="M134.5 279H249.5V431.5H70V402.5Z" fill="#000000"/>
   <g fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round">
-    <path d="M174 444.5H460L494 415.5H174ZM494 415.5 568.5 272.5H250L174 415.5M215.5 339H533M408 272.5 332.5 415.5V444.5"/>
+    <path d="M174 444H460L494 415.5H174ZM494 415.5 568.5 272.5H250L174 415.5M215.5 339H533M408 272.5 332.5 415.5V444"/>
     <path d="M150 279H134.5L70 402.5V431.5H175M70 402.5H181M235.5 279H248.5"/>
     <path d="M151.5 227.5 184 163.5H249L234.5 232.5 232 295 199.5 359.5V369.5H151.5Z" fill="#000000" stroke="none"/>
     <path d="M151.5 227.5 184 163.5H249L215.5 227.5ZM151.5 227.5V369.5H199.5V299.5H151.5M215.5 227.5 199 299.5 234.5 232.5M249 163.5 234.5 232.5V301"/>

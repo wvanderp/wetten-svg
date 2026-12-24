@@ -2,7 +2,7 @@
   <title>E.20: Zeilplanken toegestaan</title>
   <desc>Zeilplanken toegestaan.</desc>
   <rect x="0" y="0" width="100" height="100" fill="#005a8c"/>
-  <rect x="1.5" y="1.5" width="97" height="97" fill="#ffffff"/>
+  <rect x="1" y="1" width="98" height="98" fill="#ffffff"/>
   <rect x="3" y="3" width="94" height="94" fill="#005a8c"/>
   <path d="M57 16C67.5 25 76.5 44 77 60L46 77L48 54z" fill="#ffffff"/>
   <circle cx="22.5" cy="44.5" r="4" fill="#ffffff"/>

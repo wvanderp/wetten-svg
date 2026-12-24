@@ -17,13 +17,13 @@
   <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
     <use xlink:href="#wave" y="439.5"/>
     <use xlink:href="#wave" y="453.5"/>
-    <use xlink:href="#wave" y="467"/>
+    <use xlink:href="#wave" y="467.5"/>
     <use xlink:href="#wave" y="481"/>
   </g>
-  <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+  <g fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round">
     <path d="M142.5 435 131 395 164.5 350C275.5 341 401 340 514.5 371L497.5 435M131 395C246.5 407.5 362.5 398.5 514.5 371"/>
-    <path d="M181.5 398V336.5L226.5 284.5H282.5V346.5L238 399Z" fill="#ffffff" stroke="none"/>
-    <path d="M181.5 398V336.5L226.5 284.5H282.5V346.5L238 399V336.5H181.5M238 336.5 282.5 284.5"/>
+    <path d="M181.5 398V336.5L226.5 284.5H283V346.5L238 399Z" fill="#ffffff" stroke="none"/>
+    <path d="M181.5 398V336.5L226.5 284.5H283V346.5L238 399V336.5H181.5M238 336.5 283 284.5"/>
     <path d="M514.5 370.5L528.5 382.5L546.5 401.5L564.5 419.5L582.5 436.5L598.5 452.5L617.5 471.5"/>
     <circle cx="528.5" cy="382.5" r="6" fill="#ffffff"/>
     <circle cx="546.5" cy="401.5" r="6" fill="#ffffff"/>

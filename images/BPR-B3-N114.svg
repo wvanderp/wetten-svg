@@ -7,14 +7,14 @@
   </defs>
   <rect width="640" height="491" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
-  <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
+  <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="386.5"/>
     <use xlink:href="#wave" y="400.5"/>
     <use xlink:href="#wave" y="414"/>
     <use xlink:href="#wave" y="427.5"/>
   </g>
   <path d="M140 440 127.5 396.5 162.5 351.5C276.5 342 405.5 341.5 522.5 373L504 440Z" fill="#ffffff"/>
-  <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
+  <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="441.5"/>
     <use xlink:href="#wave" y="455"/>
     <use xlink:href="#wave" y="469"/>

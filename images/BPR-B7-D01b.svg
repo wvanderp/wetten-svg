@@ -2,8 +2,8 @@
   <title>D.1b: doorvaart uit de tegengestelde richting verboden ((artikelen 6.25, lid 2, 6.26, lid 4, 6.27, lid 3)</title>
   <desc>doorvaart uit de tegengestelde richting verboden. Tekst: of.</desc>
   <g transform="translate(2 19) scale(1.24)">
-    <polygon points="24,1 48,25 24,49 0,25" fill="#fad201" stroke="#000000" stroke-width="1"/>
-    <polygon points="75.5,1 99.5,25 75.5,49 51.5,25" fill="#fad201" stroke="#000000" stroke-width="1"/>
+    <polygon points="24,1 48,25 24,49 0,25" fill="#fad201" stroke="#000000" stroke-width="1.5"/>
+    <polygon points="75.5,1 99.5,25 75.5,49 51.5,25" fill="#fad201" stroke="#000000" stroke-width="1.5"/>
   </g>
   <g transform="translate(159 20) scale(1)">
     <circle cx="34" cy="25" r="12" fill="#ffdd00"/>

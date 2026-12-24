@@ -2,7 +2,7 @@
   <title>L3: Bushalte / tramhalte</title>
   <desc>Bushalte / tramhalte.</desc>
   <rect x="0" y="0" width="400" height="400" rx="12" fill="#005a8c"/>
-  <rect x="15" y="15" width="370" height="370" rx="13" fill="none" stroke="#ffffff" stroke-width="10"/>
+  <rect x="15" y="15" width="370" height="370" rx="13" fill="none" stroke="#ffffff" stroke-width="9.5"/>
   <rect x="61" y="61" width="278" height="278" fill="#ffffff"/>
   <g transform="translate(31.5 -26.5) scale(0.836)">
     <path d="M152 123.5L195 150.5L152 178L109 150.5Z" fill="none" stroke="#000000" stroke-width="6"/>

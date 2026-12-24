@@ -59,15 +59,20 @@
     "review_status": "needs-review",
     "updated": "2026-12-22",
     "method": "seeded",
-    "fidelity_waiver": "The printed sign is slightly turned and the ink has spread, so its edges are uneven. Drawn straight and sharp, they differ by about a unit.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.956,
-        "chamfer": 0.997,
-        "hausdorff95": 0.991
+        "blurred_ssim": 0.98,
+        "chamfer": 0.998,
+        "hausdorff95": 0.995
       },
+      "svg_sha256": "74e1c046c320ba70f20643d8b10e9406a773b00514625e1fc0028cd3a6682396",
       "tool_version": "0.1.0",
-      "date": "2026-12-22"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

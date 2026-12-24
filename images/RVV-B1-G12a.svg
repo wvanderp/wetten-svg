@@ -2,7 +2,7 @@
   <title>G12a: Fiets/bromfietspad</title>
   <desc>Fiets/bromfietspad.</desc>
   <circle cx="200" cy="200" r="200" fill="#005a8c"/>
-  <circle cx="200" cy="200" r="187.5" fill="none" stroke="#ffffff" stroke-width="9"/>
+  <circle cx="200" cy="200" r="187" fill="none" stroke="#ffffff" stroke-width="9.5"/>
   <circle cx="267.5" cy="146" r="38" fill="#ffffff"/>
   <circle cx="267.5" cy="146" r="25.5" fill="#005a8c"/>
   <circle cx="134.5" cy="146" r="38" fill="#ffffff"/>

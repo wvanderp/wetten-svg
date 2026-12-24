@@ -8,27 +8,27 @@
   <rect width="640" height="481" fill="#000000"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
   <g fill="none" stroke="#ffffff" stroke-width="6" clip-path="url(#water)">
-    <use xlink:href="#wave" y="281"/>
-    <use xlink:href="#wave" y="294.5"/>
-    <use xlink:href="#wave" y="308.5"/>
-    <use xlink:href="#wave" y="322"/>
-    <use xlink:href="#wave" y="336"/>
-    <use xlink:href="#wave" y="350"/>
-    <use xlink:href="#wave" y="363.5"/>
-    <use xlink:href="#wave" y="377.5"/>
-    <use xlink:href="#wave" y="391.5"/>
-    <use xlink:href="#wave" y="405"/>
-    <use xlink:href="#wave" y="419"/>
-    <use xlink:href="#wave" y="433"/>
-    <use xlink:href="#wave" y="446.5"/>
-    <use xlink:href="#wave" y="460.5"/>
+    <use xlink:href="#wave" y="280.5"/>
+    <use xlink:href="#wave" y="294"/>
+    <use xlink:href="#wave" y="308"/>
+    <use xlink:href="#wave" y="321.5"/>
+    <use xlink:href="#wave" y="335.5"/>
+    <use xlink:href="#wave" y="349.5"/>
+    <use xlink:href="#wave" y="363"/>
+    <use xlink:href="#wave" y="377"/>
+    <use xlink:href="#wave" y="391"/>
+    <use xlink:href="#wave" y="404.5"/>
+    <use xlink:href="#wave" y="418.5"/>
+    <use xlink:href="#wave" y="432.5"/>
+    <use xlink:href="#wave" y="446"/>
+    <use xlink:href="#wave" y="460"/>
   </g>
   <path d="M202 205H540L577.5 248 441 478H68.5L58 447.5Z" fill="#000000"/>
   <g fill="none" stroke="#ffffff" stroke-width="6" clip-path="url(#water)">
-    <use xlink:href="#wave" y="474.5"/>
+    <use xlink:href="#wave" y="473.5"/>
   </g>
   <g fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">
-    <path d="M67.5 475.5 58 447.5 202 205H540L577.5 248 443 474.5M155 284.5H512L577.5 248M491.5 284.5 529.5 327.5 463.5 365.5H106.5M443 365.5 481 409 411 447.5H58"/>
+    <path d="M67.5 475.5 58 447.5 202 205H540L577.5 248 443 474M155 284.5H512L577.5 248M491.5 284.5 529.5 327.5 463.5 365.5H106.5M443 365.5 481 409 411 447.5H58"/>
     <path d="M510.5 49.5H460V244M404 212H355V402M65 466H444M577 246Q605 259 640 271M530 326Q580 346 640 366M482 408Q560 440 640 462M173.5 249Q97 307.5 8.5 328.5M119 333.5Q87 365 20 385M77.5 411Q48 423 28.5 441"/>
   </g>
   <!-- The lights; those with a dot are hidden from the viewer -->

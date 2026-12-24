@@ -82,7 +82,7 @@
     <circle cx="130" cy="222" r="40.5" fill="none" stroke="#bb1e10" stroke-width="11"/>
     <circle cx="274" cy="222" r="40.5" fill="none" stroke="#bb1e10" stroke-width="11"/>
     <path d="M189.5 125.5H171Q166 125.5 164 131L130.5 222.5" fill="none" stroke="#bb1e10" stroke-width="11"/>
-    <circle cx="130.5" cy="222.5" r="5.5" fill="#bb1e10"/>
+    <circle cx="130.5" cy="222.5" r="6" fill="#bb1e10"/>
     <path d="M159 153H242M160 157L206 222H273.5L243.5 153L249.5 138" fill="none" stroke="#bb1e10" stroke-width="11" stroke-linejoin="round"/>
     <path d="M210 219L240 156" fill="none" stroke="#bb1e10" stroke-width="11"/>
     <path d="M226 131H264.5V140H226Q221 140 221 135.5T226 131z" fill="#bb1e10"/>

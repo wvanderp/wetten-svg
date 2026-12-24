@@ -70,12 +70,18 @@
     "method": "imported",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.978,
+        "blurred_ssim": 0.98,
         "chamfer": 0.999,
-        "hausdorff95": 0.997
+        "hausdorff95": 0.998
       },
+      "svg_sha256": "40924c18f914596078072921cd12a12512d2a2e2e1f51c50044ba01e7da5954d",
       "tool_version": "0.1.0",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

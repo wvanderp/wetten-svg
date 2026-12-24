@@ -2,7 +2,7 @@
   <title>G13: Onverplicht fietspad</title>
   <desc>Onverplicht fietspad. Tekst: fietspad.</desc>
   <rect x="0" y="0" width="600" height="200" fill="#005a8c"/>
-  <rect x="13" y="13" width="574.5" height="174.5" rx="12" fill="none" stroke="#ffffff" stroke-width="7.5"/>
+  <rect x="13" y="13" width="574.5" height="174.5" rx="12" fill="none" stroke="#ffffff" stroke-width="8.5"/>
   <path d="M54 141V96H47V83H54V80C54.5 67 59.5 63.5 69.5 63.5 72.5 63.5 75.5 64.5 79 65V75H72C67.5 75 67.5 78 67.5 81.5V83H79V96H67.5V141z" fill="#ffffff"/>
   <path d="M106 141H120.5V83H106zM113.5 78.5C117.5 78.5 121 75.5 121 71.5 121 68 117.5 64.5 113.5 64.5 109.5 64.5 106 68 106 71.5 106 75.5 109.5 78.5 113.5 78.5z" fill="#ffffff"/>
   <path d="M193.5 132C189 139 181 143 171 143 153 143 145.5 129.5 145.5 112.5 145.5 95.5 154 81 172 81 189 81.5 197 92.5 197 108.5V114H158.5C157.5 121.5 160 131.5 171 131.5 181.5 131.5 184 126 184 125.5zM184 105.5C184.5 97 180.5 90.5 171 90.5 163.5 90.5 158.5 97 158.5 105.5z" fill="#ffffff"/>

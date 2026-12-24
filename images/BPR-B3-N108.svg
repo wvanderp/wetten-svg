@@ -8,35 +8,35 @@
   <rect width="640" height="491" fill="#ffffff"/>
   <!-- The water behind the object, the object, and the water in front of it -->
   <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="227"/>
+    <use xlink:href="#wave" y="226.5"/>
     <use xlink:href="#wave" y="240.5"/>
-    <use xlink:href="#wave" y="254.5"/>
-    <use xlink:href="#wave" y="268.5"/>
-    <use xlink:href="#wave" y="282.5"/>
+    <use xlink:href="#wave" y="254"/>
+    <use xlink:href="#wave" y="268"/>
+    <use xlink:href="#wave" y="282"/>
     <use xlink:href="#wave" y="296"/>
-    <use xlink:href="#wave" y="310"/>
-    <use xlink:href="#wave" y="324"/>
-    <use xlink:href="#wave" y="338"/>
-    <use xlink:href="#wave" y="352"/>
-    <use xlink:href="#wave" y="365.5"/>
-    <use xlink:href="#wave" y="379.5"/>
-    <use xlink:href="#wave" y="393.5"/>
+    <use xlink:href="#wave" y="309.5"/>
+    <use xlink:href="#wave" y="323.5"/>
+    <use xlink:href="#wave" y="337.5"/>
+    <use xlink:href="#wave" y="351.5"/>
+    <use xlink:href="#wave" y="365"/>
+    <use xlink:href="#wave" y="379"/>
+    <use xlink:href="#wave" y="393"/>
   </g>
   <path d="M53 357 204 206H547V243L395 394H53Z" fill="#ffffff"/>
   <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="407.5"/>
-    <use xlink:href="#wave" y="421.5"/>
-    <use xlink:href="#wave" y="435"/>
-    <use xlink:href="#wave" y="449"/>
-    <use xlink:href="#wave" y="463"/>
-    <use xlink:href="#wave" y="477"/>
-    <use xlink:href="#wave" y="490.5"/>
+    <use xlink:href="#wave" y="407"/>
+    <use xlink:href="#wave" y="420.5"/>
+    <use xlink:href="#wave" y="434.5"/>
+    <use xlink:href="#wave" y="448.5"/>
+    <use xlink:href="#wave" y="462.5"/>
+    <use xlink:href="#wave" y="476"/>
+    <use xlink:href="#wave" y="490"/>
   </g>
   <!-- The quay with two bollards, and the floating object moored to it -->
-  <path d="M0 150.5H640M0 219H191M547 219H640M12 150.5V219M44 150.5V181.5M75.5 150.5V219M107.5 150.5V181.5M139.5 150.5V219M171 150.5V181.5M203 150.5V206M235 150.5V181.5M266.5 150.5V206M298.5 150.5V181.5M330.5 150.5V206M362 150.5V181.5M394 150.5V206M426 150.5V181.5M458 150.5V206M489.5 150.5V181.5M521.5 150.5V206M553.5 150.5V181.5M585 150.5V219M617 150.5V181.5M129 150.5V140.5H141V150.5M129 140.5C129 136.5 141 136.5 141 140.5M609.5 150.5V140.5H621.5V150.5M609.5 140.5C609.5 136.5 621.5 136.5 621.5 140.5" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M141 141 204 206H547V243L395 394H53V357L204 206M53 357H395V394M609.5 141 395 357" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M0 151H640M0 219H191M547 219H640M12 151V219M44 151V181.5M75.5 151V219M107.5 151V181.5M139.5 151V219M171.5 151V181.5M203 151V206M235 151V181.5M266.5 151V206M298.5 151V181.5M330.5 151V206M362 151V181.5M394 151V206M426 151V181.5M458 151V206M489.5 151V181.5M521.5 151V206M553.5 151V181.5M585 151V219M617 151V181.5M129 151V140.5H141V151M129 140.5C129 136.5 141 136.5 141 140.5M609.5 151V140.5H621.5V151M609.5 140.5C609.5 136.5 621.5 136.5 621.5 140.5" fill="none" stroke="#000000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M141 141 204 206H547V243L395 394H53V357L204 206M53 357H395V394M609.5 141 395 357" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/>
   <!-- The anchor chain and the buoy -->
-  <g fill="#ffffff" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+  <g fill="#ffffff" stroke="#000000" stroke-width="1" stroke-linejoin="round">
     <path d="M395 357 468 432" fill="none"/>
     <circle cx="407" cy="371" r="6.5"/>
     <circle cx="424.5" cy="388.5" r="6.5"/>

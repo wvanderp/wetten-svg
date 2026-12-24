@@ -2,10 +2,10 @@
   <title>E.17: Waterskiën toegestaan</title>
   <desc>Waterskiën toegestaan.</desc>
   <rect x="0" y="0" width="100" height="100" fill="#005a8c"/>
-  <rect x="1.5" y="1.5" width="97" height="97" fill="#ffffff"/>
-  <rect x="4" y="4" width="92" height="92" fill="#005a8c"/>
+  <rect x="1" y="1" width="98" height="98" fill="#ffffff"/>
+  <rect x="3" y="3" width="94" height="94" fill="#005a8c"/>
   <circle cx="82" cy="23.5" r="4.5" fill="#ffffff"/>
-  <path d="M52 31.5 83.5 30V34L80.5 47C80 50.5 78 52 74.5 53L59.5 56 51 70H46L55.5 51 69 46.5 71 38V35.5H56.5z" fill="#ffffff"/>
-  <path d="M14.5 33.5 41.5 32" fill="none" stroke="#ffffff" stroke-width="1.5"/>
-  <path d="M24.5 62.5Q26 68.5 30 69.5L68 79" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+  <path d="M52 31.5 83.5 30V34L80.5 47C80 50.5 78 52 74.5 53.5L59.5 56 51 70H46L55.5 51 69.5 47 71 38V34.5H56.5z" fill="#ffffff"/>
+  <path d="M13.5 33.5 42.5 32" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M24.5 65.5Q26 68.5 30 69.5L68 79" fill="none" stroke="#ffffff" stroke-width="2"/>
 </svg>

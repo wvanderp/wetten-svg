@@ -7,33 +7,33 @@
   </defs>
   <rect width="640" height="487" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
-  <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="287.5"/>
-    <use xlink:href="#wave" y="301"/>
-    <use xlink:href="#wave" y="315"/>
-    <use xlink:href="#wave" y="328.5"/>
-    <use xlink:href="#wave" y="342.5"/>
-    <use xlink:href="#wave" y="356"/>
+  <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
+    <use xlink:href="#wave" y="289"/>
+    <use xlink:href="#wave" y="302.5"/>
+    <use xlink:href="#wave" y="316"/>
+    <use xlink:href="#wave" y="329.5"/>
+    <use xlink:href="#wave" y="343"/>
+    <use xlink:href="#wave" y="356.5"/>
     <use xlink:href="#wave" y="370"/>
     <use xlink:href="#wave" y="383.5"/>
-    <use xlink:href="#wave" y="397.5"/>
-    <use xlink:href="#wave" y="411"/>
-    <use xlink:href="#wave" y="425"/>
-    <use xlink:href="#wave" y="438.5"/>
-    <use xlink:href="#wave" y="452"/>
-    <use xlink:href="#wave" y="466"/>
-    <use xlink:href="#wave" y="479.5"/>
+    <use xlink:href="#wave" y="397"/>
+    <use xlink:href="#wave" y="410.5"/>
+    <use xlink:href="#wave" y="424"/>
+    <use xlink:href="#wave" y="437.5"/>
+    <use xlink:href="#wave" y="451"/>
+    <use xlink:href="#wave" y="464.5"/>
+    <use xlink:href="#wave" y="478"/>
   </g>
-  <path d="M177 435H456.5L490 407 562.5 267.5H251.5L177 407Z" fill="#ffffff"/>
+  <path d="M177 434.5H456.5L490 406.5 562.5 267.5H251.5L177 406.5Z" fill="#ffffff"/>
   <path d="M138.5 274H251V423H75.5V394.5Z" fill="#ffffff"/>
   <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
-    <path d="M177 435H456.5L490 407H177ZM490 407 562.5 267.5H251.5L177 407M217.5 332.5H528M406 267.5 332 407V435"/>
+    <path d="M177 434.5H456.5L490 406.5H177ZM490 406.5 562.5 267.5H251.5L177 406.5M217.5 333H528M406 267.5 332 406.5V434.5"/>
     <path d="M153.5 274H138.5L75.5 394.5V423H178M75.5 394.5H183.5M237 274H250"/>
-    <path d="M155 224.5 187 162H250.5L236.5 229 234 290 202 352.5V362.5H155Z" fill="#ffffff" stroke="none"/>
-    <path d="M155 224.5 187 162H250.5L218 224.5ZM155 224.5V362.5H202V294H155M218 224.5 201.5 294 236.5 229M250.5 162 236.5 229V295.5"/>
+    <path d="M155 225 187 162H250.5L236.5 229 234 290 202 352.5V362.5H155Z" fill="#ffffff" stroke="none"/>
+    <path d="M155 225 187 162H250.5L218 225ZM155 225V362.5H202V294H155M218 225 201.5 294 236.5 229M250.5 162 236.5 229V295.5"/>
     <path d="M207.5 193V53H257.5V61.5"/>
   </g>
   <!-- The day marks -->
-  <polygon points="226.5,62 288.5,62 257.5,124" fill="#005a8c"/>
+  <polygon points="226.5,62 288.5,62 257.5,124" fill="#005a8c" stroke="#000000" stroke-width="1.5"/>
   <rect x="2" y="2" width="636" height="483" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

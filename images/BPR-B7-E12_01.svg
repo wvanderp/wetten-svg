@@ -3,6 +3,8 @@
   <desc>Waarschuwing voor uitvarende of langsvarende schepen flikkerlicht.</desc>
   <rect x="0" y="0" width="50" height="50" fill="#000000"/>
   <rect x="1" y="1" width="48" height="48" fill="#ffffff"/>
-  <circle cx="25.5" cy="25.5" r="17.5" fill="#000000"/>
-  <path d="M27.5 26 40 26A14.5 13.5 0 0 1 35 35zM24.5 27 24.5 38.5A14.5 13.5 0 0 1 15 34zM23.5 24 11 24A14.5 13.5 0 0 1 16 15zM26.5 23 26.5 11.5A14.5 13.5 0 0 1 36 16z" fill="#ffdd00"/>
+  <g transform="translate(25 25)">
+    <circle cx="0" cy="0" r="17.5" fill="#000000"/>
+    <path d="M2.5 0.5L13 0.5A13 13 0 0 1 10 8zM-1 2.5L-1 13A13 13 0 0 1 -8 10zM-2.5 -0.5L-13 -0.5A13 13 0 0 1 -10 -8zM1 -2.5L1 -13A13 13 0 0 1 8 -10z" fill="#ffdd00" stroke="#ffdd00" stroke-width="1" stroke-linejoin="round"/>
+  </g>
 </svg>

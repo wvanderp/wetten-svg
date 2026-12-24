@@ -2,7 +2,7 @@
   <title>2.1a: Vooraanduiding (vóór een vertakking)</title>
   <desc>Vooraanduiding (vóór een vertakking). Tekst: Tilburg Eindhoven Oosterhout Breda.</desc>
   <rect x="0" y="0" width="240" height="150" fill="#008351"/>
-  <rect x="1.5" y="1.5" width="237" height="147" fill="#ffffff"/>
+  <rect x="1" y="1" width="238" height="148" fill="#ffffff"/>
   <rect x="3" y="3" width="234" height="144" fill="#008351"/>
   <path d="M110 141.5V85.5M110 101.5H186M142.5 101.5V61.5" fill="none" stroke="#ffffff" stroke-width="6"/>
   <polygon points="197,102 185,112.5 181,112.5 185.5,102 181,91.5 185,91.5" fill="#ffffff"/>

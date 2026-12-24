@@ -7,7 +7,7 @@
   </defs>
   <rect width="640" height="500" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
-  <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
+  <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="271"/>
     <use xlink:href="#wave" y="284.5"/>
     <use xlink:href="#wave" y="298.5"/>
@@ -20,7 +20,7 @@
     <use xlink:href="#wave" y="394"/>
     <use xlink:href="#wave" y="408"/>
     <use xlink:href="#wave" y="421.5"/>
-    <use xlink:href="#wave" y="435.5"/>
+    <use xlink:href="#wave" y="435"/>
     <use xlink:href="#wave" y="449"/>
     <use xlink:href="#wave" y="462.5"/>
     <use xlink:href="#wave" y="476.5"/>
@@ -29,13 +29,13 @@
   <path d="M301 258.5H628.5L549.5 401.5 530.5 425.5H190V401.5Z" fill="#ffffff"/>
   <path d="M180 214.5H332V239L190 425 165.5 456.5H11.5V435Z" fill="#ffffff"/>
   <g fill="none" stroke="#000000" stroke-width="2.5" stroke-linejoin="round">
-    <path d="M301 258.5H628.5L549.5 401.5 530.5 425.5H190V401.5H549.5M301 258.5 190 401.5M247 329.5H588.5M462.5 258.5 371 401.5V425.5"/>
+    <path d="M301 258.5H628.5L549.5 401.5 530.5 425.5H190V401.5H549.5M301 258.5 190 401.5M247 330H588.5M462.5 258.5 371 401.5V425.5"/>
     <path d="M202 214.5H180L11.5 435V456.5H165.5V435H11.5M165.5 435 332 217V239L318.5 256.5M278.5 215.5H332M165.5 456.5 190 425M94.5 327.5H142.5"/>
     <path d="M142.5 416V293L235.5 174H288.5L275.5 230.5 273.5 288 178.5 406V416Z" fill="#ffffff" stroke="none"/>
     <path d="M142.5 293V416H178.5V354H142.5M142.5 293 235.5 174H288.5L199 293H142.5M190 233H244.5M199 293 179.5 354 275.5 230.5 288.5 174.5M244.5 234.5 235.5 281.5V341M275.5 230.5V290"/>
     <path d="M187 268V72.5H236.5V86.5"/>
   </g>
   <!-- The day marks -->
-  <polygon points="204.5,87 268.5,87 236.5,154" fill="#005a8c"/>
+  <polygon points="204.5,88 268.5,88 236.5,155" fill="#005a8c" stroke="#000000" stroke-width="1.5"/>
   <rect x="1.5" y="1.5" width="637" height="497" fill="none" stroke="#000000" stroke-width="3"/>
 </svg>

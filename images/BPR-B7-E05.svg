@@ -2,7 +2,7 @@
   <title>E.5: Toestemming ligplaats te nemen (ankeren en meren) aan de zijde van de vaarweg waar het bord is geplaatst (artikelen 7.02, lid 2, 7.05, lid 1)</title>
   <desc>Toestemming ligplaats te nemen (ankeren en meren) aan de zijde van de vaarweg waar het bord is geplaatst. Tekst: P.</desc>
   <rect x="0" y="0" width="100" height="100" fill="#005a8c"/>
-  <rect x="1.5" y="1.5" width="97" height="97" fill="#ffffff"/>
+  <rect x="1" y="1" width="98" height="98" fill="#ffffff"/>
   <rect x="3" y="3" width="94" height="94" fill="#005a8c"/>
-  <path d="M27.5 82V24H56a16.5 16.5 0 0 1 0 33H27.5" fill="none" stroke="#ffffff" stroke-width="12"/>
+  <path d="M27.5 82.5V23.5H56a16.5 16.5 0 0 1 0 33H27.5" fill="none" stroke="#ffffff" stroke-width="12"/>
 </svg>

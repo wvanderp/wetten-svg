@@ -2,6 +2,6 @@
   <title>Uitvaren haven verboden (teken geplaatst nabij een havenuitgang)</title>
   <desc>Uitvaren haven verboden (teken geplaatst nabij een havenuitgang).</desc>
   <rect x="0" y="0" width="100" height="100" fill="#000000"/>
-  <path d="M14 60L50 22L86 60" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="50" cy="66" r="11" fill="#e8112d"/>
+  <polygon points="50,19.5 89,58.5 85.5,62 50,26.5 14.5,62 11,58.5" fill="#ffffff" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round"/>
+  <circle cx="50" cy="65.5" r="11" fill="#e8112d"/>
 </svg>

@@ -9,19 +9,19 @@
   <!-- The water behind the ship, the ship, and the water in front of it -->
   <path d="M206.5 460.5 200 423.5 323.5 397.5 446.5 423.5 441 460.5Z" fill="#000000"/>
   <g fill="none" stroke="#ffffff" stroke-width="7.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="466"/>
-    <use xlink:href="#wave" y="480.5"/>
-    <use xlink:href="#wave" y="495"/>
+    <use xlink:href="#wave" y="465.5"/>
+    <use xlink:href="#wave" y="480"/>
+    <use xlink:href="#wave" y="494.5"/>
   </g>
   <g fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round">
-    <path d="M206.5 460.5 200 423.5 323.5 397.5 446.5 423.5 441 460.5M323.5 397.5V460.5M219.5 419V307.5H427.5V419M232.5 321H256.5V355H232.5ZM270.5 321H294V355H270.5ZM308.5 321H338V355H308.5ZM351.5 321H376.5V355H351.5ZM389 321H413.5V355H389Z"/>
-    <path d="M323 60V307M165 391H201V423M487 390H446V423M218.5 182.5H425.5M218.5 182.5V304M425.5 182.5V304"/>
+    <path d="M206.5 460.5 200 423.5 323.5 397.5 446.5 423.5 441 460.5M323.5 397.5V460.5M219.5 419V307.5H427.5V419M232.5 321H256.5V355H232.5ZM270.5 321H294V355H270.5ZM309 321H338V355H309ZM351.5 321H376.5V355H351.5ZM389 321H413.5V355H389Z"/>
+    <path d="M323 60.5V307.5M165 391.5H201V423.5M487 390.5H446V423.5M218.5 183H425.5M218.5 183V304.5M425.5 183V304.5"/>
   </g>
   <!-- The lights; those with a dot are hidden from the viewer -->
-  <circle cx="323.5" cy="96.5" r="27.5" fill="#e8112d"/>
-  <circle cx="425.5" cy="214" r="27.5" fill="#e8112d"/>
-  <circle cx="323" cy="215" r="27.5" fill="#e8112d"/>
-  <circle cx="425.5" cy="272" r="27.5" fill="#e8112d"/>
+  <circle cx="323.5" cy="97" r="27.5" fill="#e8112d"/>
+  <circle cx="425.5" cy="214.5" r="27.5" fill="#e8112d"/>
+  <circle cx="323" cy="214.5" r="27.5" fill="#e8112d"/>
+  <circle cx="425.5" cy="271.5" r="27.5" fill="#e8112d"/>
   <rect x="457" y="364" width="54.5" height="54.5" fill="#e8112d"/>
   <circle cx="217.5" cy="215.5" r="27.5" fill="#00a650"/>
   <circle cx="218" cy="273.5" r="27.5" fill="#00a650"/>

@@ -2,14 +2,14 @@
   <title>E.15: Motorschepen toegestaan</title>
   <desc>Motorschepen toegestaan.</desc>
   <rect x="0" y="0" width="100" height="100" fill="#005a8c"/>
-  <rect x="1.5" y="1.5" width="97" height="97" fill="#ffffff"/>
+  <rect x="1" y="1" width="98" height="98" fill="#ffffff"/>
   <rect x="3" y="3" width="94" height="94" fill="#005a8c"/>
-  <path d="M43.5 47.5C44 37.5 32.5 36.5 32.5 28.5C32.5 23.5 36.5 19.5 41.5 19.5C49 19.5 56 29.5 54.5 45.5z" fill="#ffffff"/>
+  <path d="M44.5 48.5C45 37.5 32 37.5 32 28.5C32 23 36 19 41 19C49 19 56 29.5 54.5 46z" fill="#ffffff"/>
   <g transform="rotate(120 49.5 50)">
-    <path d="M43.5 48C44 38 32.5 37 32.5 29C32.5 24 36.5 20 41.5 20C49 20 56 30 54.5 46z" fill="#ffffff"/>
+    <path d="M44.5 48.5C45 37.5 32 37.5 32 28.5C32 23 36 19 41 19C49 19 56 29.5 54.5 46z" fill="#ffffff"/>
   </g>
   <g transform="rotate(240 49.5 50)">
-    <path d="M43.5 48C44 38 32.5 37 32.5 29C32.5 24 36.5 20 41.5 20C49 20 56 30 54.5 46z" fill="#ffffff"/>
+    <path d="M44.5 48.5C45 37.5 32 37.5 32 28.5C32 23 36 19 41 19C49 19 56 29.5 54.5 46z" fill="#ffffff"/>
   </g>
-  <circle cx="49.5" cy="50" r="6.5" fill="#ffffff"/>
+  <circle cx="49.5" cy="50" r="8" fill="#ffffff"/>
 </svg>

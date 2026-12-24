@@ -61,12 +61,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.972,
+        "blurred_ssim": 0.981,
         "chamfer": 0.998,
-        "hausdorff95": 0.997
+        "hausdorff95": 0.994
       },
+      "svg_sha256": "f5638840db42f04d97bb6a1b7353cab57480070750a29be0345d0700c8332a5c",
       "tool_version": "0.1.0",
-      "date": "2026-12-22"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

@@ -2,5 +2,5 @@
   <title>groene flikkerlichten</title>
   <desc>groene flikkerlichten.</desc>
   <circle cx="25" cy="25" r="21.5" fill="#000000"/>
-  <path d="M29 23.5L38.5 13A18 18 0 0 1 43 25zM26.5 29L37 38.5A18 18 0 0 1 25 43zM21 26.5L11.5 37A18 18 0 0 1 7 25zM23.5 21L13 11.5A18 18 0 0 1 25 7z" fill="#00a650"/>
+  <path d="M30.5 22.5L38.5 14.5A18 18 0 0 1 43 25zM27.5 30.5L35.5 38.5A18 18 0 0 1 25 43zM19.5 27.5L11.5 35.5A18 18 0 0 1 7 25zM22.5 19.5L14.5 11.5A18 18 0 0 1 25 7z" fill="#00a650"/>
 </svg>

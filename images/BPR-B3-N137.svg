@@ -7,7 +7,7 @@
   </defs>
   <rect width="640" height="701" fill="#000000"/>
   <!-- The water -->
-  <g fill="none" stroke="#ffffff" stroke-width="8" clip-path="url(#water)">
+  <g fill="none" stroke="#ffffff" stroke-width="8.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="631"/>
     <use xlink:href="#wave" y="651.5"/>
     <use xlink:href="#wave" y="671.5"/>

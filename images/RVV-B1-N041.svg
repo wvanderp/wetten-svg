@@ -6,9 +6,9 @@
   <g transform="translate(141.5 78) scale(2.9 3.429)" fill="none" stroke="#ffffff" stroke-width="2.6">
     <path d="M9 0V-14M9-5a4 4 0 1 0-8 0a4 4 0 1 0 8 0"/>
     <path d="M17.5 0V-10M17.5-14V-12"/>
-    <path d="M26.5-5H34.5a4 4 0 1 0-1 2.5"/>
+    <path d="M27-5H35a4 4 0 1 0-1 2.5"/>
     <path d="M49-9H45a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H42.5"/>
-    <path d="M57.5-5H65.5a4 4 0 1 0-1 2.5"/>
+    <path d="M57-5H65a4 4 0 1 0-1 2.5"/>
     <path d="M74 0V-14"/>
   </g>
   <g transform="translate(27 -42) scale(0.522)">
@@ -27,7 +27,7 @@
   </g>
   <circle cx="61.5" cy="316" r="33" fill="#000000"/>
   <circle cx="61.5" cy="316" r="27.5" fill="#ffffff"/>
-  <ellipse cx="61.5" cy="316" rx="11" ry="15" fill="none" stroke="#000000" stroke-width="6.5"/>
+  <ellipse cx="61.5" cy="316" rx="10.5" ry="14.5" fill="none" stroke="#000000" stroke-width="6.5"/>
   <circle cx="137" cy="316" r="33" fill="#000000"/>
   <circle cx="137" cy="316" r="27.5" fill="#8d948d"/>
   <g transform="translate(128 334) scale(2.607)" fill="none" stroke="#ffffff" stroke-width="2.6">

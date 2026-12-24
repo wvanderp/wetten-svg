@@ -54,7 +54,23 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "fidelity_waiver": "The four blocks are printed with slightly different widths and gaps, and not quite level. They are drawn equal, level and evenly spaced, with the same block as in BPR-B6-N007.",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.947,
+        "chamfer": 0.998,
+        "hausdorff95": 0.989
+      },
+      "svg_sha256": "6f4fabd240ba0c86826dca15359881c94e78636699426cd1491a49172578b68e",
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    }
   },
   "relations": {
     "composite_parent": null,

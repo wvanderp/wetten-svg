@@ -2,7 +2,7 @@
   <title>D.3a: de pijl</title>
   <desc>Aanbeveling te varen in de richting aangegeven door de pijl.</desc>
   <rect x="0" y="0" width="150" height="100" fill="#005a8c"/>
-  <rect x="1.5" y="1.5" width="147" height="97" fill="#ffffff"/>
+  <rect x="1" y="1" width="148" height="98" fill="#ffffff"/>
   <rect x="3" y="3" width="144" height="94" fill="#005a8c"/>
-  <polygon points="133,50 105.5,71 98,71 102.5,56.5 16.5,56.5 16.5,43.5 102.5,43.5 98,29 105.5,29" fill="#ffffff"/>
+  <polygon points="133,50 105.5,71.5 98,71.5 102.5,57 16.5,57 16.5,43 102.5,43 98,28.5 105.5,28.5" fill="#ffffff"/>
 </svg>

@@ -4,11 +4,11 @@
   <rect x="0" y="0" width="500" height="393" rx="29" fill="#000000"/>
   <path d="M13 105H485V366q0 12-12 12H25q-12 0-12-12z" fill="#ffffff"/>
   <g transform="translate(142 77) scale(3.4 3.714)" fill="none" stroke="#ffffff" stroke-width="2.3">
-    <path d="M9 0V-14M9-5a4 4 0 1 0-8 0a4 4 0 1 0 8 0"/>
+    <path d="M8.5 0V-14M8.5-5a4 4 0 1 0-8 0a4 4 0 1 0 8 0"/>
     <path d="M15.5 0V-10M15.5-14V-12"/>
-    <path d="M22-5H30a4 4 0 1 0-1 2.5"/>
+    <path d="M22.5-5H30.5a4 4 0 1 0-1 2.5"/>
     <path d="M42.5-9H38.5a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H36"/>
-    <path d="M48.5-5H56.5a4 4 0 1 0-1 2.5"/>
+    <path d="M48-5H56a4 4 0 1 0-1 2.5"/>
     <path d="M63 0V-14"/>
   </g>
   <g transform="translate(89 27) scale(0.824)">

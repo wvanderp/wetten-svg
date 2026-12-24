@@ -8,35 +8,35 @@
   <rect width="640" height="490" fill="#000000"/>
   <!-- The water -->
   <g fill="none" stroke="#ffffff" stroke-width="6" clip-path="url(#water)">
-    <use xlink:href="#wave" y="346.5"/>
-    <use xlink:href="#wave" y="360.5"/>
-    <use xlink:href="#wave" y="374.5"/>
-    <use xlink:href="#wave" y="388.5"/>
-    <use xlink:href="#wave" y="403"/>
-    <use xlink:href="#wave" y="417"/>
-    <use xlink:href="#wave" y="431"/>
-    <use xlink:href="#wave" y="445"/>
-    <use xlink:href="#wave" y="459"/>
-    <use xlink:href="#wave" y="473.5"/>
-    <use xlink:href="#wave" y="487.5"/>
+    <use xlink:href="#wave" y="346"/>
+    <use xlink:href="#wave" y="360"/>
+    <use xlink:href="#wave" y="374"/>
+    <use xlink:href="#wave" y="388"/>
+    <use xlink:href="#wave" y="402.5"/>
+    <use xlink:href="#wave" y="416.5"/>
+    <use xlink:href="#wave" y="430.5"/>
+    <use xlink:href="#wave" y="444.5"/>
+    <use xlink:href="#wave" y="458.5"/>
+    <use xlink:href="#wave" y="473"/>
+    <use xlink:href="#wave" y="487"/>
   </g>
   <!-- The quay with two bollards -->
-  <path d="M19.5 268H640M19.5 268V341M52 268V291M84 268V341M116.5 268V291M149 268V300.5M181.5 268V291M213.5 268V300.5M246 268V291M278.5 268V300.5M311 268V291M408 268V300.5M440.5 268V291M472.5 268V300.5M505 268V291M537.5 268V300.5M570 268V291M602 268V341M634.5 268V291M81 268V260H95V268M81 260C81 252.5 95 252.5 95 260M573 268V260H587V268M573 260C573 252.5 587 252.5 587 260" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19.5 267.5H640M19.5 267.5V340.5M52 267.5V290.5M84 267.5V340.5M116.5 267.5V290.5M149 267.5V300M181.5 267.5V290.5M213.5 267.5V300M246 267.5V290.5M278.5 267.5V300M311 267.5V290.5M408 267.5V300M440.5 267.5V290.5M472.5 267.5V300M505 267.5V290.5M537.5 267.5V300M570 267.5V290.5M602 267.5V340.5M634.5 267.5V290.5M81 267.5V259.5H95V267.5M81 259.5C81 252 95 252 95 259.5M573 267.5V259.5H587V267.5M573 259.5C573 252 587 252 587 259.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <!-- The hull with its hatch, the mooring lines and the mast -->
-  <path d="M101 300.5H537L588 353 537 441H63L52 405.5Z" fill="#000000"/>
+  <path d="M101 300H537L588 352.5 537 440.5H63L52 405Z" fill="#000000"/>
   <g fill="#000000" stroke="#ffffff" stroke-width="2" stroke-linejoin="round">
-    <path d="M63 443 52 405.5 101 300.5H537L588 353 537 441M52 405.5H504L588 353" fill="none"/>
-    <path d="M95 262 134 300.5M573 262 535 300.5" fill="none"/>
-    <path d="M332 263H431L381 306.5H281Z"/>
-    <path d="M232 260V405.5" fill="none"/>
+    <path d="M63 442.5 52 405 101 300H537L588 352.5 537 440.5M52 405H504L588 352.5" fill="none"/>
+    <path d="M95 261.5 134 300M573 261.5 535 300" fill="none"/>
+    <path d="M332 262.5H431L381 306H281Z"/>
+    <path d="M232 259.5V405" fill="none"/>
   </g>
-  <circle cx="231.5" cy="260.5" r="27" fill="#ffffff"/>
+  <circle cx="231.5" cy="260" r="27" fill="#ffffff"/>
   <!-- The anchor chain -->
-  <path d="M588 353 638 436" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M588 352.5 638 435.5" fill="none" stroke="#ffffff" stroke-width="2"/>
   <g fill="#000000" stroke="#ffffff" stroke-width="2">
-    <circle cx="598" cy="369" r="6.5"/>
-    <circle cx="611.5" cy="391.5" r="6.5"/>
-    <circle cx="625" cy="414" r="6.5"/>
-    <circle cx="638" cy="436" r="6.5"/>
+    <circle cx="598" cy="368.5" r="6.5"/>
+    <circle cx="611.5" cy="391" r="6.5"/>
+    <circle cx="625" cy="413.5" r="6.5"/>
+    <circle cx="638" cy="435.5" r="6.5"/>
   </g>
 </svg>

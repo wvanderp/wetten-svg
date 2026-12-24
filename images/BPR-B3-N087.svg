@@ -7,21 +7,21 @@
   </defs>
   <rect width="640" height="486" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
-  <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
+  <g fill="none" stroke="#000000" stroke-width="4" clip-path="url(#water)">
     <use xlink:href="#wave" y="383"/>
     <use xlink:href="#wave" y="397"/>
     <use xlink:href="#wave" y="410.5"/>
     <use xlink:href="#wave" y="424.5"/>
   </g>
-  <path d="M108 303H532.5L586.5 353.5 536 443H76L63 405.5Z" fill="#ffffff"/>
-  <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
+  <path d="M108 303.5H532.5L586.5 353.5 536 443H76L63 406Z" fill="#ffffff"/>
+  <g fill="none" stroke="#000000" stroke-width="4" clip-path="url(#water)">
     <use xlink:href="#wave" y="438"/>
     <use xlink:href="#wave" y="452"/>
-    <use xlink:href="#wave" y="466"/>
+    <use xlink:href="#wave" y="465.5"/>
     <use xlink:href="#wave" y="479.5"/>
   </g>
   <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
-    <path d="M75 441 63 405.5 108 303H532.5L586.5 353.5 536 441M63 405.5H503.5L586.5 353.5"/>
+    <path d="M75 441 63 406 108 303.5H532.5L586.5 353.5 536 441M63 406H503.5L586.5 353.5"/>
     <path d="M587.5 352.5L596.5 369.5L610 391.5L621 413.5L633 434.5"/>
     <circle cx="596.5" cy="369.5" r="6" fill="#ffffff"/>
     <circle cx="610" cy="391.5" r="6" fill="#ffffff"/>

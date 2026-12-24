@@ -21,7 +21,7 @@
   </g>
   <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
     <path d="M76.5 450 61.5 415 106 315.5H526L579 364.5 529 450M61.5 415H497L579 364.5"/>
-    <path d="M162.5 402H83.5V389L110 334.5H162.5M83.5 389H162.5" fill="#ffffff"/>
+    <path d="M162.5 402H83.5V389.5L110 334.5H162.5M83.5 389.5H162.5" fill="#ffffff"/>
     <path d="M127 314.5 102 365.5C114.5 384 145 384 155 375L144.5 314.5" fill="#ffffff"/>
     <ellipse cx="136" cy="314.5" rx="9" ry="4" fill="#ffffff"/>
     <path d="M162.5 402V328.5L189.5 271H238.5V346.5L211.5 402ZM162.5 328.5H211.5V402M211.5 328.5 238.5 271" fill="#ffffff"/>

@@ -62,12 +62,18 @@
     "fidelity_waiver": "The printed sign is slightly turned and the ink has spread, so its edges are uneven. Drawn straight and sharp, they differ by about a unit.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.95,
+        "blurred_ssim": 0.983,
         "chamfer": 0.998,
-        "hausdorff95": 0.994
+        "hausdorff95": 0.997
       },
+      "svg_sha256": "c42803c44450c825c60e14206b8f0cc764f35a8b00bcc7f8844018be29429e35",
       "tool_version": "0.1.0",
-      "date": "2026-12-22"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

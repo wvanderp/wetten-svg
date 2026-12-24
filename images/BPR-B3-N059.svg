@@ -8,24 +8,24 @@
   <rect width="640" height="490" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
   <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="385"/>
-    <use xlink:href="#wave" y="399"/>
-    <use xlink:href="#wave" y="412.5"/>
-    <use xlink:href="#wave" y="426.5"/>
+    <use xlink:href="#wave" y="384.5"/>
+    <use xlink:href="#wave" y="398.5"/>
+    <use xlink:href="#wave" y="412"/>
+    <use xlink:href="#wave" y="426"/>
   </g>
-  <path d="M105.5 301.5H530.5L584.5 352.5 534 442.5H73.5L60 404.5Z" fill="#ffffff"/>
+  <path d="M105.5 302H530.5L584.5 352.5 534 442.5H73.5L60 404.5Z" fill="#ffffff"/>
   <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="440"/>
-    <use xlink:href="#wave" y="454"/>
-    <use xlink:href="#wave" y="467.5"/>
-    <use xlink:href="#wave" y="481.5"/>
+    <use xlink:href="#wave" y="439.5"/>
+    <use xlink:href="#wave" y="453.5"/>
+    <use xlink:href="#wave" y="467"/>
+    <use xlink:href="#wave" y="481"/>
   </g>
-  <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
-    <path d="M72.5 440.5 60 404.5 105.5 301.5H530.5L584.5 352.5 534 440.5M60 404.5H501.5L584.5 352.5"/>
+  <g fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round">
+    <path d="M72.5 440.5 60 404.5 105.5 302H530.5L584.5 352.5 534 440.5M60 404.5H501.5L584.5 352.5"/>
     <path d="M391 352V89.5H442V108.5M442 135.5V201.5"/>
   </g>
   <!-- The day marks -->
-  <polygon points="410.5,109 473.5,109 442,165" fill="#005a8c"/>
-  <polygon points="410.5,175 473.5,175 442,231" fill="#005a8c"/>
+  <polygon points="410.5,109 473.5,109 442,165" fill="#005a8c" stroke="#000000" stroke-width="2"/>
+  <polygon points="410.5,175 473.5,175 442,231" fill="#005a8c" stroke="#000000" stroke-width="2"/>
   <rect x="2" y="2" width="636" height="486" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

@@ -7,28 +7,28 @@
   </defs>
   <rect width="640" height="488" fill="#000000"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
-  <path d="M202.5 420 198.5 385.5 315 360.5 431 385.5 425.5 420Z" fill="#000000"/>
+  <path d="M202.5 419.5 198.5 385 315 360 431 385 425.5 419.5Z" fill="#000000"/>
   <g fill="none" stroke="#ffffff" stroke-width="6" clip-path="url(#water)">
     <use xlink:href="#wave" y="420.5"/>
-    <use xlink:href="#wave" y="435"/>
+    <use xlink:href="#wave" y="434.5"/>
     <use xlink:href="#wave" y="449"/>
     <use xlink:href="#wave" y="463"/>
     <use xlink:href="#wave" y="477.5"/>
     <use xlink:href="#wave" y="491.5"/>
   </g>
   <g fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round">
-    <path d="M202.5 420 198.5 385.5 315 360.5 431 385.5 425.5 420M315 51V418M255 373V238.5H375.5V373M255 310.5H375.5M268.5 250.5H361.5V298H268.5Z"/>
-    <path d="M327 372L340 384L358.5 401.5L375 418L392.5 436.5L410 453"/>
-    <circle cx="340" cy="384" r="6" fill="#000000"/>
-    <circle cx="358.5" cy="401.5" r="6" fill="#000000"/>
-    <circle cx="375" cy="418" r="6" fill="#000000"/>
-    <circle cx="392.5" cy="436.5" r="6" fill="#000000"/>
-    <circle cx="410" cy="453" r="6" fill="#000000"/>
+    <path d="M202.5 419.5 198.5 385 315 360 431 385 425.5 419.5M315 50.5V417.5M255 372.5V238H375.5V372.5M255 310H375.5M268.5 250H361.5V297H268.5Z"/>
+    <path d="M327 371.5L340 383.5L358.5 401L375 417.5L392.5 436L410 452.5"/>
+    <circle cx="340" cy="383.5" r="6" fill="#000000"/>
+    <circle cx="358.5" cy="401" r="6" fill="#000000"/>
+    <circle cx="375" cy="417.5" r="6" fill="#000000"/>
+    <circle cx="392.5" cy="436" r="6" fill="#000000"/>
+    <circle cx="410" cy="452.5" r="6" fill="#000000"/>
     <path d="M217 385V64H415.5V385"/>
   </g>
   <!-- The lights; those with a dot are hidden from the viewer -->
-  <circle cx="217" cy="102.5" r="26" fill="#e8112d"/>
-  <circle cx="415.5" cy="102.5" r="26" fill="#e8112d"/>
-  <circle cx="217" cy="165.5" r="26" fill="#ffffff"/>
-  <circle cx="415.5" cy="165.5" r="26" fill="#ffffff"/>
+  <circle cx="217" cy="102" r="26" fill="#e8112d"/>
+  <circle cx="415.5" cy="102" r="26" fill="#e8112d"/>
+  <circle cx="217" cy="165" r="26" fill="#ffffff"/>
+  <circle cx="415.5" cy="165" r="26" fill="#ffffff"/>
 </svg>

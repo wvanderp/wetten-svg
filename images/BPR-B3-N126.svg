@@ -10,8 +10,8 @@
   <path d="M208.5 457.5 202 420 325.5 394 448.5 420 443 457.5Z" fill="#000000"/>
   <g fill="none" stroke="#ffffff" stroke-width="7" clip-path="url(#water)">
     <use xlink:href="#wave" y="463"/>
-    <use xlink:href="#wave" y="477.5"/>
-    <use xlink:href="#wave" y="492"/>
+    <use xlink:href="#wave" y="478"/>
+    <use xlink:href="#wave" y="493"/>
   </g>
   <g fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round">
     <path d="M208.5 457.5 202 420 325.5 394 448.5 420 443 457.5M325.5 394V457.5M221.5 415.5V303H429.5V415.5M234 316.5H258.5V351H234ZM272.5 316.5H296V351H272.5ZM310.5 316.5H340V351H310.5ZM353.5 316.5H379V351H353.5ZM391 316.5H415.5V351H391Z"/>
@@ -22,6 +22,6 @@
   <circle cx="326.5" cy="238.5" r="27.5" fill="#e8112d"/>
   <rect x="459" y="361" width="54.5" height="54.5" fill="#e8112d"/>
   <rect x="136" y="360" width="54.5" height="54.5" fill="#00a650"/>
-  <rect x="302" y="12" width="54.5" height="54.5" fill="#ffffff"/>
+  <rect x="301.5" y="12" width="54.5" height="54.5" fill="#ffffff"/>
   <circle cx="326.5" cy="180.5" r="27.5" fill="#ffffff"/>
 </svg>

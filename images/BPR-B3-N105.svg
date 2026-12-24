@@ -8,18 +8,18 @@
   <rect width="640" height="486" fill="#000000"/>
   <!-- The water -->
   <g fill="none" stroke="#ffffff" stroke-width="6" clip-path="url(#water)">
-    <use xlink:href="#wave" y="332.5"/>
-    <use xlink:href="#wave" y="347"/>
-    <use xlink:href="#wave" y="361"/>
-    <use xlink:href="#wave" y="375"/>
-    <use xlink:href="#wave" y="389"/>
-    <use xlink:href="#wave" y="403.5"/>
-    <use xlink:href="#wave" y="417.5"/>
-    <use xlink:href="#wave" y="431.5"/>
-    <use xlink:href="#wave" y="445.5"/>
-    <use xlink:href="#wave" y="459.5"/>
-    <use xlink:href="#wave" y="474"/>
-    <use xlink:href="#wave" y="488"/>
+    <use xlink:href="#wave" y="332"/>
+    <use xlink:href="#wave" y="346.5"/>
+    <use xlink:href="#wave" y="360.5"/>
+    <use xlink:href="#wave" y="374.5"/>
+    <use xlink:href="#wave" y="388.5"/>
+    <use xlink:href="#wave" y="403"/>
+    <use xlink:href="#wave" y="417"/>
+    <use xlink:href="#wave" y="431"/>
+    <use xlink:href="#wave" y="445"/>
+    <use xlink:href="#wave" y="459"/>
+    <use xlink:href="#wave" y="473.5"/>
+    <use xlink:href="#wave" y="487.5"/>
   </g>
   <!-- The bank and the bed of the water -->
   <g fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round">

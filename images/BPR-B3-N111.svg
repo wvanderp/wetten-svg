@@ -8,19 +8,19 @@
   <rect width="640" height="485" fill="#000000"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
   <g fill="none" stroke="#ffffff" stroke-width="6.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="389.5"/>
-    <use xlink:href="#wave" y="403.5"/>
-    <use xlink:href="#wave" y="417.5"/>
-    <use xlink:href="#wave" y="431.5"/>
+    <use xlink:href="#wave" y="388.5"/>
+    <use xlink:href="#wave" y="402.5"/>
+    <use xlink:href="#wave" y="416.5"/>
+    <use xlink:href="#wave" y="430.5"/>
   </g>
   <path d="M135 440 122.5 395.5 157.5 350C271 340.5 400 339.5 516.5 371.5L498 440Z" fill="#000000"/>
   <g fill="none" stroke="#ffffff" stroke-width="6.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="446"/>
-    <use xlink:href="#wave" y="460"/>
-    <use xlink:href="#wave" y="474"/>
-    <use xlink:href="#wave" y="488"/>
+    <use xlink:href="#wave" y="445"/>
+    <use xlink:href="#wave" y="459"/>
+    <use xlink:href="#wave" y="473"/>
+    <use xlink:href="#wave" y="487"/>
   </g>
-  <g fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round">
+  <g fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round">
     <path d="M134.5 437 122.5 395.5 157.5 350C271 340.5 400 339.5 516.5 371.5L499 437M122.5 395.5C241 409 360 399.5 516.5 371.5"/>
     <path d="M174.5 400.5V336.5L220 282.5H276.5V347L231.5 401.5Z" fill="#000000" stroke="none"/>
     <path d="M174.5 400.5V336.5L220 282.5H276.5V347L231.5 401.5V336.5H174.5M231.5 336.5 276.5 282.5"/>
@@ -29,5 +29,5 @@
   <!-- The lights; those with a dot are hidden from the viewer -->
   <circle cx="225" cy="240" r="26.5" fill="#0072ce"/>
   <path d="M225 240L225 213.5A26.5 26.5 0 0 1 243.5 221.5ZM225 240L251.5 240A26.5 26.5 0 0 1 243.5 258.5ZM225 240L225 266.5A26.5 26.5 0 0 1 206.5 258.5ZM225 240L198.5 240A26.5 26.5 0 0 1 206.5 221.5Z" fill="#000000"/>
-  <circle cx="225" cy="240" r="26.5" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="225" cy="240" r="26.5" fill="none" stroke="#ffffff" stroke-width="2"/>
 </svg>

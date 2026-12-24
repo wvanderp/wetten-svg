@@ -22,16 +22,16 @@
   </g>
   <path d="M121.5 203H573.5L626 257L527 462H43L30.5 419Z" fill="#000000"/>
   <g fill="none" stroke="#ffffff" stroke-width="7.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="459"/>
+    <use xlink:href="#wave" y="458.5"/>
     <use xlink:href="#wave" y="473"/>
     <use xlink:href="#wave" y="487.5"/>
     <use xlink:href="#wave" y="501.5"/>
   </g>
   <g fill="#000000" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">
-    <path d="M41 454L30.5 419L121.5 203H573.5L626 257L531 455M77 312H533L626 257M30.5 419H490.5L574 365.5L520 312" fill="none"/>
+    <path d="M41 454L30.5 419L121.5 203H573.5L626 257L531 455M77 311.5H533L626 257M30.5 419H490.5L574 365.5L520 311.5" fill="none"/>
     <path d="M169 406.5H87V393.5L114.5 334H169M87 393.5H169"/>
     <path d="M133 314L106.5 367C112 385 148 391 162 380L149.5 314"/>
-    <ellipse cx="141" cy="312" rx="8" ry="4" stroke-width="3"/>
+    <ellipse cx="141" cy="311.5" rx="8" ry="4" stroke-width="3"/>
     <path d="M169 406.5V328.5L199 266.5H250V345.5L222.5 406.5ZM169 328.5H222.5V406.5M222.5 328.5L250 266.5"/>
     <path d="M90 210H100.5V247M42 320H52V352M363 164H353.5V203M260 381H250V419M486 153H477V361M563 45H530.5V254" fill="none"/>
   </g>

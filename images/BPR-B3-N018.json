@@ -59,15 +59,20 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The scan is small and slightly slanted, with ragged edges from the print screen on every line. Drawn with even lines and level, regular waves, no shape differs, but the blurred score stays below the threshold.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.922,
-        "chamfer": 0.999,
+        "blurred_ssim": 0.961,
+        "chamfer": 0.998,
         "hausdorff95": 0.997
       },
+      "svg_sha256": "a7f2575abf02b5c5624423710874ad356254de96f7e998e32ee804685549082d",
       "tool_version": "0.1.0",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

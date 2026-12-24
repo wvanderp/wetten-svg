@@ -1,32 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="910" viewBox="0 0 400 910">
   <title>J13: Overweg met twee of meer sporen</title>
   <desc>Overweg met twee of meer sporen.</desc>
-  <rect x="183.5" y="9.5" width="32.5" height="899" fill="#ffffff"/>
-  <polygon points="183.5,58 216,18 216,112 183.5,152" fill="#bb1e10"/>
-  <polygon points="183.5,250 216,210 216,304 183.5,344" fill="#bb1e10"/>
-  <polygon points="183.5,442 216,402 216,496 183.5,536" fill="#bb1e10"/>
-  <polygon points="183.5,634 216,594 216,688 183.5,728" fill="#bb1e10"/>
-  <polygon points="183.5,826 216,786 216,880 183.5,908.5" fill="#bb1e10"/>
-  <rect x="183.5" y="9.5" width="32.5" height="899" fill="none" stroke="#000000" stroke-width="3.5"/>
-  <g transform="translate(200 183.5) rotate(-22.5)">
+  <rect x="183.5" y="9" width="32.5" height="899" fill="#ffffff"/>
+  <polygon points="183.5,57.5 216,17.5 216,111.5 183.5,151.5" fill="#bb1e10"/>
+  <polygon points="183.5,249.5 216,209.5 216,303.5 183.5,343.5" fill="#bb1e10"/>
+  <polygon points="183.5,441.5 216,401.5 216,495.5 183.5,535.5" fill="#bb1e10"/>
+  <polygon points="183.5,633.5 216,593.5 216,687.5 183.5,727.5" fill="#bb1e10"/>
+  <polygon points="183.5,825.5 216,785.5 216,879.5 183.5,908" fill="#bb1e10"/>
+  <rect x="183.5" y="9" width="32.5" height="899" fill="none" stroke="#000000" stroke-width="3.5"/>
+  <g transform="translate(200 183) rotate(-22.5)">
     <polygon points="-200,7.5 -200,-7.5 -191.5,-19 191.5,-19 200,-7.5 200,7.5 191.5,19 -191.5,19" fill="#ffffff"/>
     <polygon points="-111,-19 -191.5,-19 -200,-7.5 -200,7.5 -191.5,19 -111,19" fill="#bb1e10"/>
     <polygon points="111,-19 191.5,-19 200,-7.5 200,7.5 191.5,19 111,19" fill="#bb1e10"/>
     <polygon points="-200,7.5 -200,-7.5 -191.5,-19 191.5,-19 200,-7.5 200,7.5 191.5,19 -191.5,19" fill="none" stroke="#000000" stroke-width="3.5"/>
   </g>
-  <g transform="translate(200 101.5) rotate(-22.5)">
+  <g transform="translate(200 101) rotate(-22.5)">
     <polygon points="-200,7.5 -200,-7.5 -191.5,-19 191.5,-19 200,-7.5 200,7.5 191.5,19 -191.5,19" fill="#ffffff"/>
     <polygon points="-111,-19 -191.5,-19 -200,-7.5 -200,7.5 -191.5,19 -111,19" fill="#bb1e10"/>
     <polygon points="111,-19 191.5,-19 200,-7.5 200,7.5 191.5,19 111,19" fill="#bb1e10"/>
     <polygon points="-200,7.5 -200,-7.5 -191.5,-19 191.5,-19 200,-7.5 200,7.5 191.5,19 -191.5,19" fill="none" stroke="#000000" stroke-width="3.5"/>
   </g>
-  <g transform="translate(200 183.5) rotate(22.5)">
+  <g transform="translate(200 183) rotate(22.5)">
     <polygon points="-200,7.5 -200,-7.5 -191.5,-19 191.5,-19 200,-7.5 200,7.5 191.5,19 -191.5,19" fill="#ffffff"/>
     <polygon points="-111,-19 -191.5,-19 -200,-7.5 -200,7.5 -191.5,19 -111,19" fill="#bb1e10"/>
     <polygon points="111,-19 191.5,-19 200,-7.5 200,7.5 191.5,19 111,19" fill="#bb1e10"/>
     <polygon points="-200,7.5 -200,-7.5 -191.5,-19 191.5,-19 200,-7.5 200,7.5 191.5,19 -191.5,19" fill="none" stroke="#000000" stroke-width="3.5"/>
   </g>
-  <g transform="translate(200 101.5) rotate(22.5)">
+  <g transform="translate(200 100.5) rotate(22.5)">
     <polygon points="-200,7.5 -200,-7.5 -191.5,-19 191.5,-19 200,-7.5 200,7.5 191.5,19 -191.5,19" fill="#ffffff"/>
     <polygon points="-111,-19 -191.5,-19 -200,-7.5 -200,7.5 -191.5,19 -111,19" fill="#bb1e10"/>
     <polygon points="111,-19 191.5,-19 200,-7.5 200,7.5 191.5,19 111,19" fill="#bb1e10"/>
