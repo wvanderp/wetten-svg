@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="355" height="235" viewBox="0 0 355 235">
+  <title>Lichten van de markering van veilig vaarwater</title>
+  <desc>Markering van veilig vaarwater: wit licht met een langzaam karakter, van boven naar beneden Iso, LFl, Oc en Mo A.</desc>
+  <rect x="0" y="0" width="357" height="26" fill="#000000"/>
+  <rect x="1.5" y="1.5" width="176" height="23" fill="#ffffff"/>
+  <g transform="translate(0 74)">
+    <rect x="0" y="0" width="357" height="26" fill="#000000"/>
+    <rect x="1.5" y="1.5" width="69.5" height="23" fill="#ffffff"/>
+  </g>
+  <g transform="translate(0 141.5)">
+    <rect x="0" y="0" width="357" height="26" fill="#000000"/>
+    <rect x="1.5" y="1.5" width="264.5" height="23" fill="#ffffff"/>
+  </g>
+  <g transform="translate(0 209)">
+    <rect x="0" y="0" width="357" height="26" fill="#000000"/>
+    <rect x="1.5" y="1.5" width="23.5" height="23" fill="#ffffff"/>
+    <rect x="71" y="1.5" width="106.5" height="23" fill="#ffffff"/>
+  </g>
+</svg>

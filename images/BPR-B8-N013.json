@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 259,
       "height": 259
+    },
+    "crop": {
+      "x": 7,
+      "y": 7,
+      "width": 248,
+      "height": 248
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Bijzondere markering: voorbeeld van een pictogram dat de betekenis van het gebied aangeeft, hier waterskiën",
+    "category": "information",
+    "colors": [
+      "black",
+      "blue",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +56,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.964,
+        "chamfer": 0.998,
+        "hausdorff95": 0.995
+      },
+      "svg_sha256": "b1f44b61b99112f510732dfb94238af9f7dd8b2bf260e870538e22e2d5b24983",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The printed pictogram is rough. It is drawn as the water skier of sign A.14, so its hand and foot differ by about a unit."
   },
   "relations": {
     "composite_parent": null,

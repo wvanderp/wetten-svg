@@ -394,6 +394,146 @@
     "vessel-figure-668x268": {
       "viewBox": "0 0 668 268",
       "stroke_widths": "TODO"
+    },
+    "berth-board": {
+      "viewBox": "0 0 331 468",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-108x142": {
+      "viewBox": "0 0 108 142",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-108x144": {
+      "viewBox": "0 0 108 144",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-134x247": {
+      "viewBox": "0 0 134 247",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-152x187": {
+      "viewBox": "0 0 152 187",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-152x188": {
+      "viewBox": "0 0 152 188",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-241x218": {
+      "viewBox": "0 0 241 218",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-289x430": {
+      "viewBox": "0 0 289 430",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-355x235": {
+      "viewBox": "0 0 355 235",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-355x69": {
+      "viewBox": "0 0 355 69",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-357x86": {
+      "viewBox": "0 0 357 86",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-357x88": {
+      "viewBox": "0 0 357 88",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-394x431": {
+      "viewBox": "0 0 394 431",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-396x373": {
+      "viewBox": "0 0 396 373",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-450x333": {
+      "viewBox": "0 0 450 333",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-475x346": {
+      "viewBox": "0 0 475 346",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-476x412": {
+      "viewBox": "0 0 476 412",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-477x395": {
+      "viewBox": "0 0 477 395",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-479x333": {
+      "viewBox": "0 0 479 333",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-481x243": {
+      "viewBox": "0 0 481 243",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-481x318": {
+      "viewBox": "0 0 481 318",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-485x323": {
+      "viewBox": "0 0 485 323",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-490x355": {
+      "viewBox": "0 0 490 355",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-600x438": {
+      "viewBox": "0 0 600 438",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-611x428": {
+      "viewBox": "0 0 611 428",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-66x238": {
+      "viewBox": "0 0 66 238",
+      "stroke_widths": "TODO"
+    },
+    "buoyage-68x238": {
+      "viewBox": "0 0 68 238",
+      "stroke_widths": "TODO"
+    },
+    "cardinal-marks": {
+      "viewBox": "0 0 1420 1420",
+      "stroke_widths": "TODO"
+    },
+    "fuel-board": {
+      "viewBox": "0 0 265 181",
+      "stroke_widths": "TODO"
+    },
+    "light-arcs": {
+      "viewBox": "0 0 606 470",
+      "stroke_widths": "TODO"
+    },
+    "light-character": {
+      "viewBox": "0 0 357 26",
+      "stroke_widths": "TODO"
+    },
+    "light-character-table": {
+      "viewBox": "0 0 1569 1739",
+      "stroke_widths": "TODO"
+    },
+    "position-reference-819x244": {
+      "viewBox": "0 0 819 244",
+      "stroke_widths": "TODO"
+    },
+    "position-reference-874x309": {
+      "viewBox": "0 0 874 309",
+      "stroke_widths": "TODO"
+    },
+    "round-sign-in-frame": {
+      "viewBox": "0 0 300 300",
+      "stroke_widths": "TODO"
     }
   }
 }

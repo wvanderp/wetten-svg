@@ -30,10 +30,23 @@
     "pixel_size": {
       "width": 417,
       "height": 421
+    },
+    "crop": {
+      "x": 0,
+      "y": 19,
+      "width": 402,
+      "height": 381
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Lichtenlijn: twee lichten die, boven elkaar gezien, de as van een aanlooproute of het diepste gedeelte van een vaargeul aangeven",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +55,24 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.951,
+        "chamfer": 0.998,
+        "hausdorff95": 0.996
+      },
+      "svg_sha256": "e77e79160544280ab083f93c52a75f59a112beb3d0e6511f647d31e8d6f6c727",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    }
   },
   "relations": {
     "composite_parent": null,

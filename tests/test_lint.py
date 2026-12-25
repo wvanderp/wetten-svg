@@ -161,6 +161,8 @@ FRAME = (
         '<path d="M50 5L95 50L50 95L5 50z" fill="none" stroke="#aa0000" stroke-width="5"/>',
         '<rect x="10" y="10" width="20" height="20" fill="#aa0000"/>'
         '<circle cx="50" cy="50" r="5" fill="#aa0000"/>',
+        # A buoy that is wider at its foot.
+        '<polygon points="10,5 90,5 95,95 5,95" fill="#aa0000"/>',
         # The flagpole sticks out, so the flag does not surround the drawing.
         '<rect x="5" width="95" height="90" fill="#aa0000"/>'
         '<rect width="5" height="100" fill="#aa0000"/>',
@@ -188,6 +190,9 @@ def test_good_frame(lint_with, drawing):
             "cut off: 2.5 past the left edge",
         ),
         ('<polygon points="0,0 100,1 100,100 0,100" fill="#aa0000"/>', "90 degrees, not"),
+        # Wider at the foot, but not the same on the left and the right; wider at the top.
+        ('<polygon points="10,0 100,0 100,100 0,100" fill="#aa0000"/>', "90 degrees, not"),
+        ('<polygon points="0,0 100,0 95,100 5,100" fill="#aa0000"/>', "90 degrees, not"),
         # Rounded corners: the straight sides count.
         (
             '<path d="M10 0H92A8 8 0 0 1 100 8V92A8 8 0 0 1 92 100H8A8 8 0 0 1 0 92L2 8A8 8 0 0 1 '

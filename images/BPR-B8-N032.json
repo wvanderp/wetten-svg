@@ -32,10 +32,24 @@
     "pixel_size": {
       "width": 393,
       "height": 301
+    },
+    "crop": {
+      "x": 127,
+      "y": 35,
+      "width": 142,
+      "height": 255
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Stuurboordszijde van de ingang van een haven of aftakking: groen-wit horizontaal gestreepte kegelvormige lichtopstand",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "green",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -44,8 +58,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.928,
+        "chamfer": 0.998,
+        "hausdorff95": 0.996
+      },
+      "svg_sha256": "174f4d7163b924c98e6ef20bf166269c3bbb85ff71eb1eeb25f1f8b250126118",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The printed outlines are so thin that they are broken in places, and the tower leans a little. It is drawn upright and symmetrical, with one line width."
   },
   "relations": {
     "composite_parent": null,

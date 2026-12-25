@@ -30,10 +30,23 @@
     "pixel_size": {
       "width": 420,
       "height": 106
+    },
+    "crop": {
+      "x": 24,
+      "y": 31,
+      "width": 365,
+      "height": 34
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Overgang van de vaargeul vanaf de linkeroever: geel onderbroken licht",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-yellow"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +55,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.949,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
+      },
+      "svg_sha256": "7a6920c312a01172b5175a871726cd7a1d536c1a980cdd80e8cf8b5511a9d3c4",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The printed bar is slightly turned and its ends are frayed. All light characters are drawn as the same straight bar."
   },
   "relations": {
     "composite_parent": null,

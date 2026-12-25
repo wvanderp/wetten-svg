@@ -30,10 +30,25 @@
     "pixel_size": {
       "width": 500,
       "height": 406
+    },
+    "crop": {
+      "x": 16,
+      "y": 39,
+      "width": 458,
+      "height": 341
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Splitsingspunt: walbaken met een rode driehoek met de punt naar beneden boven een groene driehoek met de punt naar boven, met een wit snel isofaselicht",
+    "category": "buoy",
+    "colors": [
+      "black",
+      "green",
+      "red",
+      "signal-white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +57,28 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.845,
+        "chamfer": 0.993,
+        "hausdorff95": 0.959
+      },
+      "svg_sha256": "edae4e54c9ff738909bd7c8117339474a6d3e5ccb32e473c1e0a7c1f6fed7aff",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "user_waiver": {
+      "reason": "The source is a soft, tinted color copy. The drawing has clean lines and the standard colors, with every part of the figure in its place. The user accepted the low score.",
+      "min_score": 0.82
+    }
   },
   "relations": {
     "composite_parent": null,

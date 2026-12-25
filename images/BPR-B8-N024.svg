@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="289" height="430" viewBox="0 0 289 430">
+  <title>Sectorlichten</title>
+  <desc>Sectorlicht: de witte sector geeft de ligging van het vaarwater aan, de rode en groene sectoren dekken ondiepten en oevers.</desc>
+  <g transform="translate(234 232)">
+    <circle cx="0" cy="0" r="22.5" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M-87.5 140A165 165 0 0 1 -125.5 107L-99 84.5A130 130 0 0 0 -69 110z" fill="#00a650"/>
+      <path d="M-125.5 107A165 165 0 0 1 -158.5 45.5L-125 36A130 130 0 0 0 -99 84.5z" fill="#e8112d"/>
+      <path d="M-158.5 45.5A165 165 0 0 1 -164.5 13L-129.5 10A130 130 0 0 0 -125 36z" fill="#ffffff"/>
+      <path d="M-164.5 13A165 165 0 0 1 -134.5 -96L-106 -75.5A130 130 0 0 0 -129.5 10z" fill="#00a650"/>
+      <path d="M-134.5 -96A165 165 0 0 1 0 -165L0 -130A130 130 0 0 0 -106 -75.5z" fill="#ffffff"/>
+      <path d="M0 -165A165 165 0 0 1 38.5 -160.5L30.5 -126.5A130 130 0 0 0 0 -130z" fill="#e8112d"/>
+    </g>
+    <path d="M0 -231L0 0M54 -224.5L0 0M-122.5 196L0 0M-175.5 150L0 0M-222 63.5L0 0M-230.5 18L0 0M-188 -134L0 0" fill="none" stroke="#000000" stroke-width="2" stroke-dasharray="17 7.5"/>
+  </g>
+</svg>

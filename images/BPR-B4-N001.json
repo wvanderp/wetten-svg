@@ -10,7 +10,7 @@
       "section": "2 Referentiepunt voor de positie-informatie op het schip."
     },
     "official_id": null,
-    "caption_nl": null,
+    "caption_nl": "Verklaring van de waarden W, L, A, B, C, D voor een schip",
     "sequence": 139,
     "appearances": [
       {
@@ -19,7 +19,7 @@
           "section": "2 Referentiepunt voor de positie-informatie op het schip."
         },
         "sequence": 139,
-        "caption_nl": null
+        "caption_nl": "Verklaring van de waarden W, L, A, B, C, D voor een schip"
       }
     ]
   },
@@ -30,10 +30,23 @@
     "pixel_size": {
       "width": 886,
       "height": 352
+    },
+    "crop": {
+      "x": 1,
+      "y": 0,
+      "width": 882,
+      "height": 317
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Verklaring van de waarden W, L, A, B, C en D voor een schip: de plaats van de GPS-antenne ten opzichte van boeg, achterschip en zijden",
+    "category": "other",
+    "colors": [
+      "blue",
+      "gray"
+    ],
+    "text_content": "W; C; D; Antenne GPS; B; A; L",
+    "notes": "Onder de L staat in de bron een tweede, half afgesneden L. Dat is een fout in het beeld; die is weggelaten."
   },
   "commons": {
     "categories": [],
@@ -42,8 +55,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.971,
+        "chamfer": 0.998,
+        "hausdorff95": 0.997
+      },
+      "svg_sha256": "021c3695df3bc2ef8ec8f7c9475cda0d444c0f0540c4e45420789a4837214e64",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The letters are the regular strokes of the other figures instead of the typeface in the source, so their edges differ by a few pixels."
   },
   "relations": {
     "composite_parent": null,

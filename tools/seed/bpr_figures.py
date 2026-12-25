@@ -15,6 +15,9 @@ import math
 from datetime import date
 from itertools import pairwise
 
+import bpr_boards
+import bpr_buoyage
+import bpr_scene_data
 import strokefont as font
 from bpr_signs import (
     Drawing,
@@ -347,8 +350,6 @@ def _blade_path(x, y, near, far, start, width=42) -> str:
 
 
 def _scenes() -> dict[str, Drawing]:
-    import bpr_scene_data
-
     return {name: scene(spec) for name, spec in bpr_scene_data.SCENES.items()}
 
 
@@ -537,10 +538,17 @@ def figures() -> dict[str, Drawing]:
     result.update({f"B3-{k}": v for k, v in _symbols().items()})
     result.update({f"B3-{k}": v for k, v in _scenes().items()})
     result.update({f"B6-{k}": v for k, v in _sound_signals().items()})
+    result.update(bpr_boards.figures())
+    result.update({f"B8-{k}": v for k, v in bpr_buoyage.figures().items()})
     return result
 
 
-MEANINGS: dict[str, str] = {}
+MEANINGS: dict[str, str] = {
+    **bpr_boards.MEANINGS,
+    **{f"B8-{k}": v for k, v in bpr_buoyage.MEANINGS.items()},
+}
+TITLES = {f"B8-{k}": v for k, v in bpr_buoyage.TITLES.items()}
+"""Titles where the caption is missing, or is not a title."""
 
 
 def _finish(data: dict, drawing: Drawing, meaning: str) -> None:
@@ -576,6 +584,7 @@ def seed(project: Project, laws: list[Law]) -> None:
             return
         _finish(data, drawing, meaning)
         code, caption = data["legal"]["official_id"], data["legal"]["caption_nl"] or meaning
+        caption = TITLES.get(name.removeprefix("BPR-"), caption)
         title = f"{code}: {caption}" if code else caption
         file = project.images / f"{name}.json"
         file.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -599,7 +608,16 @@ def seed(project: Project, laws: list[Law]) -> None:
             copy["relations"] = {"composite_parent": name, "composite_parts": []}
             write(part_name, copy, part, meaning, f" (deel {i} van {len(names)})")
         data["relations"]["composite_parts"] = names
-        data["source"]["crop"] = _content_box(source, drawing.crop or (0, 0, 1, 1))
+        if drawing.box:
+            x0, y0, x1, y1 = drawing.box
+            size = data["source"]["pixel_size"]
+            pad = 0 if drawing.bleeds else 4  # so that the outline is complete
+            left, top = max(int(x0) - pad, 0), max(int(y0) - pad, 0)
+            right = min(math.ceil(x1) + pad, size["width"])
+            bottom = min(math.ceil(y1) + pad, size["height"])
+            data["source"]["crop"] = box(left, top, right - left, bottom - top)
+        else:
+            data["source"]["crop"] = _content_box(source, drawing.crop or (0, 0, 1, 1))
         if drawing.ignore:
             data["source"]["ignore"] = drawing.ignore
         write(name, data, drawing, meaning)

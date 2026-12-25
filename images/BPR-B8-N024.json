@@ -30,10 +30,26 @@
     "pixel_size": {
       "width": 321,
       "height": 451
+    },
+    "crop": {
+      "x": 1,
+      "y": 5,
+      "width": 297,
+      "height": 438
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Sectorlicht: de witte sector geeft de ligging van het vaarwater aan, de rode en groene sectoren dekken ondiepten en oevers",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-green",
+      "signal-red",
+      "signal-white",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +58,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.953,
+        "chamfer": 0.998,
+        "hausdorff95": 0.996
+      },
+      "svg_sha256": "3d35d1ce147b37d8d9144932c1cac8576b8075af77edcd4d6222f1ba187840ea",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The dashes in the print are uneven and run together in the light. They are drawn with one length, all starting at the light."
   },
   "relations": {
     "composite_parent": null,

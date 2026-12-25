@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="331" height="468" viewBox="0 0 331 468">
+  <title>67: Artikel 3.33 Verbod evenwijdig aan een schip ligplaats te nemen.</title>
+  <desc>Verbod evenwijdig aan het schip ligplaats te nemen binnen de afstand in meters die op het bord staat. Tekst: P 10.</desc>
+  <rect x="1.5" y="1.5" width="328" height="465" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+  <g transform="translate(38 43)">
+    <polygon points="0,255 255,255 127.5,380" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+    <path d="M91 291L105 277.5H113.5V323H105.5V287L96 296z" fill="#000000"/>
+    <ellipse cx="142.5" cy="300" rx="11.5" ry="19" fill="none" stroke="#000000" stroke-width="8"/>
+    <rect x="0" y="0" width="255" height="255" fill="#bb1e10" stroke="#000000" stroke-width="2"/>
+    <polygon points="53,32 224,32 224,203" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+    <polygon points="32,52 32,223 203,223" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+    <path d="M73.5 206V63.5H144.5a39 39 0 0 1 0 78H73.5" fill="none" stroke="#000000" stroke-width="31"/>
+  </g>
+</svg>

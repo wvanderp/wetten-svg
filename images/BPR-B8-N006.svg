@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="476" height="412" viewBox="0 0 476 412">
+  <title>bolvormige boei of ton, sparboei, drijfbaken, kopbaken of walbaken</title>
+  <desc>Splitsing of kruising, hoofdvaarwater rechts: groen boven en rood onder, met een groene kegel (en een groene bol) als topteken en een groen flikkerlicht.</desc>
+  <g transform="translate(74.5 190.5)">
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <polygon points="0,-21.5 25,21.5 -25,21.5" fill="#008351"/>
+    </g>
+  </g>
+  <g transform="translate(75 361)">
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M-73 -57A73 73 0 0 1 73 -57z" fill="#008351"/>
+      <path d="M-73 -57H73A73 73 0 0 1 45.5 0H-45.5A73 73 0 0 1 -73 -57z" fill="#bb1e10"/>
+    </g>
+    <path d="M-62 0H62" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(221.5 25)">
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <polygon points="0,-21.5 25,21.5 -25,21.5" fill="#008351"/>
+    </g>
+  </g>
+  <g transform="translate(223.5 88.5)">
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <circle cx="0" cy="0" r="24" fill="#008351"/>
+    </g>
+  </g>
+  <g transform="translate(223 361)">
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M-15.5 -116L-10 -220C-9 -228 -5 -231 0 -231S9 -228 10 -220L15.5 -116z" fill="#008351"/>
+      <polygon points="15.5,-116 21.5,0 -21.5,0 -15.5,-116" fill="#bb1e10"/>
+    </g>
+    <path d="M-35.5 0H35.5" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(341.5 94)">
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <polygon points="0,-21.5 25,21.5 -25,21.5" fill="#008351"/>
+    </g>
+  </g>
+  <g transform="translate(341.5 157)">
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <circle cx="0" cy="0" r="24" fill="#008351"/>
+    </g>
+  </g>
+  <g transform="translate(343.5 361)">
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <rect x="-8" y="-163" width="16" height="81" fill="#008351"/>
+      <polygon points="8,-82 8,-56 32.5,-11 32.5,0 -32.5,0 -32.5,-11 -8,-56 -8,-82" fill="#bb1e10"/>
+    </g>
+    <path d="M-46.5 0H46.5" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(448 93.5)">
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <polygon points="0,-21.5 25,21.5 -25,21.5" fill="#008351"/>
+    </g>
+  </g>
+  <g transform="translate(447.5 156.5)">
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <circle cx="0" cy="0" r="24" fill="#008351"/>
+    </g>
+  </g>
+  <g transform="translate(449 361)">
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <rect x="-8" y="-163" width="16" height="81" fill="#008351"/>
+      <rect x="-8" y="-82" width="16" height="82" fill="#bb1e10"/>
+    </g>
+    <path d="M-22 0H22" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(63 384.5)">
+    <rect x="0" y="0" width="357" height="26" fill="#000000"/>
+    <path d="M3.5 24.5L13.5 6.5L23.5 24.5zM27 24.5L37 6.5L47 24.5zM50.5 24.5L60.5 6.5L70.5 24.5zM74 24.5L84 6.5L94 24.5zM97.5 24.5L107.5 6.5L117.5 24.5zM121.5 24.5L131.5 6.5L141.5 24.5zM145 24.5L155 6.5L165 24.5zM168.5 24.5L178.5 6.5L188.5 24.5zM192 24.5L202 6.5L212 24.5zM215.5 24.5L225.5 6.5L235.5 24.5zM239.5 24.5L249.5 6.5L259.5 24.5zM263 24.5L273 6.5L283 24.5zM286.5 24.5L296.5 6.5L306.5 24.5zM310 24.5L320 6.5L330 24.5zM333.5 24.5L343.5 6.5L353.5 24.5z" fill="#00a650"/>
+  </g>
+</svg>

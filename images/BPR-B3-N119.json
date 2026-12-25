@@ -9,8 +9,8 @@
       "bijlage": "3",
       "section": "I Algemeen"
     },
-    "official_id": null,
-    "caption_nl": null,
+    "official_id": "64a",
+    "caption_nl": "Artikel 2.06 Kenteken van schepen die vloeibaar aardgas (LNG) als brandstof gebruiken",
     "sequence": 119,
     "appearances": [
       {
@@ -19,7 +19,7 @@
           "section": "I Algemeen"
         },
         "sequence": 119,
-        "caption_nl": null
+        "caption_nl": "Artikel 2.06 Kenteken van schepen die vloeibaar aardgas (LNG) als brandstof gebruiken"
       }
     ]
   },
@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 779,
       "height": 276
+    },
+    "crop": {
+      "x": 45,
+      "y": 0,
+      "width": 273,
+      "height": 187
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Kenteken van schepen die vloeibaar aardgas (LNG) als brandstof gebruiken",
+    "category": "information",
+    "colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "text_content": "LNG",
+    "notes": "De bron toont hetzelfde bord twee keer, voor de kolommen Lichten en Dagtekens, met het nummer 64a en het bijschrift. Het bord is één keer getekend."
   },
   "commons": {
     "categories": [],
@@ -42,8 +56,24 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.961,
+        "chamfer": 0.998,
+        "hausdorff95": 0.993
+      },
+      "svg_sha256": "8cf07dfd8fe5c380ea0902435adbec0bcd348f7511384037d5a76e7de1441191",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    }
   },
   "relations": {
     "composite_parent": null,

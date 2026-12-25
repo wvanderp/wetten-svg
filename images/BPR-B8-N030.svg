@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="247" viewBox="0 0 134 247">
+  <title>rood-wit horizontaal gestreepte (cilindervormige) lichtopstand</title>
+  <desc>Bakboordszijde van de ingang van een haven of aftakking: rood-wit horizontaal gestreepte cilindervormige lichtopstand.</desc>
+  <g transform="translate(67 245)">
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <rect x="-30" y="-142" width="60" height="35.5" fill="#bb1e10"/>
+      <rect x="-30" y="-106.5" width="60" height="35.5" fill="#ffffff"/>
+      <rect x="-30" y="-71" width="60" height="35.5" fill="#bb1e10"/>
+      <rect x="-30" y="-35.5" width="60" height="35.5" fill="#ffffff"/>
+    </g>
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <rect x="-65.5" y="-177" width="131" height="35" fill="#ffffff"/>
+      <path d="M-48.5 -142V-177M0 -142V-177M48.5 -142V-177" fill="#ffffff"/>
+    </g>
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <circle cx="0" cy="-216" r="27" fill="#bb1e10"/>
+    </g>
+    <path d="M-48 0H48" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

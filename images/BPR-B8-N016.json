@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 237,
       "height": 235
+    },
+    "crop": {
+      "x": 42,
+      "y": 16,
+      "width": 160,
+      "height": 196
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Ligging van de vaargeul langs de linkeroever: vierkant teken op de punt, groen boven en wit onder",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "green",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +56,24 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.95,
+        "chamfer": 0.998,
+        "hausdorff95": 0.995
+      },
+      "svg_sha256": "64e2a25b4351710684f75d07504416a860224812eee4a951ef9e466eddc801d7",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    }
   },
   "relations": {
     "composite_parent": null,

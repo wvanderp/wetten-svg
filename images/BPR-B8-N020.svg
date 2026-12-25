@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="187" viewBox="0 0 152 187">
+  <title>vierkant geel teken met verticale diagonale zwarte balk, geplaatst op de punt</title>
+  <desc>Overgang van de vaargeul vanaf de linkeroever: vierkant geel teken op de punt met een verticale zwarte balk.</desc>
+  <g transform="translate(76 76)">
+    <path d="M-6 69V111M6 69V111" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <g stroke="#000000" stroke-width="2" stroke-linejoin="round">
+      <polygon points="-75,0 0,-75 75,0 0,75" fill="#fad201"/>
+      <polygon points="-12.5,-62.5 0,-75 12.5,-62.5 12.5,62.5 0,75 -12.5,62.5" fill="#000000"/>
+    </g>
+  </g>
+</svg>

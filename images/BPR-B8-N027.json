@@ -30,10 +30,23 @@
     "pixel_size": {
       "width": 505,
       "height": 103
+    },
+    "crop": {
+      "x": 59,
+      "y": 27,
+      "width": 365,
+      "height": 34
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Markering van een afzonderlijk gevaar: wit groepschitterlicht met twee schitteringen, Fl(2)",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +55,24 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.982,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
+      },
+      "svg_sha256": "948ba6d60d9c41ca90c51589257c1cf94866df8fd231bca84b417c1499b25efb",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    }
   },
   "relations": {
     "composite_parent": null,

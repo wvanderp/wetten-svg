@@ -30,10 +30,25 @@
     "pixel_size": {
       "width": 511,
       "height": 289
+    },
+    "crop": {
+      "x": 5,
+      "y": 17,
+      "width": 489,
+      "height": 251
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Bijzondere markering: gele stompe, spitse of bolvormige boei of ton",
+    "category": "buoy",
+    "colors": [
+      "black",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +57,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.959,
+        "chamfer": 0.998,
+        "hausdorff95": 0.995
+      },
+      "svg_sha256": "6af7bd3481b946f20788abfa4be70be4d2bce4750a6bc6b32c2c7ae7e965d8b9",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The buoys are the same shapes as in the other figures; the printed blunt buoy is about 5 units narrower at its top. The parentheses, the cross and the sign are drawn symmetrical, where the print is slightly turned."
   },
   "relations": {
     "composite_parent": null,

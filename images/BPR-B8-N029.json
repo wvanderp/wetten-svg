@@ -30,10 +30,23 @@
     "pixel_size": {
       "width": 423,
       "height": 289
+    },
+    "crop": {
+      "x": 33,
+      "y": 28,
+      "width": 363,
+      "height": 243
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Markering van veilig vaarwater: wit licht met een langzaam karakter, van boven naar beneden Iso, LFl, Oc en Mo A",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +55,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.945,
+        "chamfer": 0.998,
+        "hausdorff95": 0.995
+      },
+      "svg_sha256": "5757536987b47bb0c2a7aba021933548b8ac395261164b563f84c3cb8d503264",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The four printed bars are slightly turned and not in line. They are drawn level, in line and with the same length."
   },
   "relations": {
     "composite_parent": null,

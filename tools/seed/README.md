@@ -6,7 +6,8 @@ One-shot scripts that write a first draft for families of figures that repeat (S
 |--------|---------|
 | `bpr_signs` | Bijlage 7 of the BPR: `wetsvg seed bpr_signs --law BPR` |
 
-`bpr_figures.py` holds the drafts of Bijlagen 3, 4, 6 and 8 of the BPR, with its measurements in `bpr_scene_data.py`:
+`bpr_figures.py` holds the drafts of Bijlagen 3, 4, 6 and 8 of the BPR, with its measurements in `bpr_scene_data.py`,
+the boards and diagrams of Bijlagen 3 and 4 in `bpr_boards.py` and Bijlage 8 in `bpr_buoyage.py`:
 `wetsvg seed bpr_figures --law BPR`. `rvv_signs.py` and `rvv_symbols.py` hold drawings of RVV signs, but have no
 `seed` function yet, so they cannot be run as a family.
 

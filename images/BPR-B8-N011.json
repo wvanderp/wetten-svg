@@ -30,10 +30,25 @@
     "pixel_size": {
       "width": 515,
       "height": 345
+    },
+    "crop": {
+      "x": 13,
+      "y": 12,
+      "width": 493,
+      "height": 331
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Bijzondere markering: gele sparboei, drijfbaken of kopbaken, met een geel liggend kruis of, bij een verboden gebied, het verbodsteken A.1 als topteken",
+    "category": "buoy",
+    "colors": [
+      "black",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +57,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.961,
+        "chamfer": 0.999,
+        "hausdorff95": 0.996
+      },
+      "svg_sha256": "c62879db837aa858623d02967a37af64f8096ed38cbcfc4b7af815714c4266ec",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The buoys, crosses and parentheses are the same regular shapes as in the other figures. In the print they are slightly turned and vary by a few pixels."
   },
   "relations": {
     "composite_parent": null,

@@ -30,10 +30,25 @@
     "pixel_size": {
       "width": 1481,
       "height": 1453
+    },
+    "crop": {
+      "x": 21,
+      "y": 14,
+      "width": 1434,
+      "height": 1421
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Cardinale markering: de tekens en lichten van het noord-, oost-, zuid- en westkwadrant rond een te markeren punt",
+    "category": "buoy",
+    "colors": [
+      "black",
+      "signal-white",
+      "white",
+      "yellow"
+    ],
+    "text_content": "NOORD, NO, OOST, ZO, ZUID, ZW, WEST, NW; TE MARKEREN PUNT; Q, VQ; Q(3)10s., VQ(3)5s.; Q(6)LFl.15s., VQ(6)LFl.10s.; Q(9)15s., VQ(9)10s.",
+    "notes": "De bron schrijft bij het zuidkwadrant Q(6)LFl.10s.; de wet zegt 15 s. en de balk is ook 15 seconden lang, dus de tekening heeft 15s."
   },
   "commons": {
     "categories": [],
@@ -42,8 +57,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.983,
+        "chamfer": 0.999,
+        "hausdorff95": 0.998
+      },
+      "svg_sha256": "7e54ec0f4f5a2d427848abdd8c5ed51378d0ba22cc74fef112f14516828bad90",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The lettering is drawn upright and evenly spaced, where the print varies. The south mark says Q(6)LFl.15s. as in the law, where the source has 10s."
   },
   "relations": {
     "composite_parent": null,

@@ -38,10 +38,24 @@
     "pixel_size": {
       "width": 339,
       "height": 365
+    },
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 339,
+      "height": 365
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Verboden te roken en onbeschermd licht of vuur te gebruiken",
+    "category": "prohibition",
+    "colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "text_content": null,
+    "notes": "Het bord is in de bron 7% in de hoogte uitgerekt. Het is getekend als het bord van artikel 3.31: met een ronde schijf in een vierkant kader."
   },
   "commons": {
     "categories": [],
@@ -50,8 +64,28 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.967,
+        "chamfer": 0.998,
+        "hausdorff95": 0.995
+      },
+      "svg_sha256": "dda652b0f1c758ab1a4c7263b864748a303c5104218b6c2ee0345c73ae7b162d",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "user_waiver": {
+      "reason": "The source is stretched about 7% vertically. The sign is drawn round, as it was designed, so its ring, bar and frame do not line up with the raster. The user accepted the low score.",
+      "min_score": 0.79
+    }
   },
   "relations": {
     "composite_parent": null,

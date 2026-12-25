@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="238" viewBox="0 0 68 238">
+  <title>groen-wit horizontaal gestreepte paal met groen kegelvormig topteken met de top naar boven gericht</title>
+  <desc>Stuurboordszijde van de ingang van een haven of aftakking zonder lichten: groen-wit horizontaal gestreepte paal met een groen kegelvormig topteken.</desc>
+  <g transform="translate(33.5 236.5)">
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <rect x="-15" y="-176.5" width="30" height="29.5" fill="#ffffff"/>
+      <rect x="-15" y="-147" width="30" height="29.5" fill="#008351"/>
+      <rect x="-15" y="-117.5" width="30" height="29.5" fill="#ffffff"/>
+      <rect x="-15" y="-88" width="30" height="29.5" fill="#008351"/>
+      <rect x="-15" y="-59" width="30" height="29.5" fill="#ffffff"/>
+      <rect x="-15" y="-29.5" width="30" height="29.5" fill="#008351"/>
+    </g>
+    <path d="M-32 0H32" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <polygon points="0,-234.5 33,-176.5 -33,-176.5" fill="#008351"/>
+    </g>
+  </g>
+</svg>

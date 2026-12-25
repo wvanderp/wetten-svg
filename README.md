@@ -26,9 +26,8 @@ On the left the image as it is published in the law, on the right our redrawn SV
 
 ## Status
 
-Work in progress. 577 of the 620 images have an SVG: every sign of the RVV and nearly all figures of
-the BPR. Bijlage 4 and 8 of the BPR and six figures of Bijlage 3 are still missing. No drawing has had its
-final human review yet (`qa.review_status` in the sidecar).
+Work in progress. All 620 images have an SVG: every sign of the RVV and every figure of the BPR. No drawing has
+had its final human review yet (`qa.review_status` in the sidecar).
 
 This is not an official publication. Only the text and images on wetten.overheid.nl have legal force.
 

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="357" height="88" viewBox="0 0 357 88">
+  <title>rood vast licht of rood flikkerlicht</title>
+  <desc>Bakboordszijde van de ingang van een haven of aftakking: rood vast licht of rood flikkerlicht.</desc>
+  <rect x="0" y="0" width="357" height="26" fill="#000000"/>
+  <rect x="1.5" y="1.5" width="354" height="23" fill="#e8112d"/>
+  <g transform="translate(0 62)">
+    <rect x="0" y="0" width="357" height="26" fill="#000000"/>
+    <path d="M3.5 24.5L13.5 6.5L23.5 24.5zM27 24.5L37 6.5L47 24.5zM50.5 24.5L60.5 6.5L70.5 24.5zM74 24.5L84 6.5L94 24.5zM97.5 24.5L107.5 6.5L117.5 24.5zM121.5 24.5L131.5 6.5L141.5 24.5zM145 24.5L155 6.5L165 24.5zM168.5 24.5L178.5 6.5L188.5 24.5zM192 24.5L202 6.5L212 24.5zM215.5 24.5L225.5 6.5L235.5 24.5zM239.5 24.5L249.5 6.5L259.5 24.5zM263 24.5L273 6.5L283 24.5zM286.5 24.5L296.5 6.5L306.5 24.5zM310 24.5L320 6.5L330 24.5zM333.5 24.5L343.5 6.5L353.5 24.5z" fill="#e8112d"/>
+  </g>
+</svg>

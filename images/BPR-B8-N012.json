@@ -30,10 +30,23 @@
     "pixel_size": {
       "width": 515,
       "height": 114
+    },
+    "crop": {
+      "x": 35,
+      "y": 9,
+      "width": 363,
+      "height": 77
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Bijzondere markering: geel schitterlicht of groepschitterlicht",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-yellow"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +55,24 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.977,
+        "chamfer": 0.998,
+        "hausdorff95": 0.997
+      },
+      "svg_sha256": "27bca0688a3041d70ca381f170d514ca442dbaa253a80242a3fdfb481a20fde8",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    }
   },
   "relations": {
     "composite_parent": null,

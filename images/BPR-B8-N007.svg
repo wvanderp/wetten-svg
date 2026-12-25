@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="333" viewBox="0 0 450 333">
+  <title>walbaken (driehoekig rood teken met de punt naar beneden gericht boven een driehoekig groen teken met de punt naar boven gericht)</title>
+  <desc>Splitsingspunt: walbaken met een rode driehoek met de punt naar beneden boven een groene driehoek met de punt naar boven, met een wit snel isofaselicht.</desc>
+  <g transform="translate(224 106.5)">
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <polygon points="-58,-104 58,-104 0,0" fill="#bb1e10"/>
+      <polygon points="0,0 58,103 -58,103" fill="#008351"/>
+    </g>
+    <path d="M-8 103V146M8 103V146" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(1 300)">
+    <rect x="0" y="0" width="448" height="32" fill="#000000"/>
+    <rect x="1.5" y="1.5" width="43.5" height="29" fill="#ffffff"/>
+    <rect x="89.5" y="1.5" width="45" height="29" fill="#ffffff"/>
+    <rect x="179" y="1.5" width="45" height="29" fill="#ffffff"/>
+    <rect x="269" y="1.5" width="45" height="29" fill="#ffffff"/>
+    <rect x="358.5" y="1.5" width="45" height="29" fill="#ffffff"/>
+  </g>
+</svg>

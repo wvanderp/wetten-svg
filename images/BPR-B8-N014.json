@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 141,
       "height": 162
+    },
+    "crop": {
+      "x": 11,
+      "y": 5,
+      "width": 116,
+      "height": 150
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Ligging van de vaargeul langs de rechteroever: vierkant rood teken met een witte band boven en onder",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +56,24 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.954,
+        "chamfer": 0.998,
+        "hausdorff95": 0.994
+      },
+      "svg_sha256": "81e0aafbc562c79c4e5e6da22fad17ced583a501bd0ecc24e4dba10848384129",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    }
   },
   "relations": {
     "composite_parent": null,

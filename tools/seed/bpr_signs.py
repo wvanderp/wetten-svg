@@ -1074,6 +1074,10 @@ class Drawing:
     ignore: list[dict[str, int]] = field(default_factory=list)
     """Areas of the raster, in pixels, that do not belong to the figure."""
     parts: list[Drawing] = field(default_factory=list)
+    box: tuple[float, float, float, float] | None = None
+    """Where it is in the source raster, in pixels: x0, y0, x1, y1. Comes before `crop`."""
+    bleeds: bool = False
+    """Whether the drawing fills its raster up to the edge, without paper around it."""
 
     def svg(self, title: str, desc: str, colors: dict[str, str]) -> str:
         w, h = self.size

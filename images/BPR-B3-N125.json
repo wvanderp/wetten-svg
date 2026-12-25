@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 332,
       "height": 469
+    },
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 332,
+      "height": 469
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Verbod evenwijdig aan het schip ligplaats te nemen binnen de afstand in meters die op het bord staat",
+    "category": "prohibition",
+    "colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "text_content": "P 10",
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +56,24 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.978,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
+      },
+      "svg_sha256": "99a9f546d980f8c549811bddb7152dc20594e3b45761e1c1351f375b1b3802e9",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    }
   },
   "relations": {
     "composite_parent": null,

@@ -30,10 +30,25 @@
     "pixel_size": {
       "width": 652,
       "height": 505
+    },
+    "crop": {
+      "x": 35,
+      "y": 39,
+      "width": 608,
+      "height": 446
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Hoofdmarkering van de linkerzijde van het vaarwater: groene spitse boei of ton, sparboei, drijfbaken, kopbaken, walbaken of bijeengebonden steekbaken, met groen isofaselicht of lang schitterlicht",
+    "category": "buoy",
+    "colors": [
+      "black",
+      "green",
+      "signal-green",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +57,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.984,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
+      },
+      "svg_sha256": "6d35afe898afa1571338eebb6fe7f45944dd17072ca223a20c6d5515387c5325",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The printed lines and the scan are slightly uneven and turned. Drawn straight, level and in one line width, the shapes differ by a few pixels. The buoys and the bound withy are the same shapes as in the other figures, while the printed ones vary."
   },
   "relations": {
     "composite_parent": null,

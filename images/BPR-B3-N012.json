@@ -30,10 +30,26 @@
     "pixel_size": {
       "width": 608,
       "height": 472
+    },
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 606,
+      "height": 470
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Boog van de horizon waarover de lichten schijnen: toplicht 225°, boordlichten elk 112°30' en heklicht 135°",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-green",
+      "signal-red",
+      "signal-white",
+      "white"
+    ],
+    "text_content": "135°; 112°30'; 225°; 112°30'",
+    "notes": "De stralen staan op de hoeken die de tekst noemt; in de bron wijken ze enkele graden af."
   },
   "commons": {
     "categories": [],
@@ -42,8 +58,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.958,
+        "chamfer": 0.998,
+        "hausdorff95": 0.995
+      },
+      "svg_sha256": "1920cca13a760022472934f7dafada21bee0b5ccbfdb5f00642649d44f250419",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The rays in the source are a few degrees off the angles that it states. Drawn at exactly 112.5, 135 and 225 degrees and symmetrical around the axis of the ship, the rays, arcs and lettering move by a few units."
   },
   "relations": {
     "composite_parent": null,

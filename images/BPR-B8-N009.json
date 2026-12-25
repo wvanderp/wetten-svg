@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 551,
       "height": 421
+    },
+    "crop": {
+      "x": 37,
+      "y": 32,
+      "width": 483,
+      "height": 354
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Aanvullende markering van de linkerzijde van het vaarwater: spits, groen-wit horizontaal gestreept",
+    "category": "buoy",
+    "colors": [
+      "black",
+      "green",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +56,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.972,
+        "chamfer": 0.998,
+        "hausdorff95": 0.996
+      },
+      "svg_sha256": "193ed5ffc01a42c22dead43176adaa5734b95833910ae40df0b455ca75c2a720",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The printed lines and the scan are slightly uneven and turned. Drawn straight, level and in one line width, the shapes differ by a few pixels. The bound withy is the same drawing as in 2.1.2."
   },
   "relations": {
     "composite_parent": null,

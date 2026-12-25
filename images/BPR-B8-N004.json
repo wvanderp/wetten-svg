@@ -30,10 +30,25 @@
     "pixel_size": {
       "width": 500,
       "height": 361
+    },
+    "crop": {
+      "x": 7,
+      "y": 8,
+      "width": 487,
+      "height": 341
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Splitsing of kruising van vaarwaters van gelijk belang: rood-groen horizontaal gestreept, met een rood-groene bol als topteken en een wit snel isofaselicht",
+    "category": "buoy",
+    "colors": [
+      "black",
+      "green",
+      "red",
+      "signal-white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +57,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.928,
+        "chamfer": 0.995,
+        "hausdorff95": 0.978
+      },
+      "svg_sha256": "ebfad3e0a2d6d6066c2ef2a0a58f911f3dca5b97f2e5b4b2a703250224d55ca8",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "A coarse color copy: its green reads partly as black and its thin outlines are broken. The buoys are the same shapes as in the other figures, so they differ by a few pixels."
   },
   "relations": {
     "composite_parent": null,

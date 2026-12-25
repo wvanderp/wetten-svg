@@ -168,7 +168,8 @@ meanings, `category` and `qa.method`) may be left out until `review_status` is `
   `0 0 100 100`, and fixed grids for rectangular signs and light diagrams).
 - Coordinates are integers or multiples of 0.5. Stroke widths come from a short list for each class.
 - The *frame* is the edge of a squarish sign, or the border around a whole image. The sign may be turned (a
-  diamond) and its corners may be rounded, but its straight sides are at exactly 90° to each other. This also holds
+  diamond) and its corners may be rounded, but its straight sides are at exactly 90° to each other. A buoy or tower that
+  is wider at its foot, and the same on the left and the right, is not a frame. The rule also holds
   for each sign of several in one image. A frame that surrounds the image lies on the edge of the viewBox: no white or
   transparent margin around it, and no part cut off. With a stroke, the outside of the stroke counts.
 - Set `width`/`height` to match the viewBox. Do not set `preserveAspectRatio` unless it is needed.

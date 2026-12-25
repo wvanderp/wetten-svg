@@ -32,10 +32,24 @@
     "pixel_size": {
       "width": 219,
       "height": 295
+    },
+    "crop": {
+      "x": 79,
+      "y": 30,
+      "width": 76,
+      "height": 246
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Stuurboordszijde van de ingang van een haven of aftakking zonder lichten: groen-wit horizontaal gestreepte paal met een groen kegelvormig topteken",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "green",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -44,8 +58,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.948,
+        "chamfer": 0.998,
+        "hausdorff95": 0.995
+      },
+      "svg_sha256": "e3854df64faa980c4bcb68ea080125f75814fba2b01ba1d80071cd8bd189e166",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The printed post is slightly turned and its outlines are uneven. It is drawn upright with equal bands and one line width."
   },
   "relations": {
     "composite_parent": null,

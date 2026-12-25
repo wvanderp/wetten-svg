@@ -32,10 +32,24 @@
     "pixel_size": {
       "width": 225,
       "height": 305
+    },
+    "crop": {
+      "x": 79,
+      "y": 26,
+      "width": 74,
+      "height": 246
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Bakboordszijde van de ingang van een haven of aftakking zonder lichten: rood-wit horizontaal gestreepte paal met een rood cilindervormig topteken",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -44,8 +58,24 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.971,
+        "chamfer": 0.999,
+        "hausdorff95": 0.995
+      },
+      "svg_sha256": "57dbbdf12557363182c255e7b3b49b6fba2e68c41efdfa339186b06bc4029079",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    }
   },
   "relations": {
     "composite_parent": null,

@@ -123,6 +123,8 @@ def _shapes(element: etree._Element, style: Style, white: str | None) -> Iterato
         sides = _sides(outline) if outline.closed or filled else None
         if sides and fill == "none" and not _upright(sides[0]):
             sides = None  # a diamond of lines is a symbol; a diamond-shaped sign has a fill
+        if sides and _tapered(sides):
+            sides = None
         reach = half
         if sides and mitered and not any(outline.curved):  # the tip of a turned corner
             dx, dy = _direction(sides[0])
@@ -202,6 +204,21 @@ def _sides(outline: Subpath) -> list[tuple[Point, Point]] | None:
     if len(sides) != 4 or any(abs(angle - 90) > SQUARISH for angle in _corners(sides)):
         return None
     return sides
+
+
+def _tapered(sides: list[tuple[Point, Point]]) -> bool:
+    """Whether this is a body that is wider at its foot, such as a buoy or a light tower.
+
+    It is level and exactly the same on the left and the right, so it is not a sign that was drawn
+    skewed.
+    """
+    level = [side for side in sides if abs(_direction(side)[1]) < EPSILON]
+    if len(level) != 2:
+        return False
+    top, foot = sorted(level, key=lambda side: side[0][1])
+    middles = [(side[0][0] + side[1][0]) / 2 for side in (top, foot)]
+    narrower = math.dist(*top) < math.dist(*foot) - EPSILON
+    return narrower and abs(middles[0] - middles[1]) < EPSILON
 
 
 def _upright(side: tuple[Point, Point]) -> bool:

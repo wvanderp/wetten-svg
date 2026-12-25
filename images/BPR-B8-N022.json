@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 457,
       "height": 511
+    },
+    "crop": {
+      "x": 29,
+      "y": 40,
+      "width": 402,
+      "height": 439
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Geleidelijn: twee tekens die, verticaal boven elkaar gezien, de as van een overgang van de vaargeul aangeven",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "signal-yellow",
+      "yellow"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +56,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.964,
+        "chamfer": 0.999,
+        "hausdorff95": 0.996
+      },
+      "svg_sha256": "81962363db00c923652c7dbcbf652df8ce22e30492375d386d5bc8000242a533",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The dashes of the ground line are uneven in the print. They are drawn with one length, so a few ends differ."
   },
   "relations": {
     "composite_parent": null,

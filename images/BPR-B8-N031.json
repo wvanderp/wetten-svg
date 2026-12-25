@@ -32,10 +32,23 @@
     "pixel_size": {
       "width": 399,
       "height": 126
+    },
+    "crop": {
+      "x": 17,
+      "y": 12,
+      "width": 365,
+      "height": 96
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Bakboordszijde van de ingang van een haven of aftakking: rood vast licht of rood flikkerlicht",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "signal-red"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -44,8 +57,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.95,
+        "chamfer": 0.998,
+        "hausdorff95": 0.994
+      },
+      "svg_sha256": "30b330cbd4e602926c6484dc1cee2287e34357b1dbd72f4544fd1d7550d11c4f",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The printed black bar slopes by about four pixels and its flashes are uneven. Both bars are drawn level, with equal and evenly spaced flashes."
   },
   "relations": {
     "composite_parent": null,

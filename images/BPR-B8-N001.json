@@ -30,10 +30,23 @@
     "pixel_size": {
       "width": 1605,
       "height": 1761
+    },
+    "crop": {
+      "x": 21,
+      "y": 9,
+      "width": 1573,
+      "height": 1737
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Overzicht van de lichtkarakters: de periode in seconden, de internationale aanduiding en de toepassing met de kleur van het licht (R rood, G groen, W wit, Y geel)",
+    "category": "light-configuration",
+    "colors": [
+      "black",
+      "white"
+    ],
+    "text_content": "lichtkarakter; toepassing / kleur; periode (seconden); internat. aanduiding; splitsing; rechter zijde; linker zijde; vaarw. gelijk belang; hoofdvaarw. links; hoofdvaarw. rechts; bijzondere markering; geul rechter oever; geul linker oever; cardinaal Noord; cardinaal Oost; cardinaal Zuid; cardinaal West; afzonderlijk gevaar; veilig vaarwater; haveningang bb. zijde; haveningang sb. zijde; VQ: cardinaal Noord W; Q: hoofdvaarw. links R, hoofdvaarw. rechts G, cardinaal Noord W, haveningang bb. zijde R, haveningang sb. zijde G; VQ(3) 5s.: cardinaal Oost W; Q(3) 10s.: cardinaal Oost W; VQ(6)LFl 10s.: cardinaal Zuid W; Q(6)LFl 15s.: cardinaal Zuid W; VQ(9) 10s.: cardinaal West W; Q(9) 15s.: cardinaal West W; Fl 5s.: bijzondere markering Y; Fl 10s.: bijzondere markering Y; LFl 5s.: rechter zijde R, linker zijde G; LFl 8s.: rechter zijde R, linker zijde G; LFl 10s.: rechter zijde R, linker zijde G, veilig vaarwater W; Fl(2) 10s.: afzonderlijk gevaar W; Fl(3) 10s.: bijzondere markering Y; Fl(4) 15s.: bijzondere markering Y; Fl(5) 20s.: bijzondere markering Y; Iso 2s.: rechter zijde R*, linker zijde G*, vaarw. gelijk belang W; Iso 4s.: rechter zijde R, linker zijde G; Iso 6s.: rechter zijde R, linker zijde G, veilig vaarwater W; Iso 8s.: rechter zijde R, linker zijde G, veilig vaarwater W; Oc 4s.: geul rechter oever R, geul linker oever G; Oc 6s.: geul rechter oever R, geul linker oever G, veilig vaarwater W; Mo A 8s.: veilig vaarwater W; F: haveningang bb. zijde R, haveningang sb. zijde G; * bij uitzondering, op markante punten",
+    "notes": "De twee vlekken bij R en G in de regel Iso 2s. zijn de sterretjes van de voetnoot. De bron schrijft FL 5s. en FL 10s.; de afkorting is Fl, zoals in de tekst van de wet."
   },
   "commons": {
     "categories": [],
@@ -42,8 +55,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.95,
+        "chamfer": 0.999,
+        "hausdorff95": 0.998
+      },
+      "svg_sha256": "26fe5bd2fd9cb54d0ca96cd32f62f7e51d0e3d8ff5b2f9fae102b6a82bfa95da",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "A rough photocopy with uneven columns and filled-in letters. The table is drawn with equal rows and columns and readable lettering; Fl is written as in the text of the law, where the source has FL."
   },
   "relations": {
     "composite_parent": null,

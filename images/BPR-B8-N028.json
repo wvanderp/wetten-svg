@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 381,
       "height": 285
+    },
+    "crop": {
+      "x": 89,
+      "y": 26,
+      "width": 249,
+      "height": 226
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Markering van veilig vaarwater: rood-wit verticaal gestreepte bolvormige boei of ton, of sparboei",
+    "category": "buoy",
+    "colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +56,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.945,
+        "chamfer": 0.998,
+        "hausdorff95": 0.996
+      },
+      "svg_sha256": "15567d04c7f1675b77f49952237bd7a57264ab8d8e1d88c0fb001c91317db604",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The red ink is printed about two units to the left of the outlines. It is drawn inside them."
   },
   "relations": {
     "composite_parent": null,

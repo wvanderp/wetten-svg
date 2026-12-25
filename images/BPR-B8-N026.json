@@ -30,10 +30,23 @@
     "pixel_size": {
       "width": 539,
       "height": 391
+    },
+    "crop": {
+      "x": 13,
+      "y": 12,
+      "width": 498,
+      "height": 363
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Markering van een afzonderlijk gevaar: zwart met een brede rode horizontale band, met twee zwarte bollen boven elkaar als topteken",
+    "category": "buoy",
+    "colors": [
+      "black",
+      "red"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +55,24 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.989,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
+      },
+      "svg_sha256": "c6a6261cae9b0e727ba835a3739f048d715c1c95d35ddbb52baaa5e2c3286125",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    }
   },
   "relations": {
     "composite_parent": null,

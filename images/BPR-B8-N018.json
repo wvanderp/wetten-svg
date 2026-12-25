@@ -30,10 +30,23 @@
     "pixel_size": {
       "width": 183,
       "height": 196
+    },
+    "crop": {
+      "x": 31,
+      "y": 25,
+      "width": 117,
+      "height": 152
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Overgang van de vaargeul vanaf de rechteroever: vierkant geel teken met een verticale zwarte balk",
+    "category": "day-mark",
+    "colors": [
+      "black",
+      "yellow"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +55,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.948,
+        "chamfer": 0.998,
+        "hausdorff95": 0.994
+      },
+      "svg_sha256": "b4fd9b21e2d208a0f5e3421b8375fa96f7395fdbbf18daa59d0e38f3f466fdc3",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The yellow in the print does not reach the outline and has rounded corners. The areas are drawn filled up to the lines."
   },
   "relations": {
     "composite_parent": null,

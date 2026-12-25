@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="188" viewBox="0 0 152 188">
+  <title>vierkant teken, groen boven en wit onder, geplaatst op de punt</title>
+  <desc>Ligging van de vaargeul langs de linkeroever: vierkant teken op de punt, groen boven en wit onder.</desc>
+  <g transform="translate(76 76)">
+    <path d="M-6 69V111M6 69V111" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <g stroke="#000000" stroke-width="2" stroke-linejoin="round">
+      <polygon points="-75,0 0,-75 75,0" fill="#008351"/>
+      <polygon points="-75,0 0,75 75,0" fill="#ffffff"/>
+    </g>
+  </g>
+</svg>

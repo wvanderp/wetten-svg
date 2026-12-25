@@ -30,10 +30,25 @@
     "pixel_size": {
       "width": 537,
       "height": 463
+    },
+    "crop": {
+      "x": 24,
+      "y": 33,
+      "width": 485,
+      "height": 403
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Splitsing of kruising, hoofdvaarwater links: rood boven en groen onder, met een rode cilinder (en een rode bol) als topteken en een rood flikkerlicht",
+    "category": "buoy",
+    "colors": [
+      "black",
+      "green",
+      "red",
+      "signal-red"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +57,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.98,
+        "chamfer": 0.998,
+        "hausdorff95": 0.996
+      },
+      "svg_sha256": "9c6f6c34d62bc46805bac5439b9d07f15dd585213e77da0a9be3d86ff16d261d",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The printed lines and the scan are slightly uneven and turned. Drawn straight, level and in one line width, the shapes differ by a few pixels at the feet and the edges."
   },
   "relations": {
     "composite_parent": null,

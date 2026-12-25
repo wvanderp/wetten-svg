@@ -30,10 +30,24 @@
     "pixel_size": {
       "width": 626,
       "height": 481
+    },
+    "crop": {
+      "x": 15,
+      "y": 20,
+      "width": 611,
+      "height": 436
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Hoofdmarkering van de rechterzijde van het vaarwater: rode stompe boei of ton, sparboei, drijfbaken, kopbaken, walbaken of los steekbaken, met rood isofaselicht of lang schitterlicht",
+    "category": "buoy",
+    "colors": [
+      "black",
+      "red",
+      "signal-red"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -42,8 +56,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.967,
+        "chamfer": 0.998,
+        "hausdorff95": 0.997
+      },
+      "svg_sha256": "8367d24d96654bcc060706f4c6df48c8613c75edb190346db5af2a19fcd6f8db",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The printed lines and the scan are slightly uneven and turned. Drawn straight, level and in one line width, the shapes differ by a few pixels. The withy at the edge of the page is cut off in the source and drawn complete, as in 2.2.1."
   },
   "relations": {
     "composite_parent": null,

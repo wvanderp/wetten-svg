@@ -38,10 +38,24 @@
     "pixel_size": {
       "width": 320,
       "height": 317
+    },
+    "crop": {
+      "x": 8,
+      "y": 5,
+      "width": 309,
+      "height": 308
     }
   },
   "semantics": {
-    "colors": []
+    "meaning_nl": "Verboden toegang aan boord",
+    "category": "prohibition",
+    "colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "text_content": null,
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -50,8 +64,25 @@
   },
   "qa": {
     "authors": [],
-    "review_status": "draft",
-    "updated": "2026-12-22"
+    "review_status": "needs-review",
+    "updated": "2026-12-25",
+    "method": "seeded",
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.968,
+        "chamfer": 0.999,
+        "hausdorff95": 0.996
+      },
+      "svg_sha256": "7eea21f231eb4bd31133636b398f91f18459eb274633b8597ea3001d770e1353",
+      "tool_version": "0.1.0",
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "The source is a blurred raster of 320 pixels. The fingers, the face and the frame are drawn with clean curves of one line width, so small spots along their edges differ."
   },
   "relations": {
     "composite_parent": null,

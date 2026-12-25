@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="247" viewBox="0 0 134 247">
+  <title>groen-wit horizontaal gestreepte (kegelvormige) lichtopstand</title>
+  <desc>Stuurboordszijde van de ingang van een haven of aftakking: groen-wit horizontaal gestreepte kegelvormige lichtopstand.</desc>
+  <g transform="translate(67 245)">
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <polygon points="20,-142 23.5,-106.5 -23.5,-106.5 -20,-142" fill="#008351"/>
+      <polygon points="23.5,-106.5 27,-71 -27,-71 -23.5,-106.5" fill="#ffffff"/>
+      <polygon points="27,-71 31,-35.5 -31,-35.5 -27,-71" fill="#008351"/>
+      <polygon points="31,-35.5 34.5,0 -34.5,0 -31,-35.5" fill="#ffffff"/>
+    </g>
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <rect x="-65.5" y="-177" width="131" height="35" fill="#ffffff"/>
+      <path d="M-48.5 -142V-177M0 -142V-177M48.5 -142V-177" fill="#ffffff"/>
+    </g>
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <circle cx="0" cy="-216" r="27" fill="#008351"/>
+    </g>
+    <path d="M-48 0H48" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>
