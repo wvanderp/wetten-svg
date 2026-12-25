@@ -2,7 +2,7 @@
   <title>A.11: In-, uit- of doorvaren, wordt aanstonds toegestaan (artikelen 6.26, lid 4c, 6.28a, lid 1c)</title>
   <desc>In-, uit- of doorvaren, wordt aanstonds toegestaan.</desc>
   <rect x="0" y="0" width="50" height="90" fill="#000000"/>
-  <rect x="1" y="1" width="48" height="88" fill="#ffffff"/>
-  <circle cx="27.5" cy="21" r="16.5" fill="#e8112d"/>
-  <circle cx="27.5" cy="66" r="16.5" fill="#00a650"/>
+  <rect x="1.5" y="1.5" width="47" height="87" fill="#ffffff"/>
+  <circle cx="25" cy="23.5" r="16" fill="#e8112d"/>
+  <circle cx="25" cy="66.5" r="16" fill="#00a650"/>
 </svg>

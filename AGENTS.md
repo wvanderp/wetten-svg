@@ -16,7 +16,18 @@ symmetrical are exactly so, and a shape that recurs across figures is the same s
 When a clean drawing and the source image disagree, the clean drawing wins. Do not add nodes, odd
 coordinates or bent shapes to raise the fidelity score. Use a low score to find real mistakes, such as a
 missing part, a wrong color or a wrong position. If the difference is only the raster's flaw, keep the clean
-drawing and record a `qa.fidelity_waiver` that says why (SPEC §7.2).
+drawing and record a `qa.fidelity_waiver` that says why (SPEC §7.2). A `qa.user_waiver`, for a drawing
+below the floor, is only for the user to grant: propose it, and never add one on your own.
+
+## Finding the drawings to improve
+
+Run `uv run wetsvg lowest` to find the lowest-scoring drawings, for example when asked to improve "the worst 5"
+(`-n 5`). Do not rank the scores in the sidecars yourself. The command leaves out every drawing with a
+`fidelity_waiver` or `user_waiver`: its low score is already accepted, so do not pick it for improvement unless
+the user names it or asks for waived drawings (`--waived`).
+
+`uv run wetsvg lint` records `qa.last_lint`, and `qa.last_score` of drawings that changed. Run it after every
+change and before `lowest`, and never edit those two fields by hand.
 
 ## Show progress in images
 

@@ -136,8 +136,8 @@ There is one `.json` file per SVG with the same basename, and it must validate a
   `existing_files[]` (each with `title`, `url` (direct link to the file), `relation`: `imported-from` | `supersedes` | `equivalent`
   | `related`, and `license`).
 - **`qa`**: `method` (`hand` | `seeded` | `imported`), `authors[]`, `review_status`
-  (`draft` | `needs-review` | `reviewed` | `stale`), `last_lint`, `last_score` (values and the tool
-  version), `fidelity_waiver` (optional, §7.2), `updated`.
+  (`draft` | `needs-review` | `reviewed` | `stale`), `last_lint`, `last_score` (values, the hash of the drawing and the tool
+  version), `fidelity_waiver` and `user_waiver` (optional, §7.2), `updated`.
 - **`relations`**: `composite_parent`, `composite_parts[]`.
 
 All groups are always required. Fields that `wetsvg sync` cannot fill in for a new image (such as the
@@ -212,8 +212,9 @@ Libraries: `lxml` (parsing and linting), `resvg` (the reference renderer), `libr
 |---------|---------|
 | `wetsvg sync [--law PREFIX]` | Fetch the latest consolidation of each law (or one law), update `sources/` and its manifest, find new, changed and removed images, and mark sidecars `stale` |
 | `wetsvg commons-match [--law PREFIX]` | Find candidate Commons files and record them in the sidecars |
-| `wetsvg lint [--law PREFIX] [files]` | Run the hard rules (§7.1). Exits non-zero if any fail |
+| `wetsvg lint [--law PREFIX] [files]` | Run the hard rules (§7.1) and write the result to `qa.last_lint`. Also renews `qa.last_score` of drawings that changed since they were scored. Exits non-zero if any rule fails |
 | `wetsvg score [--law PREFIX] [files]` | Compute the fidelity and simplicity scores (§7.2) and write them to `qa.last_score`. Exits non-zero if one is below its threshold without a waiver |
+| `wetsvg lowest [--law PREFIX] [-n COUNT] [--waived] [files]` | List the lowest scores in `qa.last_score`, without the drawings that have a waiver (`--waived` includes them) |
 | `wetsvg report [--law PREFIX]` | Build the HTML gallery and diff report (§7.3) |
 | `wetsvg seed [--law PREFIX] <family>` | Run a seed generator, without overwriting anything |
 
@@ -273,7 +274,10 @@ Thresholds live in `budgets.json`. The three fidelity thresholds are 0.95 and **
 (§7.1). The threshold for simplicity is still to be calibrated.
 
 When a clean, regular drawing cannot reach 0.95, `qa.fidelity_waiver` in the sidecar says why. The error is then
-a warning, as long as the score is at least 0.90. A waiver also makes the differences in shape warnings. A color that is missing, or that the raster does not have, is
+a warning, as long as the score is at least 0.86, just below the lowest score that a clean
+drawing has without a user waiver (`BPR-B7-N002`, whose lamps are printed off center). A waiver also makes the differences in shape warnings.
+The user can accept a drawing below that floor with `qa.user_waiver`: a `reason`, and a `min_score` that replaces the
+floor for this one drawing. Only the user grants it; an agent never adds one on its own. A color that is missing, or that the raster does not have, is
 always an error.
 
 A small detail in a large drawing weighs little in the scores; the differences in shape are there to find it. But a part

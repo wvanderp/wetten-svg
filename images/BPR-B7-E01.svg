@@ -7,11 +7,11 @@
   <rect x="90" y="4.5" width="54" height="89" fill="#008351"/>
   <rect x="20.5" y="122.5" width="33.5" height="35" fill="#000000"/>
   <rect x="21" y="123" width="32.5" height="34" fill="#ffffff"/>
-  <circle cx="36.5" cy="140.5" r="11.5" fill="#00a650"/>
+  <circle cx="37" cy="140" r="11.5" fill="#00a650"/>
   <rect x="99.5" y="109" width="35" height="63" fill="#000000"/>
   <rect x="100" y="109.5" width="34" height="62" fill="#ffffff"/>
-  <circle cx="115.5" cy="126.5" r="11.5" fill="#00a650"/>
-  <circle cx="117" cy="156.5" r="11.5" fill="#00a650"/>
+  <circle cx="117" cy="125.5" r="11.5" fill="#00a650"/>
+  <circle cx="117" cy="155.5" r="11.5" fill="#00a650"/>
   <g fill="none" stroke="#000000" stroke-width="1.5">
     <path d="M71 140a3 3.5 0 1 0 6 0 3 3.5 0 1 0-6 0z"/>
     <path d="M81 144.5V136Q81 134 83.5 134H84.5M78.5 137H84.5"/>

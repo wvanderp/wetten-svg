@@ -58,7 +58,22 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The only difference is a black speck of a few pixels in the middle of the stepped digital image, where the sectors meet."
+    "fidelity_waiver": "The only difference is a black speck of a few pixels in the middle of the stepped digital image, where the sectors meet.",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.958,
+        "chamfer": 0.998,
+        "hausdorff95": 0.993
+      },
+      "svg_sha256": "9400fda37bf306d75f0055258e71c4062d94bece9399d2c10d971f4253474fe5",
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    }
   },
   "relations": {
     "composite_parent": null,

@@ -3,5 +3,5 @@
   <desc>Verplichting te varen in de richting aangegeven door de pijl.</desc>
   <rect x="0" y="0" width="100" height="150" fill="#bb1e10"/>
   <rect x="10.5" y="10.5" width="79" height="129" fill="#ffffff"/>
-  <polygon points="50,20 65,40 65,44.5 55.5,42 55.5,129 44.5,129 44.5,42 35,44.5 35,40" fill="#000000"/>
+  <polygon points="50,18.5 65,38.5 65,43 55.5,41.5 55.5,129 44.5,129 44.5,41.5 35,43 35,38.5" fill="#000000"/>
 </svg>

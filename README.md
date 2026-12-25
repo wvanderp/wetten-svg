@@ -8,8 +8,8 @@ Hand-authored, idealized SVG versions of the raster images in Dutch laws on
 The signs of the BPR (Bijlage 7) have seeded SVGs, and all signs of the RVV
 have SVGs, cleaned from Wikimedia Commons or drawn from the raster. All of them still need review; the other images have none yet.
 The linter rejects an SVG that scores below 0.95 against its raster (SPEC §7.2). Where the raster
-is flawed, the sidecar has a waiver that says why. `BPR-B3-N069` and `BPR-B6-N004` still fail.
-`wetsvg sync`, `lint`, `score` and `seed` work; `commons-match` and `report` are stubs that exit with code 3.
+is flawed, the sidecar has a waiver that says why.
+`wetsvg sync`, `lint`, `score`, `lowest` and `seed` work; `commons-match` and `report` are stubs that exit with code 3.
 All budgets, and the stroke widths of the RVV grids, are still `TODO`.
 
 | Prefix | Law |
@@ -26,10 +26,11 @@ uv sync
 uv run pytest
 uv run ruff check && uv run ruff format --check
 uv run wetsvg sync              # fetch the latest version of every law
-uv run wetsvg lint              # everything in images/
+uv run wetsvg lint              # check everything in images/ and record the results in the sidecars
 uv run wetsvg lint --law BPR    # one law
 uv run wetsvg lint --no-cache   # also compare the drawings that did not change since the last run
 uv run wetsvg score             # compare every SVG with its raster and record the scores
+uv run wetsvg lowest -n 5       # the 5 lowest scores, without the waived drawings
 ```
 
 ## Adding a law

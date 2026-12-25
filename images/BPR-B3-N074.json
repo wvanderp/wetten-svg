@@ -67,7 +67,22 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "In the scan the water drops 4 units from left to right. Drawn level, with straight lines and even waves, the lines differ from the scan by a few units at most. The red light has a ragged edge in the scan."
+    "fidelity_waiver": "In the scan the water drops 4 units from left to right. Drawn level, with straight lines and even waves, the lines differ from the scan by a few units at most. The red light has a ragged edge in the scan.",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.98,
+        "chamfer": 0.998,
+        "hausdorff95": 0.997
+      },
+      "svg_sha256": "68dd3a35a1a75ef3f598ff8cf70d6c5129d12b1a6b3641c4b178e269386ba610",
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    }
   },
   "relations": {
     "composite_parent": null,

@@ -54,12 +54,18 @@
     "fidelity_waiver": "The source is a small digital image with stepped edges. Drawn with straight and smooth edges, the shapes differ by about a unit.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.96,
-        "chamfer": 0.997,
+        "blurred_ssim": 0.965,
+        "chamfer": 0.998,
         "hausdorff95": 0.993
       },
+      "svg_sha256": "d803aaadffb1e4f7951106be3071a7c913eee3aa45f64780f5667b5d93e6391a",
       "tool_version": "0.1.0",
-      "date": "2026-12-22"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

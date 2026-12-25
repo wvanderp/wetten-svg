@@ -56,12 +56,18 @@
     "fidelity_waiver": "The printed sign is slightly turned and the ink has spread, so its edges are uneven. Drawn straight and sharp, they differ by about a unit. The letters and digits have the same regular strokes on every sign; the printed ones vary by about a unit in shape and weight.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.974,
+        "blurred_ssim": 0.982,
         "chamfer": 0.998,
         "hausdorff95": 0.994
       },
+      "svg_sha256": "12fb83c75452ef3829154c025ac9156ff8d2194a05e924216851a89615f37bce",
       "tool_version": "0.1.0",
-      "date": "2026-12-22"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

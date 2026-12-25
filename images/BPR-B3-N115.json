@@ -60,7 +60,22 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The mast leans by about a unit in the print. It is drawn upright, in the middle of the ship."
+    "fidelity_waiver": "The mast leans by about a unit in the print. It is drawn upright, in the middle of the ship.",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.976,
+        "chamfer": 0.999,
+        "hausdorff95": 0.998
+      },
+      "svg_sha256": "9566c6d591df3bace1c3951549ec58c289012899fc4a5d457253a73962f20970",
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    }
   },
   "relations": {
     "composite_parent": null,

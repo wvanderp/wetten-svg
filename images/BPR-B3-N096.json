@@ -62,12 +62,18 @@
     "fidelity_waiver": "The top edge of the net is interrupted in the print and drawn as a full line here.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.963,
+        "blurred_ssim": 0.959,
         "chamfer": 0.999,
-        "hausdorff95": 0.998
+        "hausdorff95": 0.997
       },
+      "svg_sha256": "fe296998d0ea1b0994b6f0ed33920534f2c5907821e80e6b0019369d6a0b2424",
       "tool_version": "0.1.0",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

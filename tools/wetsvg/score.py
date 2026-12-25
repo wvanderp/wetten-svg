@@ -9,12 +9,12 @@ The simplicity score is not implemented: it needs the complexity budgets, which 
 
 from __future__ import annotations
 
+import hashlib
 import io
 import json
 import math
 from collections.abc import Callable, Iterator
 from dataclasses import dataclass, replace
-from datetime import date
 from functools import cached_property, partial
 from pathlib import Path
 
@@ -26,6 +26,7 @@ from scipy import ndimage
 from . import __version__
 from .config import TODO, LawConfig
 from .project import Project
+from .sidecar import record, write_sidecar
 
 BLUR = 0.01
 """Sigma of the blur before SSIM, as a share of the diagonal of the source figure."""
@@ -75,8 +76,10 @@ SHADE = 0.25
 the scan are fitted to those of the drawing. Less is another shade, not another shape."""
 MIN_DIFFERENCE = 8
 """A smaller difference in shape, in pixels, is noise."""
-WAIVER_FLOOR = 0.90
-"""Below this score a ``qa.fidelity_waiver`` does not help."""
+WAIVER_FLOOR = 0.86
+"""Below this score a ``qa.fidelity_waiver`` does not help. It is just under the lowest score of a
+clean drawing without a user waiver: 0.874 in the linter, for BPR-B7-N002, whose lamps are printed
+off center."""
 
 # The color families, with a color that stands for each of them in the comparison.
 WHITE, BLACK, RED, ORANGE, YELLOW, GREEN, BLUE, GRAY = range(8)
@@ -88,7 +91,8 @@ _FAMILY_COLORS = np.array(
     dtype=np.float32,
 )
 _FAMILY_NAMES = ("white", "black", "red", "orange", "yellow", "green", "blue", "gray")
-_HUES = ((20, RED), (48, ORANGE), (75, YELLOW), (180, GREEN), (270, BLUE), (361, RED))
+# Traffic yellow is 46 degrees in some prints, and traffic orange is at most 40.
+_HUES = ((20, RED), (43, ORANGE), (75, YELLOW), (180, GREEN), (270, BLUE), (361, RED))
 
 
 @dataclass(frozen=True)
@@ -227,6 +231,14 @@ def families(rgb: np.ndarray) -> np.ndarray:
     )
     hue = hue * 60
     hues = np.select([hue < limit for limit, _ in _HUES], [family for _, family in _HUES])
+    # The ink of a scan is grainy, and orange and yellow lie close together: single grains of an
+    # orange print are yellow. The average of the ink around a pixel tells which of the two it is.
+    warm = (chroma >= 0.4) & (hue >= _HUES[0][0]) & (hue < _HUES[2][0])
+    if warm.any():
+        share = ndimage.uniform_filter(warm.astype(np.float32), 5)
+        ink = ndimage.uniform_filter(np.where(warm, hue, 0).astype(np.float32), 5)
+        mean = ink[warm] / np.maximum(share[warm], 1e-6)
+        hues[warm] = np.where(mean < _HUES[1][0], ORANGE, YELLOW)
     result = hues
     # Greens and blues are less saturated than the warm colors, in print and in the palettes.
     # Dark blue is still blue; other dark colors are black with another ink over or under it.
@@ -917,8 +929,17 @@ def failures(values: dict[str, float], config: LawConfig) -> dict[str, tuple[flo
 
 
 def waiver(svg: Path) -> str | None:
-    """Why this drawing may score a little too low: ``qa.fidelity_waiver`` in its sidecar."""
-    return json.loads(svg.with_suffix(".json").read_bytes())["qa"].get("fidelity_waiver")
+    """Why this drawing may score too low: a waiver of the user, or ``qa.fidelity_waiver``."""
+    qa = json.loads(svg.with_suffix(".json").read_bytes())["qa"]
+    if user := qa.get("user_waiver"):
+        return user["reason"]
+    return qa.get("fidelity_waiver")
+
+
+def waiver_floor(svg: Path) -> float:
+    """Below this score the waiver of this drawing does not help."""
+    qa = json.loads(svg.with_suffix(".json").read_bytes())["qa"]
+    return qa.get("user_waiver", {}).get("min_score", WAIVER_FLOOR)
 
 
 def shown(value: float) -> float:
@@ -928,12 +949,39 @@ def shown(value: float) -> float:
 
 def score_file(svg: Path, project: Project) -> dict[str, float]:
     """Compute the fidelity scores of one SVG and write them to ``qa.last_score`` (SPEC §7.2)."""
-    values = {name: shown(v) for name, v in compare(svg, project).values.items()}
     path = svg.with_suffix(".json")
     sidecar = json.loads(path.read_bytes())
-    last = sidecar["qa"].get("last_score") or {}
-    if last.get("values") != values or last.get("tool_version") != __version__:
-        today = date.today().isoformat()
-        sidecar["qa"]["last_score"] = {"values": values, "tool_version": __version__, "date": today}
-        path.write_text(json.dumps(sidecar, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    return values
+    if rate(svg, project, sidecar):
+        write_sidecar(path, sidecar)
+    return sidecar["qa"]["last_score"]["values"]
+
+
+def rate(svg: Path, project: Project, sidecar: dict) -> bool:
+    """Put the fidelity scores of one SVG in its loaded sidecar. False if they are the same."""
+    values = {name: shown(v) for name, v in compare(svg, project).values.items()}
+    result = {"values": values, "svg_sha256": _drawing_hash(svg), "tool_version": __version__}
+    return record(sidecar, "last_score", result)
+
+
+def _drawing_hash(svg: Path) -> str:
+    """The same for every line ending, because git changes those."""
+    return hashlib.sha256(svg.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+
+
+def is_current(svg: Path) -> bool:
+    """Whether ``qa.last_score`` is about the drawing as it is now."""
+    last = json.loads(svg.with_suffix(".json").read_bytes())["qa"].get("last_score") or {}
+    return last.get("svg_sha256") == _drawing_hash(svg) and last["tool_version"] == __version__
+
+
+def lowest(files: list[Path], waived: bool = False) -> list[tuple[Path, float]]:
+    """The drawings with their lowest recorded score, worst first.
+
+    Drawings with a waiver are left out, unless `waived`: their low score is already accepted.
+    """
+    found = []
+    for svg in files:
+        last = json.loads(svg.with_suffix(".json").read_bytes())["qa"].get("last_score")
+        if last and (waived or not waiver(svg)):
+            found.append((svg, min(last["values"].values())))
+    return sorted(found, key=lambda item: (item[1], item[0].name))

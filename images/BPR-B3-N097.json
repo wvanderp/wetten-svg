@@ -79,7 +79,22 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The green ink is printed slightly beside the lamps, and the line between two lamps is lost in it."
+    "fidelity_waiver": "The green ink is printed slightly beside the lamps, and the line between two lamps is lost in it.",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.985,
+        "chamfer": 0.999,
+        "hausdorff95": 0.998
+      },
+      "svg_sha256": "8b8b4cd6b06363b254204e158ad2b6f12e2cce4fa52a195ecde1791d1e7821f5",
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    }
   },
   "relations": {
     "composite_parent": null,

@@ -66,12 +66,18 @@
     "fidelity_waiver": "There is a white scratch of a few pixels beside the h of Arnhem in the print.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.989,
+        "blurred_ssim": 0.99,
         "chamfer": 0.999,
         "hausdorff95": 0.998
       },
+      "svg_sha256": "cf4fde8c61fa0ceb9a8452d2739fdcee0cc3ec791b94c58cef0d297fb5c583c9",
       "tool_version": "0.1.0",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

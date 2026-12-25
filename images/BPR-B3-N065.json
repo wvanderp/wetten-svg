@@ -59,7 +59,22 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "In the scan the water drops 3 units from left to right. Drawn level, with straight lines and even waves, the lines differ from the scan by a few units at most."
+    "fidelity_waiver": "In the scan the water drops 3 units from left to right. Drawn level, with straight lines and even waves, the lines differ from the scan by a few units at most.",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.969,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
+      },
+      "svg_sha256": "e7e0b828812439782627736a335d932ff58b86c9ff9e603a64258126b5b31d82",
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    }
   },
   "relations": {
     "composite_parent": null,

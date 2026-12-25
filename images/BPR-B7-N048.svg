@@ -5,7 +5,7 @@
   <rect x="10.5" y="10.5" width="79" height="79" fill="#ffffff"/>
   <polygon points="26.5,16 75.5,16 51,41" fill="#000000"/>
   <rect x="16" y="51" width="70" height="32" fill="#000000"/>
-  <g transform="translate(41 80.5) scale(1.77)" fill="none" stroke="#ffffff" stroke-width="2">
-    <path d="M0-14H9.5V-12L3.5 0H0.5L6.5-12H0z" fill="#ffffff" stroke="none"/>
+  <g transform="translate(40 80) scale(0.89)" fill="#ffffff">
+    <path d="M0-28H20.5V-25L7.5 0H1.5L14-23.5H0z"/>
   </g>
 </svg>

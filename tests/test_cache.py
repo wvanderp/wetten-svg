@@ -3,7 +3,7 @@ import json
 import pytest
 
 from wetsvg.cache import LintCache
-from wetsvg.lint import lint_file
+from wetsvg.lint import lint_file, record
 
 NAME = "BPR-B7-A01a"
 
@@ -47,9 +47,21 @@ def test_every_change_counts(project, lint, changed):
         "raster": lint.raster,
         "config": project.root / "config" / "budgets.json",
     }[changed]
-    path.write_bytes(path.read_bytes() + b"\n")
+    if changed == "sidecar":
+        sidecar = json.loads(path.read_text())
+        sidecar["qa"]["fidelity_waiver"] = "The print is skewed."
+        path.write_text(json.dumps(sidecar))
+    else:
+        path.write_bytes(path.read_bytes() + b"\n")
     assert lint()[1]
     assert not lint()[1]
+
+
+def test_recording_a_result_is_not_a_change(project, lint):
+    issues, _ = lint()
+    record(lint.svg, project, passed=True)
+    assert "last_lint" in lint.svg.with_suffix(".json").read_text()
+    assert lint() == (issues, False)
 
 
 def test_a_damaged_result_is_ignored(lint, tmp_path):

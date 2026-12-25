@@ -108,9 +108,31 @@ def test_a_waiver_excuses_a_near_miss_only(project, figure, monkeypatch):
     monkeypatch.setattr(score.Comparison, "values", property(lambda self: values))
     (issue,) = fidelity(project, figure)
     assert issue.warning and "waived" in issue.message
-    values["blurred_ssim"] = 0.89
+    values["blurred_ssim"] = score.WAIVER_FLOOR - 0.01
     (issue,) = fidelity(project, figure)
     assert not issue.warning
+
+
+def test_a_waiver_of_the_user_has_its_own_floor(project, figure, monkeypatch):
+    sidecar = figure.with_suffix(".json")
+    data = json.loads(sidecar.read_text())
+    data["qa"]["user_waiver"] = {"reason": "The lamp is drawn in the center.", "min_score": 0.6}
+    sidecar.write_text(json.dumps(data))
+    values = {"blurred_ssim": 0.61, "chamfer": 1.0, "hausdorff95": 1.0}
+    monkeypatch.setattr(score.Comparison, "values", property(lambda self: values))
+    (issue,) = fidelity(project, figure)
+    assert issue.warning and "in the center" in issue.message
+    values["blurred_ssim"] = 0.59
+    (issue,) = fidelity(project, figure)
+    assert not issue.warning
+
+
+def test_grains_of_another_shade_do_not_change_the_color():
+    orange, yellow = (0.95, 0.62, 0.1), (0.95, 0.75, 0.1)  # hues of 37 and 46 degrees
+    print_ = np.full((40, 40, 3), orange, dtype=np.float32)
+    print_[::3, ::3] = (0.95, 0.78, 0.1)
+    assert (score.families(print_) == score.ORANGE).all()
+    assert (score.families(np.full((40, 40, 3), yellow, np.float32)) == score.YELLOW).all()
 
 
 def test_a_waiver_does_not_excuse_a_wrong_color(project, figure):
@@ -247,6 +269,51 @@ def test_score_command_records_the_scores(project, figure, capsys):
     assert lint_file(figure.with_suffix(".json"), project) == []
 
 
+def test_lint_records_its_result_and_renews_old_scores(project, figure, capsys):
+    def lint_qa():
+        main(["--root", str(project.root), "lint", str(figure)])
+        return json.loads(figure.with_suffix(".json").read_text())["qa"]
+
+    # The same border without a stroke, whose width is not allowed for a real sign.
+    stroked = next(line for line in SIGN.splitlines() if "stroke" in line)
+    border = (
+        '<rect x="0" y="0" width="100" height="100" fill="#aa0000"/>'
+        '<rect x="10" y="10" width="80" height="80" fill="#fefefe"/>'
+    )
+    sign = SIGN.replace(stroked, border)
+    figure.write_text(sign)
+    qa = lint_qa()
+    assert qa["last_lint"]["passed"]
+    before = figure.with_suffix(".json").read_bytes()
+    assert lint_qa() == qa
+    assert figure.with_suffix(".json").read_bytes() == before
+    figure.write_text(sign.replace('r="15"', 'r="9"'))
+    changed = lint_qa()
+    assert not changed["last_lint"]["passed"]
+    assert changed["last_score"]["values"] != qa["last_score"]["values"]
+    assert lint_file(figure.with_suffix(".json"), project) == []
+
+
+def test_lowest_leaves_out_waived_drawings(project, figure, capsys):
+    def lowest(*options):
+        assert main(["--root", str(project.root), "lowest", str(figure), *options]) == 0
+        return capsys.readouterr()
+
+    assert "run wetsvg lint first" in lowest().err
+    main(["--root", str(project.root), "score", str(figure)])
+    capsys.readouterr()
+    assert figure.stem in lowest().out
+    path = figure.with_suffix(".json")
+    for waiver in ({"fidelity_waiver": "Skewed."}, {"user_waiver": {"reason": "Skewed."}}):
+        sidecar = json.loads(path.read_text())
+        for name in ("fidelity_waiver", "user_waiver"):
+            sidecar["qa"].pop(name, None)
+        sidecar["qa"].update(waiver)
+        path.write_text(json.dumps(sidecar))
+        assert figure.stem not in lowest().out
+        assert "WAIVED" in lowest("--waived").out
+
+
 def shapes(project, svg):
     return [issue for issue in lint_file(svg, project) if issue.rule == "shape"]
 
@@ -346,3 +413,12 @@ def test_a_missing_part_does_not_pull_the_rest_out_of_place(figure, project):
     comparison = score.compare(figure, project, lambda comparison: False)
     assert comparison.placement.box == pytest.approx([25, 255, 12, 242], abs=0.3)
     assert len(comparison.differences) == 1
+
+
+def test_a_result_that_cannot_be_recorded_is_reported(project, figure, monkeypatch, capsys):
+    def locked(*_):
+        raise PermissionError("locked")
+
+    monkeypatch.setattr("wetsvg.lint.write_sidecar", locked)
+    main(["--root", str(project.root), "lint", str(figure)])
+    assert "warning: [record]" in capsys.readouterr().out

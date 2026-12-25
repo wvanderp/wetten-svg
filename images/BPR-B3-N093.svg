@@ -15,7 +15,7 @@
     <clipPath id="water"><rect x="0" y="237.5" width="640" height="252.5"/></clipPath>
   </defs>
   <rect width="640" height="490" fill="#000000"/>
-  <g clip-path="url(#water)" fill="none" stroke="#ffffff" stroke-width="6">
+  <g clip-path="url(#water)" fill="none" stroke="#ffffff" stroke-width="6.5">
     <use xlink:href="#wave" y="237"/>
     <use xlink:href="#wave" y="251"/>
     <use xlink:href="#wave" y="265"/>

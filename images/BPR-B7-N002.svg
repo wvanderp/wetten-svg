@@ -1,23 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="100" viewBox="0 0 240 100">
   <title>A.1: In-, uit-, of doorvaren verboden (algemeen teken) (artikelen 6.08, onder a, 6.16, lid 9, onder a, 6.22, lid 1, 6.25 lid 1, 6.26, leden 4 en 5, 6.27, lid 1, 6.28a)</title>
   <desc>In-, uit-, of doorvaren verboden (algemeen teken). Tekst: of.</desc>
-  <g transform="translate(45 31.5) scale(0.72)">
-    <g transform="translate(0 0)">
-      <rect x="-1" y="0" width="50" height="49" fill="#000000"/>
-      <rect x="0.5" y="1.5" width="47" height="46" fill="#ffffff"/>
-      <circle cx="23" cy="21.5" r="16" fill="#e8112d"/>
-    </g>
+  <g transform="translate(15.5 25)">
+    <rect x="0" y="0" width="50" height="50" fill="#000000"/>
+    <rect x="1.5" y="1.5" width="47" height="47" fill="#ffffff"/>
+    <circle cx="25" cy="25" r="16" fill="#e8112d"/>
   </g>
-  <g transform="translate(159 14) scale(0.72)">
-    <g transform="translate(0 4)">
-      <rect x="0" y="0" width="51" height="91" fill="#000000"/>
-      <rect x="1.5" y="1.5" width="48" height="88" fill="#ffffff"/>
-      <circle cx="25.5" cy="21" r="16" fill="#e8112d"/>
-      <circle cx="25.5" cy="64" r="16" fill="#e8112d"/>
-    </g>
+  <g fill="none" stroke="#000000" stroke-width="2">
+    <circle cx="113" cy="51" r="4.5"/>
+    <path d="M123.5 56.5V43.5A2.5 2.5 0 0 1 126 41H127.5M120.5 47H127.5"/>
   </g>
-  <g transform="translate(110 54.5) scale(0.81)" fill="none" stroke="#000000" stroke-width="1.5">
-    <path d="M1-5a4 4 0 1 0 8 0a4 4 0 1 0-8 0z"/>
-    <path d="M14.5 0V-10.5a2.5 2.5 0 0 1 2.5-2.5H18M12-9H18"/>
+  <g transform="translate(174.5 5)">
+    <rect x="0" y="0" width="50" height="90" fill="#000000"/>
+    <rect x="1.5" y="1.5" width="47" height="87" fill="#ffffff"/>
+    <circle cx="25" cy="23.5" r="16" fill="#e8112d"/>
+    <circle cx="25" cy="66.5" r="16" fill="#e8112d"/>
   </g>
 </svg>

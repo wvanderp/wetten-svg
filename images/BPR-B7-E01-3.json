@@ -57,17 +57,26 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-24",
     "method": "seeded",
-    "fidelity_waiver": "The printed frame is slightly turned with rounded corners, and its lamps are not quite in line. Drawn square, with the lamps in line, the lines differ by about a unit.",
+    "user_waiver": {
+      "reason": "The lamps are printed beside the center of the frame, which is slightly turned. The user chose to draw them exactly in the center.",
+      "min_score": 0.85
+    },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.973,
-        "chamfer": 0.998,
-        "hausdorff95": 0.994
+        "blurred_ssim": 0.883,
+        "chamfer": 0.995,
+        "hausdorff95": 0.988
       },
+      "svg_sha256": "34f0b7d10e9b56fd4372626b3bbd3b70a1d88bc5d233224f415dc417cf6a7aab",
       "tool_version": "0.1.0",
-      "date": "2026-12-22"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

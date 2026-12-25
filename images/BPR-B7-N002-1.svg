@@ -3,5 +3,5 @@
   <desc>In-, uit-, of doorvaren verboden (algemeen teken).</desc>
   <rect x="0" y="0" width="50" height="50" fill="#000000"/>
   <rect x="1.5" y="1.5" width="47" height="47" fill="#ffffff"/>
-  <circle cx="23.5" cy="22.5" r="15.5" fill="#e8112d"/>
+  <circle cx="25" cy="25" r="16" fill="#e8112d"/>
 </svg>

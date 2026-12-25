@@ -57,10 +57,16 @@
       "values": {
         "blurred_ssim": 0.991,
         "chamfer": 0.999,
-        "hausdorff95": 0.997
+        "hausdorff95": 0.998
       },
+      "svg_sha256": "7ad02885b4c85134903e35812ee346fe9c394ed54bc6b395c2e6eeba61e5ec06",
       "tool_version": "0.1.0",
-      "date": "2026-12-22"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

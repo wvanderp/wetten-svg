@@ -3,10 +3,10 @@
   <desc>Verplichting het vaarwater over te steken naar stuurboord.</desc>
   <rect x="0" y="0" width="100" height="150" fill="#bb1e10"/>
   <rect x="10.5" y="10.5" width="79" height="129" fill="#ffffff"/>
-  <path d="M25.5 130V89L65 61.5V41" fill="none" stroke="#000000" stroke-width="10.5" stroke-linejoin="round"/>
+  <path d="M25.5 130V93.5Q25.5 89 29 86.5L61.5 64Q65 61.5 65 57V41" fill="none" stroke="#000000" stroke-width="10.5" stroke-linejoin="round"/>
   <polygon points="65,20 81,41.5 81,46.5 70,44 60,44 49,46.5 49,41.5" fill="#000000"/>
   <rect x="20" y="21" width="11" height="20.5" fill="#000000"/>
-  <polygon points="30.5,50 20,50 20.5,63 26.5,71.5 37,64.5 31.5,59" fill="#000000"/>
-  <polygon points="71,94 69,85 63.5,79 54,86 59,90.5 60,94" fill="#000000"/>
+  <path d="M31 50H20V60Q20 66.5 26.5 71L37 64.5Q31 61 31 55.5z" fill="#000000"/>
+  <path d="M71 94V91Q70.5 84.5 63.5 79.5L54 86Q60 89 60 94z" fill="#000000"/>
   <polygon points="65,131 82,109.5 82,104.5 71,107.5 71,101.5 59,101.5 59,107.5 48,104.5 48,109.5" fill="#000000"/>
 </svg>

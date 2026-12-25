@@ -53,16 +53,26 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "method": "seeded",
+    "user_waiver": {
+      "reason": "The left side of the bell and part of its ring are missing from the small, ragged scan. The bell is drawn whole, with even lines. The user accepted the low score.",
+      "min_score": 0.85
+    },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.846,
-        "chamfer": 0.99,
-        "hausdorff95": 0.967
+        "blurred_ssim": 0.864,
+        "chamfer": 0.991,
+        "hausdorff95": 0.965
       },
+      "svg_sha256": "0d4fdab35cc346c6d44e50ea7af8a2d5bac68ebe4a24c7f9fe34abe44d032596",
       "tool_version": "0.1.0",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

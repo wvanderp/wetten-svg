@@ -60,7 +60,22 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The scene is slightly turned in the scan. The seabed, chain and anchor are the same shapes as in the other figures of this ship; the print varies by about a unit."
+    "fidelity_waiver": "The scene is slightly turned in the scan. The seabed, chain and anchor are the same shapes as in the other figures of this ship; the print varies by about a unit.",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.98,
+        "chamfer": 0.998,
+        "hausdorff95": 0.997
+      },
+      "svg_sha256": "05e0cb46129eab106e917588ecb44ba433161c2daba9c374eb594718feb7a98b",
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    }
   },
   "relations": {
     "composite_parent": null,

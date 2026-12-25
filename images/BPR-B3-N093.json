@@ -78,12 +78,18 @@
     "fidelity_waiver": "A piece is missing from the green light in the print, and the thin lines are uneven. The light is drawn whole and the lines straight.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.95,
+        "blurred_ssim": 0.955,
         "chamfer": 0.999,
-        "hausdorff95": 0.997
+        "hausdorff95": 0.998
       },
+      "svg_sha256": "0f7014be449ea64a057bca89edb2bb4a09404c84126a12a5f8d98c397e8e8e89",
       "tool_version": "0.1.0",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

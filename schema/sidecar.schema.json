@@ -434,6 +434,11 @@
                 "tool_version"
               ],
               "properties": {
+                "svg_sha256": {
+                  "description": "The drawing that was scored, hashed with LF line endings.",
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
                 "values": {
                   "type": "object",
                   "additionalProperties": false,
@@ -469,6 +474,24 @@
           "type": "string",
           "minLength": 20,
           "description": "Why a clean drawing scores a little below the fidelity threshold (SPEC §7.2). The lint error becomes a warning."
+        },
+        "user_waiver": {
+          "type": "object",
+          "description": "The user accepts this drawing although it scores below the floor for a fidelity_waiver (SPEC §7.2). Only the user grants it.",
+          "required": ["reason", "min_score"],
+          "additionalProperties": false,
+          "properties": {
+            "reason": {
+              "type": "string",
+              "minLength": 20
+            },
+            "min_score": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "description": "Below this score the drawing is still rejected."
+            }
+          }
         },
         "updated": {
           "type": "string",

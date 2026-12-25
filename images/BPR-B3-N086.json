@@ -67,7 +67,22 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The print is blurred and its lines are not quite straight. Drawn with straight lines and even waves, the lines differ from the scan by a few units at most. The blue lights have ragged edges in the scan."
+    "fidelity_waiver": "The print is blurred and its lines are not quite straight. Drawn with straight lines and even waves, the lines differ from the scan by a few units at most. The blue lights have ragged edges in the scan.",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.972,
+        "chamfer": 0.999,
+        "hausdorff95": 0.998
+      },
+      "svg_sha256": "59775e69871991d806b52f387567f7c451c51118119489beca49e6525ce71eb9",
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    }
   },
   "relations": {
     "composite_parent": null,

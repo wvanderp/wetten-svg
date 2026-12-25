@@ -20,7 +20,7 @@
     <use xlink:href="#wave" y="460.5"/>
     <use xlink:href="#wave" y="474.5"/>
   </g>
-  <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+  <g fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round">
     <path d="M73.5 429.5 58.5 394.5 103 294.5H520.5L574 344 524 429.5M58.5 394.5H492.5L574 344"/>
     <path d="M158 382.5H79.5V369.5L106 315.5H158M79.5 369.5H158" fill="#ffffff"/>
     <path d="M123 296 98 346C110.5 364.5 141 364.5 151 355.5L140.5 296" fill="#ffffff"/>
@@ -36,6 +36,6 @@
   </g>
   <!-- The day marks -->
   <circle cx="409" cy="246" r="31" fill="#000000"/>
-  <path d="M379.5 248Q409 263 438.5 248M409 216Q385 246 409 276" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M379.5 248Q409 263 438.5 248M409 216Q385 246 409 276" fill="none" stroke="#ffffff" stroke-width="1.5"/>
   <rect x="2" y="2" width="636" height="479" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

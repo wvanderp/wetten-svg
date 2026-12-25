@@ -67,12 +67,18 @@
     "fidelity_waiver": "The red diagonal runs exactly from corner to corner, as on every sign of this kind; in the print it is about a unit off and its width varies.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.964,
-        "chamfer": 0.997,
+        "blurred_ssim": 0.967,
+        "chamfer": 0.998,
         "hausdorff95": 0.994
       },
+      "svg_sha256": "fc6b70cd43ee101719a51e67659c8ab4e2d09ce25bd0f9d0cc3fc28c1257c74f",
       "tool_version": "0.1.0",
-      "date": "2026-12-22"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

@@ -8,26 +8,26 @@
   <rect width="640" height="482" fill="#000000"/>
   <!-- The water -->
   <g fill="none" stroke="#ffffff" stroke-width="5.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="338"/>
-    <use xlink:href="#wave" y="352"/>
-    <use xlink:href="#wave" y="366.5"/>
-    <use xlink:href="#wave" y="380.5"/>
-    <use xlink:href="#wave" y="395"/>
-    <use xlink:href="#wave" y="409"/>
-    <use xlink:href="#wave" y="423.5"/>
-    <use xlink:href="#wave" y="437.5"/>
-    <use xlink:href="#wave" y="452"/>
-    <use xlink:href="#wave" y="466"/>
-    <use xlink:href="#wave" y="480.5"/>
+    <use xlink:href="#wave" y="337"/>
+    <use xlink:href="#wave" y="351"/>
+    <use xlink:href="#wave" y="365.5"/>
+    <use xlink:href="#wave" y="379.5"/>
+    <use xlink:href="#wave" y="394"/>
+    <use xlink:href="#wave" y="408"/>
+    <use xlink:href="#wave" y="422.5"/>
+    <use xlink:href="#wave" y="436.5"/>
+    <use xlink:href="#wave" y="451"/>
+    <use xlink:href="#wave" y="465"/>
+    <use xlink:href="#wave" y="479.5"/>
   </g>
   <!-- The bank and the bed of the water -->
-  <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">
+  <g fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">
     <path d="M-7.5 345C-5 346.5 5 351 9 353.5C11.5 355 13 358 16 359C21 361 32.5 361.5 38 364C43 366 46.5 371.5 51 373.5C58 376.5 72 379 79.5 382C85.5 384.5 92 388.5 96.5 391.5C99.5 393.5 101 397.5 104.5 398.5C109 400 118.5 397 122.5 399.5C126 402 126 409.5 127 412C127.5 412.5 128.5 413 129.5 413.5C131 414 133.5 416 135.5 415C137.5 414.5 139.5 409.5 142.5 409.5C147.5 409.5 158 415 166 416C176.5 417 195.5 415 207 417C216.5 419 228.5 426 234 428.5C237 430 238.5 433.5 241 434.5C245 436 253 436 257 438C260.5 439.5 262.5 443.5 266.5 445C271 446.5 280 447 284.5 448.5C287.5 449.5 289.5 452.5 292.5 453C295 453.5 297.5 451.5 300.5 451.5C304 451 310.5 450 315 452C328.5 458.5 371 484 382.5 490.5"/>
     <path d="M-7.5 375.5C-6 376 -1.5 377 1 378.5C2.5 379 3.5 382.5 5.5 381.5C7.5 381 11 375.5 13 374C14 373.5 15 373 16 373.5C20 375 32.5 380 37 383.5C40 385.5 40 390 42.5 393C45 395.5 47.5 399.5 51 400.5C54.5 401.5 59.5 398 63 399C68.5 400.5 78.5 406.5 83.5 408.5C86 409.5 89 409 91.5 410C96 411.5 106 416.5 111.5 420C116 422.5 119.5 427 124.5 428.5C130 430 139 428 143.5 429.5C148 431.5 148.5 438.5 152.5 440C157.5 441.5 168.5 439.5 174 440.5C177.5 440.5 180.5 444.5 184 444C188 443.5 195 437 199.5 437C203.5 437.5 206 445 209 446C212 446.5 214.5 443 217 442.5C219.5 442 222 441.5 224 443C228 445.5 236 456.5 240 458.5C243 460 245.5 454.5 248 454.5C250.5 454.5 252.5 457.5 255 458C259 458.5 267 456 272.5 457.5C277.5 459.5 281.5 466 286 468.5C290.5 471.5 296.5 473 300 475C302 476.5 304 479.5 306 480.5C308 481.5 311 481 312.5 482.5C314.5 484 315.5 488.5 316 490"/>
   </g>
   <!-- The ship from ahead, with its lights -->
   <g transform="translate(318.5 277.5)">
-    <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">
+    <g fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">
       <path d="M-114 23.5 0 0 114 23.5"/>
       <path d="M-59.5 12V-119.5H59.5V12M-59.5 -49.5H59.5"/>
       <path d="M-47 -108H47V-61H-47Z"/>
@@ -40,7 +40,7 @@
     <circle cx="98" cy="-141.5" r="26.5" fill="#00a650"/>
   </g>
   <!-- The anchor chain and the anchor -->
-  <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">
+  <g fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">
     <path d="M121.5 357 111 377.5H119Q119 396 127 411Q136 424 148 432L151 441.5 180.5 436.5 159.5 418.5 158 427Q146 420 139.5 410L190 380 185 374.5 135.5 405Q126 390.5 125 377H130.5Z" fill="#000000"/>
     <circle cx="193" cy="374.5" r="11.5" fill="#000000"/>
     <circle cx="193" cy="374.5" r="5.5"/>

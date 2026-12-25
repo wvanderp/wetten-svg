@@ -73,7 +73,22 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "In the scan the water rises 3 units from left to right. Drawn level, with straight lines and even waves, the lines and the frame differ from the scan by a few units at most."
+    "fidelity_waiver": "In the scan the water rises 3 units from left to right. Drawn level, with straight lines and even waves, the lines and the frame differ from the scan by a few units at most. This print leaves out the black outline of the blue cones; they are drawn with it, as in the other figures.",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.954,
+        "chamfer": 0.998,
+        "hausdorff95": 0.997
+      },
+      "svg_sha256": "3a5a36b53cef0a992268a186a8f3db3462c4dd339aa5528c6b2e054a8ba66b56",
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    }
   },
   "relations": {
     "composite_parent": null,

@@ -66,11 +66,15 @@ class LintCache:
         if file.suffix != ".svg":
             return None
         try:
-            sidecar = file.with_suffix(".json").read_bytes()
-            source = self.project.root / json.loads(sidecar)["source"]["sources_path"]
-            parts = [self._tool, file.name.encode(), file.read_bytes(), sidecar]
+            sidecar = json.loads(file.with_suffix(".json").read_bytes())
+            source = self.project.root / sidecar["source"]["sources_path"]
+            # The linter writes these itself, and no result depends on them.
+            for name in ("last_lint", "last_score"):
+                sidecar["qa"].pop(name, None)
+            parts = [self._tool, file.name.encode(), file.read_bytes()]
+            parts.append(json.dumps(sidecar).encode())
             parts.append(source.read_bytes())
-        except (OSError, ValueError, KeyError, TypeError):
+        except (OSError, ValueError, KeyError, TypeError, AttributeError):
             return None
         return hashlib.sha256(b"".join(hashlib.sha256(part).digest() for part in parts)).hexdigest()
 

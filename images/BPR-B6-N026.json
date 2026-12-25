@@ -54,7 +54,22 @@
     "authors": [],
     "review_status": "needs-review",
     "updated": "2026-12-23",
-    "method": "seeded"
+    "method": "seeded",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.989,
+        "chamfer": 0.999,
+        "hausdorff95": 0.994
+      },
+      "svg_sha256": "56bb5e04336ab05481b9d2db49fa3a56670399d627104b81893eaeea8cdd612f",
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    }
   },
   "relations": {
     "composite_parent": null,

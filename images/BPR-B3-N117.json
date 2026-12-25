@@ -64,12 +64,18 @@
     "fidelity_waiver": "The thin lines of the ship and the parachute have partly faded from the scan, so the raster shows them broken. Drawn whole, they score just below the threshold.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.944,
+        "blurred_ssim": 0.945,
         "chamfer": 0.998,
         "hausdorff95": 0.993
       },
+      "svg_sha256": "9fdc3d29db00e0f943384047eee51d6deaf6096e9f0fa2c1c5fa60067663c7a5",
       "tool_version": "0.1.0",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

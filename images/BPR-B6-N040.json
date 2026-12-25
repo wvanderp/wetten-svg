@@ -53,9 +53,27 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "method": "seeded",
-    "fidelity_waiver": "The note is small and blurred in the scan. Drawn with sharp, regular shapes, its edges differ by about a unit."
+    "user_waiver": {
+      "reason": "The row of dots is printed 3 pixels to the right of the middle between the two bells. The user chose to draw it exactly in the middle.",
+      "min_score": 0.88
+    },
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.897,
+        "chamfer": 0.997,
+        "hausdorff95": 0.992
+      },
+      "svg_sha256": "cdf3be4156d52f430794ab6cb517e42a11637decfa77f8509dd5bdf9f566d8fa",
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    }
   },
   "relations": {
     "composite_parent": null,

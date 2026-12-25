@@ -50,17 +50,23 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-24",
     "method": "seeded",
-    "fidelity_waiver": "The printed sign is slightly turned and the ink has spread, so its edges are uneven. Drawn straight and sharp, they differ by about a unit. The letters and digits have the same regular strokes on every sign; the printed ones vary by about a unit in shape and weight.",
+    "fidelity_waiver": "The printed sign is slightly turned, the ink has spread, and the triangle is printed a little to the left of the middle. Drawn straight and sharp with the triangle in the middle, the edges differ by about a unit. The letters and digits have the same regular strokes on every sign; the printed ones vary by about a unit in shape and weight.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.951,
-        "chamfer": 0.998,
-        "hausdorff95": 0.997
+        "blurred_ssim": 0.929,
+        "chamfer": 0.997,
+        "hausdorff95": 0.994
       },
+      "svg_sha256": "2536cbb414f4a1d6641bc9c90274895e1a75ba56ad520b73f95e58c19f20faf4",
       "tool_version": "0.1.0",
-      "date": "2026-12-22"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

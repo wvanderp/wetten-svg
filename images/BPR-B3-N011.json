@@ -57,7 +57,22 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The ink has run together in the sharp corners of the print. Drawn with open corners, only those corners differ."
+    "fidelity_waiver": "The ink has run together in the sharp corners of the print. Drawn with open corners, only those corners differ.",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.958,
+        "chamfer": 0.998,
+        "hausdorff95": 0.992
+      },
+      "svg_sha256": "ad27a9b891185c32a4485ce3bad7df7ab27a83073aa81ff98031e5f6086e8337",
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    }
   },
   "relations": {
     "composite_parent": null,

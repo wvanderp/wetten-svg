@@ -14,19 +14,21 @@ from __future__ import annotations
 import json
 import re
 from collections.abc import Iterable, Iterator
+from contextlib import suppress
 from dataclasses import dataclass
 from decimal import Decimal
 from pathlib import Path
 
 from lxml import etree
 
-from . import score
+from . import __version__, score
 from .config import HEX_RE, KEBAB_RE, LawConfig
 from .frames import frame_faults
 from .naming import InvalidName, parse_name
 from .pathdata import NUMBER, path_coordinates
 from .project import Project
-from .sidecar import law_errors, schema_errors
+from .sidecar import law_errors, schema_errors, write_sidecar
+from .sidecar import record as write_result
 
 NOT_IMPLEMENTED = (
     "complexity budget and path-as-primitive warning",
@@ -110,6 +112,37 @@ def lint_file(path: Path, project: Project) -> list[Issue]:
     return issues
 
 
+def record(path: Path, project: Project, passed: bool) -> list[Issue]:
+    """Write the result of a drawing to its sidecar; returns a warning if that fails (SPEC §7.1).
+
+    ``qa.last_score`` is computed again only if the drawing changed since, as that takes long.
+    """
+    sidecar_path = path.with_suffix(".json")
+    try:
+        config = project.registry.config(parse_name(path.stem, project.registry).law)
+        faults = _lint_sidecar(sidecar_path, project, config)
+        passed = passed and all(issue.warning for issue in faults)
+        sidecar = json.loads(sidecar_path.read_bytes())
+        changed = write_result(
+            sidecar, "last_lint", {"passed": passed, "tool_version": __version__}
+        )
+        if needs_score(path, project):
+            changed |= score.rate(path, project, sidecar)
+        if changed:
+            write_sidecar(sidecar_path, sidecar)
+    except (OSError, ValueError, KeyError, TypeError, AttributeError, InvalidName) as exc:
+        return [Issue(path, "record", f"the results are not in the sidecar: {exc!r}", warning=True)]
+    return []
+
+
+def needs_score(path: Path, project: Project) -> bool:
+    """Whether the drawing changed since it was scored. False if it cannot be scored."""
+    with suppress(OSError, ValueError, KeyError, TypeError, AttributeError, InvalidName):
+        config = project.registry.config(parse_name(path.stem, project.registry).law)
+        return bool(score.fidelity_thresholds(config)) and not score.is_current(path)
+    return False
+
+
 def _lint_fidelity(path: Path, project: Project, config: LawConfig) -> Iterator[Issue]:
     """The scores of SPEC §7.2, always computed again: the ones in the sidecar can be old.
 
@@ -137,7 +170,7 @@ def _lint_fidelity(path: Path, project: Project, config: LawConfig) -> Iterator[
     waiver = score.waiver(path) if failures or comparison.differences else None
     for name, (value, threshold) in failures.items():
         message = f"{name} is {score.shown(value)}, below {threshold}: too far from the raster"
-        waived = waiver is not None and value >= score.WAIVER_FLOOR
+        waived = waiver is not None and value >= score.waiver_floor(path)
         if waived:
             message += f" (waived: {waiver})"
         yield Issue(path, "fidelity", message, warning=waived)

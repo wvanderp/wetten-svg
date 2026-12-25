@@ -30,7 +30,7 @@ def _files(args: argparse.Namespace, project: Project) -> list[Path]:
     return files
 
 
-def _map(function: Callable, files: list[Path], project: Project) -> list:
+def _map(function: Callable, files: list, project: Project) -> list:
     """``function(file, project)`` for every file, in several processes if that pays off."""
     if len(files) < 20:
         return [function(file, project) for file in files]
@@ -43,7 +43,7 @@ _project = lru_cache(Project)
 """One project per process and root, so that its config is read once."""
 
 
-def _call(function: Callable, root: Path, file: Path):
+def _call(function: Callable, root: Path, file):
     return function(file, _project(root))
 
 
@@ -65,12 +65,25 @@ def _commons_match(args: argparse.Namespace, project: Project) -> int:
     return 0
 
 
+def _record(checked: tuple[Path, bool], project: Project) -> list[lint.Issue]:
+    return lint.record(checked[0], project, checked[1])
+
+
 def _lint(args: argparse.Namespace, project: Project) -> int:
     files = _files(args, project)
     if args.no_cache:
         found = _map(lint.lint_file, files, project)
     else:
         found = cache.LintCache(project).lint(files, partial(_map, lint.lint_file))
+    checked = [
+        (file, all(issue.warning for issue in issues))
+        for file, issues in zip(files, found, strict=True)
+        if file.suffix == ".svg"
+    ]
+    # Only a new score takes long enough for several processes.
+    slow = [item for item in checked if lint.needs_score(item[0], project)]
+    quick = [item for item in checked if item not in slow]
+    found += _map(_record, slow, project) + [_record(item, project) for item in quick]
     issues = [issue for issues in found for issue in issues]
     for issue in issues:
         print(issue)
@@ -86,7 +99,7 @@ def _score(args: argparse.Namespace, project: Project) -> int:
     for file, values in zip(files, _map(score.score_file, files, project), strict=True):
         config = project.registry.config(parse_name(file.stem, project.registry).law)
         low = score.failures(values, config)
-        waived = min(values.values()) >= score.WAIVER_FLOOR and score.waiver(file)
+        waived = min(values.values()) >= score.waiver_floor(file) and score.waiver(file)
         below += bool(low) and not waived
         note = "" if not low else "  WAIVED" if waived else "  BELOW"
         numbers = "  ".join(f"{name} {value:.3f}" for name, value in values.items())
@@ -94,6 +107,19 @@ def _score(args: argparse.Namespace, project: Project) -> int:
     print(f"{len(files)} SVGs, {below} below a threshold without a waiver")
     print("note: simplicity is not implemented yet (SPEC §7.2)", file=sys.stderr)
     return 1 if below else 0
+
+
+def _lowest(args: argparse.Namespace, project: Project) -> int:
+    files = [file for file in _files(args, project) if file.suffix == ".svg"]
+    files = [file for file in files if file.with_suffix(".json").is_file()]
+    ranked = score.lowest(files, args.waived)
+    for file, value in ranked[: args.count]:
+        print(f"{value:.3f}  {file.stem}{'  WAIVED' if score.waiver(file) else ''}")
+    if not args.waived:
+        print(f"{sum(bool(score.waiver(file)) for file in files)} drawings with a waiver left out")
+    if old := sum(not score.is_current(file) for file in files):
+        print(f"note: {old} scores are missing or old, run wetsvg lint first", file=sys.stderr)
+    return 0
 
 
 def _report(args: argparse.Namespace, project: Project) -> int:
@@ -121,7 +147,7 @@ def build_parser() -> argparse.ArgumentParser:
     add("sync", _sync, "fetch the latest consolidation of each law")
     add("commons-match", _commons_match, "find candidate Wikimedia Commons files [stub]")
     for name, run, help in (
-        ("lint", _lint, "run the hard rules"),
+        ("lint", _lint, "run the hard rules and record the results"),
         ("score", _score, "compare SVGs with their rasters and record the scores"),
     ):
         command = add(name, run, help)
@@ -129,6 +155,10 @@ def build_parser() -> argparse.ArgumentParser:
         if name == "lint":
             note = "also compare the drawings again that did not change since the last run"
             command.add_argument("--no-cache", action="store_true", help=note)
+    command = add("lowest", _lowest, "list the lowest scores, without the waived drawings")
+    command.add_argument("files", nargs="*", type=Path, help="default: everything in images/")
+    command.add_argument("-n", "--count", type=int, default=10, help="how many (default: 10)")
+    command.add_argument("--waived", action="store_true", help="include the waived drawings")
     add("report", _report, "build the HTML gallery and diff report [stub]")
     add("seed", _seed, "run a seed generator").add_argument("family")
     return parser

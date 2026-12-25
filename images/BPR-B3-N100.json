@@ -58,17 +58,23 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "method": "hand",
     "fidelity_waiver": "The red ink is printed slightly beside the outline of the ball. The seabed, chain and anchor are the same shapes as in the other figures of this ship; the print varies by about a unit.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.935,
-        "chamfer": 0.998,
+        "blurred_ssim": 0.941,
+        "chamfer": 0.999,
         "hausdorff95": 0.997
       },
+      "svg_sha256": "e04d035e75534de1d40370bb0e65e1dca9405bbced5e24d49e53bf8888bf180f",
       "tool_version": "0.1.0",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

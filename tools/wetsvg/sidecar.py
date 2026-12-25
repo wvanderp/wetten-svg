@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+from datetime import date
 from functools import cache
 from pathlib import Path
 from typing import Any
@@ -23,6 +24,20 @@ def schema_errors(data: Any, schema_path: Path) -> list[str]:
     """Validate against the JSON Schema. Returns messages, empty when valid."""
     errors = sorted(_validator(schema_path).iter_errors(data), key=lambda e: e.json_path)
     return [f"{e.json_path}: {e.message}" for e in errors]
+
+
+def record(sidecar: dict[str, Any], name: str, result: dict[str, Any]) -> bool:
+    """Set a dated result in ``qa``. False if it is the same as before: the date then stays."""
+    last = dict(sidecar["qa"].get(name) or {})
+    last.pop("date", None)
+    if last == result:
+        return False
+    sidecar["qa"][name] = {**result, "date": date.today().isoformat()}
+    return True
+
+
+def write_sidecar(path: Path, sidecar: dict[str, Any]) -> None:
+    path.write_text(json.dumps(sidecar, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
 def law_errors(data: dict[str, Any], law: Law) -> list[str]:

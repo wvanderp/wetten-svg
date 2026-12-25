@@ -3,6 +3,6 @@
   <desc>In-, uit- of doorvaren toegestaan (algemeen teken).</desc>
   <rect x="0" y="0" width="50" height="90" fill="#000000"/>
   <rect x="1.5" y="1.5" width="47" height="87" fill="#ffffff"/>
-  <circle cx="24.5" cy="24.5" r="16" fill="#00a650"/>
-  <circle cx="24.5" cy="67" r="16" fill="#00a650"/>
+  <circle cx="25" cy="23.5" r="16" fill="#00a650"/>
+  <circle cx="25" cy="66.5" r="16" fill="#00a650"/>
 </svg>

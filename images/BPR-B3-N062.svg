@@ -2,31 +2,31 @@
   <title>33: Artikel 3.14, lid 3: Bijkomende tekens van schepen die bepaalde ontplofbare stoffen vervoeren als bedoeld in het ADN en die geen deel uitmaken van een duwstel of een gekoppeld samenstel.</title>
   <desc>Artikel 3.14, lid 3: Bijkomende tekens van schepen die bepaalde ontplofbare stoffen vervoeren als bedoeld in het ADN en die geen deel uitmaken van een duwstel of een gekoppeld samenstel.</desc>
   <defs>
-    <path id="wave" d="M-31 -3C-18 -3 -8.5 3 5 3C18 3 28 -3 41 -3C54 -3 64 3 77 3C90 3 100 -3 113 -3C126 -3 136 3 149 3C162 3 172 -3 185 -3C198 -3 208 3 221 3C234 3 244 -3 257 -3C270 -3 280 3 293 3C306 3 316 -3 329 -3C342.5 -3 352 3 365 3C378.5 3 388 -3 401 -3C414.5 -3 424 3 437.5 3C450.5 3 460 -3 473.5 -3C486.5 -3 496 3 509.5 3C522.5 3 532.5 -3 545.5 -3C558.5 -3 568.5 3 581.5 3C594.5 3 604.5 -3 617.5 -3C630.5 -3 640.5 3 653.5 3"/>
+    <path id="wave" d="M-35 -3C-22 -3 -12.5 3 1 3C14 3 24 -3 37 -3C50 -3 60 3 73 3C86 3 96 -3 109 -3C122 -3 132 3 145 3C158 3 168 -3 181 -3C194 -3 204 3 217 3C230 3 240 -3 253 -3C266 -3 276 3 289 3C302 3 312 -3 325 -3C338.5 -3 348 3 361 3C374.5 3 384 -3 397 -3C410.5 -3 420 3 433.5 3C446.5 3 456 -3 469.5 -3C482.5 -3 492 3 505.5 3C518.5 3 528.5 -3 541.5 -3C554.5 -3 564.5 3 577.5 3C590.5 3 600.5 -3 613.5 -3C626.5 -3 636.5 3 649.5 3"/>
     <clipPath id="water"><rect x="4" y="4" width="632" height="476"/></clipPath>
   </defs>
   <rect width="640" height="484" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
-  <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
+  <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="381.5"/>
     <use xlink:href="#wave" y="395"/>
     <use xlink:href="#wave" y="409"/>
     <use xlink:href="#wave" y="422.5"/>
   </g>
   <path d="M103 298.5H530.5L585 349.5 534 439.5H71L58 401.5Z" fill="#ffffff"/>
-  <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
+  <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="436"/>
     <use xlink:href="#wave" y="450"/>
     <use xlink:href="#wave" y="463.5"/>
     <use xlink:href="#wave" y="477.5"/>
   </g>
-  <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+  <g fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round">
     <path d="M70 437.5 58 401.5 103 298.5H530.5L585 349.5 534 437.5M58 401.5H501.5L585 349.5"/>
     <path d="M393.5 350V47H443.5V63.5M444 90.5V159.5M445 159.5V232"/>
   </g>
   <!-- The day marks -->
-  <polygon points="412,64 475,64 443.5,120" fill="#005a8c"/>
-  <polygon points="413,133 476,133 444.5,189" fill="#005a8c"/>
-  <polygon points="413.5,205.5 476.5,205.5 445,261.5" fill="#005a8c"/>
+  <polygon points="412,64 475,64 443.5,120" fill="#005a8c" stroke="#000000" stroke-width="2"/>
+  <polygon points="413,133 476,133 444.5,189" fill="#005a8c" stroke="#000000" stroke-width="2"/>
+  <polygon points="413.5,205.5 476.5,205.5 445,261.5" fill="#005a8c" stroke="#000000" stroke-width="2"/>
   <rect x="2" y="2" width="636" height="480" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

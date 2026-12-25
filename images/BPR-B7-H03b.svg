@@ -15,7 +15,7 @@
       <path d="M46-5H54a4 4 0 1 0-1 2.5"/>
       <path d="M59 0V-10M59-5.5a3.5 3.5 0 0 1 7 0V0"/>
     </g>
-    <rect x="0.5" y="1.5" width="11" height="2" fill="#000000"/>
+    <rect x="0.5" y="0.5" width="11" height="3.5" fill="#000000"/>
     <path d="M5.5 1V69" fill="none" stroke="#000000" stroke-width="1"/>
   </g>
   <g transform="translate(65.5 41.5) scale(0.6)" fill="none" stroke="#000000" stroke-width="1.5">

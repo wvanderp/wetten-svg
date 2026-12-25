@@ -103,7 +103,22 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "Pieces are missing from the green diamonds in the print, and the printed frame is uneven. The diamonds are drawn whole and equal."
+    "fidelity_waiver": "Pieces are missing from the green diamonds in the print, and the printed frame is uneven. The diamonds are drawn whole and equal.",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.955,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
+      },
+      "svg_sha256": "8911caedebef8373c2499546f4e24c0ce49c08969308d9b0f9445f6e4bf9b673",
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    }
   },
   "relations": {
     "composite_parent": null,

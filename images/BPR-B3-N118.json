@@ -64,12 +64,18 @@
     "fidelity_waiver": "The folds in the smoke are partly lost in the halftone of the print. They are drawn as full lines.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.959,
+        "blurred_ssim": 0.958,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
+      "svg_sha256": "9af702a03c90ece0d2970dac6fe82b7c87f87b1f59dc67e62056c7afd8fd2547",
       "tool_version": "0.1.0",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

@@ -68,7 +68,22 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The green ink is printed about three units beside the white lamps. The lamps are drawn on their line. The seabed, chain and anchor are the same shapes as in the other figures of this ship; the print varies by about a unit."
+    "fidelity_waiver": "The green ink is printed about three units beside the white lamps. The lamps are drawn on their line. The seabed, chain and anchor are the same shapes as in the other figures of this ship; the print varies by about a unit.",
+    "last_score": {
+      "values": {
+        "blurred_ssim": 0.944,
+        "chamfer": 0.998,
+        "hausdorff95": 0.996
+      },
+      "svg_sha256": "417bd990483a88bdbd702b5f45a6aa451f8fd45a2f6528b94781ad041ca27e00",
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
+    }
   },
   "relations": {
     "composite_parent": null,

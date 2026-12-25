@@ -43,6 +43,6 @@
     <path d="M465 100V356M515 47V260M488 79L425 213V224M425 278V408"/>
   </g>
   <!-- The day marks -->
-  <polygon points="393.5,223 455.5,223 424.5,279" fill="#005a8c"/>
+  <polygon points="393.5,223 455.5,223 424.5,279" fill="#005a8c" stroke="#000000" stroke-width="2"/>
   <rect x="2" y="2" width="636" height="488" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

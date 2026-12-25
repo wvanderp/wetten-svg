@@ -57,17 +57,23 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "method": "seeded",
     "fidelity_waiver": "The left side of the printed frame leans by about 11 units, and the thin lines are uneven. The frame is drawn square and the lines straight.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.934,
+        "blurred_ssim": 0.938,
         "chamfer": 0.998,
-        "hausdorff95": 0.996
+        "hausdorff95": 0.995
       },
+      "svg_sha256": "af3407930a4a302316fcfd43f348a66c013a9b4700697d8e2597a85de081e694",
       "tool_version": "0.1.0",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {

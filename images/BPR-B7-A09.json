@@ -64,17 +64,23 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-24",
     "method": "seeded",
     "fidelity_waiver": "The red diagonal runs exactly from corner to corner, as on every sign of this kind; in the print it is about a unit off and its width varies.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.96,
+        "blurred_ssim": 0.963,
         "chamfer": 0.998,
         "hausdorff95": 0.995
       },
+      "svg_sha256": "b2a889f1a9d8de6b7f7d7e9f97a7e70ffee6bfd944b0790bc92d138be089b5ff",
       "tool_version": "0.1.0",
-      "date": "2026-12-22"
+      "date": "2026-12-24"
+    },
+    "last_lint": {
+      "passed": true,
+      "tool_version": "0.1.0",
+      "date": "2026-12-24"
     }
   },
   "relations": {
