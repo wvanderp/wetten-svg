@@ -4,7 +4,7 @@
   <rect x="0" y="0" width="50" height="50" fill="#000000"/>
   <rect x="1" y="1" width="48" height="48" fill="#ffffff"/>
   <g transform="translate(25 25)">
-    <circle cx="0" cy="0" r="17.5" fill="#000000"/>
-    <path d="M2.5 0.5L13 0.5A13 13 0 0 1 10 8zM-1 2.5L-1 13A13 13 0 0 1 -8 10zM-2.5 -0.5L-13 -0.5A13 13 0 0 1 -10 -8zM1 -2.5L1 -13A13 13 0 0 1 8 -10z" fill="#ffdd00" stroke="#ffdd00" stroke-width="1" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="18" fill="#000000"/>
+    <path d="M2.5 1L14 1A14 14 0 0 1 10 10zM-1 2.5L-1 14A14 14 0 0 1 -10 10zM-2.5 -1L-14 -1A14 14 0 0 1 -10 -10zM1 -2.5L1 -14A14 14 0 0 1 10 -10z" fill="#ffdd00" stroke="#ffdd00" stroke-width="1" stroke-linejoin="round"/>
   </g>
 </svg>

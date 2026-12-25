@@ -65,8 +65,8 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.971,
-        "chamfer": 0.998,
+        "blurred_ssim": 0.988,
+        "chamfer": 0.999,
         "hausdorff95": 0.997
       },
       "svg_sha256": "021c3695df3bc2ef8ec8f7c9475cda0d444c0f0540c4e45420789a4837214e64",

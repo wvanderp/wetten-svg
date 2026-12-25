@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="355" height="69" viewBox="0 0 355 69">
+<svg xmlns="http://www.w3.org/2000/svg" width="357" height="68" viewBox="0 0 357 68">
   <title>geel schitterlicht of groepschitterlicht, uitgezonderd het groepschitterlicht bestaande uit 2 schitteringen</title>
   <desc>Bijzondere markering: geel schitterlicht of groepschitterlicht.</desc>
-  <rect x="0" y="0" width="177" height="26" fill="#000000"/>
-  <rect x="1.5" y="1.5" width="23.5" height="23" fill="#ffdd00"/>
+  <rect x="0" y="0" width="177" height="25" fill="#000000"/>
+  <rect x="1.5" y="1.5" width="23.5" height="22" fill="#ffdd00"/>
   <g transform="translate(0 43)">
-    <rect x="0" y="0" width="357" height="26" fill="#000000"/>
-    <rect x="1.5" y="1.5" width="23.5" height="23" fill="#ffdd00"/>
-    <rect x="71" y="1.5" width="24" height="23" fill="#ffdd00"/>
-    <rect x="142" y="1.5" width="24" height="23" fill="#ffdd00"/>
+    <rect x="0" y="0" width="357" height="25" fill="#000000"/>
+    <rect x="1.5" y="1.5" width="23.5" height="22" fill="#ffdd00"/>
+    <rect x="71" y="1.5" width="24" height="22" fill="#ffdd00"/>
+    <rect x="142" y="1.5" width="24" height="22" fill="#ffdd00"/>
   </g>
 </svg>

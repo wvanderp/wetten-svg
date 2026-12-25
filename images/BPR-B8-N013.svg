@@ -5,7 +5,7 @@
   <rect x="0.5" y="0.5" width="99" height="99" fill="#ffffff"/>
   <rect x="3" y="3" width="94" height="94" fill="#005a8c"/>
   <circle cx="82" cy="23" r="4.5" fill="#ffffff"/>
-  <path d="M52 32.5L83.5 31V35L80.5 48.5C80 52 78 53.5 74.5 54.5L60 57.5L50.5 71.5H46L55.5 52.5L69 48L71 39.5V36.5H54.5z" fill="#ffffff"/>
+  <path d="M52 32.5L83.5 31V35L80.5 48.5C80 52 78 53.5 74.5 54.5L59.5 57.5L50 71.5H45.5L55 52.5L69 48L71.5 39V35.5H54z" fill="#ffffff"/>
   <path d="M24 33L46 32" fill="none" stroke="#ffffff" stroke-width="1.5"/>
   <path d="M22 65.5Q23 69 27 70L70 80.5" fill="none" stroke="#ffffff" stroke-width="2.5"/>
 </svg>

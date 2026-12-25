@@ -2,32 +2,32 @@
   <title>19: Artikel 3.11, lid 2: Gekoppeld samenstel dat wordt geassisteerd.</title>
   <desc>Artikel 3.11, lid 2: Gekoppeld samenstel dat wordt geassisteerd.</desc>
   <defs>
-    <path id="wave" d="M-84.5 -3C-71 -3 -61.5 3 -48 3C-35 3 -25.5 -3 -12 -3C1 -3 11 3 24 3C37 3 47 -3 60 -3C73 -3 83 3 96 3C109 3 119 -3 132 -3C145.5 -3 155 3 168 3C181.5 3 191 -3 204.5 -3C217.5 -3 227 3 240.5 3C253.5 3 263.5 -3 276.5 -3C289.5 -3 299.5 3 312.5 3C325.5 3 335.5 -3 348.5 -3C361.5 -3 371.5 3 384.5 3C397.5 3 407.5 -3 420.5 -3C434 -3 443.5 3 456.5 3C470 3 479.5 -3 493 -3C506 -3 515.5 3 529 3C542 3 552 -3 565 -3C578 -3 588 3 601 3C614 3 624 -3 637 -3C650 -3 660 3 673 3"/>
+    <path id="wave" d="M-83.5 -3C-70 -3 -60.5 3 -47 3C-34 3 -24.5 -3 -11 -3C2 -3 12 3 25 3C38 3 48 -3 61 -3C74 -3 84 3 97 3C110 3 120 -3 133 -3C146.5 -3 156 3 169 3C182.5 3 192 -3 205.5 -3C218.5 -3 228 3 241.5 3C254.5 3 264.5 -3 277.5 -3C290.5 -3 300.5 3 313.5 3C326.5 3 336.5 -3 349.5 -3C362.5 -3 372.5 3 385.5 3C398.5 3 408.5 -3 421.5 -3C435 -3 444.5 3 457.5 3C471 3 480.5 -3 494 -3C507 -3 516.5 3 530 3C543 3 553 -3 566 -3C579 -3 589 3 602 3C615 3 625 -3 638 -3C651 -3 661 3 674 3"/>
     <clipPath id="water"><rect x="4" y="4" width="632" height="481"/></clipPath>
   </defs>
   <rect width="640" height="489" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
-  <g fill="none" stroke="#000000" stroke-width="5.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="301.5"/>
-    <use xlink:href="#wave" y="315.5"/>
-    <use xlink:href="#wave" y="329.5"/>
-    <use xlink:href="#wave" y="343.5"/>
-    <use xlink:href="#wave" y="357.5"/>
-    <use xlink:href="#wave" y="371.5"/>
-    <use xlink:href="#wave" y="385"/>
-    <use xlink:href="#wave" y="399"/>
-    <use xlink:href="#wave" y="413"/>
-    <use xlink:href="#wave" y="427"/>
+  <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
+    <use xlink:href="#wave" y="301"/>
+    <use xlink:href="#wave" y="315"/>
+    <use xlink:href="#wave" y="329"/>
+    <use xlink:href="#wave" y="343"/>
+    <use xlink:href="#wave" y="357"/>
+    <use xlink:href="#wave" y="371"/>
+    <use xlink:href="#wave" y="384.5"/>
+    <use xlink:href="#wave" y="398.5"/>
+    <use xlink:href="#wave" y="412.5"/>
+    <use xlink:href="#wave" y="426.5"/>
   </g>
-  <path d="M118.5 197.5H556.5L607.5 249 511.5 445.5H42.5L30.5 404.5Z" fill="#ffffff"/>
-  <g fill="none" stroke="#000000" stroke-width="5.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="441"/>
-    <use xlink:href="#wave" y="455"/>
-    <use xlink:href="#wave" y="469"/>
-    <use xlink:href="#wave" y="483"/>
+  <path d="M118.5 197.5H556.5L607.5 249 511.5 445.5H46.5L30.5 404.5Z" fill="#ffffff"/>
+  <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
+    <use xlink:href="#wave" y="440.5"/>
+    <use xlink:href="#wave" y="454.5"/>
+    <use xlink:href="#wave" y="468.5"/>
+    <use xlink:href="#wave" y="482.5"/>
   </g>
   <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
-    <path d="M40.5 438 30.5 404.5 125 197.5H556.5L607.5 249 515.5 439M75.5 302H517.5L607.5 249M30.5 404.5H476L557 353 504.5 302"/>
+    <path d="M44.5 438 30.5 404.5 125 197.5H556.5L607.5 249 515.5 439M75.5 301.5H517.5L607.5 249M30.5 404.5H476L557 353 504.5 301.5"/>
     <path d="M223.5 287.5H142V274.5L169.5 218.5H223.5M142 274.5H223.5" fill="#ffffff"/>
     <path d="M187 198.5 161.5 250C174 269 205.5 269 216 259.5L205 198.5" fill="#ffffff"/>
     <ellipse cx="196.5" cy="198.5" rx="9" ry="4" fill="#ffffff"/>
@@ -39,7 +39,7 @@
     <path d="M518 49V249M468 97V352M492 77L428 212V226M560 354Q600 368 640 372"/>
   </g>
   <!-- The day marks -->
-  <circle cx="427.5" cy="256" r="31.5" fill="#fad201" stroke="#000000" stroke-width="2"/>
-  <path d="M397.5 255Q427.5 270 457.5 255M427.5 225.5Q406 256 427.5 286.5" fill="none" stroke="#000000" stroke-width="2"/>
+  <circle cx="427.5" cy="256.5" r="31.5" fill="#fad201" stroke="#000000" stroke-width="2"/>
+  <path d="M397.5 255.5Q427.5 270.5 457.5 255.5M427.5 226.5Q406 256.5 427.5 286.5" fill="none" stroke="#000000" stroke-width="2"/>
   <rect x="2" y="2" width="636" height="485" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

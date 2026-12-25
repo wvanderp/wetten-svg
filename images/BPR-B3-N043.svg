@@ -3,7 +3,7 @@
   <desc>Artikel 3.12: Groot zeilschip.</desc>
   <defs>
     <path id="wave" d="M-49.5 -3C-36 -3 -26 3 -12.5 3C1 3 11 -3 24 -3C37.5 -3 47.5 3 61 3C74.5 3 84.5 -3 98 -3C111 -3 121 3 134.5 3C148 3 158 -3 171.5 -3C185 -3 195 3 208 3C221.5 3 231.5 -3 245 -3C258.5 -3 268.5 3 282 3C295 3 305 -3 318.5 -3C332 -3 342 3 355.5 3C369 3 379 -3 392 -3C405.5 -3 415.5 3 429 3C442.5 3 452.5 -3 466 -3C479 -3 489 3 502.5 3C516 3 526 -3 539.5 -3C553 -3 563 3 576 3C589.5 3 599.5 -3 613 -3C626.5 -3 636.5 3 650 3"/>
-    <clipPath id="water"><rect x="0" y="0" width="640" height="492"/></clipPath>
+    <clipPath id="water"><rect x="1" y="1" width="638" height="490"/></clipPath>
   </defs>
   <rect width="640" height="492" fill="#000000"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->

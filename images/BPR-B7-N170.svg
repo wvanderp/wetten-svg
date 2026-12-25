@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="120" viewBox="0 0 240 120">
   <title>wanneer reeds een beperking van de vaargeulbreedte is aangegeven d.m.v. het teken A.10</title>
   <desc>Referentietekens bij een hoogteschaal: tekens A.10 die de vaargeulbreedte begrenzen.</desc>
-  <polygon points="52,24 88,60 52,96 16,60" fill="#ffffff" stroke="#bb1e10" stroke-width="1"/>
+  <polygon points="52,24 88,60 52,96 16,60" fill="#ffffff" stroke="#bb1e10" stroke-width="1.5"/>
   <polygon points="52,24 16,60 52,96" fill="#bb1e10"/>
-  <polygon points="188,24 224,60 188,96 152,60" fill="#ffffff" stroke="#bb1e10" stroke-width="1"/>
+  <polygon points="188,24 224,60 188,96 152,60" fill="#ffffff" stroke="#bb1e10" stroke-width="1.5"/>
   <polygon points="188,24 224,60 188,96" fill="#bb1e10"/>
 </svg>

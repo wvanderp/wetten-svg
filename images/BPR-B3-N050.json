@@ -62,17 +62,17 @@
     "last_score": {
       "values": {
         "blurred_ssim": 0.97,
-        "chamfer": 0.999,
-        "hausdorff95": 0.998
+        "chamfer": 0.998,
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "66ab04e25d33acc3fa26f50a89737986fe88d7e2da647ee2b7ccfe9a37eba083",
+      "svg_sha256": "126e413242c97d18717697ec527734ea8ae347e4f5fe70166b67db421cf7122c",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     }
   },
   "relations": {

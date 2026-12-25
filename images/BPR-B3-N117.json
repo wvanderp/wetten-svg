@@ -59,24 +59,24 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-25",
     "method": "seeded",
-    "fidelity_waiver": "The thin lines of the ship and the parachute have partly faded from the scan, so the raster shows them broken. Drawn whole, they score just below the threshold.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.945,
+        "blurred_ssim": 0.949,
         "chamfer": 0.998,
         "hausdorff95": 0.993
       },
-      "svg_sha256": "9fdc3d29db00e0f943384047eee51d6deaf6096e9f0fa2c1c5fa60067663c7a5",
+      "svg_sha256": "89bdfc0843dd311390bce6de3ebdd760af64598a0d24d86228bb99eb363216ac",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
-    }
+      "date": "2026-12-25"
+    },
+    "fidelity_waiver": "Some thin lines of the ship and the parachute have faded from the scan. They are drawn whole. The rocket and the fire are drawn with smooth edges, which differ from the print by a few pixels."
   },
   "relations": {
     "composite_parent": null,

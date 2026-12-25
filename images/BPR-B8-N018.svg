@@ -2,10 +2,10 @@
   <title>vierkant geel teken met verticale zwarte balk in het midden, geplaatst op de vlakke zijde</title>
   <desc>Overgang van de vaargeul vanaf de rechteroever: vierkant geel teken met een verticale zwarte balk.</desc>
   <g transform="translate(54 54)">
-    <g stroke="#000000" stroke-width="2" stroke-linejoin="round">
-      <rect x="-53" y="-53" width="40.5" height="106" fill="#fad201"/>
-      <rect x="12.5" y="-53" width="40.5" height="106" fill="#fad201"/>
-      <rect x="-12.5" y="-53" width="25" height="106" fill="#000000"/>
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+      <rect x="-53" y="-53" width="41" height="106" fill="#fad201"/>
+      <rect x="12" y="-53" width="41" height="106" fill="#fad201"/>
+      <rect x="-12" y="-53" width="24" height="106" fill="#000000"/>
     </g>
     <path d="M-6 53V89M6 53V89" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>

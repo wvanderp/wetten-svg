@@ -8,17 +8,17 @@
   <rect width="640" height="491" fill="#000000"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
   <g fill="none" stroke="#ffffff" stroke-width="6.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="395"/>
-    <use xlink:href="#wave" y="409"/>
-    <use xlink:href="#wave" y="423"/>
-    <use xlink:href="#wave" y="437.5"/>
+    <use xlink:href="#wave" y="394.5"/>
+    <use xlink:href="#wave" y="408.5"/>
+    <use xlink:href="#wave" y="422.5"/>
+    <use xlink:href="#wave" y="437"/>
   </g>
   <path d="M134 444.5 121.5 401 156.5 356C270 346.5 399.5 345.5 516 377L497.5 444.5Z" fill="#000000"/>
   <g fill="none" stroke="#ffffff" stroke-width="6.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="451.5"/>
-    <use xlink:href="#wave" y="465.5"/>
-    <use xlink:href="#wave" y="480"/>
-    <use xlink:href="#wave" y="494"/>
+    <use xlink:href="#wave" y="451"/>
+    <use xlink:href="#wave" y="465"/>
+    <use xlink:href="#wave" y="479.5"/>
+    <use xlink:href="#wave" y="493.5"/>
   </g>
   <g fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round">
     <path d="M133.5 441.5 121.5 401 156.5 356C270 346.5 399.5 345.5 516 377L498.5 441.5M121.5 401C240.5 414 359.5 405 516 377"/>

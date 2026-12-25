@@ -53,18 +53,17 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-25",
     "method": "seeded",
-    "fidelity_waiver": "The note is small and blurred in the scan. Drawn with sharp, regular shapes, its edges differ by about a unit.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.946,
+        "blurred_ssim": 0.957,
         "chamfer": 0.998,
         "hausdorff95": 0.995
       },
-      "svg_sha256": "5060a138dae768e90fb57f4ddfb25f5ac0102194a957e907c9b436ec9cebc35f",
+      "svg_sha256": "7cac323dd2af3fe2377ecde0322b24eb09027d6400b5fb12d5aaafd35210dbdf",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     "last_lint": {
       "passed": true,

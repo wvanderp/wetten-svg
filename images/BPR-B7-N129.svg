@@ -1,21 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100" height="125" viewBox="0 0 100 125">
   <title>Aansluiting voor 400 V~ beschikbaar</title>
   <desc>Aansluiting voor 400 V~ beschikbaar. Tekst: 400 V~.</desc>
-  <rect x="0" y="0" width="100" height="101" fill="#000000"/>
-  <rect x="0.5" y="0.5" width="99" height="100" fill="#ffffff"/>
-  <rect x="2" y="2" width="96" height="96" fill="#005a8c"/>
-  <rect x="12" y="34" width="18.5" height="8" fill="#ffffff"/>
-  <rect x="12" y="57.5" width="18.5" height="8" fill="#ffffff"/>
-  <rect x="32.5" y="29" width="16" height="42" fill="#ffffff"/>
-  <polygon points="51.5,31 74.5,33 74.5,67 51.5,69" fill="#ffffff"/>
-  <rect x="76.5" y="44" width="15.5" height="12" fill="#ffffff"/>
-  <rect x="0" y="100" width="100" height="23" fill="#000000"/>
-  <rect x="1" y="101" width="98" height="21" fill="#ffffff"/>
-  <g transform="translate(-0.5 -0.5)" fill="none" stroke="#000000" stroke-width="1.5">
-    <path d="M33.5 109.5H35V114.5H36V116H35V118H33.5V116H29V114zM33.5 112L30.5 114.5H33.5z" fill="#000000" stroke="none"/>
-    <path d="M38 114a2.5 4 0 1 0 5 0 2.5 4 0 1 0-5 0z"/>
-    <path d="M45 114a2.5 4 0 1 0 5 0 2.5 4 0 1 0-5 0z"/>
-    <path d="M52.5 109.5H54.5L57 116 59.5 109.5H61L58 118H56z" fill="#000000" stroke="none"/>
-    <path d="M64.5 114.5C65.5 112.5 66.5 112.5 68 113.5S70.5 114.5 71.5 112.5"/>
+  <rect x="0" y="0" width="100" height="125" fill="#000000"/>
+  <rect x="0.5" y="0.5" width="99" height="101" fill="#ffffff"/>
+  <rect x="2.5" y="3" width="95" height="96" fill="#005a8c"/>
+  <rect x="12" y="35.5" width="18.5" height="8" fill="#ffffff"/>
+  <rect x="12" y="58.5" width="18.5" height="8" fill="#ffffff"/>
+  <rect x="32.5" y="29.5" width="16" height="43" fill="#ffffff"/>
+  <polygon points="51.5,31.5 74.5,34 74.5,68 51.5,70.5" fill="#ffffff"/>
+  <rect x="76.5" y="44.5" width="15.5" height="13" fill="#ffffff"/>
+  <rect x="1" y="102.5" width="98" height="21.5" fill="#ffffff"/>
+  <path d="M32.5 111H34.5V116H35.5V117.5H34.5V119.5H33V117.5H29.5V116zM33 113.5L31 116H33z" fill="#000000"/>
+  <path d="M53 111H55L57 117.5 59 111H60.5L58 119.5H56z" fill="#000000"/>
+  <g fill="none" stroke="#000000" stroke-width="1.5">
+    <path d="M37 115a2 3.5 0 1 0 4 0 2 3.5 0 1 0-4 0z"/>
+    <path d="M44 115a2 3.5 0 1 0 4 0 2 3.5 0 1 0-4 0z"/>
+    <path d="M64.5 116C65.5 114 66.5 114 68 115S70 116 71 114"/>
   </g>
 </svg>

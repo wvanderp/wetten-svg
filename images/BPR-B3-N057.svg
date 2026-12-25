@@ -7,25 +7,25 @@
   </defs>
   <rect width="640" height="487" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
-  <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
+  <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="382.5"/>
     <use xlink:href="#wave" y="396.5"/>
     <use xlink:href="#wave" y="410.5"/>
     <use xlink:href="#wave" y="424.5"/>
   </g>
   <path d="M103 300H532L586.5 350 535.5 438.5H71L57.5 401Z" fill="#ffffff"/>
-  <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
+  <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="438.5"/>
     <use xlink:href="#wave" y="452.5"/>
     <use xlink:href="#wave" y="466.5"/>
     <use xlink:href="#wave" y="480.5"/>
   </g>
-  <g fill="none" stroke="#000000" stroke-width="2.5" stroke-linejoin="round">
+  <g fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round">
     <path d="M70 436.5 57.5 401 103 300H532L586.5 350 535.5 436.5M57.5 401H503L586.5 350"/>
     <path d="M481 347V204H530V217.5M171.5 350V207.5H220.5V219.5"/>
   </g>
   <!-- The day marks -->
-  <polygon points="498,219 562,219 530,284.5" fill="#005a8c" stroke="#000000" stroke-width="2"/>
-  <polygon points="189,221 252,221 220.5,286.5" fill="#005a8c" stroke="#000000" stroke-width="2"/>
+  <polygon points="498,219 562,219 530,284.5" fill="#005a8c" stroke="#000000" stroke-width="1"/>
+  <polygon points="189,221 252,221 220.5,286.5" fill="#005a8c" stroke="#000000" stroke-width="1"/>
   <rect x="1.5" y="1.5" width="637" height="484" fill="none" stroke="#000000" stroke-width="3"/>
 </svg>

@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="195" height="20" viewBox="0 0 195 20">
+<svg xmlns="http://www.w3.org/2000/svg" width="193.5" height="20" viewBox="0 0 193.5 20">
   <title>Ik kan niet manoeuvreren</title>
   <desc>Ik kan niet manoeuvreren.</desc>
   <rect x="0" y="0" width="33" height="20" fill="#000000"/>
-  <rect x="54" y="0" width="33" height="20" fill="#000000"/>
-  <rect x="108" y="0" width="33" height="20" fill="#000000"/>
-  <rect x="162" y="0" width="33" height="20" fill="#000000"/>
+  <rect x="53.5" y="0" width="33" height="20" fill="#000000"/>
+  <rect x="107" y="0" width="33" height="20" fill="#000000"/>
+  <rect x="160.5" y="0" width="33" height="20" fill="#000000"/>
 </svg>

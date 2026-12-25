@@ -65,11 +65,11 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.971,
+        "blurred_ssim": 0.973,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "93798020ca610e0c26e62f1c3019b6a3749c0e074dec849fdbef986cedd157c1",
+      "svg_sha256": "5c7245be8b4bacebffb69b077bd422f1c8a647e626b1236f59d32c72ee6f09de",
       "tool_version": "0.1.0",
       "date": "2026-12-25"
     }

@@ -65,15 +65,14 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.948,
-        "chamfer": 0.998,
+        "blurred_ssim": 0.978,
+        "chamfer": 0.999,
         "hausdorff95": 0.994
       },
-      "svg_sha256": "b4fd9b21e2d208a0f5e3421b8375fa96f7395fdbbf18daa59d0e38f3f466fdc3",
+      "svg_sha256": "61648f7011e6ddb5057a0840a909331923085cf643d84babcf0f5361ccfb8c60",
       "tool_version": "0.1.0",
       "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The yellow in the print does not reach the outline and has rounded corners. The areas are drawn filled up to the lines."
+    }
   },
   "relations": {
     "composite_parent": null,

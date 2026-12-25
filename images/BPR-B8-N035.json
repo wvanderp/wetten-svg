@@ -68,15 +68,14 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.948,
+        "blurred_ssim": 0.953,
         "chamfer": 0.998,
         "hausdorff95": 0.995
       },
-      "svg_sha256": "e3854df64faa980c4bcb68ea080125f75814fba2b01ba1d80071cd8bd189e166",
+      "svg_sha256": "324f60487ca06ce2afd446b1471a57f1a314261bb125258028928608cdfc0f30",
       "tool_version": "0.1.0",
       "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The printed post is slightly turned and its outlines are uneven. It is drawn upright with equal bands and one line width."
+    }
   },
   "relations": {
     "composite_parent": null,

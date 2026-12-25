@@ -68,15 +68,14 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.944,
+        "blurred_ssim": 0.952,
         "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "f61304791491caa92b52637e0b0fd94dd4ddb55104f853529807de639777e3d5",
+      "svg_sha256": "5b89cc1496f467a93c2594ecb8c38d14f0f0fd693cd3c5971c5a1fefd3f09025",
       "tool_version": "0.1.0",
       "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The printed outlines are thin, uneven and rounded at the corners. They are drawn with one line width and sharp corners."
+    }
   },
   "relations": {
     "composite_parent": null,

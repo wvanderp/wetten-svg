@@ -3,7 +3,7 @@
   <desc>Rijbaan of -strook uitsluitend ten behoeve van trams.</desc>
   <circle cx="200" cy="200" r="200" fill="#005a8c"/>
   <circle cx="200" cy="200" r="186" fill="none" stroke="#ffffff" stroke-width="9"/>
-  <path d="M152 123.5L195 150.5L152 178L109 150.5Z" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <path d="M152 123.5L195 150.5L152 178L109 150.5Z" fill="none" stroke="#ffffff" stroke-width="4.5"/>
   <path d="M73 178H328L338 214V250H314.5L312.5 243H242L235.5 250H165.5L159 243H88.5L86.5 250H63V214ZM75.5 183.5L68 214H95V183.5ZM100 183.5V214H136.5V183.5ZM141 183.5V214H177.5V183.5ZM182 183.5V214H218.5V183.5ZM223 183.5V214H259.5V183.5ZM264 183.5V214H300.5V183.5ZM305.5 183.5V214H333L325 183.5Z" fill="#ffffff" fill-rule="evenodd"/>
   <path d="M95 249.5A10 11 0 0 0 115 252.5H134A10 11 0 0 0 154 249.5ZM247 249.5A10 11 0 0 0 267 252.5H286A10 11 0 0 0 306 249.5Z" fill="#ffffff"/>
 </svg>

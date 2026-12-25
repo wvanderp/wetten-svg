@@ -52,16 +52,15 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The image is a photo-like picture: the corner of the car's bumper is stepped, and the edge of the sign is shaded. The sign is drawn with straight edges, in even colors.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.962,
         "chamfer": 0.998,
         "hausdorff95": 0.988
       },
-      "svg_sha256": "a3093820ffb74cff404e4b98a5880fe1fa8e4c5c9e0841ce44ccbf9e271ffd00",
+      "svg_sha256": "8d650c2d327df60cf15b6f3cb49868354572e0a8a9c13c287e21b5883ff0dd36",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     "last_lint": {
       "passed": true,

@@ -59,11 +59,11 @@
     <path d="M-20 0H20" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
   <g transform="translate(62 353)">
-    <rect x="0" y="0" width="357" height="26" fill="#000000"/>
-    <rect x="1.5" y="1.5" width="173.5" height="23" fill="#e8112d"/>
+    <rect x="0" y="0" width="357" height="25" fill="#000000"/>
+    <rect x="1.5" y="1.5" width="173.5" height="22" fill="#e8112d"/>
   </g>
   <g transform="translate(62 399)">
-    <rect x="0" y="0" width="357" height="26" fill="#000000"/>
-    <rect x="1.5" y="1.5" width="67.5" height="23" fill="#e8112d"/>
+    <rect x="0" y="0" width="357" height="25" fill="#000000"/>
+    <rect x="1.5" y="1.5" width="67.5" height="22" fill="#e8112d"/>
   </g>
 </svg>

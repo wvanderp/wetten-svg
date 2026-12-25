@@ -66,15 +66,14 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.945,
-        "chamfer": 0.998,
+        "blurred_ssim": 0.951,
+        "chamfer": 0.999,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "15567d04c7f1675b77f49952237bd7a57264ab8d8e1d88c0fb001c91317db604",
+      "svg_sha256": "0b11da2dad1209268f23621ec4f51c4f5ad9a76fa2455c95f31d7baedd0328d5",
       "tool_version": "0.1.0",
       "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The red ink is printed about two units to the left of the outlines. It is drawn inside them."
+    }
   },
   "relations": {
     "composite_parent": null,

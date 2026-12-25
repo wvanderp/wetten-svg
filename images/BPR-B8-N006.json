@@ -67,15 +67,14 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.981,
-        "chamfer": 0.998,
-        "hausdorff95": 0.996
+        "blurred_ssim": 0.984,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "585288abf8e6e968db97a71bf2377127a4689724890b9b57f4d476fcdb441bf5",
+      "svg_sha256": "aaeaeb5af403aef39a76947959d1530a283cfdfe38c82cee8983b6de585b91bc",
       "tool_version": "0.1.0",
       "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The printed flashes vary in size and spacing and the printed cone and outlines are slightly turned. The flashes are drawn equal and evenly spaced and the buoys and topmarks are the same shapes as in the other figures, so they differ by a few pixels."
+    }
   },
   "relations": {
     "composite_parent": null,

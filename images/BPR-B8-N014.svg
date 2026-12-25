@@ -2,7 +2,7 @@
   <title>vierkant rood teken met horizontale witte band aan boven- en onderzijde, geplaatst op de vlakke zijde</title>
   <desc>Ligging van de vaargeul langs de rechteroever: vierkant rood teken met een witte band boven en onder.</desc>
   <g transform="translate(54 54)">
-    <g stroke="#000000" stroke-width="2" stroke-linejoin="round">
+    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <rect x="-53" y="-53" width="106" height="17" fill="#ffffff"/>
       <rect x="-53" y="-36" width="106" height="72" fill="#bb1e10"/>
       <rect x="-53" y="36" width="106" height="17" fill="#ffffff"/>

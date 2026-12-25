@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="241" height="218" viewBox="0 0 241 218">
   <title>bolvormige boei of ton eventueel sparboei</title>
   <desc>Markering van veilig vaarwater: rood-wit verticaal gestreepte bolvormige boei of ton, of sparboei.</desc>
-  <g transform="translate(75.5 216)">
+  <g transform="translate(76.5 216)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <path d="M-45.5 0A73 73 0 1 1 45.5 0z" fill="#ffffff"/>
       <path d="M0 -130A73 73 0 0 0 -45.5 0H-29A76 76 0 0 1 0 -130z" fill="#bb1e10"/>
@@ -14,8 +14,8 @@
   </g>
   <g transform="translate(208.5 216)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
-      <rect x="-16.5" y="-215" width="16.5" height="215" fill="#bb1e10"/>
-      <rect x="0" y="-215" width="16.5" height="215" fill="#ffffff"/>
+      <rect x="-16.5" y="-213.5" width="16.5" height="213.5" fill="#bb1e10"/>
+      <rect x="0" y="-213.5" width="16.5" height="213.5" fill="#ffffff"/>
     </g>
     <path d="M-31 0H31" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>

@@ -74,9 +74,9 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.967,
-        "chamfer": 0.998,
-        "hausdorff95": 0.995
+        "blurred_ssim": 0.8,
+        "chamfer": 0.996,
+        "hausdorff95": 0.989
       },
       "svg_sha256": "dda652b0f1c758ab1a4c7263b864748a303c5104218b6c2ee0345c73ae7b162d",
       "tool_version": "0.1.0",

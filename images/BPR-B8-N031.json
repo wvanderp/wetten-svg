@@ -67,15 +67,14 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.95,
+        "blurred_ssim": 0.965,
         "chamfer": 0.998,
-        "hausdorff95": 0.994
+        "hausdorff95": 0.996
       },
-      "svg_sha256": "30b330cbd4e602926c6484dc1cee2287e34357b1dbd72f4544fd1d7550d11c4f",
+      "svg_sha256": "5cee7d817175b10bb7933c1534915a6f95e4db1ab5e54c2dddc3e82fefab3088",
       "tool_version": "0.1.0",
       "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The printed black bar slopes by about four pixels and its flashes are uneven. Both bars are drawn level, with equal and evenly spaced flashes."
+    }
   },
   "relations": {
     "composite_parent": null,

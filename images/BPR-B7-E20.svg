@@ -4,7 +4,7 @@
   <rect x="0" y="0" width="100" height="100" fill="#005a8c"/>
   <rect x="1" y="1" width="98" height="98" fill="#ffffff"/>
   <rect x="3" y="3" width="94" height="94" fill="#005a8c"/>
-  <path d="M57 16C67.5 25 76.5 44 77 60L46 77L48 54z" fill="#ffffff"/>
+  <path d="M56.5 16C67 25 76 44 76.5 60L45.5 77L47.5 54z" fill="#ffffff"/>
   <circle cx="22.5" cy="44.5" r="4" fill="#ffffff"/>
   <path d="M21 50Q21 48.5 23 49L45 51.5V54.5L28.5 53.5L30.5 64.5L40.5 69L46 81.5H41.5L37.5 72.5L25.5 69.5Q23.5 69 23 67z" fill="#ffffff"/>
   <rect x="35.5" y="82" width="18.5" height="2.5" fill="#ffffff" rx="1"/>

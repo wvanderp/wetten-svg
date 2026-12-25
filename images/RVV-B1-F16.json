@@ -64,13 +64,13 @@
     "method": "imported",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.984,
-        "chamfer": 0.998,
+        "blurred_ssim": 0.988,
+        "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "5fcf07823ca3427be89710b76ae909814a1e84707aa32283dbb507ab338cf726",
+      "svg_sha256": "834d1fb27521a64f2fa7ef5651a7485108ef1a527d7016e1698e2c6ab2e9852b",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     "last_lint": {
       "passed": true,

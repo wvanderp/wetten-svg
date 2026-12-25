@@ -65,15 +65,14 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.945,
-        "chamfer": 0.998,
-        "hausdorff95": 0.995
+        "blurred_ssim": 0.968,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "5757536987b47bb0c2a7aba021933548b8ac395261164b563f84c3cb8d503264",
+      "svg_sha256": "17a12682e03aebc2f941656f5be4f6eeddc228263389257835b4a51c3ab54159",
       "tool_version": "0.1.0",
       "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The four printed bars are slightly turned and not in line. They are drawn level, in line and with the same length."
+    }
   },
   "relations": {
     "composite_parent": null,

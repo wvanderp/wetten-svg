@@ -2,8 +2,8 @@
   <title>64a: Artikel 2.06 Kenteken van schepen die vloeibaar aardgas (LNG) als brandstof gebruiken</title>
   <desc>Kenteken van schepen die vloeibaar aardgas (LNG) als brandstof gebruiken. Tekst: LNG.</desc>
   <rect x="1" y="1" width="263" height="179" fill="#ffffff" stroke="#000000" stroke-width="2"/>
-  <rect x="7" y="6.5" width="251" height="168" fill="#bb1e10"/>
-  <path d="M44 56H57V109H89V120H44z" fill="#ffffff"/>
-  <path d="M99 56H112L139.5 98V56H152V120H139L111 78V120H99z" fill="#ffffff"/>
-  <path d="M217 74A26 26 0 1 0 217 103V92H196" fill="none" stroke="#ffffff" stroke-width="12"/>
+  <rect x="6" y="6" width="253" height="169" fill="#bb1e10"/>
+  <path d="M45.5 56H58V109.5H90.5V120H45.5z" fill="#ffffff"/>
+  <path d="M100 56H114L139 98V56H151.5V120H137.5L112.5 78V120H100z" fill="#ffffff"/>
+  <path d="M222.5 75C219 62 209 55 195 55C174.5 55 162.5 68 162.5 88.5C162.5 108.5 175 121.5 195.5 121.5C206 121.5 216 117.5 223 111.5V86H195V96.5H210V104C206 107.5 201 109.5 195.5 109.5C183.5 109.5 176 101.5 176 88C176 74.5 183.5 66 195 66C202.5 66 207.5 70 209.5 77.5z" fill="#ffffff"/>
 </svg>

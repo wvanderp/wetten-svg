@@ -65,15 +65,14 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.949,
+        "blurred_ssim": 0.971,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "7a6920c312a01172b5175a871726cd7a1d536c1a980cdd80e8cf8b5511a9d3c4",
+      "svg_sha256": "d4bcbc32772f1523e316a536292de5e30567225ef8afbc1ed35603aeb0fe8511",
       "tool_version": "0.1.0",
       "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The printed bar is slightly turned and its ends are frayed. All light characters are drawn as the same straight bar."
+    }
   },
   "relations": {
     "composite_parent": null,

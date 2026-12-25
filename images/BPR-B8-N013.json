@@ -66,15 +66,14 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.964,
+        "blurred_ssim": 0.971,
         "chamfer": 0.998,
-        "hausdorff95": 0.995
+        "hausdorff95": 0.994
       },
-      "svg_sha256": "b1f44b61b99112f510732dfb94238af9f7dd8b2bf260e870538e22e2d5b24983",
+      "svg_sha256": "6d2e2ae9ef17e3ae3adb33b491edf8e9cfd6a02e1a27536d55091b523d67602d",
       "tool_version": "0.1.0",
       "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The printed pictogram is rough. It is drawn as the water skier of sign A.14, so its hand and foot differ by about a unit."
+    }
   },
   "relations": {
     "composite_parent": null,

@@ -53,17 +53,17 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-25",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.983,
+        "blurred_ssim": 0.975,
         "chamfer": 0.998,
         "hausdorff95": 0.993
       },
-      "svg_sha256": "ec7e4c1be81e83bc81399d67c54f0fd416295e34f0a4028155ba48756c0236ca",
+      "svg_sha256": "7f148b5ca6190197548c75647a7ef217d69ec81f326fe5b53cc1e6a8a69caffd",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     "last_lint": {
       "passed": true,
