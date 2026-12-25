@@ -44,5 +44,9 @@ pythonpath = ["tests"]
 line-length = 100
 src = ["tools", "tests"]
 
+[tool.ruff.format]
+# Generated measurements: one value per line would double its length.
+exclude = ["tools/seed/bpr_scene_data.py"]
+
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "UP", "B"]

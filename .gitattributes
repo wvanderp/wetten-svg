@@ -1,1 +1,5 @@
-commons/Nederlands_verkeersbord_K[67]_2009.svg -text
+# The sidecars and manifests hold hashes of these files, so Git must not change line endings.
+* text=auto eol=lf
+/commons/*.svg -text
+/sources/** -text
+/sources/*/manifest.json text eol=lf

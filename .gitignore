@@ -10,3 +10,6 @@ __pycache__/
 /build/
 .pytest_cache/
 .ruff_cache/
+
+# Worktrees of coding agents
+/.claude/worktrees/
