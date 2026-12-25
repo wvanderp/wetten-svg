@@ -2,13 +2,14 @@
   <title>H.3c: Er zal weldra worden gespuid/ingelaten en/of ingelaten (deel 2 van 2)</title>
   <desc>Er zal weldra worden gespuid/ingelaten en/of ingelaten. Tekst: spuien.</desc>
   <rect x="6" y="16" width="78.5" height="29.5" fill="#005a8c"/>
-  <g transform="translate(10.5 36) scale(0.99)" fill="none" stroke="#ffffff" stroke-width="2.6">
-    <path d="M10-9H6a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H3.5"/>
-    <path d="M16 4V-10M16-5a4 4 0 1 0 8 0 4 4 0 1 0-8 0"/>
-    <path d="M29-10V-4.5a3.5 3.5 0 0 0 7 0M36-10V0"/>
-    <path d="M42.5 0V-10M42.5-14V-12"/>
-    <path d="M48.5-5H56.5a4 4 0 1 0-1 2.5"/>
-    <path d="M62 0V-10M62-5.5a3.5 3.5 0 0 1 7 0V0"/>
+  <g transform="translate(13 36) scale(1.02)" fill="none" stroke="#ffffff" stroke-width="2.7">
+    <path d="M7-8.5C6-9 5-9 4-9C2-9 1-8 1-7C1-4.5 7-5.5 7-3C7-1.5 5.5-1 4-1C3-1 1.5-1 0.5-1.5"/>
+    <path d="M13.5 3.5V-10M13.5-7.5C14-8.5 15.5-9 17-9C19-9 20-7.5 20-5S19-1 17-1C15.5-1 14-1.5 13.5-2.5"/>
+    <path d="M26-10V-4C26-2 27-1 28.5-1C30.5-1 32-2 32-4M32-10V0"/>
+    <path d="M38.5 0V-10"/>
+    <path d="M37-12.5a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0-3 0z" fill="#ffffff" stroke="none"/>
+    <path d="M44.5-5H51.5C51.5-7.5 50-9 48-9C46-9 44.5-7.5 44.5-5S46-1 48.5-1C50-1 51-1 52-1.5"/>
+    <path d="M58 0V-10M58-6C58-8 59.5-9 61.5-9C63.5-9 64-8 64-6V0"/>
   </g>
   <rect x="0.5" y="0.5" width="11" height="3.5" fill="#000000"/>
   <path d="M6 1V80" fill="none" stroke="#000000" stroke-width="1"/>
