@@ -70,6 +70,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-place-pointer",
+        "svg_sha256": "fc2815f22eb7a2584f64f6bc5aa02319cf71d463b9589939602404719b4fbd1b"
+      }
+    ]
   }
 }

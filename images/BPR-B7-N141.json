@@ -72,6 +72,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-no-passage-board",
+        "svg_sha256": "266fc61ecaddf8d6c57a7827cb181e953014c48310b77ad7e738268db02a39ec"
+      },
+      {
+        "name": "bpr-bridge-fixed",
+        "svg_sha256": "266fc61ecaddf8d6c57a7827cb181e953014c48310b77ad7e738268db02a39ec"
+      },
+      {
+        "name": "bpr-bridge-water",
+        "svg_sha256": "266fc61ecaddf8d6c57a7827cb181e953014c48310b77ad7e738268db02a39ec"
+      }
+    ]
   }
 }

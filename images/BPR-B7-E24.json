@@ -83,6 +83,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-blue-square",
+        "svg_sha256": "57b600867ed193713768170206cb752f6dc78d06a4a11bf129f530e35268827a"
+      },
+      {
+        "name": "bpr-water-scooter",
+        "svg_sha256": "57b600867ed193713768170206cb752f6dc78d06a4a11bf129f530e35268827a"
+      }
+    ]
   }
 }

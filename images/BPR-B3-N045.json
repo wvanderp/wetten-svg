@@ -77,6 +77,24 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-vessel-motor-sailer",
+        "svg_sha256": "cb0475c2abfd1626d3a72e5d9a66b710abed14e20be494c492e2d483cdcbddf8"
+      },
+      {
+        "name": "bpr-sail",
+        "svg_sha256": "cb0475c2abfd1626d3a72e5d9a66b710abed14e20be494c492e2d483cdcbddf8"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "cb0475c2abfd1626d3a72e5d9a66b710abed14e20be494c492e2d483cdcbddf8"
+      },
+      {
+        "name": "bpr-mark-cone",
+        "svg_sha256": "cb0475c2abfd1626d3a72e5d9a66b710abed14e20be494c492e2d483cdcbddf8"
+      }
+    ]
   }
 }

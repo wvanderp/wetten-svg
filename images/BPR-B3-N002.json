@@ -76,6 +76,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-light-sector",
+        "svg_sha256": "33834901bf822c8255aea0efa942adc661ccf5a6dd1367ea6da93b19d1cb1a70"
+      }
+    ]
   }
 }

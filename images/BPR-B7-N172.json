@@ -73,6 +73,12 @@
     "composite_parts": [
       "BPR-B7-N172-1",
       "BPR-B7-N172-2"
+    ],
+    "families": [
+      {
+        "name": "bpr-clearance-pointer",
+        "svg_sha256": "c7eb760e5acc2a3fc6555d0ff3a749fb97ad47f30028c631df3ef9b3d180f361"
+      }
     ]
   }
 }

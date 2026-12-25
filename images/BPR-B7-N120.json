@@ -79,6 +79,24 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-red-square",
+        "svg_sha256": "47bb66ebc5fa960b17f5264d99ea297ad035851a81bdb514c02e48209aa02a72"
+      },
+      {
+        "name": "bpr-red-diagonal",
+        "svg_sha256": "47bb66ebc5fa960b17f5264d99ea297ad035851a81bdb514c02e48209aa02a72"
+      },
+      {
+        "name": "bpr-parking-p",
+        "svg_sha256": "47bb66ebc5fa960b17f5264d99ea297ad035851a81bdb514c02e48209aa02a72"
+      },
+      {
+        "name": "bpr-distance-pointer",
+        "svg_sha256": "47bb66ebc5fa960b17f5264d99ea297ad035851a81bdb514c02e48209aa02a72"
+      }
+    ]
   }
 }

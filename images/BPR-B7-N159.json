@@ -71,6 +71,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-yellow-diamond",
+        "svg_sha256": "e09811a1a946ab975ebce598d46a44fa5554cfea29b9febe0368e14ff0c93f20"
+      },
+      {
+        "name": "bpr-weir-bridge",
+        "svg_sha256": "e09811a1a946ab975ebce598d46a44fa5554cfea29b9febe0368e14ff0c93f20"
+      },
+      {
+        "name": "bpr-bridge-water",
+        "svg_sha256": "e09811a1a946ab975ebce598d46a44fa5554cfea29b9febe0368e14ff0c93f20"
+      }
+    ]
   }
 }

@@ -86,6 +86,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-end-bar",
+        "svg_sha256": "336a00363e61c3a35c0cecd74b6b406a95b03aa1aee652544b55c476935e6cb9"
+      }
+    ]
   }
 }

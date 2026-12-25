@@ -101,6 +101,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-light-optional",
+        "svg_sha256": "c70c2561e97b5fccd7b31ffa42ab777f1779ea9cfec46c610b4d3dc0a97dce94"
+      }
+    ]
   }
 }

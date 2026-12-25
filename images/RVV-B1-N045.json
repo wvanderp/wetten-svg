@@ -82,6 +82,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-emission-plate",
+        "svg_sha256": "abd2ac4d7c5267f7b61b30e4f8781d4b6e218686db2e9fac223504aa4565ddea"
+      },
+      {
+        "name": "rvv-truck-side",
+        "svg_sha256": "abd2ac4d7c5267f7b61b30e4f8781d4b6e218686db2e9fac223504aa4565ddea"
+      },
+      {
+        "name": "rvv-bus",
+        "svg_sha256": "abd2ac4d7c5267f7b61b30e4f8781d4b6e218686db2e9fac223504aa4565ddea"
+      }
+    ]
   }
 }

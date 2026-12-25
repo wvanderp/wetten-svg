@@ -83,6 +83,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-blue-wide",
+        "svg_sha256": "73ca933b56c5d9423e612c49e5e9c023aa051c7bce87aba0be72751d36fbd259"
+      }
+    ]
   }
 }

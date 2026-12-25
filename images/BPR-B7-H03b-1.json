@@ -76,6 +76,12 @@
   },
   "relations": {
     "composite_parent": "BPR-B7-H03b",
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-sluice-lights",
+        "svg_sha256": "0d975988e487337d59e50e3076f997d595c25e2a9acfab08d3c591bb07e08193"
+      }
+    ]
   }
 }

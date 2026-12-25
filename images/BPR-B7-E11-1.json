@@ -76,6 +76,16 @@
   },
   "relations": {
     "composite_parent": "BPR-B7-E11",
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-blue-tall",
+        "svg_sha256": "63ac922779e1082d31ba53ef592c755a4c96bfcbe1f1a60335558e016ee70214"
+      },
+      {
+        "name": "bpr-end-diagonal",
+        "svg_sha256": "63ac922779e1082d31ba53ef592c755a4c96bfcbe1f1a60335558e016ee70214"
+      }
+    ]
   }
 }

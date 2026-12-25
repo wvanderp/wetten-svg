@@ -67,6 +67,7 @@ uv run wetsvg lint              # check everything in images/ and record the res
 uv run wetsvg lint --law BPR    # one law
 uv run wetsvg lint --no-cache   # also compare the drawings that did not change since the last run
 uv run wetsvg score             # compare every SVG with its raster and record the scores
+uv run wetsvg family            # the design elements that drawings share, and which drawings changed
 uv run wetsvg lowest -n 5       # the 5 lowest scores, without the waived drawings
 ```
 

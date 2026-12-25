@@ -79,6 +79,24 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-vessel-small-sail",
+        "svg_sha256": "fb575ba9038ef23d604136ec5d60ff7dc727d4c8d99b1ccfedb7ac1d00ab836a"
+      },
+      {
+        "name": "bpr-sail",
+        "svg_sha256": "fb575ba9038ef23d604136ec5d60ff7dc727d4c8d99b1ccfedb7ac1d00ab836a"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "fb575ba9038ef23d604136ec5d60ff7dc727d4c8d99b1ccfedb7ac1d00ab836a"
+      },
+      {
+        "name": "bpr-light-sector",
+        "svg_sha256": "fb575ba9038ef23d604136ec5d60ff7dc727d4c8d99b1ccfedb7ac1d00ab836a"
+      }
+    ]
   }
 }

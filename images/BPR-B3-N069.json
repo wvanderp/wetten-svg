@@ -78,6 +78,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "e8a4a19e5eb8ff1658b36ee399aee327b3bf0e2e4fcae80e0986b0a306e2f4d7"
+      },
+      {
+        "name": "bpr-mark-diamond",
+        "svg_sha256": "e8a4a19e5eb8ff1658b36ee399aee327b3bf0e2e4fcae80e0986b0a306e2f4d7"
+      }
+    ]
   }
 }

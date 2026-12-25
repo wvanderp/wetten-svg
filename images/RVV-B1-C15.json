@@ -86,6 +86,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-red-ring",
+        "svg_sha256": "fa579c086e3f92ed759aac30dac4dbee67734ede465fe374bc9aac3abad44916"
+      },
+      {
+        "name": "rvv-moped",
+        "svg_sha256": "fa579c086e3f92ed759aac30dac4dbee67734ede465fe374bc9aac3abad44916"
+      },
+      {
+        "name": "rvv-bicycle",
+        "svg_sha256": "fa579c086e3f92ed759aac30dac4dbee67734ede465fe374bc9aac3abad44916"
+      }
+    ]
   }
 }

@@ -76,6 +76,12 @@
   },
   "relations": {
     "composite_parent": "BPR-B7-D01a",
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-yellow-diamond",
+        "svg_sha256": "3626049e81c4ba97bfc340a6ff735925bf00a472d89ff8f14a83577dd85891df"
+      }
+    ]
   }
 }

@@ -79,6 +79,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-blue-disc",
+        "svg_sha256": "24362b49a3bc6e94ec7f15a402dbc4fec2279305e2117d22f85432d797823f02"
+      },
+      {
+        "name": "rvv-tractor",
+        "svg_sha256": "24362b49a3bc6e94ec7f15a402dbc4fec2279305e2117d22f85432d797823f02"
+      }
+    ]
   }
 }

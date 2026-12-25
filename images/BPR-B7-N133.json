@@ -71,6 +71,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-no-passage-board",
+        "svg_sha256": "630c1d18ad64194b043f9bda3765ce5c48a1615eaf690fbbb29daa6c009550fd"
+      }
+    ]
   }
 }

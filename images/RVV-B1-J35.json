@@ -86,6 +86,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-warning-triangle",
+        "svg_sha256": "109c76401fdaaf2ca95d1846f9f1bc897007d23247bfdece225655a86e712902"
+      },
+      {
+        "name": "rvv-car-front",
+        "svg_sha256": "109c76401fdaaf2ca95d1846f9f1bc897007d23247bfdece225655a86e712902"
+      }
+    ]
   }
 }

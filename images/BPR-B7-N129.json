@@ -71,6 +71,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-blue-square",
+        "svg_sha256": "b2f63fb6908f7b4c21251c738c13ded870d1d302af360a25598a504ccce0f325"
+      },
+      {
+        "name": "bpr-shore-plug",
+        "svg_sha256": "b2f63fb6908f7b4c21251c738c13ded870d1d302af360a25598a504ccce0f325"
+      },
+      {
+        "name": "bpr-additional-plate",
+        "svg_sha256": "b2f63fb6908f7b4c21251c738c13ded870d1d302af360a25598a504ccce0f325"
+      }
+    ]
   }
 }

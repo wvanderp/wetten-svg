@@ -70,6 +70,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-blue-square",
+        "svg_sha256": "b62b4054169fb631e9a798b2911686db4ff97a0854c075bebfe9ca42e97a8b0b"
+      },
+      {
+        "name": "bpr-berth-shape",
+        "svg_sha256": "b62b4054169fb631e9a798b2911686db4ff97a0854c075bebfe9ca42e97a8b0b"
+      }
+    ]
   }
 }

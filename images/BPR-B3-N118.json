@@ -79,6 +79,24 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-person-with-signal",
+        "svg_sha256": "9af702a03c90ece0d2970dac6fe82b7c87f87b1f59dc67e62056c7afd8fd2547"
+      },
+      {
+        "name": "bpr-distress-scene",
+        "svg_sha256": "9af702a03c90ece0d2970dac6fe82b7c87f87b1f59dc67e62056c7afd8fd2547"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "9af702a03c90ece0d2970dac6fe82b7c87f87b1f59dc67e62056c7afd8fd2547"
+      },
+      {
+        "name": "bpr-mark-ball",
+        "svg_sha256": "9af702a03c90ece0d2970dac6fe82b7c87f87b1f59dc67e62056c7afd8fd2547"
+      }
+    ]
   }
 }

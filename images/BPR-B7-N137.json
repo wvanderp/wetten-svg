@@ -70,6 +70,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-yellow-diamond",
+        "svg_sha256": "48ea4206b59f457e46c5a7fa3110c5ee74de6222da53fddc2a8f5027ef167c7b"
+      }
+    ]
   }
 }

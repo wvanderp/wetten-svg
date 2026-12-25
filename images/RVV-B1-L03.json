@@ -80,6 +80,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-bus",
+        "svg_sha256": "109596a42999e4041531d073566c9956b2996dea2ee1a327076527b8b463fc0b"
+      },
+      {
+        "name": "rvv-tram",
+        "svg_sha256": "109596a42999e4041531d073566c9956b2996dea2ee1a327076527b8b463fc0b"
+      }
+    ]
   }
 }

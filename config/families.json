@@ -1,0 +1,371 @@
+{
+  "$comment": "The design elements that drawings share (SPEC 4.4). Sidecars name their families in relations.families.",
+  "families": {
+    "rvv-red-ring": {
+      "element": "Frame of a round prohibition sign: a red disc with a thin white line just inside its edge. On all but C2, where the disc stays red, a white ground leaves a broad red ring."
+    },
+    "rvv-blue-disc": {
+      "element": "Frame of a round mandatory sign: a blue disc with a thin white ring just inside its edge."
+    },
+    "rvv-warning-triangle": {
+      "element": "Frame of a warning sign: a red triangle pointing up with rounded corners, a thin white line just inside its edge, and a white ground."
+    },
+    "rvv-end-stripes": {
+      "element": "Three parallel black stripes that rise to the right, across a sign that ends a prohibition."
+    },
+    "rvv-end-bar": {
+      "element": "A red bar with white edges that rises from bottom left to top right, across a blue sign that ends a rule."
+    },
+    "rvv-car-front": {
+      "element": "Pictogram of a passenger car seen from the front or rear, with a wide windscreen, two lamps and two wheels."
+    },
+    "rvv-truck-side": {
+      "element": "Pictogram of a lorry seen from the side: cab on the left, a closed box and three wheels."
+    },
+    "rvv-truck-rear": {
+      "element": "Pictogram of a lorry seen from the rear: a tall box with rounded top corners above the axle and wheels."
+    },
+    "rvv-bus": {
+      "element": "Pictogram of a bus seen from the side, with a row of windows and two wheels."
+    },
+    "rvv-tram": {
+      "element": "Pictogram of a tram seen from the side, with a row of windows and a diamond-shaped pantograph."
+    },
+    "rvv-tractor": {
+      "element": "Pictogram of a tractor seen from the side, with a cab, a small front wheel and a large rear wheel."
+    },
+    "rvv-motorcycle": {
+      "element": "Pictogram of a motorcycle with a helmeted rider, seen from the side."
+    },
+    "rvv-moped": {
+      "element": "Pictogram of a moped without a rider, seen from the side."
+    },
+    "rvv-bicycle": {
+      "element": "Pictogram of a bicycle without a rider, seen from the side."
+    },
+    "rvv-pedestrian": {
+      "element": "Pictogram of a walking person, seen from the side."
+    },
+    "rvv-zebra-crossing": {
+      "element": "Pictogram of a person who walks over the stripes of a zebra crossing."
+    },
+    "rvv-adult-and-child": {
+      "element": "Pictogram of an adult who walks hand in hand with a child."
+    },
+    "rvv-horse-rider": {
+      "element": "Pictogram of a rider on a walking horse."
+    },
+    "rvv-home-zone": {
+      "element": "Scene of a home zone: an adult, a child with a ball, a car and a house."
+    },
+    "rvv-motorway": {
+      "element": "Pictogram of a motorway that narrows to the horizon under a viaduct."
+    },
+    "rvv-parking-p": {
+      "element": "The letter P of a parking sign."
+    },
+    "rvv-emission-plate": {
+      "element": "Plate for an emission zone: a black band with the word diesel, a vehicle, and a row of numbered discs in a fixed color for each emission class."
+    },
+    "bpr-red-square": {
+      "element": "Frame of a square prohibition or restriction sign: a broad red border around a white ground."
+    },
+    "bpr-red-tall": {
+      "element": "Frame of a tall prohibition or mandatory sign: a broad red border around a white ground."
+    },
+    "bpr-blue-square": {
+      "element": "Frame of a square information sign: a blue ground with a thin white line just inside its edge."
+    },
+    "bpr-red-diagonal": {
+      "element": "Red diagonal from the top left to the bottom right corner of a sign that forbids what the symbol shows; it runs behind the symbol."
+    },
+    "bpr-parking-p": {
+      "element": "The letter P for berthing."
+    },
+    "bpr-bollard": {
+      "element": "Pictogram of a bollard for mooring."
+    },
+    "bpr-turning": {
+      "element": "Pictogram of turning: a small arrow inside a large round arrow."
+    },
+    "bpr-propeller": {
+      "element": "Pictogram of a propeller with three blades, for motor vessels."
+    },
+    "bpr-sport": {
+      "element": "The word sport, for pleasure craft."
+    },
+    "bpr-water-skier": {
+      "element": "Pictogram of a water-skier behind a tow line."
+    },
+    "bpr-sailboat": {
+      "element": "Pictogram of a sailing boat."
+    },
+    "bpr-rower": {
+      "element": "Pictogram of a person who rows a boat."
+    },
+    "bpr-windsurfer": {
+      "element": "Pictogram of a windsurfer."
+    },
+    "bpr-speedboat": {
+      "element": "Pictogram of a fast motorboat on the waves."
+    },
+    "bpr-water-scooter": {
+      "element": "Pictogram of a person on a water scooter."
+    },
+    "bpr-ferry": {
+      "element": "Pictogram of a ferry: a flat hull with a square deckhouse."
+    },
+    "bpr-shore-plug": {
+      "element": "Pictogram of an electric plug for shore power."
+    },
+    "bpr-vessel-motor": {
+      "element": "Large motor vessel, seen from the side at an angle: a long hull with the bow on the right, a wheelhouse and a funnel on the stern."
+    },
+    "bpr-vessel-barge": {
+      "element": "Large vessel without an engine, seen from the side at an angle: a long bare hull with the bow on the right."
+    },
+    "bpr-vessels-abreast": {
+      "element": "Row of towed vessels that lie side by side, seen from the side at an angle."
+    },
+    "bpr-pushed-convoy": {
+      "element": "Pushed convoy, seen from the side at an angle: a pusher with a high wheelhouse behind a block of barges."
+    },
+    "bpr-coupled-vessels": {
+      "element": "Two large vessels coupled side by side, seen from the side at an angle, with a wheelhouse and a funnel on the stern of the nearest one."
+    },
+    "bpr-vessel-small-motor": {
+      "element": "Small motor vessel seen from the side: a low hull with a cabin near the stern."
+    },
+    "bpr-vessel-small-open": {
+      "element": "Small open boat seen from the side, without a cabin."
+    },
+    "bpr-vessel-small-sail": {
+      "element": "Small sailing vessel without a cabin, seen from the side."
+    },
+    "bpr-vessel-motor-sailer": {
+      "element": "Small sailing vessel with a cabin, seen from the side."
+    },
+    "bpr-sail": {
+      "element": "Sail and rigging of a sailing vessel: a mast with curved lines down to the deck."
+    },
+    "bpr-vessel-bow-view": {
+      "element": "Vessel or floating equipment seen from the front: a wide bow, and a tall wheelhouse with one window in front of the mast."
+    },
+    "bpr-vessel-bow-view-wide": {
+      "element": "Vessel seen from the front, with a wide wheelhouse that has a row of windows."
+    },
+    "bpr-floating-object-moored": {
+      "element": "Floating object without a wheelhouse, moored to a quay with lines at its corners."
+    },
+    "bpr-quay": {
+      "element": "Quay behind a moored vessel: a wall with evenly spaced short vertical lines."
+    },
+    "bpr-person-with-signal": {
+      "element": "Person with a cap who swings a red light or a red flag in a circle."
+    },
+    "bpr-distress-scene": {
+      "element": "Scene of a vessel in distress: rockets with stars, a parachute light, a fire and a cloud of smoke."
+    },
+    "bpr-anchor-on-bed": {
+      "element": "Anchor on a chain that lies on the sloping river bed."
+    },
+    "bpr-anchor-buoy": {
+      "element": "Yellow buoy that marks the place of an anchor, with a radar reflector on top."
+    },
+    "bpr-radar-reflector": {
+      "element": "Symbol of a radar reflector: a diamond with its horizontal and vertical edges drawn in."
+    },
+    "bpr-scene-water": {
+      "element": "Water of the scenes with a vessel: evenly spaced sine waves, white by night and black by day."
+    },
+    "bpr-light-all-round": {
+      "element": "All-round light of a vessel: a filled disc in the color of the light."
+    },
+    "bpr-light-sector": {
+      "element": "Light that shines over a limited arc: a filled square in the color of the light, with a dot in it when the light is hidden from the viewer."
+    },
+    "bpr-flicker-light": {
+      "element": "Flickering light of a vessel: a disc with alternating dark and colored sectors."
+    },
+    "bpr-light-optional": {
+      "element": "Optional light: a dashed circle around the light."
+    },
+    "bpr-mark-ball": {
+      "element": "Day mark in the shape of a ball: a disc with two curved lines that make it look round."
+    },
+    "bpr-mark-cone": {
+      "element": "Day mark in the shape of a cone: a triangle, point up or point down."
+    },
+    "bpr-mark-cylinder": {
+      "element": "Day mark in the shape of a cylinder: a standing rectangle with dark bands near the top and bottom."
+    },
+    "bpr-mark-diamond": {
+      "element": "Day mark in the shape of a diamond, taller than it is wide."
+    },
+    "bpr-mark-red-white-flag": {
+      "element": "Flag or board with a red upper half and a white lower half."
+    },
+    "bpr-mark-pennant": {
+      "element": "Pennant: a long triangle that points away from the mast."
+    },
+    "bpr-sound-blast": {
+      "element": "Blast of a sound signal: a black bar. A long blast is several times as long as a short one, and all bars of a signal are equally high."
+    },
+    "bpr-sound-repeat": {
+      "element": "Row of short dashes that means that a sound signal goes on."
+    },
+    "bpr-bell": {
+      "element": "Outline of the ship's bell: a flared bell with a small loop on top."
+    },
+    "bpr-red-wide": {
+      "element": "Frame of a wide mandatory sign: a broad red border around a white ground."
+    },
+    "bpr-blue-wide": {
+      "element": "Frame of a wide information sign: a blue ground with a thin white line just inside its edge."
+    },
+    "bpr-blue-tall": {
+      "element": "Frame of a tall information sign: a blue ground with a thin white line just inside its edge."
+    },
+    "bpr-black-arrow": {
+      "element": "Long black arrow with a barbed head on a sign with a red border."
+    },
+    "bpr-white-arrow": {
+      "element": "Long white arrow with a barbed head on a blue sign."
+    },
+    "bpr-convoy-arrow": {
+      "element": "Arrow for a convoy: two arrowheads behind each other on one shaft."
+    },
+    "bpr-bend-arrow": {
+      "element": "Arrow that changes to the other side of the fairway with one oblique bend."
+    },
+    "bpr-opposite-track": {
+      "element": "Dashed arrow of the oncoming traffic beside the black arrow of the own course."
+    },
+    "bpr-crossing-track": {
+      "element": "Black arrow that crosses the dashed arrow of the oncoming traffic."
+    },
+    "bpr-anchor": {
+      "element": "Pictogram of an anchor; it is upside down on the sign that forbids anchoring."
+    },
+    "bpr-wash": {
+      "element": "Two parallel black waves, for the wash of a vessel."
+    },
+    "bpr-major-waterway": {
+      "element": "Junction with a major waterway: thick black bars that meet at right angles."
+    },
+    "bpr-waterway-junction": {
+      "element": "Plan of a junction of waterways in white bars: the major waterway is wide and the minor one is narrow."
+    },
+    "bpr-berth-shape": {
+      "element": "White triangle or diamond of a berth, with a small blue triangle, point down, for each cone that the vessels carry."
+    },
+    "bpr-limit-triangle": {
+      "element": "Triangle at the edge of a sign that shows where the depth, headroom or width is limited."
+    },
+    "bpr-speed-limit": {
+      "element": "The number of a speed limit in black on a sign with a red border."
+    },
+    "bpr-sound-signal-disc": {
+      "element": "Black disc in the center of a sign, for the duty to give a sound signal."
+    },
+    "bpr-caution-bar": {
+      "element": "Upright black bar with round ends, for the duty to be extra careful."
+    },
+    "bpr-vhf": {
+      "element": "The letters VHF, for the marine radio."
+    },
+    "bpr-end-diagonal": {
+      "element": "White diagonal from the top left to the bottom right corner of a blue sign, for the end of a rule."
+    },
+    "bpr-additional-plate": {
+      "element": "Additional plate above or below a sign: white with a thin black edge and black text or a symbol."
+    },
+    "bpr-distance-pointer": {
+      "element": "White plate with a point that is attached to the side of a sign and shows its direction."
+    },
+    "bpr-no-passage-board": {
+      "element": "Board with a red, a white and a red horizontal band, for no passage."
+    },
+    "bpr-passage-board": {
+      "element": "Board with a green, a white and a green vertical band, for passage allowed."
+    },
+    "bpr-half-diamond": {
+      "element": "Pair of diamonds that mark the limits of the passage: one half of each is red or green, the other half is white."
+    },
+    "bpr-limits-arrow": {
+      "element": "Dashed arrow with two heads between the marks of the limits of the passage."
+    },
+    "bpr-yellow-diamond": {
+      "element": "Yellow diamond with a thin black edge, for the recommended passage."
+    },
+    "bpr-yellow-light": {
+      "element": "Yellow disc without an edge, for the recommended passage by night."
+    },
+    "bpr-light-box": {
+      "element": "White box with a black edge that holds one or two round lights."
+    },
+    "bpr-white-light": {
+      "element": "White light: a white disc with a black outline."
+    },
+    "bpr-isophase-light": {
+      "element": "White isophase light: a black disc with a white sector at the top and at the bottom."
+    },
+    "bpr-flicker-light-sign": {
+      "element": "Flickering light on a sign or bridge: a black disc with separate sectors in the color of the light."
+    },
+    "bpr-single-light": {
+      "element": "Single colored light: a disc with a broad black edge."
+    },
+    "bpr-lane-chevron": {
+      "element": "White chevron with one or two lights on a black square."
+    },
+    "bpr-sluice-lights": {
+      "element": "Three red lights with a black outline, for sluicing."
+    },
+    "bpr-sluice-flag": {
+      "element": "Rectangular blue flag on a pole with the word spuien."
+    },
+    "bpr-inlet-pennant": {
+      "element": "Blue pennant on a pole with the word inlaten."
+    },
+    "bpr-red-flag": {
+      "element": "Red flag on a slanted pole."
+    },
+    "bpr-bridge-fixed": {
+      "element": "Fixed bridge seen from the water: a flat deck on two slanted piers."
+    },
+    "bpr-bridge-movable-closed": {
+      "element": "Closed movable bridge seen from the water: a deck with a sloping underside between two piers."
+    },
+    "bpr-bridge-movable-open": {
+      "element": "Raised leaf of an open movable bridge: a long slanted beam beside the passage."
+    },
+    "bpr-weir": {
+      "element": "Opening of a weir between two square piers."
+    },
+    "bpr-weir-bridge": {
+      "element": "Weir with a bridge over it: a long box with an opening under a flat deck."
+    },
+    "bpr-lock": {
+      "element": "Lock chamber seen from the water, with a short quay on both sides."
+    },
+    "bpr-lock-bridge": {
+      "element": "Lock chamber under a closed movable bridge."
+    },
+    "bpr-bridge-water": {
+      "element": "Water under a bridge or in a lock: a few thin waves between the walls."
+    },
+    "bpr-clearance-pointer": {
+      "element": "Yellow board with a point at the bottom, a black field and a height with a sign."
+    },
+    "bpr-clearance-board": {
+      "element": "Black square board with a yellow edge, a yellow triangle and a yellow height."
+    },
+    "bpr-place-pointer": {
+      "element": "Board with a place name that ends in an arrow point on the right."
+    },
+    "bpr-route-map": {
+      "element": "Green route board with white arrows that branch to place names."
+    }
+  }
+}

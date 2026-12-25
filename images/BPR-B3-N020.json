@@ -85,6 +85,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-vessel-motor",
+        "svg_sha256": "a89a5dfb2cc48ab3eccf0e0eb50398e1d9e63fea269399289e392c4dbbc8de66"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "a89a5dfb2cc48ab3eccf0e0eb50398e1d9e63fea269399289e392c4dbbc8de66"
+      },
+      {
+        "name": "bpr-mark-cylinder",
+        "svg_sha256": "a89a5dfb2cc48ab3eccf0e0eb50398e1d9e63fea269399289e392c4dbbc8de66"
+      }
+    ]
   }
 }

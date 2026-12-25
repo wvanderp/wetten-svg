@@ -76,6 +76,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-mark-ball",
+        "svg_sha256": "b949f8a5a11284031643ef352b0dabad0c768b4f9f42a50b315f11a2da1e150f"
+      }
+    ]
   }
 }

@@ -69,6 +69,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-red-square",
+        "svg_sha256": "a58f5c97b05432f8e749d5d4d7ba6c7bd25d0b5ff1d10c34f09384ceec40e189"
+      },
+      {
+        "name": "bpr-red-diagonal",
+        "svg_sha256": "a58f5c97b05432f8e749d5d4d7ba6c7bd25d0b5ff1d10c34f09384ceec40e189"
+      },
+      {
+        "name": "bpr-speedboat",
+        "svg_sha256": "a58f5c97b05432f8e749d5d4d7ba6c7bd25d0b5ff1d10c34f09384ceec40e189"
+      }
+    ]
   }
 }

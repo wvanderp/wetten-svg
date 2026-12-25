@@ -82,6 +82,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-red-square",
+        "svg_sha256": "bd41e8d7a8ad06cc7105ada34f75f5b65e16758f223d663ec6a15de17c7e2163"
+      },
+      {
+        "name": "bpr-red-diagonal",
+        "svg_sha256": "bd41e8d7a8ad06cc7105ada34f75f5b65e16758f223d663ec6a15de17c7e2163"
+      },
+      {
+        "name": "bpr-water-scooter",
+        "svg_sha256": "bd41e8d7a8ad06cc7105ada34f75f5b65e16758f223d663ec6a15de17c7e2163"
+      }
+    ]
   }
 }

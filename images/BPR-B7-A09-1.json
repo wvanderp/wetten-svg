@@ -75,6 +75,20 @@
   },
   "relations": {
     "composite_parent": "BPR-B7-A09",
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-red-square",
+        "svg_sha256": "f65a862d00cef426a9e322cf350c93153e6ae76f141390b6d1af5cef471a4a39"
+      },
+      {
+        "name": "bpr-red-diagonal",
+        "svg_sha256": "f65a862d00cef426a9e322cf350c93153e6ae76f141390b6d1af5cef471a4a39"
+      },
+      {
+        "name": "bpr-wash",
+        "svg_sha256": "f65a862d00cef426a9e322cf350c93153e6ae76f141390b6d1af5cef471a4a39"
+      }
+    ]
   }
 }

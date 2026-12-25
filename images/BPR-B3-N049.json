@@ -85,6 +85,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-vessel-small-open",
+        "svg_sha256": "1bc25e21fe2630c822571ea65447bd54613fa9eb53bf4ca3c1eca53f95c801c3"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "1bc25e21fe2630c822571ea65447bd54613fa9eb53bf4ca3c1eca53f95c801c3"
+      },
+      {
+        "name": "bpr-light-all-round",
+        "svg_sha256": "1bc25e21fe2630c822571ea65447bd54613fa9eb53bf4ca3c1eca53f95c801c3"
+      }
+    ]
   }
 }

@@ -77,6 +77,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-vessels-abreast",
+        "svg_sha256": "e98f727d2cfb1e5771b5cda8f4d16677f9a7cb2642c7fcf0751f82f90a3b3763"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "e98f727d2cfb1e5771b5cda8f4d16677f9a7cb2642c7fcf0751f82f90a3b3763"
+      },
+      {
+        "name": "bpr-light-all-round",
+        "svg_sha256": "e98f727d2cfb1e5771b5cda8f4d16677f9a7cb2642c7fcf0751f82f90a3b3763"
+      }
+    ]
   }
 }

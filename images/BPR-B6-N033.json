@@ -73,6 +73,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-sound-blast",
+        "svg_sha256": "31dc7f3dda910a0758df53a444670984ed43a055e64291167f851bb72d16664a"
+      }
+    ]
   }
 }

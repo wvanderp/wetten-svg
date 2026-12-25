@@ -76,6 +76,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-radar-reflector",
+        "svg_sha256": "ad27a9b891185c32a4485ce3bad7df7ab27a83073aa81ff98031e5f6086e8337"
+      }
+    ]
   }
 }

@@ -70,6 +70,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-single-light",
+        "svg_sha256": "fa1456d908544c7f3441d473caa2721dcc689c7416e24908db31b3250bf9f868"
+      }
+    ]
   }
 }

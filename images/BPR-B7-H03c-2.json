@@ -77,6 +77,12 @@
   },
   "relations": {
     "composite_parent": "BPR-B7-H03c",
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-sluice-flag",
+        "svg_sha256": "6a1468d693951a92c96451a96dc8a3e392d2ae79f67513a44bcd46d09cecf940"
+      }
+    ]
   }
 }

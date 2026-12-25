@@ -80,6 +80,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-blue-disc",
+        "svg_sha256": "5fcf07823ca3427be89710b76ae909814a1e84707aa32283dbb507ab338cf726"
+      },
+      {
+        "name": "rvv-end-bar",
+        "svg_sha256": "5fcf07823ca3427be89710b76ae909814a1e84707aa32283dbb507ab338cf726"
+      },
+      {
+        "name": "rvv-tram",
+        "svg_sha256": "5fcf07823ca3427be89710b76ae909814a1e84707aa32283dbb507ab338cf726"
+      }
+    ]
   }
 }

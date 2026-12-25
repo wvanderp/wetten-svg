@@ -86,6 +86,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-red-ring",
+        "svg_sha256": "427b2e559e586c5c038368e41e7b0c5416409968d7a3989d0602a814cfbb5c45"
+      }
+    ]
   }
 }

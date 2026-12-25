@@ -77,6 +77,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-vessel-motor",
+        "svg_sha256": "0750c2f97e1d6bb623a076d05a641ce3cef11f135ab5d81ef4c64626d4f575ef"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "0750c2f97e1d6bb623a076d05a641ce3cef11f135ab5d81ef4c64626d4f575ef"
+      }
+    ]
   }
 }

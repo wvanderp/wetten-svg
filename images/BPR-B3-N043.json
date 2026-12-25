@@ -87,6 +87,24 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-sail",
+        "svg_sha256": "6c18cbd33e2de4fe60574c735c2a801d4dfc8bee68746868f0d6dcf159c0f225"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "6c18cbd33e2de4fe60574c735c2a801d4dfc8bee68746868f0d6dcf159c0f225"
+      },
+      {
+        "name": "bpr-light-all-round",
+        "svg_sha256": "6c18cbd33e2de4fe60574c735c2a801d4dfc8bee68746868f0d6dcf159c0f225"
+      },
+      {
+        "name": "bpr-light-sector",
+        "svg_sha256": "6c18cbd33e2de4fe60574c735c2a801d4dfc8bee68746868f0d6dcf159c0f225"
+      }
+    ]
   }
 }

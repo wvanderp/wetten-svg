@@ -80,6 +80,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-emission-plate",
+        "svg_sha256": "af1bd2f2e238bfb046563c153ce4169fa27e53e5e84c489214edcd626def7ef6"
+      }
+    ]
   }
 }

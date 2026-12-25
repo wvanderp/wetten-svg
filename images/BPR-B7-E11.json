@@ -80,6 +80,20 @@
     "composite_parts": [
       "BPR-B7-E11-1",
       "BPR-B7-E11-2"
+    ],
+    "families": [
+      {
+        "name": "bpr-blue-square",
+        "svg_sha256": "88ea60dcd2c08f46e178edb8efb6720693a99295a50e3cff19f6aac3f386a82d"
+      },
+      {
+        "name": "bpr-blue-tall",
+        "svg_sha256": "88ea60dcd2c08f46e178edb8efb6720693a99295a50e3cff19f6aac3f386a82d"
+      },
+      {
+        "name": "bpr-end-diagonal",
+        "svg_sha256": "88ea60dcd2c08f46e178edb8efb6720693a99295a50e3cff19f6aac3f386a82d"
+      }
     ]
   }
 }

@@ -75,6 +75,16 @@
     "composite_parts": [
       "BPR-B7-H03b-1",
       "BPR-B7-H03b-2"
+    ],
+    "families": [
+      {
+        "name": "bpr-sluice-lights",
+        "svg_sha256": "0b8ac56c02546a04740664d80a66ee5a7b204d2e6f7266337b485cf92993cbb2"
+      },
+      {
+        "name": "bpr-inlet-pennant",
+        "svg_sha256": "0b8ac56c02546a04740664d80a66ee5a7b204d2e6f7266337b485cf92993cbb2"
+      }
     ]
   }
 }

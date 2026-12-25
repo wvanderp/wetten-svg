@@ -85,6 +85,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-vessels-abreast",
+        "svg_sha256": "fd2283c6b85124fe9bed99da1a834ea0f3c4ff985b49b92c8142fd0a53a2c01b"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "fd2283c6b85124fe9bed99da1a834ea0f3c4ff985b49b92c8142fd0a53a2c01b"
+      },
+      {
+        "name": "bpr-mark-ball",
+        "svg_sha256": "fd2283c6b85124fe9bed99da1a834ea0f3c4ff985b49b92c8142fd0a53a2c01b"
+      }
+    ]
   }
 }

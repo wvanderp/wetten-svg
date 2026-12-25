@@ -77,6 +77,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-blue-square",
+        "svg_sha256": "a3ff95862dfa249965503a585cba98e26df8fbdbaf2e77df206b80ff1f01368e"
+      },
+      {
+        "name": "bpr-water-skier",
+        "svg_sha256": "a3ff95862dfa249965503a585cba98e26df8fbdbaf2e77df206b80ff1f01368e"
+      }
+    ]
   }
 }

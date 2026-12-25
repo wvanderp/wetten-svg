@@ -77,6 +77,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-inlet-pennant",
+        "svg_sha256": "9bd803430e8da8b2eb13d11367da255470b5a65529b6303b90244c41d77ee24d"
+      }
+    ]
   }
 }

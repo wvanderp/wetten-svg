@@ -79,6 +79,24 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-vessel-motor-sailer",
+        "svg_sha256": "ec42b328a724bf83526d09bfb50e58eec1eeef3f2232a0be4cc152cb91a298d6"
+      },
+      {
+        "name": "bpr-sail",
+        "svg_sha256": "ec42b328a724bf83526d09bfb50e58eec1eeef3f2232a0be4cc152cb91a298d6"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "ec42b328a724bf83526d09bfb50e58eec1eeef3f2232a0be4cc152cb91a298d6"
+      },
+      {
+        "name": "bpr-light-sector",
+        "svg_sha256": "ec42b328a724bf83526d09bfb50e58eec1eeef3f2232a0be4cc152cb91a298d6"
+      }
+    ]
   }
 }

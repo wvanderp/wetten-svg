@@ -91,6 +91,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-blue-square",
+        "svg_sha256": "99daba77f291bc3c940b90b10c6edb12c2251d5877a39fb594cc41776bc8d0e3"
+      },
+      {
+        "name": "bpr-propeller",
+        "svg_sha256": "99daba77f291bc3c940b90b10c6edb12c2251d5877a39fb594cc41776bc8d0e3"
+      }
+    ]
   }
 }

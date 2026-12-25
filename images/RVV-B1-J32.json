@@ -86,6 +86,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-warning-triangle",
+        "svg_sha256": "4bb759552d1122ba0a02cd7e611fdc9c1de0c39783e3a35e81e2009ab72fd8e0"
+      }
+    ]
   }
 }

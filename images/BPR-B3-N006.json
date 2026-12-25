@@ -75,6 +75,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-mark-pennant",
+        "svg_sha256": "1ca37f3c9dd6b434afe40852d91bdaf68ef55e1140eb06ea18438ef81ffa23ec"
+      }
+    ]
   }
 }

@@ -71,6 +71,24 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-propeller",
+        "svg_sha256": "4353e425f844a15415a9f1d70c115f30d7ed848070592ee1ee1a8bba15dae527"
+      },
+      {
+        "name": "bpr-red-wide",
+        "svg_sha256": "4353e425f844a15415a9f1d70c115f30d7ed848070592ee1ee1a8bba15dae527"
+      },
+      {
+        "name": "bpr-black-arrow",
+        "svg_sha256": "4353e425f844a15415a9f1d70c115f30d7ed848070592ee1ee1a8bba15dae527"
+      },
+      {
+        "name": "bpr-additional-plate",
+        "svg_sha256": "4353e425f844a15415a9f1d70c115f30d7ed848070592ee1ee1a8bba15dae527"
+      }
+    ]
   }
 }

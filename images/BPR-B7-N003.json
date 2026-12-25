@@ -79,6 +79,12 @@
     "composite_parts": [
       "BPR-B7-N003-1",
       "BPR-B7-N003-2"
+    ],
+    "families": [
+      {
+        "name": "bpr-red-flag",
+        "svg_sha256": "27aaf5d62f6defd0cb5dc13ba82cc8fa6b8aabbfec8c16661e98e36102cb8d94"
+      }
     ]
   }
 }

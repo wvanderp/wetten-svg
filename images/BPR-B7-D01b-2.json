@@ -75,6 +75,12 @@
   },
   "relations": {
     "composite_parent": "BPR-B7-D01b",
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-yellow-light",
+        "svg_sha256": "228f2dade32b9661e2c40e99b78cf689cc9bc8ef864354b2f24814bfb9589b12"
+      }
+    ]
   }
 }

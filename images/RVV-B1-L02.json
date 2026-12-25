@@ -80,6 +80,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-zebra-crossing",
+        "svg_sha256": "12d195fe141d793ccdf4613043f77c497f12008e5638cdc7bfd604a76561124f"
+      }
+    ]
   }
 }

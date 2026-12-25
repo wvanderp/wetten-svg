@@ -71,6 +71,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-red-tall",
+        "svg_sha256": "5526c158d561c2872b7b6fd4c32e4d10398cdbd27f5e8c8db6d870255dcf011e"
+      },
+      {
+        "name": "bpr-black-arrow",
+        "svg_sha256": "5526c158d561c2872b7b6fd4c32e4d10398cdbd27f5e8c8db6d870255dcf011e"
+      },
+      {
+        "name": "bpr-opposite-track",
+        "svg_sha256": "5526c158d561c2872b7b6fd4c32e4d10398cdbd27f5e8c8db6d870255dcf011e"
+      }
+    ]
   }
 }

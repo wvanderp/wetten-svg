@@ -86,6 +86,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-car-front",
+        "svg_sha256": "2a5ba1122483d41b07c015d8547c703a6632f928ef77de61b696dacd7ac61f94"
+      },
+      {
+        "name": "rvv-end-bar",
+        "svg_sha256": "2a5ba1122483d41b07c015d8547c703a6632f928ef77de61b696dacd7ac61f94"
+      }
+    ]
   }
 }

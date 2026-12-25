@@ -78,6 +78,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "fe296998d0ea1b0994b6f0ed33920534f2c5907821e80e6b0019369d6a0b2424"
+      }
+    ]
   }
 }

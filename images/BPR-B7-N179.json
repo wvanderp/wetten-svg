@@ -71,6 +71,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-route-map",
+        "svg_sha256": "12fb83c75452ef3829154c025ac9156ff8d2194a05e924216851a89615f37bce"
+      }
+    ]
   }
 }

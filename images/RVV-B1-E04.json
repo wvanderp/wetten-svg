@@ -79,6 +79,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-parking-p",
+        "svg_sha256": "eb59a29fdaf62a972a0b58ece5130bdc288b63bf55fd7058fe28a5b967f6b8f7"
+      }
+    ]
   }
 }

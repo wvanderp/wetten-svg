@@ -77,6 +77,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-quay",
+        "svg_sha256": "cbea3b2db6e5b5dcdc6dacdb263b4b19f707b950cae396978bff3f8889f2127c"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "cbea3b2db6e5b5dcdc6dacdb263b4b19f707b950cae396978bff3f8889f2127c"
+      },
+      {
+        "name": "bpr-light-all-round",
+        "svg_sha256": "cbea3b2db6e5b5dcdc6dacdb263b4b19f707b950cae396978bff3f8889f2127c"
+      }
+    ]
   }
 }

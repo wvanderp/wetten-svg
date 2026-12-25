@@ -77,6 +77,12 @@
   },
   "relations": {
     "composite_parent": "BPR-B7-H03b",
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-inlet-pennant",
+        "svg_sha256": "282027e5014059e6198cce9bcdd17885f54f9cc64cc55b49ef09b2897382b368"
+      }
+    ]
   }
 }

@@ -78,6 +78,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-end-stripes",
+        "svg_sha256": "40ddae2afb54fe32b2796920573cef96aa0858751832229dd88e101c2eab80eb"
+      }
+    ]
   }
 }

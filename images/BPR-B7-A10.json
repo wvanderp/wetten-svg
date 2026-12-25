@@ -70,6 +70,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-half-diamond",
+        "svg_sha256": "d64ee37158028e4a8eafa18f0263da47dff17f8a2b94c794b56e2bfe57282fa6"
+      },
+      {
+        "name": "bpr-limits-arrow",
+        "svg_sha256": "d64ee37158028e4a8eafa18f0263da47dff17f8a2b94c794b56e2bfe57282fa6"
+      }
+    ]
   }
 }

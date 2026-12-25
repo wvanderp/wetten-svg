@@ -69,6 +69,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-red-square",
+        "svg_sha256": "8d70282a67f5854be2c34c16853473f379ac39d800ffc70df1927303a70f9de8"
+      },
+      {
+        "name": "bpr-red-diagonal",
+        "svg_sha256": "8d70282a67f5854be2c34c16853473f379ac39d800ffc70df1927303a70f9de8"
+      },
+      {
+        "name": "bpr-water-skier",
+        "svg_sha256": "8d70282a67f5854be2c34c16853473f379ac39d800ffc70df1927303a70f9de8"
+      }
+    ]
   }
 }

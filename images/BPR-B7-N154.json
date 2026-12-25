@@ -71,6 +71,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-weir",
+        "svg_sha256": "0333c0c58e42ef96457f27ec50d02e2b5b91a500e0b292d9c3cc3062f638994b"
+      },
+      {
+        "name": "bpr-bridge-water",
+        "svg_sha256": "0333c0c58e42ef96457f27ec50d02e2b5b91a500e0b292d9c3cc3062f638994b"
+      }
+    ]
   }
 }

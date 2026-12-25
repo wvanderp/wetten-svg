@@ -79,6 +79,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-blue-disc",
+        "svg_sha256": "706e2c789e34be2009a0c57b12ff669f692d7115877e3ee8c4f879658ffadc96"
+      },
+      {
+        "name": "rvv-truck-side",
+        "svg_sha256": "706e2c789e34be2009a0c57b12ff669f692d7115877e3ee8c4f879658ffadc96"
+      },
+      {
+        "name": "rvv-bus",
+        "svg_sha256": "706e2c789e34be2009a0c57b12ff669f692d7115877e3ee8c4f879658ffadc96"
+      }
+    ]
   }
 }

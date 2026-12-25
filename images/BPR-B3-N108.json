@@ -77,6 +77,28 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-floating-object-moored",
+        "svg_sha256": "08d9c77a441a86aa634d3b54e81645072b6e4b3ada03b2264ba04fcef2f6b60c"
+      },
+      {
+        "name": "bpr-quay",
+        "svg_sha256": "08d9c77a441a86aa634d3b54e81645072b6e4b3ada03b2264ba04fcef2f6b60c"
+      },
+      {
+        "name": "bpr-anchor-buoy",
+        "svg_sha256": "08d9c77a441a86aa634d3b54e81645072b6e4b3ada03b2264ba04fcef2f6b60c"
+      },
+      {
+        "name": "bpr-radar-reflector",
+        "svg_sha256": "08d9c77a441a86aa634d3b54e81645072b6e4b3ada03b2264ba04fcef2f6b60c"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "08d9c77a441a86aa634d3b54e81645072b6e4b3ada03b2264ba04fcef2f6b60c"
+      }
+    ]
   }
 }

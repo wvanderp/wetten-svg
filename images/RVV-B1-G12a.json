@@ -79,6 +79,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-blue-disc",
+        "svg_sha256": "edd27f242b2cddb5e8fd025fd10ef180dbfa8faedcc9c42399535253994d9f6e"
+      },
+      {
+        "name": "rvv-moped",
+        "svg_sha256": "edd27f242b2cddb5e8fd025fd10ef180dbfa8faedcc9c42399535253994d9f6e"
+      },
+      {
+        "name": "rvv-bicycle",
+        "svg_sha256": "edd27f242b2cddb5e8fd025fd10ef180dbfa8faedcc9c42399535253994d9f6e"
+      }
+    ]
   }
 }

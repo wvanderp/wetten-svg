@@ -71,6 +71,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-lock",
+        "svg_sha256": "9fcaaab4a14cda9650864ffb00af6e9c1394bb54358ce5aad98fe0f215b9679f"
+      },
+      {
+        "name": "bpr-bridge-water",
+        "svg_sha256": "9fcaaab4a14cda9650864ffb00af6e9c1394bb54358ce5aad98fe0f215b9679f"
+      }
+    ]
   }
 }

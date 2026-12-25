@@ -78,6 +78,12 @@
     "composite_parts": [
       "BPR-B3-N009-1",
       "BPR-B3-N009-2"
+    ],
+    "families": [
+      {
+        "name": "bpr-mark-cone",
+        "svg_sha256": "1b4d286f4a4167a86232700904b1c9cfc41765192a5054909d21d49e2990c57e"
+      }
     ]
   }
 }

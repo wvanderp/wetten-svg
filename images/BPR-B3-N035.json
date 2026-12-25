@@ -79,6 +79,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-pushed-convoy",
+        "svg_sha256": "e93dd3359b2fe1ba123b0a3a7dcfc070e30f305fb5e2b289eb71f5b817979ebc"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "e93dd3359b2fe1ba123b0a3a7dcfc070e30f305fb5e2b289eb71f5b817979ebc"
+      },
+      {
+        "name": "bpr-light-sector",
+        "svg_sha256": "e93dd3359b2fe1ba123b0a3a7dcfc070e30f305fb5e2b289eb71f5b817979ebc"
+      }
+    ]
   }
 }

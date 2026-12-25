@@ -77,6 +77,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-coupled-vessels",
+        "svg_sha256": "bd10621966f45b38497862e59d92d2dcec72a8051cc1b738876668d913219c2f"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "bd10621966f45b38497862e59d92d2dcec72a8051cc1b738876668d913219c2f"
+      },
+      {
+        "name": "bpr-mark-cone",
+        "svg_sha256": "bd10621966f45b38497862e59d92d2dcec72a8051cc1b738876668d913219c2f"
+      }
+    ]
   }
 }

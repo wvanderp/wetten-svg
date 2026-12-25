@@ -78,6 +78,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-yellow-diamond",
+        "svg_sha256": "da7414146b8975a219221d0ce2842ab8e4b9c07a318a87346235e2bd1493c445"
+      },
+      {
+        "name": "bpr-bridge-fixed",
+        "svg_sha256": "da7414146b8975a219221d0ce2842ab8e4b9c07a318a87346235e2bd1493c445"
+      },
+      {
+        "name": "bpr-bridge-water",
+        "svg_sha256": "da7414146b8975a219221d0ce2842ab8e4b9c07a318a87346235e2bd1493c445"
+      }
+    ]
   }
 }

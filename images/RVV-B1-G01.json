@@ -79,6 +79,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-motorway",
+        "svg_sha256": "d2c58f220dea870e46db1e8a366fc6071f2c17b36f243d960edbb1ed74d23501"
+      }
+    ]
   }
 }

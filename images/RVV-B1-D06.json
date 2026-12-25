@@ -79,6 +79,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-blue-disc",
+        "svg_sha256": "4df307826c48daa1bf6a10a7207f0f5d2d7ce030ab862f923584a502533992eb"
+      }
+    ]
   }
 }

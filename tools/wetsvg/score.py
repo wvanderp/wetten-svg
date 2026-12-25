@@ -959,11 +959,11 @@ def score_file(svg: Path, project: Project) -> dict[str, float]:
 def rate(svg: Path, project: Project, sidecar: dict) -> bool:
     """Put the fidelity scores of one SVG in its loaded sidecar. False if they are the same."""
     values = {name: shown(v) for name, v in compare(svg, project).values.items()}
-    result = {"values": values, "svg_sha256": _drawing_hash(svg), "tool_version": __version__}
+    result = {"values": values, "svg_sha256": drawing_hash(svg), "tool_version": __version__}
     return record(sidecar, "last_score", result)
 
 
-def _drawing_hash(svg: Path) -> str:
+def drawing_hash(svg: Path) -> str:
     """The same for every line ending, because git changes those."""
     return hashlib.sha256(svg.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
@@ -971,7 +971,7 @@ def _drawing_hash(svg: Path) -> str:
 def is_current(svg: Path) -> bool:
     """Whether ``qa.last_score`` is about the drawing as it is now."""
     last = json.loads(svg.with_suffix(".json").read_bytes())["qa"].get("last_score") or {}
-    return last.get("svg_sha256") == _drawing_hash(svg) and last["tool_version"] == __version__
+    return last.get("svg_sha256") == drawing_hash(svg) and last["tool_version"] == __version__
 
 
 def lowest(files: list[Path], waived: bool = False) -> list[tuple[Path, float]]:

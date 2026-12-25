@@ -80,6 +80,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-sound-blast",
+        "svg_sha256": "22417130b333fc5533356d9afa764405ef3c9f59ff51e6db548670d9e2b6cfd0"
+      },
+      {
+        "name": "bpr-sound-repeat",
+        "svg_sha256": "22417130b333fc5533356d9afa764405ef3c9f59ff51e6db548670d9e2b6cfd0"
+      }
+    ]
   }
 }

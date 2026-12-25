@@ -79,6 +79,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-vessel-small-motor",
+        "svg_sha256": "52f9ddb247d57f2cc8d9866d92c4f6ee14321b61eec58a92a584b53b8707c366"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "52f9ddb247d57f2cc8d9866d92c4f6ee14321b61eec58a92a584b53b8707c366"
+      },
+      {
+        "name": "bpr-light-sector",
+        "svg_sha256": "52f9ddb247d57f2cc8d9866d92c4f6ee14321b61eec58a92a584b53b8707c366"
+      }
+    ]
   }
 }

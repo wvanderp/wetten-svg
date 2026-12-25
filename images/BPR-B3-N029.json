@@ -77,6 +77,24 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-vessel-barge",
+        "svg_sha256": "b7618540fb860e1dde1447cd3f71bdf36563dd3429a01ad2e857afbc80040329"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "b7618540fb860e1dde1447cd3f71bdf36563dd3429a01ad2e857afbc80040329"
+      },
+      {
+        "name": "bpr-light-all-round",
+        "svg_sha256": "b7618540fb860e1dde1447cd3f71bdf36563dd3429a01ad2e857afbc80040329"
+      },
+      {
+        "name": "bpr-light-sector",
+        "svg_sha256": "b7618540fb860e1dde1447cd3f71bdf36563dd3429a01ad2e857afbc80040329"
+      }
+    ]
   }
 }

@@ -70,6 +70,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-flicker-light-sign",
+        "svg_sha256": "63c81b63f2de1e0919435ea26f88ce1b2aae8ad8b9e278d172bcc4fa2645e65b"
+      }
+    ]
   }
 }

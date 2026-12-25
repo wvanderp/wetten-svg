@@ -70,6 +70,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-half-diamond",
+        "svg_sha256": "ae6f1b83dc32dff15a23e4c4cfc8ec8dfa190c61ec348bf5daf04aed16fdcff0"
+      }
+    ]
   }
 }

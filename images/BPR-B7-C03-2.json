@@ -77,6 +77,16 @@
   },
   "relations": {
     "composite_parent": "BPR-B7-C03",
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-red-square",
+        "svg_sha256": "6d293e6dc4b495b7cbac3ac35ea2fc77497dcaeb613ba2638f5a18fd380af33f"
+      },
+      {
+        "name": "bpr-limit-triangle",
+        "svg_sha256": "6d293e6dc4b495b7cbac3ac35ea2fc77497dcaeb613ba2638f5a18fd380af33f"
+      }
+    ]
   }
 }

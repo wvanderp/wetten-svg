@@ -86,6 +86,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "306877736b45436d08ca678e334b1878bfafd1f3678791efdf6900dbb430cfd0"
+      },
+      {
+        "name": "bpr-light-all-round",
+        "svg_sha256": "306877736b45436d08ca678e334b1878bfafd1f3678791efdf6900dbb430cfd0"
+      }
+    ]
   }
 }

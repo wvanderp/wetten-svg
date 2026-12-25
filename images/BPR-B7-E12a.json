@@ -71,6 +71,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-light-box",
+        "svg_sha256": "0b4faeee9e6a4b40894ce30b5488531e9e612d0be15615f0493b4cceee1394d9"
+      },
+      {
+        "name": "bpr-white-light",
+        "svg_sha256": "0b4faeee9e6a4b40894ce30b5488531e9e612d0be15615f0493b4cceee1394d9"
+      }
+    ]
   }
 }

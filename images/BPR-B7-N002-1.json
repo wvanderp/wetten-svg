@@ -79,6 +79,12 @@
   },
   "relations": {
     "composite_parent": "BPR-B7-N002",
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-light-box",
+        "svg_sha256": "2b4c5c1fb0ab41d0a6f1301aeede4f3966ad239846b3384e32063088ccc4a316"
+      }
+    ]
   }
 }

@@ -71,6 +71,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-flicker-light-sign",
+        "svg_sha256": "0074c614fbbe01a6948a5c2eccc934969852e30e37a82df9e5eaa6d0e88995c2"
+      },
+      {
+        "name": "bpr-bridge-movable-open",
+        "svg_sha256": "0074c614fbbe01a6948a5c2eccc934969852e30e37a82df9e5eaa6d0e88995c2"
+      },
+      {
+        "name": "bpr-bridge-water",
+        "svg_sha256": "0074c614fbbe01a6948a5c2eccc934969852e30e37a82df9e5eaa6d0e88995c2"
+      }
+    ]
   }
 }

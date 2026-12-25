@@ -78,6 +78,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-end-stripes",
+        "svg_sha256": "8b0a71b84d65c0179b896a126f1d9dc0fbf1b0598abbaa214ba8c8e1d1095ef4"
+      },
+      {
+        "name": "rvv-car-front",
+        "svg_sha256": "8b0a71b84d65c0179b896a126f1d9dc0fbf1b0598abbaa214ba8c8e1d1095ef4"
+      },
+      {
+        "name": "rvv-truck-rear",
+        "svg_sha256": "8b0a71b84d65c0179b896a126f1d9dc0fbf1b0598abbaa214ba8c8e1d1095ef4"
+      }
+    ]
   }
 }

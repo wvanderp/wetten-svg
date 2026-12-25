@@ -73,6 +73,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-sound-blast",
+        "svg_sha256": "3b33fd795728dd19815b27e48fb5d134679557b96cf3fe895682f281902d7dc4"
+      },
+      {
+        "name": "bpr-sound-repeat",
+        "svg_sha256": "3b33fd795728dd19815b27e48fb5d134679557b96cf3fe895682f281902d7dc4"
+      },
+      {
+        "name": "bpr-bell",
+        "svg_sha256": "3b33fd795728dd19815b27e48fb5d134679557b96cf3fe895682f281902d7dc4"
+      }
+    ]
   }
 }

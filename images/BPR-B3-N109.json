@@ -79,6 +79,32 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-vessel-bow-view",
+        "svg_sha256": "eaa3bdd4747549c32b73b6d6244db2ac045eaca1c3dead8d04e7e8f872771248"
+      },
+      {
+        "name": "bpr-anchor-on-bed",
+        "svg_sha256": "eaa3bdd4747549c32b73b6d6244db2ac045eaca1c3dead8d04e7e8f872771248"
+      },
+      {
+        "name": "bpr-anchor-buoy",
+        "svg_sha256": "eaa3bdd4747549c32b73b6d6244db2ac045eaca1c3dead8d04e7e8f872771248"
+      },
+      {
+        "name": "bpr-radar-reflector",
+        "svg_sha256": "eaa3bdd4747549c32b73b6d6244db2ac045eaca1c3dead8d04e7e8f872771248"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "eaa3bdd4747549c32b73b6d6244db2ac045eaca1c3dead8d04e7e8f872771248"
+      },
+      {
+        "name": "bpr-light-all-round",
+        "svg_sha256": "eaa3bdd4747549c32b73b6d6244db2ac045eaca1c3dead8d04e7e8f872771248"
+      }
+    ]
   }
 }

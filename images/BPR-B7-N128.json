@@ -71,6 +71,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-red-square",
+        "svg_sha256": "b119fa049e8ea5b6aee6e8275b313cea038172b514c9bc6c44c20223adce00fe"
+      },
+      {
+        "name": "bpr-caution-bar",
+        "svg_sha256": "b119fa049e8ea5b6aee6e8275b313cea038172b514c9bc6c44c20223adce00fe"
+      },
+      {
+        "name": "bpr-additional-plate",
+        "svg_sha256": "b119fa049e8ea5b6aee6e8275b313cea038172b514c9bc6c44c20223adce00fe"
+      }
+    ]
   }
 }

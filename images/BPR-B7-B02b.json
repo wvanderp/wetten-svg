@@ -71,6 +71,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-red-tall",
+        "svg_sha256": "f1fc3cbc6b9e2d38abaf2e377e09be2598de8f9ae3b0b283b81fccf3a41ea8ec"
+      },
+      {
+        "name": "bpr-bend-arrow",
+        "svg_sha256": "f1fc3cbc6b9e2d38abaf2e377e09be2598de8f9ae3b0b283b81fccf3a41ea8ec"
+      }
+    ]
   }
 }

@@ -21,7 +21,7 @@ from pathlib import Path
 
 from lxml import etree
 
-from . import __version__, score
+from . import __version__, families, score
 from .config import HEX_RE, KEBAB_RE, LawConfig
 from .frames import frame_faults
 from .naming import InvalidName, parse_name
@@ -109,6 +109,7 @@ def lint_file(path: Path, project: Project) -> list[Issue]:
         issues.append(Issue(path, "sidecar", f"has no sidecar {path.stem}.json"))
     elif config and not any(issue.rule == "xml" for issue in issues):
         issues += _lint_fidelity(path, project, config)
+        issues += _lint_families(path)
     return issues
 
 
@@ -180,6 +181,17 @@ def _lint_fidelity(path: Path, project: Project, config: LawConfig) -> Iterator[
         yield Issue(path, "shape", message, warning=waiver is not None)
 
 
+def _lint_families(path: Path) -> Iterator[Issue]:
+    """Every member must be the drawing that was there when its family was confirmed (SPEC §4.4)."""
+    with suppress(OSError, ValueError, KeyError, TypeError, AttributeError):  # the sidecar's fault
+        for name in families.changed(path, json.loads(path.with_suffix(".json").read_bytes())):
+            message = (
+                f"changed since the family {name} was confirmed: change the shared element in the "
+                f"other members too (wetsvg family {name}), then confirm with --confirm"
+            )
+            yield Issue(path, "family", message)
+
+
 def _shape_messages(path: Path, comparison: score.Comparison) -> Iterator[str]:
     """What differs, and where in the drawing: in the units of its viewBox."""
     differences = comparison.differences
@@ -207,6 +219,16 @@ def _lint_sidecar(path: Path, project: Project, config: LawConfig | None) -> Ite
     errors = schema_errors(data, project.sidecar_schema)
     if not errors and config:
         errors = law_errors(data, config.law)
+    if not errors:
+        known = families.load(project)
+        names = [entry["name"] for entry in families.entries(data)]
+        errors = [
+            f"$.relations.families: {name!r} is not in config/families.json"
+            for name in names
+            if name not in known
+        ]
+        if len(set(names)) < len(names):
+            errors.append("$.relations.families: names a family twice")
     for message in errors:
         yield Issue(path, "sidecar", message)
 

@@ -76,6 +76,12 @@
   },
   "relations": {
     "composite_parent": "BPR-B7-E01",
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-passage-board",
+        "svg_sha256": "36284ba5054c239be8663446c8a585bc1f40f3469a6d4e32758c51c8bccc5f58"
+      }
+    ]
   }
 }

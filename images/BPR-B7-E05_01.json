@@ -83,6 +83,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-blue-square",
+        "svg_sha256": "fc6859140d60ecf80f1b889e3e72078851043dec26e61ad6a26b1fc4051f0f09"
+      }
+    ]
   }
 }

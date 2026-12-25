@@ -74,6 +74,16 @@
     "composite_parts": [
       "BPR-B7-N054-1",
       "BPR-B7-N054-2"
+    ],
+    "families": [
+      {
+        "name": "bpr-yellow-diamond",
+        "svg_sha256": "aee7441b71053773d2744131cb878ad80ccca070de7420b3b7635a5b6122ce3b"
+      },
+      {
+        "name": "bpr-yellow-light",
+        "svg_sha256": "aee7441b71053773d2744131cb878ad80ccca070de7420b3b7635a5b6122ce3b"
+      }
     ]
   }
 }

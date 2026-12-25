@@ -523,6 +523,28 @@
           "items": {
             "$ref": "#/$defs/basename"
           }
+        },
+        "families": {
+          "type": "array",
+          "description": "The families that this drawing is in: drawings that share a design element, described in config/families.json (SPEC §4.4).",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "svg_sha256": {
+                "description": "This drawing when the family was last confirmed, hashed with LF line endings. Written by `wetsvg family --confirm`.",
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            }
+          }
         }
       }
     }

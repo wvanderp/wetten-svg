@@ -77,6 +77,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-blue-square",
+        "svg_sha256": "9e1d61e5cc5d72825cde3961e618b834eaaa3d55519efea6143558dce78421d9"
+      },
+      {
+        "name": "bpr-sailboat",
+        "svg_sha256": "9e1d61e5cc5d72825cde3961e618b834eaaa3d55519efea6143558dce78421d9"
+      }
+    ]
   }
 }

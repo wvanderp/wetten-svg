@@ -89,6 +89,16 @@
       "BPR-B7-E01-1",
       "BPR-B7-E01-2",
       "BPR-B7-E01-3"
+    ],
+    "families": [
+      {
+        "name": "bpr-passage-board",
+        "svg_sha256": "cc677eab56a35085f369401d8b0570d40d3ca1da760f29f69ffc3d9afe2cbec2"
+      },
+      {
+        "name": "bpr-light-box",
+        "svg_sha256": "cc677eab56a35085f369401d8b0570d40d3ca1da760f29f69ffc3d9afe2cbec2"
+      }
     ]
   }
 }

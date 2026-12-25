@@ -71,6 +71,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-blue-square",
+        "svg_sha256": "c7e12efa14e1060d90003c68a123601ab66a5f853d25adbb240057a7abe4ab72"
+      },
+      {
+        "name": "bpr-ferry",
+        "svg_sha256": "c7e12efa14e1060d90003c68a123601ab66a5f853d25adbb240057a7abe4ab72"
+      },
+      {
+        "name": "bpr-additional-plate",
+        "svg_sha256": "c7e12efa14e1060d90003c68a123601ab66a5f853d25adbb240057a7abe4ab72"
+      }
+    ]
   }
 }

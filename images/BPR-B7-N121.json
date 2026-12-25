@@ -71,6 +71,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-lane-chevron",
+        "svg_sha256": "3d00c255577064e68f09df4ca1309c3158d0e39a220eba6bdd4292e2e70f47cc"
+      }
+    ]
   }
 }

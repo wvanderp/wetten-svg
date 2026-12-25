@@ -76,6 +76,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-vessel-motor",
+        "svg_sha256": "e5a3455fd41072ef40239576a50cc5fe98695e22b812970819bd6521b42677b6"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "e5a3455fd41072ef40239576a50cc5fe98695e22b812970819bd6521b42677b6"
+      },
+      {
+        "name": "bpr-mark-ball",
+        "svg_sha256": "e5a3455fd41072ef40239576a50cc5fe98695e22b812970819bd6521b42677b6"
+      }
+    ]
   }
 }

@@ -77,6 +77,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-blue-square",
+        "svg_sha256": "a4a8480793cd014f81eae276af08b525f238f1d56f6d5162159b7148857f3d58"
+      },
+      {
+        "name": "bpr-waterway-junction",
+        "svg_sha256": "a4a8480793cd014f81eae276af08b525f238f1d56f6d5162159b7148857f3d58"
+      }
+    ]
   }
 }

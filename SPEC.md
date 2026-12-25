@@ -81,6 +81,7 @@ No change to the core tooling, the schema or the folder layout should be needed.
 │   ├── palette.json        # shared default palette (§5.1)
 │   ├── grids.json          # shared viewBox grid per image class (§5.2)
 │   ├── budgets.json        # shared complexity budgets and score thresholds (§7)
+│   ├── families.json       # the design elements that drawings share (§4.4)
 │   └── <PREFIX>/           # optional per-law overrides of the three files above
 ├── tools/
 │   ├── wetsvg/             # Python package `wetsvg` + CLI (§7)
@@ -138,7 +139,7 @@ There is one `.json` file per SVG with the same basename, and it must validate a
 - **`qa`**: `method` (`hand` | `seeded` | `imported`), `authors[]`, `review_status`
   (`draft` | `needs-review` | `reviewed` | `stale`), `last_lint`, `last_score` (values, the hash of the drawing and the tool
   version), `fidelity_waiver` and `user_waiver` (optional, §7.2), `updated`.
-- **`relations`**: `composite_parent`, `composite_parts[]`.
+- **`relations`**: `composite_parent`, `composite_parts[]`, `families[]` (optional, §4.4).
 
 All groups are always required. Fields that `wetsvg sync` cannot fill in for a new image (such as the
 meanings, `category` and `qa.method`) may be left out until `review_status` is `reviewed`.
@@ -150,6 +151,26 @@ meanings, `category` and `qa.method`) may be left out until `review_status` is `
   connects it to the composite.
 - The composite SVG is drawn by hand like every other file. It can reuse the shapes drawn for its
   parts, but it is a separate file, not an `<use>` of external files.
+
+### 4.4 Families
+
+A *family* is a set of drawings that share a design element: a pictogram (the bicycle), a frame (the red ring of
+a prohibition sign) or a marking (the red bar that ends a rule). The element is meant to be the same shape in every
+member, though its position, size and color may differ. So when it changes in one drawing, it has to change in
+all the others.
+
+- `config/families.json` describes the element of each family once: `"<name>": {"element": "<what it is>"}`. The name is
+  kebab-case and starts with the law prefix, unless the family spans several laws.
+- A drawing joins a family through `relations.families[]` in its sidecar: `{"name": "<name>"}`. It can be in several
+  families. A composite is in the families of its parts.
+- `svg_sha256` in that entry is the hash of the drawing when the family was last *confirmed*: someone
+  looked at the members and the shared element needs no further change. `wetsvg family <name> --confirm` writes it;
+  never edit it by hand.
+- If a member has another hash, or none, the linter gives an error (rule `family`). It cannot see whether the
+  shared element changed or something else in the drawing. So look: if it was the element, change the
+  other members too. Then confirm the family.
+
+These are not the families of `wetsvg seed` (§6), which are groups of figures that one script drafts.
 
 ## 5. SVG authoring conventions
 
@@ -216,6 +237,7 @@ Libraries: `lxml` (parsing and linting), `resvg` (the reference renderer), `libr
 | `wetsvg lint [--law PREFIX] [files]` | Run the hard rules (§7.1) and write the result to `qa.last_lint`. Also renews `qa.last_score` of drawings that changed since they were scored. Exits non-zero if any rule fails |
 | `wetsvg score [--law PREFIX] [files]` | Compute the fidelity and simplicity scores (§7.2) and write them to `qa.last_score`. Exits non-zero if one is below its threshold without a waiver |
 | `wetsvg lowest [--law PREFIX] [-n COUNT] [--waived] [files]` | List the lowest scores in `qa.last_score`, without the drawings that have a waiver (`--waived` includes them) |
+| `wetsvg family [--law PREFIX] [--confirm] [names]` | List the families (§4.4), or the members of one and which of them changed. Given a drawing, show its families. `--confirm` records that the shared element needs no further change |
 | `wetsvg report [--law PREFIX]` | Build the HTML gallery and diff report (§7.3) |
 | `wetsvg seed [--law PREFIX] <family>` | Run a seed generator, without overwriting anything |
 
@@ -230,6 +252,7 @@ Libraries: `lxml` (parsing and linting), `resvg` (the reference renderer), `libr
   score passes, so only `wetsvg score` gives the best scores. The result of a drawing is kept, outside the project, under
   a hash of everything it depends on (drawing, sidecar, raster, config, linter and libraries), so that the next run only
   compares what changed. `--no-cache` compares everything again.
+- **Families:** no member changed since its family was confirmed (§4.4), and every family is in `config/families.json`.
 - **Commons compatibility:** the file renders with librsvg without errors, librsvg and resvg give the same
   result within a tolerance, and it is valid against the SVG 1.1 schema.
 - **Sidecar:** it validates against the JSON Schema, and it agrees with the SVG (`colors[]` matches

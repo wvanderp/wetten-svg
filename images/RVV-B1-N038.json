@@ -79,6 +79,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-truck-side",
+        "svg_sha256": "c2798d0b5ce73f05d23d85ff69cc5a98ae458c7abbcf54662cf48a21042cbb79"
+      }
+    ]
   }
 }

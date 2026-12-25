@@ -75,6 +75,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-mark-diamond",
+        "svg_sha256": "2dae78ba2282a1dcf6bf16025ae3b703ea12297b31615dee67bb00a8706ddcde"
+      }
+    ]
   }
 }

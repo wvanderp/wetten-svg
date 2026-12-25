@@ -72,6 +72,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-blue-square",
+        "svg_sha256": "e12760626551e8c4b029b1d577d4d18ccc714bfc8a3ddf635f062fc9da01cea0"
+      },
+      {
+        "name": "bpr-parking-p",
+        "svg_sha256": "e12760626551e8c4b029b1d577d4d18ccc714bfc8a3ddf635f062fc9da01cea0"
+      },
+      {
+        "name": "bpr-distance-pointer",
+        "svg_sha256": "e12760626551e8c4b029b1d577d4d18ccc714bfc8a3ddf635f062fc9da01cea0"
+      }
+    ]
   }
 }

@@ -71,6 +71,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-red-tall",
+        "svg_sha256": "5005f706f094993a8746992cc5713f4cb171ebb974dc811fa436a08041975a86"
+      },
+      {
+        "name": "bpr-crossing-track",
+        "svg_sha256": "5005f706f094993a8746992cc5713f4cb171ebb974dc811fa436a08041975a86"
+      }
+    ]
   }
 }

@@ -71,6 +71,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-limit-triangle",
+        "svg_sha256": "2536cbb414f4a1d6641bc9c90274895e1a75ba56ad520b73f95e58c19f20faf4"
+      },
+      {
+        "name": "bpr-clearance-board",
+        "svg_sha256": "2536cbb414f4a1d6641bc9c90274895e1a75ba56ad520b73f95e58c19f20faf4"
+      }
+    ]
   }
 }

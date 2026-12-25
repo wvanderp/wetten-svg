@@ -14,7 +14,7 @@ from functools import lru_cache, partial
 from multiprocessing import get_context
 from pathlib import Path
 
-from . import __version__, cache, commons, lint, report, score, seed, sync
+from . import __version__, cache, commons, families, lint, report, score, seed, sync
 from .bwb import SourceError
 from .config import ConfigError
 from .naming import InvalidName, parse_name
@@ -122,6 +122,40 @@ def _lowest(args: argparse.Namespace, project: Project) -> int:
     return 0
 
 
+def _family(args: argparse.Namespace, project: Project) -> int:
+    if args.law:
+        project.registry[args.law]  # an unknown law is an error
+    if args.confirm and not args.names:
+        raise ConfigError("name the families to confirm")
+    described = families.load(project)
+    members = families.members(project, args.law)
+    if not args.names:
+        for name, drawings in members.items():
+            if drawings or not args.law:
+                count = sum(drawings.values())
+                note = f", {count} CHANGED" if count else ""
+                print(f"{name} ({len(drawings)} drawings{note}): {described.get(name, '?')}")
+        return 0
+    names = []
+    for given in args.names:
+        # A drawing stands for all families that it is in.
+        svg = project.images / f"{given}.svg"
+        found = [given] if given in described else [n for n, d in members.items() if svg in d]
+        if not found:
+            raise ConfigError(f"{given!r} is not a family, nor a drawing in one")
+        names += found
+    for name in dict.fromkeys(names):
+        drawings = members[name]
+        print(f"{name}: {described.get(name, '?')}")
+        for svg, is_changed in drawings.items():
+            note = "  CHANGED" if is_changed else "" if svg.is_file() else "  not drawn yet"
+            print(f"  {svg.stem}{note}")
+        if args.confirm:
+            families.confirm(name, list(drawings))
+            print(f"  confirmed: {sum(drawings.values())} changed of {len(drawings)}")
+    return 0
+
+
 def _report(args: argparse.Namespace, project: Project) -> int:
     print(report.build_report(project, project.registry.select(args.law)))
     return 0
@@ -159,6 +193,10 @@ def build_parser() -> argparse.ArgumentParser:
     command.add_argument("files", nargs="*", type=Path, help="default: everything in images/")
     command.add_argument("-n", "--count", type=int, default=10, help="how many (default: 10)")
     command.add_argument("--waived", action="store_true", help="include the waived drawings")
+    command = add("family", _family, "list the families of drawings that share a design element")
+    command.add_argument("names", nargs="*", help="families, or drawings to show the families of")
+    note = "record that the shared element is the same in all members now"
+    command.add_argument("--confirm", action="store_true", help=note)
     add("report", _report, "build the HTML gallery and diff report [stub]")
     add("seed", _seed, "run a seed generator").add_argument("family")
     return parser

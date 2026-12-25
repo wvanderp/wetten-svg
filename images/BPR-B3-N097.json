@@ -77,6 +77,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-vessel-bow-view",
+        "svg_sha256": "8b8b4cd6b06363b254204e158ad2b6f12e2cce4fa52a195ecde1791d1e7821f5"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "8b8b4cd6b06363b254204e158ad2b6f12e2cce4fa52a195ecde1791d1e7821f5"
+      },
+      {
+        "name": "bpr-light-all-round",
+        "svg_sha256": "8b8b4cd6b06363b254204e158ad2b6f12e2cce4fa52a195ecde1791d1e7821f5"
+      }
+    ]
   }
 }

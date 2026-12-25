@@ -70,6 +70,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-bridge-movable-closed",
+        "svg_sha256": "be083dc9c2f2a6724b27be97bf5cd2e205587e49f5c9740295e0dfbbe4e18752"
+      },
+      {
+        "name": "bpr-bridge-water",
+        "svg_sha256": "be083dc9c2f2a6724b27be97bf5cd2e205587e49f5c9740295e0dfbbe4e18752"
+      }
+    ]
   }
 }

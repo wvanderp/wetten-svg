@@ -71,6 +71,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-half-diamond",
+        "svg_sha256": "7c6b43ca53765d795102aaa09519d28a966cc5c6b73f0cf8d2c9908b0ce9e1e9"
+      },
+      {
+        "name": "bpr-bridge-fixed",
+        "svg_sha256": "7c6b43ca53765d795102aaa09519d28a966cc5c6b73f0cf8d2c9908b0ce9e1e9"
+      },
+      {
+        "name": "bpr-bridge-water",
+        "svg_sha256": "7c6b43ca53765d795102aaa09519d28a966cc5c6b73f0cf8d2c9908b0ce9e1e9"
+      }
+    ]
   }
 }

@@ -78,6 +78,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-red-square",
+        "svg_sha256": "e87429320cadd52f18711a299f16e03acc726c0aec030319fee2c1ed8b1fcde7"
+      },
+      {
+        "name": "bpr-major-waterway",
+        "svg_sha256": "e87429320cadd52f18711a299f16e03acc726c0aec030319fee2c1ed8b1fcde7"
+      }
+    ]
   }
 }

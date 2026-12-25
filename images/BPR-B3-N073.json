@@ -76,6 +76,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-vessel-motor",
+        "svg_sha256": "3da89c899a84323b0423fb40c24ba65ed26414f34322a119ddf6b4e96767f4a5"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "3da89c899a84323b0423fb40c24ba65ed26414f34322a119ddf6b4e96767f4a5"
+      },
+      {
+        "name": "bpr-mark-pennant",
+        "svg_sha256": "3da89c899a84323b0423fb40c24ba65ed26414f34322a119ddf6b4e96767f4a5"
+      }
+    ]
   }
 }

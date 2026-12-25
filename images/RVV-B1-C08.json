@@ -86,6 +86,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "rvv-red-ring",
+        "svg_sha256": "2501cedef510a09f4da9639cc85445a912c190332d2fb5f0d4bc4b7380ece5ef"
+      },
+      {
+        "name": "rvv-tractor",
+        "svg_sha256": "2501cedef510a09f4da9639cc85445a912c190332d2fb5f0d4bc4b7380ece5ef"
+      }
+    ]
   }
 }

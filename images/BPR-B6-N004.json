@@ -77,6 +77,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-bell",
+        "svg_sha256": "0d4fdab35cc346c6d44e50ea7af8a2d5bac68ebe4a24c7f9fe34abe44d032596"
+      }
+    ]
   }
 }

@@ -77,6 +77,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-vessel-barge",
+        "svg_sha256": "d14e1ece12586a60dce0fde24691a609cd1d579a15d6bf37fa8e2c51e8e7f99e"
+      },
+      {
+        "name": "bpr-person-with-signal",
+        "svg_sha256": "d14e1ece12586a60dce0fde24691a609cd1d579a15d6bf37fa8e2c51e8e7f99e"
+      },
+      {
+        "name": "bpr-scene-water",
+        "svg_sha256": "d14e1ece12586a60dce0fde24691a609cd1d579a15d6bf37fa8e2c51e8e7f99e"
+      }
+    ]
   }
 }

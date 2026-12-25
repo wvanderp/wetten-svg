@@ -71,6 +71,24 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-sport",
+        "svg_sha256": "081eab410e2b1b6a6cd26e4cfacb31505b57e555949fb8c68cdeff4f6fe86c22"
+      },
+      {
+        "name": "bpr-blue-wide",
+        "svg_sha256": "081eab410e2b1b6a6cd26e4cfacb31505b57e555949fb8c68cdeff4f6fe86c22"
+      },
+      {
+        "name": "bpr-white-arrow",
+        "svg_sha256": "081eab410e2b1b6a6cd26e4cfacb31505b57e555949fb8c68cdeff4f6fe86c22"
+      },
+      {
+        "name": "bpr-additional-plate",
+        "svg_sha256": "081eab410e2b1b6a6cd26e4cfacb31505b57e555949fb8c68cdeff4f6fe86c22"
+      }
+    ]
   }
 }

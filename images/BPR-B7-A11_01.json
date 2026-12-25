@@ -70,6 +70,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-light-box",
+        "svg_sha256": "447fb32b5eb227a173846e2dd3ae460957c09a457c966c11d7ac14ae3570e671"
+      },
+      {
+        "name": "bpr-flicker-light-sign",
+        "svg_sha256": "447fb32b5eb227a173846e2dd3ae460957c09a457c966c11d7ac14ae3570e671"
+      }
+    ]
   }
 }
