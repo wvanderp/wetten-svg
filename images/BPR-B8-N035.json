@@ -79,6 +79,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-banded-pole",
+        "svg_sha256": "324f60487ca06ce2afd446b1471a57f1a314261bb125258028928608cdfc0f30"
+      }
+    ]
   }
 }

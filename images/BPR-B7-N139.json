@@ -75,15 +75,15 @@
     "families": [
       {
         "name": "bpr-half-diamond",
-        "svg_sha256": "0fc858d4ba10a0a5e1d6774f81816d7eb145f4b62316703d97c929372058bc3e"
+        "svg_sha256": "1014be3fa53b7df4de0be8942384541cb7db463e941ae910a41ed2b4a050b59f"
       },
       {
         "name": "bpr-bridge-fixed",
-        "svg_sha256": "0fc858d4ba10a0a5e1d6774f81816d7eb145f4b62316703d97c929372058bc3e"
+        "svg_sha256": "1014be3fa53b7df4de0be8942384541cb7db463e941ae910a41ed2b4a050b59f"
       },
       {
         "name": "bpr-bridge-water",
-        "svg_sha256": "0fc858d4ba10a0a5e1d6774f81816d7eb145f4b62316703d97c929372058bc3e"
+        "svg_sha256": "1014be3fa53b7df4de0be8942384541cb7db463e941ae910a41ed2b4a050b59f"
       }
     ]
   }

@@ -77,11 +77,11 @@
     "families": [
       {
         "name": "bpr-sound-blast",
-        "svg_sha256": "5060a138dae768e90fb57f4ddfb25f5ac0102194a957e907c9b436ec9cebc35f"
+        "svg_sha256": "7cac323dd2af3fe2377ecde0322b24eb09027d6400b5fb12d5aaafd35210dbdf"
       },
       {
         "name": "bpr-sound-repeat",
-        "svg_sha256": "5060a138dae768e90fb57f4ddfb25f5ac0102194a957e907c9b436ec9cebc35f"
+        "svg_sha256": "7cac323dd2af3fe2377ecde0322b24eb09027d6400b5fb12d5aaafd35210dbdf"
       }
     ]
   }

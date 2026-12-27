@@ -81,15 +81,15 @@
     "families": [
       {
         "name": "bpr-vessels-abreast",
-        "svg_sha256": "e98f727d2cfb1e5771b5cda8f4d16677f9a7cb2642c7fcf0751f82f90a3b3763"
+        "svg_sha256": "18d42935738a0a9c23d2eab5a89da34ed026ecfa97ce5efd1f51d4dce4047000"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "e98f727d2cfb1e5771b5cda8f4d16677f9a7cb2642c7fcf0751f82f90a3b3763"
+        "svg_sha256": "18d42935738a0a9c23d2eab5a89da34ed026ecfa97ce5efd1f51d4dce4047000"
       },
       {
         "name": "bpr-light-all-round",
-        "svg_sha256": "e98f727d2cfb1e5771b5cda8f4d16677f9a7cb2642c7fcf0751f82f90a3b3763"
+        "svg_sha256": "18d42935738a0a9c23d2eab5a89da34ed026ecfa97ce5efd1f51d4dce4047000"
       }
     ]
   }

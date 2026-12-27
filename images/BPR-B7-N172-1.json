@@ -56,22 +56,22 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.981,
+        "blurred_ssim": 0.98,
         "chamfer": 0.998,
         "hausdorff95": 0.995
       },
-      "svg_sha256": "00d083a35698e4beb2770554ea4b839706a05d3a261c134da4f99aaef8d59c86",
+      "svg_sha256": "6e48947ffefc8ef4c9d257ec67f5bc386f737e7b8e2838b510b767fedb0dfc72",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     }
   },
   "relations": {
@@ -80,7 +80,7 @@
     "families": [
       {
         "name": "bpr-clearance-pointer",
-        "svg_sha256": "00d083a35698e4beb2770554ea4b839706a05d3a261c134da4f99aaef8d59c86"
+        "svg_sha256": "6e48947ffefc8ef4c9d257ec67f5bc386f737e7b8e2838b510b767fedb0dfc72"
       }
     ]
   }

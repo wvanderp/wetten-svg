@@ -75,15 +75,15 @@
     "families": [
       {
         "name": "bpr-blue-square",
-        "svg_sha256": "b2f63fb6908f7b4c21251c738c13ded870d1d302af360a25598a504ccce0f325"
+        "svg_sha256": "235706036bd115ada4ea36d89abe41593589a02a1a1f88f3cd4ddc9a5c338a5f"
       },
       {
         "name": "bpr-shore-plug",
-        "svg_sha256": "b2f63fb6908f7b4c21251c738c13ded870d1d302af360a25598a504ccce0f325"
+        "svg_sha256": "235706036bd115ada4ea36d89abe41593589a02a1a1f88f3cd4ddc9a5c338a5f"
       },
       {
         "name": "bpr-additional-plate",
-        "svg_sha256": "b2f63fb6908f7b4c21251c738c13ded870d1d302af360a25598a504ccce0f325"
+        "svg_sha256": "235706036bd115ada4ea36d89abe41593589a02a1a1f88f3cd4ddc9a5c338a5f"
       }
     ]
   }

@@ -58,7 +58,7 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "method": "seeded",
     "last_score": {
       "values": {
@@ -66,14 +66,14 @@
         "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "436542a5cca89dae9bb2c9bfa4374d7818c5e0ce506d150cddc2e678833193ba",
+      "svg_sha256": "b54294a311f0b69e3db7c34e1934be8f074c3ae206973a6a9ffeea356dfcb78b",
       "tool_version": "0.1.0",
       "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     }
   },
   "relations": {
@@ -85,11 +85,15 @@
     "families": [
       {
         "name": "bpr-red-square",
-        "svg_sha256": "a63849702a52cea03a3ab9760be6106f43d7f0fe71f92fbb06fcca54521688fc"
+        "svg_sha256": "b54294a311f0b69e3db7c34e1934be8f074c3ae206973a6a9ffeea356dfcb78b"
       },
       {
         "name": "bpr-limit-triangle",
-        "svg_sha256": "a63849702a52cea03a3ab9760be6106f43d7f0fe71f92fbb06fcca54521688fc"
+        "svg_sha256": "b54294a311f0b69e3db7c34e1934be8f074c3ae206973a6a9ffeea356dfcb78b"
+      },
+      {
+        "name": "bpr-digit-2",
+        "svg_sha256": "b54294a311f0b69e3db7c34e1934be8f074c3ae206973a6a9ffeea356dfcb78b"
       }
     ]
   }

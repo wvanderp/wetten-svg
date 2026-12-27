@@ -84,15 +84,15 @@
     "families": [
       {
         "name": "rvv-blue-disc",
-        "svg_sha256": "5fcf07823ca3427be89710b76ae909814a1e84707aa32283dbb507ab338cf726"
+        "svg_sha256": "834d1fb27521a64f2fa7ef5651a7485108ef1a527d7016e1698e2c6ab2e9852b"
       },
       {
         "name": "rvv-end-bar",
-        "svg_sha256": "5fcf07823ca3427be89710b76ae909814a1e84707aa32283dbb507ab338cf726"
+        "svg_sha256": "834d1fb27521a64f2fa7ef5651a7485108ef1a527d7016e1698e2c6ab2e9852b"
       },
       {
         "name": "rvv-tram",
-        "svg_sha256": "5fcf07823ca3427be89710b76ae909814a1e84707aa32283dbb507ab338cf726"
+        "svg_sha256": "834d1fb27521a64f2fa7ef5651a7485108ef1a527d7016e1698e2c6ab2e9852b"
       }
     ]
   }

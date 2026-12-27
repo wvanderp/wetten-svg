@@ -51,22 +51,22 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.979,
+        "blurred_ssim": 0.98,
         "chamfer": 0.998,
         "hausdorff95": 0.994
       },
-      "svg_sha256": "3a919f3d7a23e151bc67958c10a9b7abf5db59d459df93ecceb5446c30395d0e",
+      "svg_sha256": "28a22ddaef0bab3405a98320a04a00f0c6b9ec545328526388534d1a957dcb31",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     }
   },
   "relations": {
@@ -75,11 +75,11 @@
     "families": [
       {
         "name": "bpr-light-box",
-        "svg_sha256": "3a919f3d7a23e151bc67958c10a9b7abf5db59d459df93ecceb5446c30395d0e"
+        "svg_sha256": "28a22ddaef0bab3405a98320a04a00f0c6b9ec545328526388534d1a957dcb31"
       },
       {
         "name": "bpr-flicker-light-sign",
-        "svg_sha256": "3a919f3d7a23e151bc67958c10a9b7abf5db59d459df93ecceb5446c30395d0e"
+        "svg_sha256": "28a22ddaef0bab3405a98320a04a00f0c6b9ec545328526388534d1a957dcb31"
       }
     ]
   }

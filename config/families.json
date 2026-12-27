@@ -17,7 +17,7 @@
       "element": "A red bar with white edges that rises from bottom left to top right, across a blue sign that ends a rule."
     },
     "rvv-car-front": {
-      "element": "Pictogram of a passenger car seen from the front or rear, with a wide windscreen, two lamps and two wheels."
+      "element": "Pictogram of a passenger car seen from the front or rear, with a wide windscreen, two lamps and two wheels. The overtaking signs (F1 to F4) have a slightly different car than the other signs."
     },
     "rvv-truck-side": {
       "element": "Pictogram of a lorry seen from the side: cab on the left, a closed box and three wheels."
@@ -77,7 +77,7 @@
       "element": "Frame of a square information sign: a blue ground with a thin white line just inside its edge."
     },
     "bpr-red-diagonal": {
-      "element": "Red diagonal from the top left to the bottom right corner of a sign that forbids what the symbol shows; it runs behind the symbol."
+      "element": "Red diagonal from the top left to the bottom right corner of a sign that forbids what the symbol shows; it runs behind the symbol. On A.4.1 it lies a little off the corners, as in the print."
     },
     "bpr-parking-p": {
       "element": "The letter P for berthing."
@@ -167,7 +167,7 @@
       "element": "Scene of a vessel in distress: rockets with stars, a parachute light, a fire and a cloud of smoke."
     },
     "bpr-anchor-on-bed": {
-      "element": "Anchor on a chain that lies on the sloping river bed."
+      "element": "Anchor on a chain that lies on the sloping river bed. The ragged lower line of the bed is drawn after each print and may differ a little."
     },
     "bpr-anchor-buoy": {
       "element": "Yellow buoy that marks the place of an anchor, with a radar reflector on top."
@@ -296,7 +296,7 @@
       "element": "Dashed arrow with two heads between the marks of the limits of the passage."
     },
     "bpr-yellow-diamond": {
-      "element": "Yellow diamond with a thin black edge, for the recommended passage."
+      "element": "Yellow diamond with a black edge, for the recommended passage."
     },
     "bpr-yellow-light": {
       "element": "Yellow disc without an edge, for the recommended passage by night."
@@ -366,6 +366,45 @@
     },
     "bpr-route-map": {
       "element": "Green route board with white arrows that branch to place names."
+    },
+    "bpr-digit-2": {
+      "element": "The digit 2 in the number on a sign: a round bowl with a straight diagonal to a flat foot. The bold 2 of A.5.1 and C.1, the thin one of C.5, and the 2 with a longer hook of -0,25 are other shapes."
+    },
+    "bpr-prohibition-disc": {
+      "element": "Frame of a prohibition sign on board: a red ring with a red diagonal that runs over the symbol, on a white square with a black edge."
+    },
+    "bpr-berthing-distance-sign": {
+      "element": "Sign that forbids berthing within a distance: the sign with the struck-out P above a white triangle, point down, with the number of metres."
+    },
+    "bpr-gps-vessel": {
+      "element": "Vessel seen from above as a blue shape with a blunt stern and a rounded bow, with the GPS antenna and the lettered dimension lines."
+    },
+    "bpr-light-bar": {
+      "element": "Bar that shows the rhythm of a light: a black bar with the flashes in the color of the light. A quick light is a row of small triangles."
+    },
+    "bpr-buoy": {
+      "element": "Buoys and beacons of the buoyage figures, each on a short ground line: the can, the cone, the sphere, the spar and the beacons on a wide foot. A buoy of the same kind has the same outline, whatever its colors."
+    },
+    "bpr-cardinal-buoy": {
+      "element": "Cardinal buoys in black with a second color: a pillar on a wide foot, a spar and beacons."
+    },
+    "bpr-topmark": {
+      "element": "Topmark of a buoy: a cylinder, a cone with its point up, a ball or a diagonal cross."
+    },
+    "bpr-branch-bare": {
+      "element": "Bare branch with its twigs up, that marks the side of a fairway."
+    },
+    "bpr-branch-bound": {
+      "element": "Branch with its twigs tied together and pointing down, that marks the side of a fairway."
+    },
+    "bpr-bank-board": {
+      "element": "Board of a bank mark on two thin posts."
+    },
+    "bpr-tower-with-gallery": {
+      "element": "Banded tower with a white gallery of four panes and a ball on top."
+    },
+    "bpr-banded-pole": {
+      "element": "Pole with colored and white bands and a topmark, at a harbor mouth."
     }
   }
 }

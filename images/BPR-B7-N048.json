@@ -75,11 +75,11 @@
     "families": [
       {
         "name": "bpr-red-square",
-        "svg_sha256": "277272bc3943e41111b375228329aa703bed885564ad20caeac96243bb221c8f"
+        "svg_sha256": "b3347d79626d427bc84b114beff294a0cc3a56f7eaca00064801a4bf91c07914"
       },
       {
         "name": "bpr-limit-triangle",
-        "svg_sha256": "277272bc3943e41111b375228329aa703bed885564ad20caeac96243bb221c8f"
+        "svg_sha256": "b3347d79626d427bc84b114beff294a0cc3a56f7eaca00064801a4bf91c07914"
       }
     ]
   }

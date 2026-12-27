@@ -80,15 +80,15 @@
     "families": [
       {
         "name": "bpr-red-square",
-        "svg_sha256": "4153df020f5bcd213095029efe339e0aab3f7596ae212287f8b5f0aad950ebde"
+        "svg_sha256": "a3f2905a24980098eee5bd808bae0388da65a670cd8bcf3298fb1e57b98b20e6"
       },
       {
         "name": "bpr-red-diagonal",
-        "svg_sha256": "4153df020f5bcd213095029efe339e0aab3f7596ae212287f8b5f0aad950ebde"
+        "svg_sha256": "a3f2905a24980098eee5bd808bae0388da65a670cd8bcf3298fb1e57b98b20e6"
       },
       {
         "name": "bpr-sport",
-        "svg_sha256": "4153df020f5bcd213095029efe339e0aab3f7596ae212287f8b5f0aad950ebde"
+        "svg_sha256": "a3f2905a24980098eee5bd808bae0388da65a670cd8bcf3298fb1e57b98b20e6"
       }
     ]
   }

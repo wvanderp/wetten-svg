@@ -89,15 +89,15 @@
     "families": [
       {
         "name": "bpr-vessel-motor",
-        "svg_sha256": "a89a5dfb2cc48ab3eccf0e0eb50398e1d9e63fea269399289e392c4dbbc8de66"
+        "svg_sha256": "a91170d3f0645f323ba84fd261922e362e677d2e6cbd90baf21cba283770c7e8"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "a89a5dfb2cc48ab3eccf0e0eb50398e1d9e63fea269399289e392c4dbbc8de66"
+        "svg_sha256": "a91170d3f0645f323ba84fd261922e362e677d2e6cbd90baf21cba283770c7e8"
       },
       {
         "name": "bpr-mark-cylinder",
-        "svg_sha256": "a89a5dfb2cc48ab3eccf0e0eb50398e1d9e63fea269399289e392c4dbbc8de66"
+        "svg_sha256": "a91170d3f0645f323ba84fd261922e362e677d2e6cbd90baf21cba283770c7e8"
       }
     ]
   }

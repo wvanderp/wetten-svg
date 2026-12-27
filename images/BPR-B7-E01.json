@@ -93,11 +93,11 @@
     "families": [
       {
         "name": "bpr-passage-board",
-        "svg_sha256": "cc677eab56a35085f369401d8b0570d40d3ca1da760f29f69ffc3d9afe2cbec2"
+        "svg_sha256": "dcaab03ea18d52b9b626bb0d654c4d8255e0e69ee2ef5a4a3edd8f458dbffce8"
       },
       {
         "name": "bpr-light-box",
-        "svg_sha256": "cc677eab56a35085f369401d8b0570d40d3ca1da760f29f69ffc3d9afe2cbec2"
+        "svg_sha256": "dcaab03ea18d52b9b626bb0d654c4d8255e0e69ee2ef5a4a3edd8f458dbffce8"
       }
     ]
   }

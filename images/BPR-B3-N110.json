@@ -81,27 +81,27 @@
     "families": [
       {
         "name": "bpr-vessel-bow-view",
-        "svg_sha256": "e3086b7b274477878d51cff8138a8d7e55b59cf8c26e3c25d164cf8795337d59"
+        "svg_sha256": "631ceadbe4454dcb282b71a8ef4509c297adf88b0b24a47d4741a1c4d3dce2f1"
       },
       {
         "name": "bpr-anchor-on-bed",
-        "svg_sha256": "e3086b7b274477878d51cff8138a8d7e55b59cf8c26e3c25d164cf8795337d59"
+        "svg_sha256": "631ceadbe4454dcb282b71a8ef4509c297adf88b0b24a47d4741a1c4d3dce2f1"
       },
       {
         "name": "bpr-anchor-buoy",
-        "svg_sha256": "e3086b7b274477878d51cff8138a8d7e55b59cf8c26e3c25d164cf8795337d59"
+        "svg_sha256": "631ceadbe4454dcb282b71a8ef4509c297adf88b0b24a47d4741a1c4d3dce2f1"
       },
       {
         "name": "bpr-radar-reflector",
-        "svg_sha256": "e3086b7b274477878d51cff8138a8d7e55b59cf8c26e3c25d164cf8795337d59"
+        "svg_sha256": "631ceadbe4454dcb282b71a8ef4509c297adf88b0b24a47d4741a1c4d3dce2f1"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "e3086b7b274477878d51cff8138a8d7e55b59cf8c26e3c25d164cf8795337d59"
+        "svg_sha256": "631ceadbe4454dcb282b71a8ef4509c297adf88b0b24a47d4741a1c4d3dce2f1"
       },
       {
         "name": "bpr-mark-red-white-flag",
-        "svg_sha256": "e3086b7b274477878d51cff8138a8d7e55b59cf8c26e3c25d164cf8795337d59"
+        "svg_sha256": "631ceadbe4454dcb282b71a8ef4509c297adf88b0b24a47d4741a1c4d3dce2f1"
       }
     ]
   }

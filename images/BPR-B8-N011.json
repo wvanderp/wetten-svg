@@ -79,6 +79,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-buoy",
+        "svg_sha256": "fe14d7ccaabe097bb2deafb3e96c91463a3e1f61734da904e456bb5b02b198f6"
+      },
+      {
+        "name": "bpr-topmark",
+        "svg_sha256": "fe14d7ccaabe097bb2deafb3e96c91463a3e1f61734da904e456bb5b02b198f6"
+      },
+      {
+        "name": "bpr-no-passage-board",
+        "svg_sha256": "fe14d7ccaabe097bb2deafb3e96c91463a3e1f61734da904e456bb5b02b198f6"
+      }
+    ]
   }
 }

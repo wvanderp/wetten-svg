@@ -74,11 +74,11 @@
     "families": [
       {
         "name": "bpr-bridge-movable-open",
-        "svg_sha256": "a4e11ba4701ce084c61b331099ad2d1798589abad98274dfb2369dffc18d20af"
+        "svg_sha256": "39eec1edfc0e0bafbc17572084df051b1209c320852b983813eb2f28971123e6"
       },
       {
         "name": "bpr-bridge-water",
-        "svg_sha256": "a4e11ba4701ce084c61b331099ad2d1798589abad98274dfb2369dffc18d20af"
+        "svg_sha256": "39eec1edfc0e0bafbc17572084df051b1209c320852b983813eb2f28971123e6"
       }
     ]
   }

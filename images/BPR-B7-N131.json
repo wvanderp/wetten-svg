@@ -75,19 +75,19 @@
     "families": [
       {
         "name": "bpr-sport",
-        "svg_sha256": "081eab410e2b1b6a6cd26e4cfacb31505b57e555949fb8c68cdeff4f6fe86c22"
+        "svg_sha256": "1c77c9ec6df85e53ca5b659acd7b41710f8c7eb5e667004ee5cbc0fedd7eaa79"
       },
       {
         "name": "bpr-blue-wide",
-        "svg_sha256": "081eab410e2b1b6a6cd26e4cfacb31505b57e555949fb8c68cdeff4f6fe86c22"
+        "svg_sha256": "1c77c9ec6df85e53ca5b659acd7b41710f8c7eb5e667004ee5cbc0fedd7eaa79"
       },
       {
         "name": "bpr-white-arrow",
-        "svg_sha256": "081eab410e2b1b6a6cd26e4cfacb31505b57e555949fb8c68cdeff4f6fe86c22"
+        "svg_sha256": "1c77c9ec6df85e53ca5b659acd7b41710f8c7eb5e667004ee5cbc0fedd7eaa79"
       },
       {
         "name": "bpr-additional-plate",
-        "svg_sha256": "081eab410e2b1b6a6cd26e4cfacb31505b57e555949fb8c68cdeff4f6fe86c22"
+        "svg_sha256": "1c77c9ec6df85e53ca5b659acd7b41710f8c7eb5e667004ee5cbc0fedd7eaa79"
       }
     ]
   }

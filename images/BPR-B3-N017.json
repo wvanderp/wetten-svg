@@ -83,19 +83,19 @@
     "families": [
       {
         "name": "bpr-vessel-motor",
-        "svg_sha256": "a34309bc61c2bb2d54ff05c2b702e00eb121a3cb5cfaf1a035593cfabb91592e"
+        "svg_sha256": "f6e694fcc7cb88e6da37d99eb403e226c0385bed0ce5caf9b828d26b1db35817"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "a34309bc61c2bb2d54ff05c2b702e00eb121a3cb5cfaf1a035593cfabb91592e"
+        "svg_sha256": "f6e694fcc7cb88e6da37d99eb403e226c0385bed0ce5caf9b828d26b1db35817"
       },
       {
         "name": "bpr-light-sector",
-        "svg_sha256": "a34309bc61c2bb2d54ff05c2b702e00eb121a3cb5cfaf1a035593cfabb91592e"
+        "svg_sha256": "f6e694fcc7cb88e6da37d99eb403e226c0385bed0ce5caf9b828d26b1db35817"
       },
       {
         "name": "bpr-flicker-light",
-        "svg_sha256": "a34309bc61c2bb2d54ff05c2b702e00eb121a3cb5cfaf1a035593cfabb91592e"
+        "svg_sha256": "f6e694fcc7cb88e6da37d99eb403e226c0385bed0ce5caf9b828d26b1db35817"
       }
     ]
   }

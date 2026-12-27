@@ -90,11 +90,11 @@
     "families": [
       {
         "name": "rvv-warning-triangle",
-        "svg_sha256": "19d1302396bb9601ac7631147c9c44176b3fb3bf03de3caa1b5a7f9ef19ac320"
+        "svg_sha256": "318b4b939f851190511a5c0455e74e48a7fcc464bb5498dd175c6c5cfa9abacb"
       },
       {
         "name": "rvv-car-front",
-        "svg_sha256": "19d1302396bb9601ac7631147c9c44176b3fb3bf03de3caa1b5a7f9ef19ac320"
+        "svg_sha256": "318b4b939f851190511a5c0455e74e48a7fcc464bb5498dd175c6c5cfa9abacb"
       }
     ]
   }

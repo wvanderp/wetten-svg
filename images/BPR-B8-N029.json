@@ -76,6 +76,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-light-bar",
+        "svg_sha256": "17a12682e03aebc2f941656f5be4f6eeddc228263389257835b4a51c3ab54159"
+      }
+    ]
   }
 }

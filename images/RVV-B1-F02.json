@@ -82,11 +82,11 @@
     "families": [
       {
         "name": "rvv-end-stripes",
-        "svg_sha256": "3bcbc5a93f8a48f0f96e60fc2e75959cce8d62c95ac9074184510af41c3d7324"
+        "svg_sha256": "eb5742a9d870d16c8c52098f3dfd6cecf656debb4c85d2ece5016550d52e49ca"
       },
       {
         "name": "rvv-car-front",
-        "svg_sha256": "3bcbc5a93f8a48f0f96e60fc2e75959cce8d62c95ac9074184510af41c3d7324"
+        "svg_sha256": "eb5742a9d870d16c8c52098f3dfd6cecf656debb4c85d2ece5016550d52e49ca"
       }
     ]
   }

@@ -74,11 +74,11 @@
     "families": [
       {
         "name": "bpr-blue-square",
-        "svg_sha256": "2da628fb8e9f8f61d7ecddae1a9253a4fcd41259be1ff4893a8a0e51451d31b4"
+        "svg_sha256": "a6b86651557c6584304c5bd09b0b9b61a5c0396e057e68ea499a4aa3cf9ac16b"
       },
       {
         "name": "bpr-speedboat",
-        "svg_sha256": "2da628fb8e9f8f61d7ecddae1a9253a4fcd41259be1ff4893a8a0e51451d31b4"
+        "svg_sha256": "a6b86651557c6584304c5bd09b0b9b61a5c0396e057e68ea499a4aa3cf9ac16b"
       }
     ]
   }

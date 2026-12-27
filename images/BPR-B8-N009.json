@@ -77,6 +77,20 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-buoy",
+        "svg_sha256": "6e27f49f7891c887b774c821fee98d275fe5bafeb3de0cddd873384f429e6893"
+      },
+      {
+        "name": "bpr-topmark",
+        "svg_sha256": "6e27f49f7891c887b774c821fee98d275fe5bafeb3de0cddd873384f429e6893"
+      },
+      {
+        "name": "bpr-branch-bound",
+        "svg_sha256": "6e27f49f7891c887b774c821fee98d275fe5bafeb3de0cddd873384f429e6893"
+      }
+    ]
   }
 }

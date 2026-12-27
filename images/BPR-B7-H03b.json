@@ -52,22 +52,22 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.99,
+        "blurred_ssim": 0.991,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "9ed36461587493815474cf1f7e500400349800630062c2c6331549671ef2e294",
+      "svg_sha256": "d0f9d9e35c8901d532a71bb9fa38308a0a0e9ccc482d17ad86172749bc21aaa1",
       "tool_version": "0.1.0",
       "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     }
   },
   "relations": {
@@ -79,11 +79,11 @@
     "families": [
       {
         "name": "bpr-sluice-lights",
-        "svg_sha256": "0b8ac56c02546a04740664d80a66ee5a7b204d2e6f7266337b485cf92993cbb2"
+        "svg_sha256": "d0f9d9e35c8901d532a71bb9fa38308a0a0e9ccc482d17ad86172749bc21aaa1"
       },
       {
         "name": "bpr-inlet-pennant",
-        "svg_sha256": "0b8ac56c02546a04740664d80a66ee5a7b204d2e6f7266337b485cf92993cbb2"
+        "svg_sha256": "d0f9d9e35c8901d532a71bb9fa38308a0a0e9ccc482d17ad86172749bc21aaa1"
       }
     ]
   }

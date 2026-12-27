@@ -57,22 +57,22 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.983,
+        "blurred_ssim": 0.978,
         "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "03585cfc7dd359f72281c8222e606ac43a9fd3bf60174f018fe2bd87450a0fa1",
+      "svg_sha256": "8352501bff0bd1dc517a0d626a8ca1b348e1151d403c5a4ab084967b35c116c5",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     }
   },
   "relations": {
@@ -81,7 +81,7 @@
     "families": [
       {
         "name": "bpr-sluice-flag",
-        "svg_sha256": "6a1468d693951a92c96451a96dc8a3e392d2ae79f67513a44bcd46d09cecf940"
+        "svg_sha256": "8352501bff0bd1dc517a0d626a8ca1b348e1151d403c5a4ab084967b35c116c5"
       }
     ]
   }

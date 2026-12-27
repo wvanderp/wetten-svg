@@ -75,11 +75,11 @@
     "families": [
       {
         "name": "bpr-weir",
-        "svg_sha256": "0333c0c58e42ef96457f27ec50d02e2b5b91a500e0b292d9c3cc3062f638994b"
+        "svg_sha256": "ad9900beaa92c7b3532b2fbe03adce4dcb5d5c0586fac1b72acdf9987de388a1"
       },
       {
         "name": "bpr-bridge-water",
-        "svg_sha256": "0333c0c58e42ef96457f27ec50d02e2b5b91a500e0b292d9c3cc3062f638994b"
+        "svg_sha256": "ad9900beaa92c7b3532b2fbe03adce4dcb5d5c0586fac1b72acdf9987de388a1"
       }
     ]
   }

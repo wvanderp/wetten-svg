@@ -81,15 +81,15 @@
     "families": [
       {
         "name": "bpr-vessel-small-open",
-        "svg_sha256": "66ab04e25d33acc3fa26f50a89737986fe88d7e2da647ee2b7ccfe9a37eba083"
+        "svg_sha256": "126e413242c97d18717697ec527734ea8ae347e4f5fe70166b67db421cf7122c"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "66ab04e25d33acc3fa26f50a89737986fe88d7e2da647ee2b7ccfe9a37eba083"
+        "svg_sha256": "126e413242c97d18717697ec527734ea8ae347e4f5fe70166b67db421cf7122c"
       },
       {
         "name": "bpr-light-all-round",
-        "svg_sha256": "66ab04e25d33acc3fa26f50a89737986fe88d7e2da647ee2b7ccfe9a37eba083"
+        "svg_sha256": "126e413242c97d18717697ec527734ea8ae347e4f5fe70166b67db421cf7122c"
       }
     ]
   }

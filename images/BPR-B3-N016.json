@@ -81,15 +81,15 @@
     "families": [
       {
         "name": "bpr-vessel-motor",
-        "svg_sha256": "d942306e9e4bd832a7b3b8e0c377eed5847469b2281728f2d6058a7af485d74d"
+        "svg_sha256": "886b40548756b9adf7fac5d6c157482817cd25e95a376475e7cf36f657921502"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "d942306e9e4bd832a7b3b8e0c377eed5847469b2281728f2d6058a7af485d74d"
+        "svg_sha256": "886b40548756b9adf7fac5d6c157482817cd25e95a376475e7cf36f657921502"
       },
       {
         "name": "bpr-mark-ball",
-        "svg_sha256": "d942306e9e4bd832a7b3b8e0c377eed5847469b2281728f2d6058a7af485d74d"
+        "svg_sha256": "886b40548756b9adf7fac5d6c157482817cd25e95a376475e7cf36f657921502"
       }
     ]
   }

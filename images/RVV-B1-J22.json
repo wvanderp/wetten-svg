@@ -90,11 +90,11 @@
     "families": [
       {
         "name": "rvv-warning-triangle",
-        "svg_sha256": "2c15b33ce32b6efd128536ed63785d6dbe459682f0c16eac2d6c13e06aaf0ac9"
+        "svg_sha256": "dd6ed4a59556ff8007bf601ff551e22fc199570583e523a96dc37a878817faf6"
       },
       {
         "name": "rvv-zebra-crossing",
-        "svg_sha256": "2c15b33ce32b6efd128536ed63785d6dbe459682f0c16eac2d6c13e06aaf0ac9"
+        "svg_sha256": "dd6ed4a59556ff8007bf601ff551e22fc199570583e523a96dc37a878817faf6"
       }
     ]
   }

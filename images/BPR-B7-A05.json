@@ -68,22 +68,22 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.978,
+        "blurred_ssim": 0.979,
         "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "d5a98e29f6b50ae2797460d4d70330bddd8514da57d2237bfa5e195fbcbba1c0",
+      "svg_sha256": "3a916f2fe163b814f1dbb4d83165145e96f0a110e0bb560fbab76affe7397e43",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     }
   },
   "relations": {
@@ -92,15 +92,15 @@
     "families": [
       {
         "name": "bpr-red-square",
-        "svg_sha256": "d5a98e29f6b50ae2797460d4d70330bddd8514da57d2237bfa5e195fbcbba1c0"
+        "svg_sha256": "3a916f2fe163b814f1dbb4d83165145e96f0a110e0bb560fbab76affe7397e43"
       },
       {
         "name": "bpr-red-diagonal",
-        "svg_sha256": "d5a98e29f6b50ae2797460d4d70330bddd8514da57d2237bfa5e195fbcbba1c0"
+        "svg_sha256": "3a916f2fe163b814f1dbb4d83165145e96f0a110e0bb560fbab76affe7397e43"
       },
       {
         "name": "bpr-parking-p",
-        "svg_sha256": "d5a98e29f6b50ae2797460d4d70330bddd8514da57d2237bfa5e195fbcbba1c0"
+        "svg_sha256": "3a916f2fe163b814f1dbb4d83165145e96f0a110e0bb560fbab76affe7397e43"
       }
     ]
   }

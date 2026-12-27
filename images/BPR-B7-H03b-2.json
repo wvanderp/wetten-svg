@@ -57,22 +57,22 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.978,
+        "blurred_ssim": 0.984,
         "chamfer": 0.998,
         "hausdorff95": 0.995
       },
-      "svg_sha256": "b54a3305f800a2526e2e0356833889cad27283c4767231884a6bd82c6340f181",
+      "svg_sha256": "f9a5248f162e809a0c0e9ccb854a8cba9621aed9f512b577cef28aa151f2368b",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     }
   },
   "relations": {
@@ -81,7 +81,7 @@
     "families": [
       {
         "name": "bpr-inlet-pennant",
-        "svg_sha256": "282027e5014059e6198cce9bcdd17885f54f9cc64cc55b49ef09b2897382b368"
+        "svg_sha256": "f9a5248f162e809a0c0e9ccb854a8cba9621aed9f512b577cef28aa151f2368b"
       }
     ]
   }

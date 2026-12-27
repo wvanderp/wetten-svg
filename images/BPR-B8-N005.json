@@ -58,7 +58,7 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2026-12-27",
     "method": "seeded",
     "last_lint": {
       "passed": true,
@@ -67,18 +67,32 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.983,
+        "blurred_ssim": 0.982,
         "chamfer": 0.999,
-        "hausdorff95": 0.997
+        "hausdorff95": 0.996
       },
-      "svg_sha256": "81268ae2e03802d1bf8dcefa7182e688cd23faebaf095b7836821648eac76dcc",
+      "svg_sha256": "5e163a553cff9adc1f34173b870c961e1dc870b2d6e819493c79a1be5f9546ed",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "fidelity_waiver": "A white speck without ink, about 3 pixels wide, lies in the green of the spar buoy just below the line between red and green. The drawing leaves it out."
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-light-bar",
+        "svg_sha256": "5e163a553cff9adc1f34173b870c961e1dc870b2d6e819493c79a1be5f9546ed"
+      },
+      {
+        "name": "bpr-buoy",
+        "svg_sha256": "5e163a553cff9adc1f34173b870c961e1dc870b2d6e819493c79a1be5f9546ed"
+      },
+      {
+        "name": "bpr-topmark",
+        "svg_sha256": "5e163a553cff9adc1f34173b870c961e1dc870b2d6e819493c79a1be5f9546ed"
+      }
+    ]
   }
 }

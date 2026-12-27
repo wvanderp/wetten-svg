@@ -78,11 +78,11 @@
     "families": [
       {
         "name": "bpr-yellow-diamond",
-        "svg_sha256": "aa31eef31929b0495ac3bb103e5a8e27e373744c66890cda94a590f49c33e53c"
+        "svg_sha256": "32cf5ba19fb22e93fb2d4994213432ceb4788175c25bd569f5436598df925cb7"
       },
       {
         "name": "bpr-yellow-light",
-        "svg_sha256": "aa31eef31929b0495ac3bb103e5a8e27e373744c66890cda94a590f49c33e53c"
+        "svg_sha256": "32cf5ba19fb22e93fb2d4994213432ceb4788175c25bd569f5436598df925cb7"
       }
     ]
   }

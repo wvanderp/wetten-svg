@@ -74,11 +74,11 @@
     "families": [
       {
         "name": "bpr-light-box",
-        "svg_sha256": "447fb32b5eb227a173846e2dd3ae460957c09a457c966c11d7ac14ae3570e671"
+        "svg_sha256": "d9ea4f888d21ac0c8afaba82fb0d1c4a3f9030d71adcf5ba6cba1a0c030f24cf"
       },
       {
         "name": "bpr-flicker-light-sign",
-        "svg_sha256": "447fb32b5eb227a173846e2dd3ae460957c09a457c966c11d7ac14ae3570e671"
+        "svg_sha256": "d9ea4f888d21ac0c8afaba82fb0d1c4a3f9030d71adcf5ba6cba1a0c030f24cf"
       }
     ]
   }

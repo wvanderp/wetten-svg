@@ -66,12 +66,12 @@
       },
       "svg_sha256": "b88ca61753e059351ed8fc76eb56aa42275e071dd9fb470be96f8816a2efd07c",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     }
   },
   "relations": {
@@ -80,7 +80,7 @@
     "families": [
       {
         "name": "bpr-clearance-pointer",
-        "svg_sha256": "d9deec977a771f948c64bf4d3b4cfa85e3d961be452bd97e174d5e248ee32ba7"
+        "svg_sha256": "b88ca61753e059351ed8fc76eb56aa42275e071dd9fb470be96f8816a2efd07c"
       }
     ]
   }

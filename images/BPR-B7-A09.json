@@ -92,23 +92,23 @@
     "families": [
       {
         "name": "bpr-red-square",
-        "svg_sha256": "b2a889f1a9d8de6b7f7d7e9f97a7e70ffee6bfd944b0790bc92d138be089b5ff"
+        "svg_sha256": "a469d53f29beca8bc8c85dcd9d88eb8ae9efdde2249583aaef8259b3cc10872e"
       },
       {
         "name": "bpr-red-diagonal",
-        "svg_sha256": "b2a889f1a9d8de6b7f7d7e9f97a7e70ffee6bfd944b0790bc92d138be089b5ff"
+        "svg_sha256": "a469d53f29beca8bc8c85dcd9d88eb8ae9efdde2249583aaef8259b3cc10872e"
       },
       {
         "name": "bpr-wash",
-        "svg_sha256": "b2a889f1a9d8de6b7f7d7e9f97a7e70ffee6bfd944b0790bc92d138be089b5ff"
+        "svg_sha256": "a469d53f29beca8bc8c85dcd9d88eb8ae9efdde2249583aaef8259b3cc10872e"
       },
       {
         "name": "bpr-light-box",
-        "svg_sha256": "b2a889f1a9d8de6b7f7d7e9f97a7e70ffee6bfd944b0790bc92d138be089b5ff"
+        "svg_sha256": "a469d53f29beca8bc8c85dcd9d88eb8ae9efdde2249583aaef8259b3cc10872e"
       },
       {
         "name": "bpr-white-light",
-        "svg_sha256": "b2a889f1a9d8de6b7f7d7e9f97a7e70ffee6bfd944b0790bc92d138be089b5ff"
+        "svg_sha256": "a469d53f29beca8bc8c85dcd9d88eb8ae9efdde2249583aaef8259b3cc10872e"
       }
     ]
   }

@@ -74,15 +74,15 @@
     "families": [
       {
         "name": "bpr-yellow-diamond",
-        "svg_sha256": "789dade582d4b096385cd9a5e21233259e63541f2c6c2c10404529bae657f3a4"
+        "svg_sha256": "fabde81b2fb6a6595cd1d0ffc1ee1110b35623e78bf84ea40af8ed92b33d7c23"
       },
       {
         "name": "bpr-bridge-fixed",
-        "svg_sha256": "789dade582d4b096385cd9a5e21233259e63541f2c6c2c10404529bae657f3a4"
+        "svg_sha256": "fabde81b2fb6a6595cd1d0ffc1ee1110b35623e78bf84ea40af8ed92b33d7c23"
       },
       {
         "name": "bpr-bridge-water",
-        "svg_sha256": "789dade582d4b096385cd9a5e21233259e63541f2c6c2c10404529bae657f3a4"
+        "svg_sha256": "fabde81b2fb6a6595cd1d0ffc1ee1110b35623e78bf84ea40af8ed92b33d7c23"
       }
     ]
   }

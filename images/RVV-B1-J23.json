@@ -90,11 +90,11 @@
     "families": [
       {
         "name": "rvv-warning-triangle",
-        "svg_sha256": "aa4e0be08765378e1c152b3a9edb35f1ea1fcaf7e7abfad8e5e7cde605b35440"
+        "svg_sha256": "b4b3a342d98e1dfe191c7525c072d7b24fa69c4a9df68eb0833bf4e545a51352"
       },
       {
         "name": "rvv-pedestrian",
-        "svg_sha256": "aa4e0be08765378e1c152b3a9edb35f1ea1fcaf7e7abfad8e5e7cde605b35440"
+        "svg_sha256": "b4b3a342d98e1dfe191c7525c072d7b24fa69c4a9df68eb0833bf4e545a51352"
       }
     ]
   }

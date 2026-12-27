@@ -81,15 +81,15 @@
     "families": [
       {
         "name": "bpr-vessel-barge",
-        "svg_sha256": "91694feb212bacaba644adc09d23681eb9995be22294802f8053ceec8168c86e"
+        "svg_sha256": "75c6befd5d2c51b575fac99218ac68147eedb7cea999efd979452919d3538779"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "91694feb212bacaba644adc09d23681eb9995be22294802f8053ceec8168c86e"
+        "svg_sha256": "75c6befd5d2c51b575fac99218ac68147eedb7cea999efd979452919d3538779"
       },
       {
         "name": "bpr-mark-cone",
-        "svg_sha256": "91694feb212bacaba644adc09d23681eb9995be22294802f8053ceec8168c86e"
+        "svg_sha256": "75c6befd5d2c51b575fac99218ac68147eedb7cea999efd979452919d3538779"
       }
     ]
   }

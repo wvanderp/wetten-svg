@@ -83,23 +83,23 @@
     "families": [
       {
         "name": "bpr-vessel-bow-view",
-        "svg_sha256": "e04d035e75534de1d40370bb0e65e1dca9405bbced5e24d49e53bf8888bf180f"
+        "svg_sha256": "1a88a7c0d4b26fe6b4e606ff8eedfad0cf6fd6c576de3fb18ed4d98198a60e29"
       },
       {
         "name": "bpr-anchor-on-bed",
-        "svg_sha256": "e04d035e75534de1d40370bb0e65e1dca9405bbced5e24d49e53bf8888bf180f"
+        "svg_sha256": "1a88a7c0d4b26fe6b4e606ff8eedfad0cf6fd6c576de3fb18ed4d98198a60e29"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "e04d035e75534de1d40370bb0e65e1dca9405bbced5e24d49e53bf8888bf180f"
+        "svg_sha256": "1a88a7c0d4b26fe6b4e606ff8eedfad0cf6fd6c576de3fb18ed4d98198a60e29"
       },
       {
         "name": "bpr-mark-ball",
-        "svg_sha256": "e04d035e75534de1d40370bb0e65e1dca9405bbced5e24d49e53bf8888bf180f"
+        "svg_sha256": "1a88a7c0d4b26fe6b4e606ff8eedfad0cf6fd6c576de3fb18ed4d98198a60e29"
       },
       {
         "name": "bpr-mark-diamond",
-        "svg_sha256": "e04d035e75534de1d40370bb0e65e1dca9405bbced5e24d49e53bf8888bf180f"
+        "svg_sha256": "1a88a7c0d4b26fe6b4e606ff8eedfad0cf6fd6c576de3fb18ed4d98198a60e29"
       }
     ]
   }

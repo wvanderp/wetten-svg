@@ -87,7 +87,11 @@
     "families": [
       {
         "name": "bpr-blue-square",
-        "svg_sha256": "fc6859140d60ecf80f1b889e3e72078851043dec26e61ad6a26b1fc4051f0f09"
+        "svg_sha256": "be9b17136b56b3f111079624f80c0ab0a820ce605c1a88eb7e7bba75efb49c06"
+      },
+      {
+        "name": "bpr-digit-2",
+        "svg_sha256": "be9b17136b56b3f111079624f80c0ab0a820ce605c1a88eb7e7bba75efb49c06"
       }
     ]
   }

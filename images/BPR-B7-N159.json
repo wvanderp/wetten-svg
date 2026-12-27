@@ -75,15 +75,15 @@
     "families": [
       {
         "name": "bpr-yellow-diamond",
-        "svg_sha256": "e09811a1a946ab975ebce598d46a44fa5554cfea29b9febe0368e14ff0c93f20"
+        "svg_sha256": "a3b4891124e2b7c3418e4184a147ad7b51c1461a8c40a97557bfa1f2f60ee663"
       },
       {
         "name": "bpr-weir-bridge",
-        "svg_sha256": "e09811a1a946ab975ebce598d46a44fa5554cfea29b9febe0368e14ff0c93f20"
+        "svg_sha256": "a3b4891124e2b7c3418e4184a147ad7b51c1461a8c40a97557bfa1f2f60ee663"
       },
       {
         "name": "bpr-bridge-water",
-        "svg_sha256": "e09811a1a946ab975ebce598d46a44fa5554cfea29b9febe0368e14ff0c93f20"
+        "svg_sha256": "a3b4891124e2b7c3418e4184a147ad7b51c1461a8c40a97557bfa1f2f60ee663"
       }
     ]
   }

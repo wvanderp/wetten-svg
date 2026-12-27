@@ -81,15 +81,15 @@
     "families": [
       {
         "name": "bpr-coupled-vessels",
-        "svg_sha256": "e7e0b828812439782627736a335d932ff58b86c9ff9e603a64258126b5b31d82"
+        "svg_sha256": "06ca0725d98d9a8ec0efdea858bf1b94ca86aa4f87549f19203ac6fd483a7fa5"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "e7e0b828812439782627736a335d932ff58b86c9ff9e603a64258126b5b31d82"
+        "svg_sha256": "06ca0725d98d9a8ec0efdea858bf1b94ca86aa4f87549f19203ac6fd483a7fa5"
       },
       {
         "name": "bpr-light-all-round",
-        "svg_sha256": "e7e0b828812439782627736a335d932ff58b86c9ff9e603a64258126b5b31d82"
+        "svg_sha256": "06ca0725d98d9a8ec0efdea858bf1b94ca86aa4f87549f19203ac6fd483a7fa5"
       }
     ]
   }

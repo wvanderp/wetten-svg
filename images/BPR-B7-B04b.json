@@ -75,11 +75,11 @@
     "families": [
       {
         "name": "bpr-red-tall",
-        "svg_sha256": "7ca7ae9446956f3b8c000559f0516079e04f1940b48df88578c85d300bf3fc57"
+        "svg_sha256": "42bd2a644d22640673a7d2fc37970c6b4c7baf17ecd0ee2f5d467a4c39338875"
       },
       {
         "name": "bpr-crossing-track",
-        "svg_sha256": "7ca7ae9446956f3b8c000559f0516079e04f1940b48df88578c85d300bf3fc57"
+        "svg_sha256": "42bd2a644d22640673a7d2fc37970c6b4c7baf17ecd0ee2f5d467a4c39338875"
       }
     ]
   }

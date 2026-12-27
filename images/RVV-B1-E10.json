@@ -58,7 +58,7 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "method": "seeded",
     "last_score": {
       "values": {
@@ -66,14 +66,14 @@
         "chamfer": 0.999,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "24495cfea370377284ea0069a3a440ce5dcfd3504505362fd14895ac1aa0866e",
+      "svg_sha256": "443db1461ed36b83555a7e72d90085c32af1b260fbe456ca300f0a9138f3ce8b",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     }
   },
   "relations": {
@@ -82,7 +82,7 @@
     "families": [
       {
         "name": "rvv-parking-p",
-        "svg_sha256": "24495cfea370377284ea0069a3a440ce5dcfd3504505362fd14895ac1aa0866e"
+        "svg_sha256": "443db1461ed36b83555a7e72d90085c32af1b260fbe456ca300f0a9138f3ce8b"
       }
     ]
   }

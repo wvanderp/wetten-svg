@@ -51,23 +51,23 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "method": "seeded",
     "fidelity_waiver": "The printed frame is about 5 percent higher than wide, with rounded corners, while its lamp is round. Drawn square, the frame and the lamp cannot both fit the print, and differ by about a unit.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.933,
+        "blurred_ssim": 0.922,
         "chamfer": 0.996,
         "hausdorff95": 0.987
       },
-      "svg_sha256": "7efaa65a4cc920e9b693c22a33cd24f816eb71f3e61d8aacff4b0acd09dd6fda",
+      "svg_sha256": "19ca8d92e9ad9c9ddb57548dd7e8460f6610c21f00671e12758a75c4fb101bd3",
       "tool_version": "0.1.0",
       "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     }
   },
   "relations": {
@@ -76,11 +76,11 @@
     "families": [
       {
         "name": "bpr-light-box",
-        "svg_sha256": "5eaeaf5e90f8af23bd885b103757a144e180fdc3c2133141e0b11f7379d90f43"
+        "svg_sha256": "19ca8d92e9ad9c9ddb57548dd7e8460f6610c21f00671e12758a75c4fb101bd3"
       },
       {
         "name": "bpr-flicker-light-sign",
-        "svg_sha256": "5eaeaf5e90f8af23bd885b103757a144e180fdc3c2133141e0b11f7379d90f43"
+        "svg_sha256": "19ca8d92e9ad9c9ddb57548dd7e8460f6610c21f00671e12758a75c4fb101bd3"
       }
     ]
   }

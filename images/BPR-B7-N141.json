@@ -76,15 +76,15 @@
     "families": [
       {
         "name": "bpr-no-passage-board",
-        "svg_sha256": "266fc61ecaddf8d6c57a7827cb181e953014c48310b77ad7e738268db02a39ec"
+        "svg_sha256": "3c284d708bfe5c9b5161f7998993ef3b0974710a78c89b35aab790ca7e2a49cd"
       },
       {
         "name": "bpr-bridge-fixed",
-        "svg_sha256": "266fc61ecaddf8d6c57a7827cb181e953014c48310b77ad7e738268db02a39ec"
+        "svg_sha256": "3c284d708bfe5c9b5161f7998993ef3b0974710a78c89b35aab790ca7e2a49cd"
       },
       {
         "name": "bpr-bridge-water",
-        "svg_sha256": "266fc61ecaddf8d6c57a7827cb181e953014c48310b77ad7e738268db02a39ec"
+        "svg_sha256": "3c284d708bfe5c9b5161f7998993ef3b0974710a78c89b35aab790ca7e2a49cd"
       }
     ]
   }

@@ -58,7 +58,7 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2026-12-27",
     "method": "seeded",
     "last_lint": {
       "passed": true,
@@ -71,13 +71,31 @@
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "603693224be126b60ebd499fee0fa1a9c235cc4e82177db8a19e52cd2655660c",
+      "svg_sha256": "bf19b1fbc205904f2c1d3dbd797fc931f9131aead5d9038fac55f2aeb8fae2f2",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     }
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-light-bar",
+        "svg_sha256": "bf19b1fbc205904f2c1d3dbd797fc931f9131aead5d9038fac55f2aeb8fae2f2"
+      },
+      {
+        "name": "bpr-buoy",
+        "svg_sha256": "bf19b1fbc205904f2c1d3dbd797fc931f9131aead5d9038fac55f2aeb8fae2f2"
+      },
+      {
+        "name": "bpr-topmark",
+        "svg_sha256": "bf19b1fbc205904f2c1d3dbd797fc931f9131aead5d9038fac55f2aeb8fae2f2"
+      },
+      {
+        "name": "bpr-branch-bound",
+        "svg_sha256": "bf19b1fbc205904f2c1d3dbd797fc931f9131aead5d9038fac55f2aeb8fae2f2"
+      }
+    ]
   }
 }

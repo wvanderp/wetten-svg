@@ -81,15 +81,15 @@
     "families": [
       {
         "name": "bpr-vessel-small-motor",
-        "svg_sha256": "8dc6a7088235632d4790fff6a06459626e4b8f9616212522cf0e2d8427bfd106"
+        "svg_sha256": "0ba7b645e7ad973d89c14228f2ba1791e959475dfa6f6eb821affb39d29e2e2d"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "8dc6a7088235632d4790fff6a06459626e4b8f9616212522cf0e2d8427bfd106"
+        "svg_sha256": "0ba7b645e7ad973d89c14228f2ba1791e959475dfa6f6eb821affb39d29e2e2d"
       },
       {
         "name": "bpr-flicker-light",
-        "svg_sha256": "8dc6a7088235632d4790fff6a06459626e4b8f9616212522cf0e2d8427bfd106"
+        "svg_sha256": "0ba7b645e7ad973d89c14228f2ba1791e959475dfa6f6eb821affb39d29e2e2d"
       }
     ]
   }

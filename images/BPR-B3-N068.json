@@ -81,15 +81,15 @@
     "families": [
       {
         "name": "bpr-pushed-convoy",
-        "svg_sha256": "e566c29a74cdd219fc2dcb8bc99ae511b5657ec70447e0cae7234a5f9981431f"
+        "svg_sha256": "7c282796b43ca42a1560dee8c7f04cedbf10b1dc320df486065ab1d3392d024c"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "e566c29a74cdd219fc2dcb8bc99ae511b5657ec70447e0cae7234a5f9981431f"
+        "svg_sha256": "7c282796b43ca42a1560dee8c7f04cedbf10b1dc320df486065ab1d3392d024c"
       },
       {
         "name": "bpr-mark-cone",
-        "svg_sha256": "e566c29a74cdd219fc2dcb8bc99ae511b5657ec70447e0cae7234a5f9981431f"
+        "svg_sha256": "7c282796b43ca42a1560dee8c7f04cedbf10b1dc320df486065ab1d3392d024c"
       }
     ]
   }

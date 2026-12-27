@@ -83,19 +83,19 @@
     "families": [
       {
         "name": "bpr-vessel-motor-sailer",
-        "svg_sha256": "ec42b328a724bf83526d09bfb50e58eec1eeef3f2232a0be4cc152cb91a298d6"
+        "svg_sha256": "dfba12856a2cf31374f5ca12658f6727b6815197eb51acd8708f0faabfbc38c9"
       },
       {
         "name": "bpr-sail",
-        "svg_sha256": "ec42b328a724bf83526d09bfb50e58eec1eeef3f2232a0be4cc152cb91a298d6"
+        "svg_sha256": "dfba12856a2cf31374f5ca12658f6727b6815197eb51acd8708f0faabfbc38c9"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "ec42b328a724bf83526d09bfb50e58eec1eeef3f2232a0be4cc152cb91a298d6"
+        "svg_sha256": "dfba12856a2cf31374f5ca12658f6727b6815197eb51acd8708f0faabfbc38c9"
       },
       {
         "name": "bpr-light-sector",
-        "svg_sha256": "ec42b328a724bf83526d09bfb50e58eec1eeef3f2232a0be4cc152cb91a298d6"
+        "svg_sha256": "dfba12856a2cf31374f5ca12658f6727b6815197eb51acd8708f0faabfbc38c9"
       }
     ]
   }

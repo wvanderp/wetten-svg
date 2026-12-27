@@ -59,7 +59,7 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2026-12-27",
     "method": "seeded",
     "last_lint": {
       "passed": true,
@@ -72,13 +72,19 @@
         "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "d7b738b38c55446a68f74200c56dba880983618eead51cb3fc893e94d50b361b",
+      "svg_sha256": "71c7e5daa6d90099bfd809bc280ba5487d1141bb4ccba5a072b8fed18b5d4cc0",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     }
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-tower-with-gallery",
+        "svg_sha256": "71c7e5daa6d90099bfd809bc280ba5487d1141bb4ccba5a072b8fed18b5d4cc0"
+      }
+    ]
   }
 }

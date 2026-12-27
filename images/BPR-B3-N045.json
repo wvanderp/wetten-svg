@@ -81,19 +81,19 @@
     "families": [
       {
         "name": "bpr-vessel-motor-sailer",
-        "svg_sha256": "cb0475c2abfd1626d3a72e5d9a66b710abed14e20be494c492e2d483cdcbddf8"
+        "svg_sha256": "aa91b8982d3e3286d2ffd09c6b16ecc4c9af43995acfee846e9cf17c062ef291"
       },
       {
         "name": "bpr-sail",
-        "svg_sha256": "cb0475c2abfd1626d3a72e5d9a66b710abed14e20be494c492e2d483cdcbddf8"
+        "svg_sha256": "aa91b8982d3e3286d2ffd09c6b16ecc4c9af43995acfee846e9cf17c062ef291"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "cb0475c2abfd1626d3a72e5d9a66b710abed14e20be494c492e2d483cdcbddf8"
+        "svg_sha256": "aa91b8982d3e3286d2ffd09c6b16ecc4c9af43995acfee846e9cf17c062ef291"
       },
       {
         "name": "bpr-mark-cone",
-        "svg_sha256": "cb0475c2abfd1626d3a72e5d9a66b710abed14e20be494c492e2d483cdcbddf8"
+        "svg_sha256": "aa91b8982d3e3286d2ffd09c6b16ecc4c9af43995acfee846e9cf17c062ef291"
       }
     ]
   }

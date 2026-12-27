@@ -84,15 +84,15 @@
     "families": [
       {
         "name": "bpr-person-with-signal",
-        "svg_sha256": "9fdc3d29db00e0f943384047eee51d6deaf6096e9f0fa2c1c5fa60067663c7a5"
+        "svg_sha256": "8111f51333e643a8d448a8846f8dd2c4a923693d081f0ea2e7456dd5416490e9"
       },
       {
         "name": "bpr-distress-scene",
-        "svg_sha256": "9fdc3d29db00e0f943384047eee51d6deaf6096e9f0fa2c1c5fa60067663c7a5"
+        "svg_sha256": "8111f51333e643a8d448a8846f8dd2c4a923693d081f0ea2e7456dd5416490e9"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "9fdc3d29db00e0f943384047eee51d6deaf6096e9f0fa2c1c5fa60067663c7a5"
+        "svg_sha256": "8111f51333e643a8d448a8846f8dd2c4a923693d081f0ea2e7456dd5416490e9"
       }
     ]
   }

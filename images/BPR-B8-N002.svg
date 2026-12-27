@@ -59,12 +59,12 @@
     <path d="M30.5 -166Q26.5 -171 26.5 -176.5M21 -112C29 -116 31 -122 37 -131M-15 -151C-23 -153 -27 -158 -29 -164.5M-15 -151V-155.5M-2.5 -129.5Q0 -136 -1 -146.5" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     <path d="M-20 0H20" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <g transform="translate(62 353)">
-    <rect x="0" y="0" width="354" height="25" fill="#000000"/>
-    <rect x="1.5" y="1.5" width="173.5" height="22" fill="#e8112d"/>
+  <g transform="translate(60 353)">
+    <rect x="0" y="0" width="357" height="25" fill="#000000"/>
+    <rect x="1.5" y="1.5" width="175.5" height="22" fill="#e8112d"/>
   </g>
-  <g transform="translate(62 399)">
-    <rect x="0" y="0" width="354" height="25" fill="#000000"/>
-    <rect x="1.5" y="1.5" width="67.5" height="22" fill="#e8112d"/>
+  <g transform="translate(60 399)">
+    <rect x="0" y="0" width="357" height="25" fill="#000000"/>
+    <rect x="1.5" y="1.5" width="69.5" height="22" fill="#e8112d"/>
   </g>
 </svg>

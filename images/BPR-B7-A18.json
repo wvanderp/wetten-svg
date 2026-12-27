@@ -73,15 +73,15 @@
     "families": [
       {
         "name": "bpr-red-square",
-        "svg_sha256": "a58f5c97b05432f8e749d5d4d7ba6c7bd25d0b5ff1d10c34f09384ceec40e189"
+        "svg_sha256": "31f4d68a4d96ab8dea2a6d867f591f6c0b57bf8b6d36209812f8d1de82153b7d"
       },
       {
         "name": "bpr-red-diagonal",
-        "svg_sha256": "a58f5c97b05432f8e749d5d4d7ba6c7bd25d0b5ff1d10c34f09384ceec40e189"
+        "svg_sha256": "31f4d68a4d96ab8dea2a6d867f591f6c0b57bf8b6d36209812f8d1de82153b7d"
       },
       {
         "name": "bpr-speedboat",
-        "svg_sha256": "a58f5c97b05432f8e749d5d4d7ba6c7bd25d0b5ff1d10c34f09384ceec40e189"
+        "svg_sha256": "31f4d68a4d96ab8dea2a6d867f591f6c0b57bf8b6d36209812f8d1de82153b7d"
       }
     ]
   }

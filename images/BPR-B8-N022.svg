@@ -24,12 +24,12 @@
       </g>
     </g>
   </g>
-  <g transform="translate(215 355.5)">
-    <rect x="0" y="0" width="178" height="26" fill="#000000"/>
-    <rect x="1.5" y="1.5" width="140.5" height="23" fill="#ffdd00"/>
+  <g transform="translate(215.5 356)">
+    <rect x="0" y="0" width="177" height="25" fill="#000000"/>
+    <rect x="1.5" y="1.5" width="140.5" height="22" fill="#ffdd00"/>
   </g>
-  <g transform="translate(0 404.5)">
-    <rect x="0" y="0" width="178" height="26" fill="#000000"/>
-    <rect x="1.5" y="1.5" width="140.5" height="23" fill="#ffdd00"/>
+  <g transform="translate(0 405)">
+    <rect x="0" y="0" width="177" height="25" fill="#000000"/>
+    <rect x="1.5" y="1.5" width="140.5" height="22" fill="#ffdd00"/>
   </g>
 </svg>

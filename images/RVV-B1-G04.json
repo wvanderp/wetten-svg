@@ -90,11 +90,11 @@
     "families": [
       {
         "name": "rvv-car-front",
-        "svg_sha256": "2a5ba1122483d41b07c015d8547c703a6632f928ef77de61b696dacd7ac61f94"
+        "svg_sha256": "52f805b53e7ca699030d87522e9262abccb64ad78cfeea6eb8210551f7b2eedf"
       },
       {
         "name": "rvv-end-bar",
-        "svg_sha256": "2a5ba1122483d41b07c015d8547c703a6632f928ef77de61b696dacd7ac61f94"
+        "svg_sha256": "52f805b53e7ca699030d87522e9262abccb64ad78cfeea6eb8210551f7b2eedf"
       }
     ]
   }

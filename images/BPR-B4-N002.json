@@ -78,6 +78,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-gps-vessel",
+        "svg_sha256": "fcc68aa70b9337390cb2ab951ba5cd76bc105228a7ae01377ac60f15af23018f"
+      }
+    ]
   }
 }

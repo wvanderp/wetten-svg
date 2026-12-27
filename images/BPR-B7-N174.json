@@ -50,23 +50,23 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "method": "seeded",
-    "fidelity_waiver": "The yellow triangle is printed about one unit to the left of the middle of the sign, while the digits and the border are centered. It is drawn in the middle; with only the triangle moved one unit to the left the drawing meets every threshold.",
+    "fidelity_waiver": "The yellow triangle is printed about one unit to the left of the middle of the sign, while the digits and the border are centered. It is drawn in the middle; with only the triangle moved one unit to the left no difference in shape is left and the blurred SSIM is 0.949.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.941,
+        "blurred_ssim": 0.94,
         "chamfer": 0.998,
         "hausdorff95": 0.994
       },
-      "svg_sha256": "e303e94e1f389a6ea870f04f7b1849d8940b49b38a26a1401f4f697113fdb389",
+      "svg_sha256": "c8ced07335e866b13c9b37d12f9464452acc3362fb574a735fcb5ca3fc86bf8b",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     }
   },
   "relations": {
@@ -75,11 +75,15 @@
     "families": [
       {
         "name": "bpr-limit-triangle",
-        "svg_sha256": "2536cbb414f4a1d6641bc9c90274895e1a75ba56ad520b73f95e58c19f20faf4"
+        "svg_sha256": "c8ced07335e866b13c9b37d12f9464452acc3362fb574a735fcb5ca3fc86bf8b"
       },
       {
         "name": "bpr-clearance-board",
-        "svg_sha256": "2536cbb414f4a1d6641bc9c90274895e1a75ba56ad520b73f95e58c19f20faf4"
+        "svg_sha256": "c8ced07335e866b13c9b37d12f9464452acc3362fb574a735fcb5ca3fc86bf8b"
+      },
+      {
+        "name": "bpr-digit-2",
+        "svg_sha256": "c8ced07335e866b13c9b37d12f9464452acc3362fb574a735fcb5ca3fc86bf8b"
       }
     ]
   }

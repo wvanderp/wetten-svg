@@ -78,6 +78,16 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-light-bar",
+        "svg_sha256": "392bb488a3ec4cc167963ff0278cd7bf6e56b1c2f14d47df330e401ecd416552"
+      },
+      {
+        "name": "bpr-cardinal-buoy",
+        "svg_sha256": "392bb488a3ec4cc167963ff0278cd7bf6e56b1c2f14d47df330e401ecd416552"
+      }
+    ]
   }
 }

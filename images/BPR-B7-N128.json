@@ -75,15 +75,15 @@
     "families": [
       {
         "name": "bpr-red-square",
-        "svg_sha256": "b119fa049e8ea5b6aee6e8275b313cea038172b514c9bc6c44c20223adce00fe"
+        "svg_sha256": "c7c381c253fb1e1216b0b2829a028679d4987323fc66bcb7a26f1f95808698cb"
       },
       {
         "name": "bpr-caution-bar",
-        "svg_sha256": "b119fa049e8ea5b6aee6e8275b313cea038172b514c9bc6c44c20223adce00fe"
+        "svg_sha256": "c7c381c253fb1e1216b0b2829a028679d4987323fc66bcb7a26f1f95808698cb"
       },
       {
         "name": "bpr-additional-plate",
-        "svg_sha256": "b119fa049e8ea5b6aee6e8275b313cea038172b514c9bc6c44c20223adce00fe"
+        "svg_sha256": "c7c381c253fb1e1216b0b2829a028679d4987323fc66bcb7a26f1f95808698cb"
       }
     ]
   }

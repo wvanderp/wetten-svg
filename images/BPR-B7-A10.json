@@ -74,11 +74,11 @@
     "families": [
       {
         "name": "bpr-half-diamond",
-        "svg_sha256": "d64ee37158028e4a8eafa18f0263da47dff17f8a2b94c794b56e2bfe57282fa6"
+        "svg_sha256": "a94cf95261cb051e96f90ac462a470804a5002a79c53dd687bd62716eacd59af"
       },
       {
         "name": "bpr-limits-arrow",
-        "svg_sha256": "d64ee37158028e4a8eafa18f0263da47dff17f8a2b94c794b56e2bfe57282fa6"
+        "svg_sha256": "a94cf95261cb051e96f90ac462a470804a5002a79c53dd687bd62716eacd59af"
       }
     ]
   }

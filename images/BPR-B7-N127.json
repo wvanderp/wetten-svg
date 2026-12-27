@@ -51,23 +51,23 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "method": "seeded",
     "fidelity_waiver": "The digits 2 on this plate are printed wider, with a rounder bowl, than the 2 on the other signs. They have the same shape here as on every sign, so the bowls and the feet differ by about a unit.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.957,
+        "blurred_ssim": 0.951,
         "chamfer": 0.998,
         "hausdorff95": 0.995
       },
-      "svg_sha256": "e65e78614cfb67b056d5bc2412e3f0d666aed07e54832ef4a1cb64cf18e9677c",
+      "svg_sha256": "803a3b20062b7f370476ffb8eff4a9a18365f340eb68b8f6aa2009d91e520ccb",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     }
   },
   "relations": {
@@ -76,11 +76,15 @@
     "families": [
       {
         "name": "bpr-red-square",
-        "svg_sha256": "2bf2a7b754f07f601d8de6d5d56df7f6ed00a276aa2a4de2a9c81af938dff3de"
+        "svg_sha256": "803a3b20062b7f370476ffb8eff4a9a18365f340eb68b8f6aa2009d91e520ccb"
       },
       {
         "name": "bpr-limit-triangle",
-        "svg_sha256": "2bf2a7b754f07f601d8de6d5d56df7f6ed00a276aa2a4de2a9c81af938dff3de"
+        "svg_sha256": "803a3b20062b7f370476ffb8eff4a9a18365f340eb68b8f6aa2009d91e520ccb"
+      },
+      {
+        "name": "bpr-digit-2",
+        "svg_sha256": "803a3b20062b7f370476ffb8eff4a9a18365f340eb68b8f6aa2009d91e520ccb"
       }
     ]
   }

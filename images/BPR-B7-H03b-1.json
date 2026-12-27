@@ -56,22 +56,22 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.981,
-        "chamfer": 0.998,
-        "hausdorff95": 0.995
+        "blurred_ssim": 0.964,
+        "chamfer": 0.997,
+        "hausdorff95": 0.993
       },
-      "svg_sha256": "0d975988e487337d59e50e3076f997d595c25e2a9acfab08d3c591bb07e08193",
+      "svg_sha256": "117c42ae1388b5cfbe64e4fdab3c208227e48ccaae8f06643e2e395bfef2c437",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     }
   },
   "relations": {
@@ -80,7 +80,7 @@
     "families": [
       {
         "name": "bpr-sluice-lights",
-        "svg_sha256": "0d975988e487337d59e50e3076f997d595c25e2a9acfab08d3c591bb07e08193"
+        "svg_sha256": "117c42ae1388b5cfbe64e4fdab3c208227e48ccaae8f06643e2e395bfef2c437"
       }
     ]
   }

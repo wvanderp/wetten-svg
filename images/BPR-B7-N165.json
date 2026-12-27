@@ -75,11 +75,11 @@
     "families": [
       {
         "name": "bpr-lock-bridge",
-        "svg_sha256": "fee68408ab7f17a061bbc045d22ce8f230bb1dc247daeaca4d6a527f746673f5"
+        "svg_sha256": "2641624cb1e600b15292a3a646457577002e5eebd62a75c5614e72688edc6a0b"
       },
       {
         "name": "bpr-bridge-water",
-        "svg_sha256": "fee68408ab7f17a061bbc045d22ce8f230bb1dc247daeaca4d6a527f746673f5"
+        "svg_sha256": "2641624cb1e600b15292a3a646457577002e5eebd62a75c5614e72688edc6a0b"
       }
     ]
   }

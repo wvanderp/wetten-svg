@@ -7,8 +7,8 @@
       <polygon points="24,-106.5 27.5,-71 -27.5,-71 -24,-106.5" fill="#ffffff"/>
       <polygon points="27.5,-71 31,-35.5 -31,-35.5 -27.5,-71" fill="#008351"/>
       <polygon points="31,-35.5 35,0 -35,0 -31,-35.5" fill="#ffffff"/>
-      <rect x="-65.5" y="-177" width="131" height="35" fill="#ffffff"/>
-      <path d="M-47.5 -142V-177M0 -142V-177M47.5 -142V-177" fill="none"/>
+      <rect x="-66" y="-177" width="132" height="35" fill="#ffffff"/>
+      <path d="M-48 -142V-177M0 -142V-177M48 -142V-177" fill="none"/>
       <circle cx="0" cy="-216.5" r="27" fill="#008351"/>
     </g>
     <path d="M-51 0H51" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>

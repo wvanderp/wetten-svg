@@ -80,11 +80,11 @@
     "families": [
       {
         "name": "bpr-light-box",
-        "svg_sha256": "04fdcbb6b4f544bb2ef3dbc2ea7e5e05b2b26b2dc856aef5b6bd733adf02313c"
+        "svg_sha256": "fd5f3a39f27311f44972205fb5f8c62e5c6258322dad7e565264009293aa69f2"
       },
       {
         "name": "bpr-white-light",
-        "svg_sha256": "04fdcbb6b4f544bb2ef3dbc2ea7e5e05b2b26b2dc856aef5b6bd733adf02313c"
+        "svg_sha256": "fd5f3a39f27311f44972205fb5f8c62e5c6258322dad7e565264009293aa69f2"
       }
     ]
   }

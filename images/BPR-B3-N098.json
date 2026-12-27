@@ -81,15 +81,15 @@
     "families": [
       {
         "name": "bpr-vessel-bow-view",
-        "svg_sha256": "8911caedebef8373c2499546f4e24c0ce49c08969308d9b0f9445f6e4bf9b673"
+        "svg_sha256": "ed67576fa9c805616716ae5525782b9276b52e5095be4306865611f036325e4a"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "8911caedebef8373c2499546f4e24c0ce49c08969308d9b0f9445f6e4bf9b673"
+        "svg_sha256": "ed67576fa9c805616716ae5525782b9276b52e5095be4306865611f036325e4a"
       },
       {
         "name": "bpr-mark-diamond",
-        "svg_sha256": "8911caedebef8373c2499546f4e24c0ce49c08969308d9b0f9445f6e4bf9b673"
+        "svg_sha256": "ed67576fa9c805616716ae5525782b9276b52e5095be4306865611f036325e4a"
       }
     ]
   }

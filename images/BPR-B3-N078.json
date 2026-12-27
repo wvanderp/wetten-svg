@@ -81,11 +81,11 @@
     "families": [
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "fee95eaba3374e2ec8ab3c350102a7b810d256fd603e678b2a8b8dab77626a6a"
+        "svg_sha256": "eb2f64634379c5b38b5d0c9207476226d62f2b687fe6e19b107fe23bbe8b0d4c"
       },
       {
         "name": "bpr-light-all-round",
-        "svg_sha256": "fee95eaba3374e2ec8ab3c350102a7b810d256fd603e678b2a8b8dab77626a6a"
+        "svg_sha256": "eb2f64634379c5b38b5d0c9207476226d62f2b687fe6e19b107fe23bbe8b0d4c"
       }
     ]
   }

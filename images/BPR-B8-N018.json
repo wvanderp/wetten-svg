@@ -76,6 +76,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-bank-board",
+        "svg_sha256": "61648f7011e6ddb5057a0840a909331923085cf643d84babcf0f5361ccfb8c60"
+      }
+    ]
   }
 }

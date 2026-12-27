@@ -79,6 +79,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-tower-with-gallery",
+        "svg_sha256": "5b89cc1496f467a93c2594ecb8c38d14f0f0fd693cd3c5971c5a1fefd3f09025"
+      }
+    ]
   }
 }

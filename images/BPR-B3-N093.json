@@ -91,19 +91,19 @@
     "families": [
       {
         "name": "bpr-quay",
-        "svg_sha256": "0f7014be449ea64a057bca89edb2bb4a09404c84126a12a5f8d98c397e8e8e89"
+        "svg_sha256": "c7d72ce87d251cd3d1ae7ab673c642ceee658d86eccf2985e991e21f884e4b04"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "0f7014be449ea64a057bca89edb2bb4a09404c84126a12a5f8d98c397e8e8e89"
+        "svg_sha256": "c7d72ce87d251cd3d1ae7ab673c642ceee658d86eccf2985e991e21f884e4b04"
       },
       {
         "name": "bpr-light-all-round",
-        "svg_sha256": "0f7014be449ea64a057bca89edb2bb4a09404c84126a12a5f8d98c397e8e8e89"
+        "svg_sha256": "c7d72ce87d251cd3d1ae7ab673c642ceee658d86eccf2985e991e21f884e4b04"
       },
       {
         "name": "bpr-light-sector",
-        "svg_sha256": "0f7014be449ea64a057bca89edb2bb4a09404c84126a12a5f8d98c397e8e8e89"
+        "svg_sha256": "c7d72ce87d251cd3d1ae7ab673c642ceee658d86eccf2985e991e21f884e4b04"
       }
     ]
   }

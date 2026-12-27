@@ -91,19 +91,19 @@
     "families": [
       {
         "name": "bpr-sail",
-        "svg_sha256": "6c18cbd33e2de4fe60574c735c2a801d4dfc8bee68746868f0d6dcf159c0f225"
+        "svg_sha256": "ae5b5d7ce847746513b67e946a8dff4c46d38dee325cd6261763646dff45e22c"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "6c18cbd33e2de4fe60574c735c2a801d4dfc8bee68746868f0d6dcf159c0f225"
+        "svg_sha256": "ae5b5d7ce847746513b67e946a8dff4c46d38dee325cd6261763646dff45e22c"
       },
       {
         "name": "bpr-light-all-round",
-        "svg_sha256": "6c18cbd33e2de4fe60574c735c2a801d4dfc8bee68746868f0d6dcf159c0f225"
+        "svg_sha256": "ae5b5d7ce847746513b67e946a8dff4c46d38dee325cd6261763646dff45e22c"
       },
       {
         "name": "bpr-light-sector",
-        "svg_sha256": "6c18cbd33e2de4fe60574c735c2a801d4dfc8bee68746868f0d6dcf159c0f225"
+        "svg_sha256": "ae5b5d7ce847746513b67e946a8dff4c46d38dee325cd6261763646dff45e22c"
       }
     ]
   }

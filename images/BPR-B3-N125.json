@@ -77,6 +77,24 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-berthing-distance-sign",
+        "svg_sha256": "99a9f546d980f8c549811bddb7152dc20594e3b45761e1c1351f375b1b3802e9"
+      },
+      {
+        "name": "bpr-parking-p",
+        "svg_sha256": "99a9f546d980f8c549811bddb7152dc20594e3b45761e1c1351f375b1b3802e9"
+      },
+      {
+        "name": "bpr-red-diagonal",
+        "svg_sha256": "99a9f546d980f8c549811bddb7152dc20594e3b45761e1c1351f375b1b3802e9"
+      },
+      {
+        "name": "bpr-red-square",
+        "svg_sha256": "99a9f546d980f8c549811bddb7152dc20594e3b45761e1c1351f375b1b3802e9"
+      }
+    ]
   }
 }

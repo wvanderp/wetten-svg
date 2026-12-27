@@ -57,7 +57,7 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2026-12-27",
     "method": "seeded",
     "last_lint": {
       "passed": true,
@@ -66,17 +66,35 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.976,
+        "blurred_ssim": 0.975,
         "chamfer": 0.998,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "239c1282df06261a3b18581e41c6b6caa314e659738e604fc69a70769600317f",
+      "svg_sha256": "d71474ef9e3b96ef78c3a40487dd1abf6f0dd45212a3bf52586ed5d04519d7db",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     }
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-light-bar",
+        "svg_sha256": "d71474ef9e3b96ef78c3a40487dd1abf6f0dd45212a3bf52586ed5d04519d7db"
+      },
+      {
+        "name": "bpr-buoy",
+        "svg_sha256": "d71474ef9e3b96ef78c3a40487dd1abf6f0dd45212a3bf52586ed5d04519d7db"
+      },
+      {
+        "name": "bpr-topmark",
+        "svg_sha256": "d71474ef9e3b96ef78c3a40487dd1abf6f0dd45212a3bf52586ed5d04519d7db"
+      },
+      {
+        "name": "bpr-branch-bare",
+        "svg_sha256": "d71474ef9e3b96ef78c3a40487dd1abf6f0dd45212a3bf52586ed5d04519d7db"
+      }
+    ]
   }
 }

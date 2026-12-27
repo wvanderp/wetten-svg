@@ -84,11 +84,11 @@
     "families": [
       {
         "name": "bpr-sound-blast",
-        "svg_sha256": "22417130b333fc5533356d9afa764405ef3c9f59ff51e6db548670d9e2b6cfd0"
+        "svg_sha256": "047878db925a9e8b5b2c5b91d5130cb66bf0cc4a71f13102dfb8c85bd60c2142"
       },
       {
         "name": "bpr-sound-repeat",
-        "svg_sha256": "22417130b333fc5533356d9afa764405ef3c9f59ff51e6db548670d9e2b6cfd0"
+        "svg_sha256": "047878db925a9e8b5b2c5b91d5130cb66bf0cc4a71f13102dfb8c85bd60c2142"
       }
     ]
   }

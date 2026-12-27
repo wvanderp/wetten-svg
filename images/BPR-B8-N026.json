@@ -76,6 +76,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-cardinal-buoy",
+        "svg_sha256": "c6a6261cae9b0e727ba835a3739f048d715c1c95d35ddbb52baaa5e2c3286125"
+      }
+    ]
   }
 }

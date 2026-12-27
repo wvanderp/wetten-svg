@@ -64,22 +64,22 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.993,
-        "chamfer": 0.999,
+        "blurred_ssim": 0.98,
+        "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "1be866e955177be8d89606c8a8eb1463883104ac92cc4208ba992076098c1aeb",
+      "svg_sha256": "2002c66d6220b58ac6a0692ff0ba45c64c4bc8ae5ebcbc51aaf52ab190f87284",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     }
   },
   "relations": {
@@ -88,11 +88,11 @@
     "families": [
       {
         "name": "bpr-blue-square",
-        "svg_sha256": "b0f28394a7aab32f4f43597ac046c2c6fa984decb01652438fb616f612476c2a"
+        "svg_sha256": "2002c66d6220b58ac6a0692ff0ba45c64c4bc8ae5ebcbc51aaf52ab190f87284"
       },
       {
         "name": "bpr-shore-plug",
-        "svg_sha256": "b0f28394a7aab32f4f43597ac046c2c6fa984decb01652438fb616f612476c2a"
+        "svg_sha256": "2002c66d6220b58ac6a0692ff0ba45c64c4bc8ae5ebcbc51aaf52ab190f87284"
       }
     ]
   }

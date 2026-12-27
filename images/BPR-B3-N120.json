@@ -85,6 +85,12 @@
   },
   "relations": {
     "composite_parent": null,
-    "composite_parts": []
+    "composite_parts": [],
+    "families": [
+      {
+        "name": "bpr-prohibition-disc",
+        "svg_sha256": "a3f9c9e5c5084889628a3417443047a4c7fab99d19d068d30f211bfd089d6d7e"
+      }
+    ]
   }
 }

@@ -83,19 +83,19 @@
     "families": [
       {
         "name": "bpr-vessel-small-sail",
-        "svg_sha256": "fb575ba9038ef23d604136ec5d60ff7dc727d4c8d99b1ccfedb7ac1d00ab836a"
+        "svg_sha256": "4c6fd0252db647bfc466893a4e489c15014e696cab5aa66d08b4dd2f65edaa05"
       },
       {
         "name": "bpr-sail",
-        "svg_sha256": "fb575ba9038ef23d604136ec5d60ff7dc727d4c8d99b1ccfedb7ac1d00ab836a"
+        "svg_sha256": "4c6fd0252db647bfc466893a4e489c15014e696cab5aa66d08b4dd2f65edaa05"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "fb575ba9038ef23d604136ec5d60ff7dc727d4c8d99b1ccfedb7ac1d00ab836a"
+        "svg_sha256": "4c6fd0252db647bfc466893a4e489c15014e696cab5aa66d08b4dd2f65edaa05"
       },
       {
         "name": "bpr-light-sector",
-        "svg_sha256": "fb575ba9038ef23d604136ec5d60ff7dc727d4c8d99b1ccfedb7ac1d00ab836a"
+        "svg_sha256": "4c6fd0252db647bfc466893a4e489c15014e696cab5aa66d08b4dd2f65edaa05"
       }
     ]
   }
