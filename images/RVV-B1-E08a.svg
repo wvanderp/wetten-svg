@@ -2,9 +2,9 @@
   <title>E8a: Parkeergelegenheid alleen bestemd voor kampeerwagens</title>
   <desc>Parkeergelegenheid alleen bestemd voor kampeerwagens. Tekst: P.</desc>
   <rect x="0" y="0" width="400" height="600" rx="28" fill="#005a8c"/>
-  <rect x="23" y="23" width="353.5" height="553.5" rx="14" fill="none" stroke="#ffffff" stroke-width="13.5"/>
+  <rect x="23" y="23" width="353.5" height="553.5" rx="18" fill="none" stroke="#ffffff" stroke-width="13.5"/>
   <path d="M126 323.5V72H213.5a63 63 0 0 1 0 126H126" fill="none" stroke="#ffffff" stroke-width="45"/>
-  <g transform="translate(0 8) scale(1.002)">
+  <g transform="translate(0 9) scale(1.002)">
     <path d="M106.5 381H246Q253 381 262.5 391H330Q336.5 391 336.5 397.5V502.5L310.5 514H61V504.5H66.5V482Q66.5 478 70 477L101 464L128.5 428.5H155V421H89Q79 421 79 410Q79 403 85 398zM115 389.5H151Q155 389.5 155 393.5V405.5Q155 409.5 151 409.5H115Q111 409.5 111 405.5V393.5Q111 389.5 115 389.5zM132 436H151Q155 436 155 440V460Q155 464 151 464H114zM183 421H216Q220 421 220 425V501.5Q220 505.5 216 505.5H183Q179 505.5 179 501.5V425Q179 421 183 421zM248 421H306Q310 421 310 425V449Q310 453 306 453H248Q244 453 244 449V425Q244 421 248 421z" fill="#ffffff" fill-rule="evenodd"/>
     <circle cx="125" cy="514" r="26" fill="#005a8c"/>
     <circle cx="264" cy="514" r="26" fill="#005a8c"/>

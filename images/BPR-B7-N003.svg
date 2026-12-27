@@ -7,10 +7,10 @@
   </g>
   <g transform="translate(141 0)">
     <polygon points="39,5 79,21 67,51 27,35" fill="#bb1e10"/>
-    <polygon points="23,43 63,59 51,89 11,73" fill="#bb1e10"/>
+    <polygon points="23,42.5 63,58.5 51,88.5 11,72.5" fill="#bb1e10"/>
     <path d="M39.5 2L2 97" fill="none" stroke="#000000" stroke-width="1"/>
   </g>
-  <g transform="translate(119 52.5) scale(0.75)" fill="none" stroke="#000000" stroke-width="1.5">
+  <g transform="translate(119 51.5) scale(0.8)" fill="none" stroke="#000000" stroke-width="1.5">
     <path d="M1-5a4 4 0 1 0 8 0a4 4 0 1 0-8 0z"/>
     <path d="M14.5 0V-10.5a2.5 2.5 0 0 1 2.5-2.5H18M12-9H18"/>
   </g>

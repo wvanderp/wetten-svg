@@ -66,15 +66,15 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.98,
+        "blurred_ssim": 0.981,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "8e9e62f5ab9007ac6fecef177a95c37f30f27380d0969ec160236f7730d7a3e7",
+      "svg_sha256": "fcc68aa70b9337390cb2ab951ba5cd76bc105228a7ae01377ac60f15af23018f",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-27"
     },
-    "fidelity_waiver": "The dimension lines B and L in the source start a few pixels before the stern. They are drawn exactly from the stern, as the law defines them."
+    "fidelity_waiver": "The dimension lines B and L in the source start about seven pixels before the stern. They are drawn exactly from the stern, as the law defines them."
   },
   "relations": {
     "composite_parent": null,

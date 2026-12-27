@@ -3,18 +3,22 @@
   <desc>Einde verbod voor vrachtauto's om motorvoertuigen in te halen.</desc>
   <circle cx="200" cy="200" r="200" fill="#000000"/>
   <circle cx="200" cy="200" r="198.5" fill="#ffffff"/>
-  <rect x="64" y="89" width="140" height="137" rx="4" fill="#8d948d"/>
-  <rect x="64" y="232" width="140" height="9" fill="#8d948d"/>
-  <g transform="translate(1.5 101.5) scale(0.672 0.63)">
+  <rect x="64" y="89" width="140" height="136" rx="4" fill="#8d948d"/>
+  <rect x="64" y="231" width="140" height="8" fill="#8d948d"/>
+  <g transform="translate(1.5 100) scale(0.672 0.63)">
     <rect x="96" y="234" width="27.5" height="63.5" rx="4" fill="#8d948d"/>
     <rect x="272.5" y="234" width="27.5" height="63.5" rx="4" fill="#8d948d"/>
     <polygon points="120,257.5 198,254 276,257.5 276,273 120,273" fill="#8d948d"/>
     <circle cx="198" cy="263" r="21" fill="#8d948d"/>
   </g>
-  <g transform="translate(161.5 98) scale(0.673 0.687)">
-    <path d="M131 131.5Q166 126.5 200 126.5T269 131.5L285 175L298 185V229L284.5 242.5V272.5L282 275H261L258.5 272.5V242.5H141.5V272.5L139 275H118L115.5 272.5V242.5L102 229V185L115 175zM138 142Q169 137 200 137T262 142L275 175.5Q238 172.5 200 172.5T125 175.5zM111 192H117V218H111zM289 192H283V218H289zM174.5 210H225.5V219H174.5z" fill="#8d948d" fill-rule="evenodd"/>
+  <g transform="translate(295 69) scale(0.865 0.83)">
+    <path d="M-56 147Q-28 142 0 142T56 147L69 184L77.5 190.5V225.5L69 235H66V262H48V235H-48V262H-66V235H-69L-77.5 225.5V190.5L-69 184z" fill="#8d948d"/>
+    <path d="M-48 155.5Q-24 152.5 0 152.5T48 155.5L55 177.5H-55z" fill="#ffffff"/>
+    <rect x="-67.5" y="196" width="6.5" height="21.5" fill="#ffffff"/>
+    <rect x="61" y="196" width="6.5" height="21.5" fill="#ffffff"/>
+    <rect x="-21.5" y="205.5" width="43" height="11.5" fill="#ffffff"/>
   </g>
-  <g transform="translate(199 200) rotate(29.5)">
-    <path d="M-27.5-175V175M0-179V179M27.5-175V175" fill="none" stroke="#000000" stroke-width="16.5"/>
+  <g transform="translate(200 200) rotate(30)">
+    <path d="M-27.5-177V177M0-179V179M27.5-177V177" fill="none" stroke="#000000" stroke-width="16.5"/>
   </g>
 </svg>

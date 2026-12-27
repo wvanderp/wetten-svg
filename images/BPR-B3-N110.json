@@ -36,27 +36,7 @@
       "y": 3,
       "width": 616,
       "height": 472
-    },
-    "ignore": [
-      {
-        "x": 270,
-        "y": 55,
-        "width": 10,
-        "height": 5
-      },
-      {
-        "x": 150,
-        "y": 76,
-        "width": 10,
-        "height": 5
-      },
-      {
-        "x": 433,
-        "y": 307,
-        "width": 9,
-        "height": 11
-      }
-    ]
+    }
   },
   "semantics": {
     "meaning_nl": "Artikel 3.26, lid 4: In bedrijf zijnd drijvend werktuig waarvan de ankers een gevaar voor de scheepvaart kunnen vormen.",
@@ -67,8 +47,7 @@
       "white",
       "yellow"
     ],
-    "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "text_content": null
   },
   "commons": {
     "categories": [],
@@ -80,16 +59,15 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "Pieces are missing from the red flags and the yellow buoy in the print. They are drawn whole. The seabed, chain and anchor are the same shapes as in the other figures of this ship; the print varies by about a unit.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.973,
-        "chamfer": 0.999,
+        "blurred_ssim": 0.968,
+        "chamfer": 0.998,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "e3086b7b274477878d51cff8138a8d7e55b59cf8c26e3c25d164cf8795337d59",
+      "svg_sha256": "631ceadbe4454dcb282b71a8ef4509c297adf88b0b24a47d4741a1c4d3dce2f1",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,

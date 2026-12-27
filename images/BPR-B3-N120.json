@@ -74,15 +74,14 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.968,
+        "blurred_ssim": 0.973,
         "chamfer": 0.999,
-        "hausdorff95": 0.996
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "7eea21f231eb4bd31133636b398f91f18459eb274633b8597ea3001d770e1353",
+      "svg_sha256": "a3f9c9e5c5084889628a3417443047a4c7fab99d19d068d30f211bfd089d6d7e",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The source is a blurred raster of 320 pixels. The fingers, the face and the frame are drawn with clean curves of one line width, so small spots along their edges differ."
+      "date": "2026-12-27"
+    }
   },
   "relations": {
     "composite_parent": null,

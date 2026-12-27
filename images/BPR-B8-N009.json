@@ -66,15 +66,14 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.972,
+        "blurred_ssim": 0.967,
         "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "193ed5ffc01a42c22dead43176adaa5734b95833910ae40df0b455ca75c2a720",
+      "svg_sha256": "6e27f49f7891c887b774c821fee98d275fe5bafeb3de0cddd873384f429e6893",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The printed lines and the scan are slightly uneven and turned. Drawn straight, level and in one line width, the shapes differ by a few pixels. The bound withy is the same drawing as in 2.1.2."
+      "date": "2026-12-26"
+    }
   },
   "relations": {
     "composite_parent": null,

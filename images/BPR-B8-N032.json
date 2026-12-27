@@ -68,15 +68,14 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.929,
+        "blurred_ssim": 0.953,
         "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "0e000711132ca32ca1504304383a3a925b83657e36edab77c257c37e56d17f62",
+      "svg_sha256": "d7b738b38c55446a68f74200c56dba880983618eead51cb3fc893e94d50b361b",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The printed outlines are so thin that they are broken in places, and the tower leans a little. It is drawn upright and symmetrical, with one line width."
+      "date": "2026-12-26"
+    }
   },
   "relations": {
     "composite_parent": null,

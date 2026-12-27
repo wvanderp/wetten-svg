@@ -70,18 +70,18 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "fidelity_waiver": "The raster is small and full of JPEG noise: gray smears and specks on the white panel, and colored fringes on the letters. A clean, regular drawing scores about 0.90; a higher score would mean copying the noise.",
+    "fidelity_waiver": "The raster is a small JPEG with strong noise. The white panel is lilac with gray and green specks, and the letters have dark and colored fringes. The four differences that are left are three such specks in the panel and the dark fringe under the bar of the 7, and the noise keeps the blurred SSIM at about 0.90.",
     "updated": "2026-12-23",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.906,
+        "blurred_ssim": 0.907,
         "chamfer": 0.996,
         "hausdorff95": 0.977
       },
-      "svg_sha256": "7be8f914f7161bff5397fbed0351c2a6ba91f0ca27c25db2b48dff2b1c22b3dc",
+      "svg_sha256": "c5ac4f1d0d07f9528bc9e082c9d344a7bea596f178ac42e035d798de522c74a3",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

@@ -67,16 +67,15 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The thin line of the seabed is uneven and partly faded in the print. Drawn whole, it differs by about a unit.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.957,
+        "blurred_ssim": 0.958,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "6cfb15a96d4359f6e1d76dc1d88d99703a626c3d395d4e3b1b40d6126fe5accd",
+      "svg_sha256": "9bd00a15a0b06173ba3a2db372fe26774cbf2c2ae0a2a32c066cb3edc03abad7",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,

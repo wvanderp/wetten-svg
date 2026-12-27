@@ -30,7 +30,15 @@
     "pixel_size": {
       "width": 697,
       "height": 281
-    }
+    },
+    "ignore": [
+      {
+        "x": 86,
+        "y": 104,
+        "width": 8,
+        "height": 11
+      }
+    ]
   },
   "semantics": {
     "meaning_nl": "aanbevolen doorvaartopening, voor tegenliggende vaart verboden",
@@ -40,7 +48,7 @@
       "yellow"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "Het genegeerde vlakje is een stofje op de scan."
   },
   "commons": {
     "categories": [],
@@ -52,16 +60,15 @@
     "review_status": "needs-review",
     "updated": "2026-12-22",
     "method": "seeded",
-    "fidelity_waiver": "The printed scene is drawn by hand: its lines wobble and its waves are uneven. Drawn with straight lines and even waves, they differ by about a unit.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.978,
+        "blurred_ssim": 0.984,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "da7414146b8975a219221d0ce2842ab8e4b9c07a318a87346235e2bd1493c445",
+      "svg_sha256": "bc779dd237e96805ae5eb4a90a8d0a1c6756592563c02959f374b61ee787ba5a",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

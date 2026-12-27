@@ -59,18 +59,17 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "method": "seeded",
-    "fidelity_waiver": "One wave touches the ship's edge in the print, in a spot of a few pixels. The waves are drawn evenly.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.963,
-        "chamfer": 0.999,
+        "chamfer": 0.998,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "e93dd3359b2fe1ba123b0a3a7dcfc070e30f305fb5e2b289eb71f5b817979ebc",
+      "svg_sha256": "60536420ec41439353b003006a335db1d45b2fe053ecd1eefa025dadb9059786",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,

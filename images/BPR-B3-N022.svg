@@ -2,25 +2,25 @@
   <title>6: Artikel 3.09, lid 2: Motorschepen die, niet in kiellinie varend, slepen of assisteren.</title>
   <desc>Artikel 3.09, lid 2: Motorschepen die, niet in kiellinie varend, slepen of assisteren.</desc>
   <defs>
-    <path id="wave" d="M-66.5 -3.5C-53.5 -3.5 -43.5 3.5 -30 3.5C-17 3.5 -7 -3.5 6.5 -3.5C19.5 -3.5 29.5 3.5 42.5 3.5C56 3.5 66 -3.5 79 -3.5C92.5 -3.5 102.5 3.5 115.5 3.5C129 3.5 139 -3.5 152 -3.5C165.5 -3.5 175.5 3.5 188.5 3.5C202 3.5 211.5 -3.5 225 -3.5C238.5 -3.5 248 3.5 261.5 3.5C274.5 3.5 284.5 -3.5 298 -3.5C311 -3.5 321 3.5 334.5 3.5C347.5 3.5 357.5 -3.5 371 -3.5C384 -3.5 394 3.5 407.5 3.5C420.5 3.5 430.5 -3.5 443.5 -3.5C457 -3.5 467 3.5 480 3.5C493.5 3.5 503.5 -3.5 516.5 -3.5C530 -3.5 540 3.5 553 3.5C566.5 3.5 576.5 -3.5 589.5 -3.5C603 -3.5 612.5 3.5 626 3.5C639.5 3.5 649 -3.5 662.5 -3.5"/>
-    <clipPath id="water"><rect x="4" y="4" width="632" height="478"/></clipPath>
+    <path id="wave" d="M-65.5 -3C-52.5 -3 -42.5 3 -29 3C-16 3 -6 -3 7 -3C20.5 -3 30 3 43.5 3C57 3 66.5 -3 80 -3C93 -3 103 3 116 3C129.5 3 139.5 -3 152.5 -3C166 -3 175.5 3 189 3C202.5 3 212 -3 225.5 -3C238.5 -3 248.5 3 262 3C275 3 285 -3 298 -3C311.5 -3 321 3 334.5 3C348 3 357.5 -3 371 -3C384 -3 394 3 407 3C420.5 3 430.5 -3 443.5 -3C457 -3 466.5 3 480 3C493.5 3 503 -3 516.5 -3C529.5 -3 539.5 3 553 3C566 3 576 -3 589 -3C602.5 -3 612 3 625.5 3C639 3 648.5 -3 662 -3"/>
+    <clipPath id="water"><rect x="5" y="5" width="630" height="476"/></clipPath>
   </defs>
   <rect width="640" height="486" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
-  <g fill="none" stroke="#000000" stroke-width="4" clip-path="url(#water)">
+  <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="396.5"/>
     <use xlink:href="#wave" y="410.5"/>
     <use xlink:href="#wave" y="424"/>
   </g>
-  <path d="M106 301.5H531L585 352.5 534.5 443.5H74.5L61 405Z" fill="#ffffff"/>
-  <g fill="none" stroke="#000000" stroke-width="4" clip-path="url(#water)">
+  <path d="M106 301.5H532L586 352.5 535.5 443.5H81L61 405Z" fill="#ffffff"/>
+  <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="438"/>
-    <use xlink:href="#wave" y="451.5"/>
-    <use xlink:href="#wave" y="465.5"/>
+    <use xlink:href="#wave" y="452"/>
+    <use xlink:href="#wave" y="466"/>
     <use xlink:href="#wave" y="479.5"/>
   </g>
   <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
-    <path d="M76.5 441.5 61 405 106 301.5H531L585 352.5 534.5 441.5M61 405H502L585 352.5"/>
+    <path d="M80 441.5 61 405 106 301.5H532L586 352.5 535.5 441.5M61 405H502.5L586 352.5"/>
     <path d="M202 393.5H121V380L148.5 323.5H202M121 380H202" fill="#ffffff"/>
     <path d="M166 303 140 355.5C153 374.5 184.5 374.5 195 365L184 303" fill="#ffffff"/>
     <ellipse cx="175" cy="303" rx="9" ry="4" fill="#ffffff"/>
@@ -31,5 +31,5 @@
   <rect x="492" y="147.5" width="49" height="74.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
   <rect x="492" y="162" width="49" height="46.5" fill="#000000"/>
   <rect x="492" y="176.5" width="49" height="17" fill="#fad201"/>
-  <rect x="2" y="2" width="636" height="482" fill="none" stroke="#000000" stroke-width="4"/>
+  <rect x="2.5" y="2.5" width="635" height="481" fill="none" stroke="#000000" stroke-width="5"/>
 </svg>

@@ -15,9 +15,9 @@
     <use xlink:href="#wave" y="477"/>
     <use xlink:href="#wave" y="491"/>
   </g>
-  <path d="M124 383.5Q329 315.5 534 383.5L511.5 441H146.5Z" fill="#000000"/>
+  <path d="M124 384.5Q329 316.5 534 384.5L511.5 441H146.5Z" fill="#000000"/>
   <!-- The boat, its bow wave and wake, and the mast with its light -->
-  <path d="M124 383.5Q329 315.5 534 383.5Q329 449.5 124 383.5L146.5 443M534 383.5 511.5 443M345 280H328.5V382.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M124 383.5C100 406 80 417 55 428M534 380C570 396 600 410 640 401" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <path d="M124 384.5Q329 316.5 534 384.5Q329 450.5 124 384.5L146.5 443M534 384.5 511.5 443M345 280H328.5V382.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M124 384.5C100 406 80 417 55 428M534 384.5C570 396 600 410 640 401" fill="none" stroke="#ffffff" stroke-width="3"/>
   <circle cx="365" cy="279.5" r="27" fill="#ffffff"/>
 </svg>

@@ -39,10 +39,10 @@
     },
     "ignore": [
       {
-        "x": 183,
+        "x": 186,
         "y": 128,
-        "width": 9,
-        "height": 8
+        "width": 5,
+        "height": 4
       }
     ]
   },
@@ -54,7 +54,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "notes": "Het genegeerde vlakje is een stofje op de scan."
   },
   "commons": {
     "categories": [],
@@ -66,7 +66,6 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "In the scan the water drops 3 units from left to right. Drawn level, with straight lines and even waves, the lines differ from the scan by a few units at most. The blue lights have ragged edges in the scan.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.982,

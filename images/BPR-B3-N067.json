@@ -36,15 +36,7 @@
       "y": 9,
       "width": 579,
       "height": 451
-    },
-    "ignore": [
-      {
-        "x": 197,
-        "y": 83,
-        "width": 11,
-        "height": 10
-      }
-    ]
+    }
   },
   "semantics": {
     "meaning_nl": "Artikel 3.14, lid 5: Bijkomende tekens van een duwstel dat door twee duwboten naast elkaar wordt voortbewogen en dat gevaarlijke stoffen vervoert als bedoeld in het ADN.",
@@ -54,8 +46,7 @@
       "signal-blue",
       "white"
     ],
-    "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "text_content": null
   },
   "commons": {
     "categories": [],
@@ -67,7 +58,6 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "In the scan the water drops 3 units from left to right. Drawn level, with straight lines and even waves, the lines differ from the scan by a few units at most. The blue light has a ragged edge in the scan.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.982,

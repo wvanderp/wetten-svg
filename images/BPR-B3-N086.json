@@ -36,15 +36,7 @@
       "y": 8,
       "width": 607,
       "height": 462
-    },
-    "ignore": [
-      {
-        "x": 186,
-        "y": 187,
-        "width": 9,
-        "height": 7
-      }
-    ]
+    }
   },
   "semantics": {
     "meaning_nl": "Artikel 3.21: Bijkomende tekens van stilliggende schepen die bepaalde gevaarlijke stoffen vervoeren en die geen deel uitmaken van een duwstel of een gekoppeld samenstel.",
@@ -55,7 +47,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -65,9 +57,8 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-26",
     "method": "seeded",
-    "fidelity_waiver": "The print is blurred and its lines are not quite straight. Drawn with straight lines and even waves, the lines differ from the scan by a few units at most. The blue lights have ragged edges in the scan.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.972,

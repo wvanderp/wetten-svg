@@ -32,10 +32,10 @@
       "height": 477
     },
     "crop": {
-      "x": 2,
-      "y": 2,
-      "width": 445,
-      "height": 474
+      "x": 0,
+      "y": 0,
+      "width": 451,
+      "height": 477
     }
   },
   "semantics": {
@@ -61,19 +61,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.923,
+        "blurred_ssim": 0.948,
         "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "eb0e1ffbd382d2d39cea7103cfb2bf68065462a834d7087baa6c9e6636ae2be2",
+      "svg_sha256": "b23ed99b1f1f35d757268916eab68970056f587dd7592c62adbd2c970be7e307",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
-    "fidelity_waiver": "The scan is slightly slanted, so the water rises to the right. Drawn level, the wave crests at the right differ by a few pixels. The blue board is printed a little beside the center of its frame; it is drawn in the center.",
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     }
   },
   "relations": {

@@ -62,20 +62,20 @@
     "method": "hand",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.947,
-        "chamfer": 0.998,
+        "blurred_ssim": 0.941,
+        "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "97c000fd38e5ffe303f4341adafb789e27d81c5e929a9838732ca79fa7db87dd",
+      "svg_sha256": "1a88a7c0d4b26fe6b4e606ff8eedfad0cf6fd6c576de3fb18ed4d98198a60e29",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
       "date": "2026-12-25"
     },
-    "fidelity_waiver": "The red ink is printed slightly beside the outline of the ball. The seabed, chain and anchor are the same shapes as in the other figures of this ship; the print varies by about a unit."
+    "fidelity_waiver": "Ink has filled the narrow spaces between the anchor and the waves, and the waves slope by about two units in the print. The anchor is drawn with its own outline and the waves level. The seabed is the same shape as in the night figure (BPR-B3-N099), which the print follows with differences of a few units."
   },
   "relations": {
     "composite_parent": null,

@@ -2,26 +2,26 @@
   <title>7: Artikel 3.09, lid 3: Gesleept schip.</title>
   <desc>Artikel 3.09, lid 3: Gesleept schip.</desc>
   <defs>
-    <path id="wave" d="M-57.5 -3.5C-44 -3.5 -33.5 3.5 -20 3.5C-6.5 3.5 3.5 -3.5 17 -3.5C30.5 -3.5 40.5 3.5 54 3.5C67.5 3.5 77.5 -3.5 91 -3.5C104.5 -3.5 115 3.5 128.5 3.5C142 3.5 152 -3.5 165.5 -3.5C179 -3.5 189 3.5 202.5 3.5C216 3.5 226 -3.5 239.5 -3.5C253 -3.5 263.5 3.5 277 3.5C290.5 3.5 300.5 -3.5 314 -3.5C327.5 -3.5 337.5 3.5 351 3.5C364.5 3.5 374.5 -3.5 388 -3.5C401.5 -3.5 412 3.5 425.5 3.5C439 3.5 449 -3.5 462.5 -3.5C476 -3.5 486 3.5 499.5 3.5C513 3.5 523 -3.5 536.5 -3.5C550 -3.5 560.5 3.5 574 3.5C587.5 3.5 597.5 -3.5 611 -3.5C624.5 -3.5 634.5 3.5 648 3.5"/>
+    <path id="wave" d="M-56.5 -3C-43 -3 -33 3 -19.5 3C-6 3 4 -3 17.5 -3C31 -3 41 3 54.5 3C68 3 78 -3 91.5 -3C105 -3 115 3 128.5 3C142 3 152 -3 165.5 -3C179 -3 189 3 202.5 3C216 3 226 -3 239.5 -3C253 -3 263 3 276.5 3C290 3 300 -3 313.5 -3C327 -3 337 3 350.5 3C364 3 374 -3 387.5 -3C401 -3 411 3 424.5 3C438 3 448 -3 461.5 -3C475 -3 485 3 498.5 3C512 3 522 -3 535.5 -3C549 -3 559 3 572.5 3C586 3 596 -3 609.5 -3C623 -3 633 3 646.5 3"/>
     <clipPath id="water"><rect x="0" y="0" width="640" height="493"/></clipPath>
   </defs>
   <rect width="640" height="493" fill="#000000"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
   <g fill="none" stroke="#ffffff" stroke-width="7" clip-path="url(#water)">
-    <use xlink:href="#wave" y="409"/>
-    <use xlink:href="#wave" y="424"/>
-    <use xlink:href="#wave" y="438.5"/>
+    <use xlink:href="#wave" y="408.5"/>
+    <use xlink:href="#wave" y="423"/>
+    <use xlink:href="#wave" y="437.5"/>
   </g>
-  <path d="M82.5 309.5H521L577.5 362 524.5 454.5H44L30 415Z" fill="#000000"/>
+  <path d="M82.5 308.5H521L576 363.5 523.5 454.5H47.5L32 414.5Z" fill="#000000"/>
   <g fill="none" stroke="#ffffff" stroke-width="7" clip-path="url(#water)">
-    <use xlink:href="#wave" y="453"/>
-    <use xlink:href="#wave" y="468"/>
-    <use xlink:href="#wave" y="482.5"/>
-    <use xlink:href="#wave" y="497"/>
+    <use xlink:href="#wave" y="452.5"/>
+    <use xlink:href="#wave" y="467"/>
+    <use xlink:href="#wave" y="481.5"/>
+    <use xlink:href="#wave" y="496"/>
   </g>
   <g fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round">
-    <path d="M43 452.5 30 415 82.5 309.5H521L577.5 362 524.5 452.5M30 415H491L577.5 362"/>
-    <path d="M473.5 79.5H433.5V364M6 355.5 60.5 354M578 367 634 365"/>
+    <path d="M46.5 452.5 32 414.5 82.5 308.5H521L576 363.5 523.5 452.5M32 414.5H491L576 363.5"/>
+    <path d="M473.5 79.5H433V364.5M0 356 60 354M576 366.5 640 365"/>
   </g>
   <!-- The lights; those with a dot are hidden from the viewer -->
   <circle cx="473.5" cy="79.5" r="27.5" fill="#ffffff"/>

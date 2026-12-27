@@ -1,14 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="100" viewBox="0 0 240 100">
   <title>D.1b: doorvaart uit de tegengestelde richting verboden ((artikelen 6.25, lid 2, 6.26, lid 4, 6.27, lid 3)</title>
   <desc>doorvaart uit de tegengestelde richting verboden. Tekst: of.</desc>
-  <g transform="translate(2 19) scale(1.24)">
-    <polygon points="24,1 48,25 24,49 0,25" fill="#fad201" stroke="#000000" stroke-width="1.5"/>
-    <polygon points="75.5,1 99.5,25 75.5,49 51.5,25" fill="#fad201" stroke="#000000" stroke-width="1.5"/>
-  </g>
-  <g transform="translate(159 20) scale(1)">
-    <circle cx="34" cy="25" r="12" fill="#ffdd00"/>
-    <circle cx="66" cy="25" r="12" fill="#ffdd00"/>
-  </g>
+  <polygon points="31,21 60,50 31,79 2,50" fill="#fad201" stroke="#000000" stroke-width="2"/>
+  <polygon points="96,21 125,50 96,79 67,50" fill="#fad201" stroke="#000000" stroke-width="2"/>
+  <circle cx="193.5" cy="45" r="12" fill="#ffdd00"/>
+  <circle cx="226" cy="45" r="12" fill="#ffdd00"/>
   <g transform="translate(145.5 49) scale(0.68)" fill="none" stroke="#000000" stroke-width="1.5">
     <path d="M1-5a4 4 0 1 0 8 0a4 4 0 1 0-8 0z"/>
     <path d="M14.5 0V-10.5a2.5 2.5 0 0 1 2.5-2.5H18M12-9H18"/>

@@ -30,7 +30,15 @@
     "pixel_size": {
       "width": 261,
       "height": 251
-    }
+    },
+    "ignore": [
+      {
+        "x": 90,
+        "y": 117,
+        "width": 5,
+        "height": 6
+      }
+    ]
   },
   "semantics": {
     "meaning_nl": "Motorschepen toegestaan",
@@ -40,7 +48,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "Het genegeerde vlakje is een stofje op de scan."
   },
   "commons": {
     "categories": [],
@@ -65,7 +73,6 @@
     "review_status": "needs-review",
     "updated": "2026-12-22",
     "method": "seeded",
-    "fidelity_waiver": "The printed sign is slightly turned and the ink has spread, so its edges are uneven. Drawn straight and sharp, they differ by about a unit.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.981,

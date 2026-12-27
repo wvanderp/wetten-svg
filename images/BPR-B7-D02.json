@@ -60,16 +60,16 @@
     "review_status": "needs-review",
     "updated": "2026-12-22",
     "method": "seeded",
-    "fidelity_waiver": "The printed dashes and arrowheads are uneven and partly faded. Drawn as regular dashes, they differ by about a unit.",
+    "fidelity_waiver": "The printed horizontal dashes are uneven: they are 8 to 12 units long and start 13 to 17 units apart. Drawn in one regular rhythm, two dash ends differ.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.969,
+        "blurred_ssim": 0.982,
         "chamfer": 0.998,
-        "hausdorff95": 0.993
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "529ba17a803e8070eaf7b78e9ce93f569b8220e62b534118c37e3a9a9bf11806",
+      "svg_sha256": "9f0dbc7b3217fd22af45b32ecfb805b969a86548b2d488f2f4aa8fcb4002684b",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,

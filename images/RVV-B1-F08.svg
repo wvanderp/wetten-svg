@@ -3,7 +3,7 @@
   <desc>Einde van alle door verkeersborden aangegeven verboden.</desc>
   <circle cx="200" cy="200" r="200" fill="#000000"/>
   <circle cx="200" cy="200" r="199" fill="#ffffff"/>
-  <g transform="translate(200 200) rotate(29.5)">
-    <path d="M-28.5-176V176M0-180V180M28.5-176V176" fill="none" stroke="#000000" stroke-width="16.5"/>
+  <g transform="translate(200 200) rotate(30)">
+    <path d="M-27.5-177V177M0-179V179M27.5-177V177" fill="none" stroke="#000000" stroke-width="16.5"/>
   </g>
 </svg>

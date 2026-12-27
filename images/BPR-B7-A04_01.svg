@@ -2,8 +2,8 @@
   <title>A.4.1: Ontmoeten en voorbijlopen van samenstellen onderling verboden. Dit verbod geldt niet wanneer tenminste één van beide betrokken samenstellen een duwstel is waarvan de lengte niet meer bedraagt dan 110 m en de breedte niet meer bedraagt dan 12 m (artikel 6.07, lid 1)</title>
   <desc>Ontmoeten en voorbijlopen van samenstellen onderling verboden. Dit verbod geldt niet wanneer tenminste één van beide betrokken samenstellen een duwstel is waarvan de lengte niet meer bedraagt dan 110 m en de breedte niet meer bedraagt dan 12 m.</desc>
   <rect x="0" y="0" width="100" height="150" fill="#bb1e10"/>
-  <rect x="14" y="14" width="72" height="122" fill="#ffffff"/>
-  <path d="M7.5 3 100 149" fill="none" stroke="#bb1e10" stroke-width="10"/>
-  <polygon points="35,125 44.5,107 40.5,107.5 40.5,82.5 44.5,75 40.5,75 40.5,25.5 29.5,25.5 29.5,75 25.5,75 29.5,82.5 29.5,107.5 25.5,107" fill="#000000"/>
-  <polygon points="67.5,22.5 77,40 73.5,40 73.5,74.5 77,81 73.5,81 73.5,122 61.5,122 61.5,81 58,81 61.5,74.5 61.5,40 58,40" fill="#000000"/>
+  <rect x="12" y="12" width="76" height="126" fill="#ffffff"/>
+  <path d="M5.5 0L100 150" fill="none" stroke="#bb1e10" stroke-width="10.5"/>
+  <polygon points="34,126 44,108.5 40,108.5 40,82 44,75 40,75 40,24.5 28,24.5 28,75 24,75 28,82 28,108.5 24,108.5" fill="#000000"/>
+  <polygon points="67.5,21.5 77.5,39 73.5,39 73.5,73.5 77.5,80.5 73.5,80.5 73.5,123.5 61.5,123.5 61.5,80.5 57.5,80.5 61.5,73.5 61.5,39 57.5,39" fill="#000000"/>
 </svg>

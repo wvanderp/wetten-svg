@@ -58,18 +58,18 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "method": "seeded",
-    "fidelity_waiver": "The print is blurred and its lines are not quite straight. Drawn with straight lines and even waves, the lines differ from the scan by a few units at most. The green light is printed so pale that it reads as gray.",
+    "fidelity_waiver": "The green light is printed in such a pale halftone (average color 109, 146, 86) that part of it reads as gray instead of green. That one square is the only difference; it is drawn in the green of the other figures.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.958,
-        "chamfer": 0.998,
+        "blurred_ssim": 0.967,
+        "chamfer": 0.999,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "a34309bc61c2bb2d54ff05c2b702e00eb121a3cb5cfaf1a035593cfabb91592e",
+      "svg_sha256": "f6e694fcc7cb88e6da37d99eb403e226c0385bed0ce5caf9b828d26b1db35817",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,

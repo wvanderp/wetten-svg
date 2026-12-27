@@ -32,10 +32,10 @@
       "height": 480
     },
     "crop": {
-      "x": 2,
-      "y": 4,
-      "width": 428,
-      "height": 472
+      "x": 0,
+      "y": 0,
+      "width": 433,
+      "height": 480
     }
   },
   "semantics": {
@@ -59,16 +59,16 @@
     "review_status": "needs-review",
     "updated": "2026-12-24",
     "method": "seeded",
-    "fidelity_waiver": "The left side of the printed frame leans by about 11 units, and the thin lines are uneven. The frame is drawn square and the lines straight.",
+    "fidelity_waiver": "The left side of the printed frame leans by about 11 units over its height, and the mast by about one. The frame is drawn square and the mast upright.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.938,
-        "chamfer": 0.998,
-        "hausdorff95": 0.995
+        "blurred_ssim": 0.946,
+        "chamfer": 0.999,
+        "hausdorff95": 0.996
       },
-      "svg_sha256": "af3407930a4a302316fcfd43f348a66c013a9b4700697d8e2597a85de081e694",
+      "svg_sha256": "4cf8d19150914d296ddee113b424e467aae1b077957af5f7ff7f47344f0c0370",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,

@@ -59,18 +59,17 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-26",
     "method": "imported",
-    "fidelity_waiver": "The letters and digits have the same regular shapes wherever they recur; the printed ones differ by about a unit at the ends of a few strokes.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.979,
-        "chamfer": 0.998,
-        "hausdorff95": 0.995
+        "blurred_ssim": 0.99,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "68052fa8b523064cd151c2c1f3357daa3493ba365f666161ff6c01578977b081",
+      "svg_sha256": "46a933f506c316023a5857f55108807973077faa2a2d03bc6fd55e0aa858f974",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

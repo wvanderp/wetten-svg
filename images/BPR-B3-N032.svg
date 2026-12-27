@@ -2,7 +2,7 @@
   <title>11: Artikel 3.09, lid 4: Laatste lengte van een sleep bestaande uit meer dan twee langszijde van elkaar vastgemaakte schepen</title>
   <desc>Artikel 3.09, lid 4: Laatste lengte van een sleep bestaande uit meer dan twee langszijde van elkaar vastgemaakte schepen.</desc>
   <defs>
-    <path id="wave" d="M-56 -3C-43 -3 -33 3 -20 3C-7 3 3 -3 16 -3C29 -3 39 3 52 3C65 3 75 -3 88 -3C101 -3 111 3 124 3C137 3 146.5 -3 160 -3C173 -3 182.5 3 196 3C209 3 218.5 -3 231.5 -3C245 -3 254.5 3 267.5 3C281 3 290.5 -3 303.5 -3C316.5 -3 326.5 3 339.5 3C352.5 3 362.5 -3 375.5 -3C388.5 -3 398.5 3 411.5 3C424.5 3 434.5 -3 447.5 -3C460.5 -3 470.5 3 483.5 3C496.5 3 506.5 -3 519.5 -3C532.5 -3 542 3 555.5 3C568.5 3 578 -3 591.5 -3C604.5 -3 614 3 627 3C640.5 3 650 -3 663 -3"/>
+    <path id="wave" d="M-54 -3C-41 -3 -31.5 3 -18 3C-5 3 4.5 -3 17.5 -3C30.5 -3 40.5 3 53.5 3C66.5 3 76.5 -3 89.5 -3C102.5 -3 112 3 125 3C138.5 3 148 -3 161 -3C174 -3 184 3 197 3C210 3 219.5 -3 232.5 -3C246 -3 255.5 3 268.5 3C281.5 3 291.5 -3 304.5 -3C317.5 -3 327 3 340.5 3C353.5 3 363 -3 376 -3C389 -3 399 3 412 3C425 3 435 -3 448 -3C461 -3 470.5 3 483.5 3C497 3 506.5 -3 519.5 -3C532.5 -3 542.5 3 555.5 3C568.5 3 578 -3 591.5 -3C604.5 -3 614 3 627 3C640 3 650 -3 663 -3"/>
     <clipPath id="water"><rect x="4" y="4" width="632" height="478"/></clipPath>
   </defs>
   <rect width="640" height="486" fill="#ffffff"/>
@@ -30,13 +30,13 @@
     <use xlink:href="#wave" y="478"/>
   </g>
   <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
-    <path d="M49.5 452.5 40.5 423.5 184 177H521L558.5 221 424.5 451M137 258.5H493L558.5 221M468.5 258.5 510.5 301.5 445 340.5H88.5M422 340.5 462.5 384.5 392.5 423.5H40.5"/>
-    <path d="M238 219V7H283V18M142 380V166.5H186V177M557 218Q600 224 640 218M511 298Q560 306 600 298M464 378Q510 388 556 383"/>
+    <path d="M49.5 452.5 40.5 423.5 184 177H521L558.5 221 424.5 451M137 258.5H493L558.5 221M466 258.5 513 299 445 340.5H88.5M422 340.5 465.5 380 394 423.5H40.5"/>
+    <path d="M238 219V7H283V18M142 380V166.5H188V177M557 218Q600 224 640 218M513 299Q560 309 606 300M465.5 380Q510 391 556 383"/>
   </g>
   <!-- The day marks -->
-  <circle cx="282" cy="51" r="31" fill="#fad201" stroke="#000000" stroke-width="1.5"/>
-  <path d="M252.5 48Q282 69 311.5 48M282 21Q261 51 282 81" fill="none" stroke="#000000" stroke-width="1.5"/>
-  <circle cx="186" cy="209" r="31" fill="#fad201" stroke="#000000" stroke-width="1.5"/>
-  <path d="M157 213Q186 222 215 213M186 179Q165 209 186 239" fill="none" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="282.5" cy="52" r="31" fill="#fad201" stroke="#000000" stroke-width="1.5"/>
+  <path d="M253 51Q282.5 72 312 51M282.5 22Q261.5 52 282.5 82" fill="none" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="188" cy="210" r="31" fill="#fad201" stroke="#000000" stroke-width="1.5"/>
+  <path d="M158.5 209Q188 230 217.5 209M188 180Q167 210 188 240" fill="none" stroke="#000000" stroke-width="1.5"/>
   <rect x="2" y="2" width="636" height="482" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

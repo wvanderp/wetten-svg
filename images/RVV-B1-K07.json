@@ -66,21 +66,20 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The letters and digits have the same regular shapes wherever they recur; the printed ones differ by about a unit at the ends of a few strokes.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.974,
+        "blurred_ssim": 0.975,
         "chamfer": 0.999,
-        "hausdorff95": 0.996
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "834ed68225b4419a88f915203cc46f0511d350fe7e6c14f67163a3e4cb0632d5",
+      "svg_sha256": "346125b5ffb3fd78c8188e82c9d026b2e0e7e685e4b13a49a0072a2fc25b2a10",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     }
   },
   "relations": {

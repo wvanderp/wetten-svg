@@ -2,20 +2,20 @@
   <title>63: Artikel 3.29 Schip, drijvend voorwerp of drijvende inrichting, die tegen hinderlijke waterbeweging beschermd wil worden.</title>
   <desc>Artikel 3.29 Schip, drijvend voorwerp of drijvende inrichting, die tegen hinderlijke waterbeweging beschermd wil worden.</desc>
   <defs>
-    <path id="wave" d="M-67 -4.5C-48 -4.5 -33.5 4.5 -14.5 4.5C4.5 4.5 19 -4.5 38 -4.5C57 -4.5 71.5 4.5 90.5 4.5C109.5 4.5 124 -4.5 143 -4.5C162 -4.5 176.5 4.5 195.5 4.5C214.5 4.5 229 -4.5 248 -4.5C267 -4.5 281.5 4.5 300.5 4.5C319.5 4.5 334 -4.5 353 -4.5C372 -4.5 386.5 4.5 405.5 4.5C425 4.5 439 -4.5 458 -4.5C477.5 -4.5 491.5 4.5 510.5 4.5C530 4.5 544 -4.5 563 -4.5C582.5 -4.5 596.5 4.5 615.5 4.5C635 4.5 649 -4.5 668 -4.5"/>
+    <path id="wave" d="M-67 -4.5C-48 -4.5 -33.5 4.5 -14.5 4.5C4.5 4.5 19 -4.5 38 -4.5C57 -4.5 71.5 4.5 90.5 4.5C109.5 4.5 124 -4.5 143 -4.5C162 -4.5 176.5 4.5 195.5 4.5C214.5 4.5 229 -4.5 248 -4.5C267 -4.5 281.5 4.5 300.5 4.5C319.5 4.5 334 -4.5 353 -4.5C372 -4.5 386.5 4.5 405.5 4.5C424.5 4.5 439 -4.5 458 -4.5C477 -4.5 491.5 4.5 510.5 4.5C529.5 4.5 544 -4.5 563 -4.5C582 -4.5 596.5 4.5 615.5 4.5C634.5 4.5 649 -4.5 668 -4.5"/>
     <clipPath id="water"><rect x="3" y="3" width="634" height="700"/></clipPath>
   </defs>
   <rect width="640" height="706" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
   <path d="M124 629.5 117 579.5 282.5 544.5 448 579.5 441 629.5Z" fill="#ffffff"/>
-  <g fill="none" stroke="#000000" stroke-width="7.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="633"/>
-    <use xlink:href="#wave" y="653"/>
+  <g fill="none" stroke="#000000" stroke-width="7" clip-path="url(#water)">
+    <use xlink:href="#wave" y="632.5"/>
+    <use xlink:href="#wave" y="652.5"/>
     <use xlink:href="#wave" y="673"/>
     <use xlink:href="#wave" y="693"/>
   </g>
   <g fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round">
-    <path d="M124 629.5 117 579.5 282.5 544.5 448 579.5 441 629.5M282.5 176V372M282.5 544.5V635M196.5 562V372H368.5V562M196.5 473.5H368.5M214.5 388H350.5V457.5H214.5Z"/>
+    <path d="M124 629.5 117 579.5 282.5 544.5 448 579.5 441 629.5M282.5 176V371M282.5 544.5V635M196.5 562V371H368.5V562M196.5 473.5H368.5M214.5 388H350.5V457.5H214.5Z"/>
     <path d="M137.5 192.5H427.5V575"/>
   </g>
   <!-- The day marks -->

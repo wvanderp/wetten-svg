@@ -1,69 +1,70 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="611" height="428" viewBox="0 0 611 428">
   <title>stompe boei of ton, sparboei, drijfbaken, kopbaken, walbaken (driehoekig teken met de punt naar beneden gericht) of los steekbaken</title>
   <desc>Hoofdmarkering van de rechterzijde van het vaarwater: rode stompe boei of ton, sparboei, drijfbaken, kopbaken, walbaken of los steekbaken, met rood isofaselicht of lang schitterlicht.</desc>
-  <g transform="translate(124 32)">
-    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+  <g transform="translate(123 32)">
+    <g stroke="#000000" stroke-width="2" stroke-linejoin="round">
       <rect x="-16" y="-21" width="32" height="42" fill="#bb1e10"/>
     </g>
     <path d="M-28 -32Q-48 0 -28 32M28 -32Q48 0 28 32" fill="none" stroke="#000000" stroke-width="1.5"/>
   </g>
-  <g transform="translate(-19 -24)">
-    <path d="M21 132Q21 116 34 116H133L143 99L153 116H243Q256 116 256 132" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="translate(-20 -24)">
+    <path d="M21 132Q21 116 37 116H133L143 99L153 116H240Q256 116 256 132" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <g transform="translate(86 330.5)">
-    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
-      <polygon points="48,-97 66,0 -66,0 -48,-97" fill="#bb1e10"/>
+  <g transform="translate(85 329.5)">
+    <g stroke="#000000" stroke-width="2" stroke-linejoin="round">
+      <polygon points="46.5,-97 66,0 -66,0 -46.5,-97" fill="#bb1e10"/>
     </g>
     <path d="M-80 0H80" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <g transform="translate(208 330.5)">
-    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+  <g transform="translate(208 329.5)">
+    <g stroke="#000000" stroke-width="2" stroke-linejoin="round">
       <rect x="-13.5" y="-219" width="27" height="219" fill="#bb1e10"/>
     </g>
     <path d="M-27.5 0H27.5" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <g transform="translate(297.5 330.5)">
-    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+  <g transform="translate(295.5 329.5)">
+    <g stroke="#000000" stroke-width="2" stroke-linejoin="round">
       <polygon points="8,-171 8,-49 32.5,-49 32.5,0 -32.5,0 -32.5,-49 -8,-49 -8,-171" fill="#bb1e10"/>
     </g>
     <path d="M-46.5 0H46.5" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <g transform="translate(297.5 138.5)">
-    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+  <g transform="translate(295.5 139.5)">
+    <g stroke="#000000" stroke-width="2" stroke-linejoin="round">
       <rect x="-16" y="-21" width="32" height="42" fill="#bb1e10"/>
     </g>
   </g>
-  <g transform="translate(380.5 330.5)">
-    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+  <g transform="translate(379 329.5)">
+    <g stroke="#000000" stroke-width="2" stroke-linejoin="round">
       <rect x="-8" y="-171" width="16" height="171" fill="#bb1e10"/>
     </g>
     <path d="M-22 0H22" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <g transform="translate(380.5 138.5)">
-    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+  <g transform="translate(379 139.5)">
+    <g stroke="#000000" stroke-width="2" stroke-linejoin="round">
       <rect x="-16" y="-21" width="32" height="42" fill="#bb1e10"/>
     </g>
   </g>
-  <g transform="translate(473.5 330.5)">
-    <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
-      <rect x="-6.5" y="-145" width="13" height="145" fill="#bb1e10"/>
-      <polygon points="-46.5,-215 46.5,-215 0,-135" fill="#bb1e10"/>
+  <g transform="translate(473 329.5)">
+    <g stroke="#000000" stroke-width="2" stroke-linejoin="round">
+      <polygon points="-46.5,-215 46.5,-215 0,-137" fill="#bb1e10"/>
+      <rect x="-6.5" y="-138" width="13" height="138" fill="#bb1e10"/>
     </g>
     <path d="M-18 0H18" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <g transform="translate(571 330.5)">
-    <path d="M-5 0C-7 -20 -6 -35 -3 -49C-1 -58 6 -74 8 -97L3 -111L6 -112C9 -105 11 -103 13 -103C17 -104 19 -110 19 -118H22.5C22 -106 19.5 -92 17 -84C15 -73 10 -65 7 -57C2 -44 0 -24 5 0z" fill="#000000"/>
-    <path d="M16 -100C22 -122 20 -146 9 -166M0 -54L-3.5 -58" fill="none" stroke="#000000" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M9 -166L-11 -195C-16 -206 -18 -218 -14 -228M9 -164C-2 -166 -14 -171 -17 -179M9 -164C10 -182 10 -194 15 -202C18 -206 19 -210 17 -215M19 -148C26 -156 34 -170 37 -180C39 -186 37 -190 35 -192M12 -100C2 -116 -2 -124 -3 -130C-11 -140 -15 -148 -17 -157" fill="none" stroke="#000000" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M-14 -202C-22 -202 -25 -210 -27 -216M14 -197C10 -202 7 -207 7 -211M30 -166C26 -170 25 -175 25 -179M22 -110C29 -114 31 -118 35 -132M-17 -152C-24 -154 -29 -158 -31 -165M-17 -155V-157M-3 -130C-1 -136 -2 -142 -2 -147" fill="none" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="translate(571 329.5)">
+    <path d="M-4.5 0C-5.5 -20 -4.5 -34 -2.5 -46L-5 -58Q-3 -63 1 -58.5L7.5 -78C9.5 -86 9 -92 9 -100L22 -106C22 -94 19 -84 16 -76C10 -60 2 -40 3 -18L4 0z" fill="#000000"/>
+    <path d="M20 -103C23 -124 22 -140 20.5 -147.5L8 -164.5" fill="none" stroke="#000000" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M10 -166C12 -180 11 -188 15 -196C19 -202 20 -206 19 -211" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M9 -167L-12.5 -198.5C-16 -206 -15 -218 -14 -226.5M-12.5 -198.5C-19 -200 -23 -206 -25.5 -214.5M8 -163.5C-4 -165 -12 -171 -15.5 -178.5M15 -196Q8.5 -200 8.5 -209.5M20.5 -147.5C28 -160 32 -168 37 -178C40 -184 38 -188 36.5 -190.5M11 -100C2 -115 -1 -122 -2.5 -129.5C-10 -138 -13 -146 -15 -151" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M30.5 -166Q26.5 -171 26.5 -176.5M21 -112C29 -116 31 -122 37 -131M-15 -151C-23 -153 -27 -158 -29 -164.5M-15 -151V-155.5M-2.5 -129.5Q0 -136 -1 -146.5" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     <path d="M-20 0H20" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
   <g transform="translate(62 353)">
-    <rect x="0" y="0" width="357" height="25" fill="#000000"/>
+    <rect x="0" y="0" width="354" height="25" fill="#000000"/>
     <rect x="1.5" y="1.5" width="173.5" height="22" fill="#e8112d"/>
   </g>
   <g transform="translate(62 399)">
-    <rect x="0" y="0" width="357" height="25" fill="#000000"/>
+    <rect x="0" y="0" width="354" height="25" fill="#000000"/>
     <rect x="1.5" y="1.5" width="67.5" height="22" fill="#e8112d"/>
   </g>
 </svg>

@@ -51,16 +51,16 @@
     "review_status": "needs-review",
     "updated": "2026-12-22",
     "method": "seeded",
-    "fidelity_waiver": "The printed dashes and arrowheads are uneven and partly faded. Drawn as regular dashes, they differ by about a unit.",
+    "fidelity_waiver": "The shaft of the left arrow is broken in the print, just behind its head; that of the right arrow is whole. Both arrows are drawn whole and as each other's mirror image.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.958,
+        "blurred_ssim": 0.964,
         "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "d64ee37158028e4a8eafa18f0263da47dff17f8a2b94c794b56e2bfe57282fa6",
+      "svg_sha256": "a94cf95261cb051e96f90ac462a470804a5002a79c53dd687bd62716eacd59af",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

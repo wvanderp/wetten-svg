@@ -61,16 +61,15 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The folds in the smoke are partly lost in the halftone of the print. They are drawn as full lines.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.958,
+        "blurred_ssim": 0.961,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "9af702a03c90ece0d2970dac6fe82b7c87f87b1f59dc67e62056c7afd8fd2547",
+      "svg_sha256": "4dec721591c5022936a2c833813449f971049f81ee763242104c3460cb6e8c2c",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,

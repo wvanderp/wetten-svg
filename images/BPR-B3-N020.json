@@ -39,10 +39,10 @@
     },
     "ignore": [
       {
-        "x": 143,
-        "y": 398,
-        "width": 13,
-        "height": 21
+        "x": 145,
+        "y": 400,
+        "width": 6,
+        "height": 15
       }
     ]
   },
@@ -65,18 +65,17 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "method": "seeded",
-    "fidelity_waiver": "In the scan the water drops 4 units from left to right. Drawn level, with straight lines and even waves, the lines and the frame differ from the scan by a few units at most.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.958,
         "chamfer": 0.998,
-        "hausdorff95": 0.996
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "a89a5dfb2cc48ab3eccf0e0eb50398e1d9e63fea269399289e392c4dbbc8de66",
+      "svg_sha256": "a91170d3f0645f323ba84fd261922e362e677d2e6cbd90baf21cba283770c7e8",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,

@@ -43,12 +43,6 @@
         "y": 68,
         "width": 7,
         "height": 7
-      },
-      {
-        "x": 271,
-        "y": 314,
-        "width": 7,
-        "height": 7
       }
     ]
   },
@@ -63,7 +57,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "notes": "Het genegeerde vlakje is een stofje op de scan, naast het groene licht."
   },
   "commons": {
     "categories": [],
@@ -73,18 +67,17 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-26",
     "method": "hand",
-    "fidelity_waiver": "A piece is missing from the green light in the print, and the thin lines are uneven. The light is drawn whole and the lines straight.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.955,
+        "blurred_ssim": 0.958,
         "chamfer": 0.999,
-        "hausdorff95": 0.998
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "0f7014be449ea64a057bca89edb2bb4a09404c84126a12a5f8d98c397e8e8e89",
+      "svg_sha256": "c7d72ce87d251cd3d1ae7ab673c642ceee658d86eccf2985e991e21f884e4b04",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

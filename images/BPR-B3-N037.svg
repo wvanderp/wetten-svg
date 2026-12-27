@@ -2,27 +2,27 @@
   <title>15: Artikel 3.10, lid 2: Duwstel dat wordt geassisteerd.</title>
   <desc>Artikel 3.10, lid 2: Duwstel dat wordt geassisteerd.</desc>
   <defs>
-    <path id="wave" d="M-64.5 -3C-51.5 -3 -41.5 3 -28.5 3C-15.5 3 -5.5 -3 7.5 -3C20.5 -3 30.5 3 43.5 3C56.5 3 66.5 -3 79.5 -3C92.5 -3 102.5 3 115.5 3C128.5 3 138.5 -3 151.5 -3C164.5 -3 174.5 3 187.5 3C200.5 3 210.5 -3 223.5 -3C236.5 -3 246.5 3 259.5 3C272.5 3 282.5 -3 295.5 -3C308.5 -3 318.5 3 331.5 3C344.5 3 354.5 -3 367.5 -3C380.5 -3 390.5 3 403.5 3C416.5 3 426.5 -3 439.5 -3C452.5 -3 462.5 3 475.5 3C488.5 3 498.5 -3 511.5 -3C524.5 -3 534.5 3 547.5 3C560.5 3 570.5 -3 583.5 -3C596.5 -3 606.5 3 619.5 3C632.5 3 642.5 -3 655.5 -3"/>
+    <path id="wave" d="M-65 -3C-52 -3 -42 3 -29 3C-16 3 -6 -3 7 -3C20 -3 30 3 43 3C56 3 66 -3 79 -3C92 -3 102 3 115 3C128 3 138 -3 151 -3C164 -3 174 3 187 3C200 3 210 -3 223 -3C236 -3 246 3 259 3C272 3 282 -3 295 -3C308 -3 318 3 331 3C344 3 354 -3 367 -3C380 -3 390 3 403 3C416 3 426 -3 439 -3C452 -3 462 3 475 3C488 3 498 -3 511 -3C524 -3 534 3 547 3C560 3 570 -3 583 -3C596 -3 606 3 619 3C632 3 642 -3 655 -3"/>
     <clipPath id="water"><rect x="4" y="4" width="632" height="480"/></clipPath>
   </defs>
   <rect width="640" height="488" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
-  <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
+  <g fill="none" stroke="#000000" stroke-width="5.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="284"/>
-    <use xlink:href="#wave" y="297.5"/>
+    <use xlink:href="#wave" y="298"/>
     <use xlink:href="#wave" y="311.5"/>
     <use xlink:href="#wave" y="325.5"/>
-    <use xlink:href="#wave" y="339"/>
+    <use xlink:href="#wave" y="339.5"/>
     <use xlink:href="#wave" y="353"/>
-    <use xlink:href="#wave" y="366.5"/>
-    <use xlink:href="#wave" y="380.5"/>
-    <use xlink:href="#wave" y="394.5"/>
-    <use xlink:href="#wave" y="408"/>
-    <use xlink:href="#wave" y="422"/>
-    <use xlink:href="#wave" y="436"/>
-    <use xlink:href="#wave" y="449.5"/>
-    <use xlink:href="#wave" y="463.5"/>
-    <use xlink:href="#wave" y="477.5"/>
+    <use xlink:href="#wave" y="367"/>
+    <use xlink:href="#wave" y="381"/>
+    <use xlink:href="#wave" y="395"/>
+    <use xlink:href="#wave" y="408.5"/>
+    <use xlink:href="#wave" y="422.5"/>
+    <use xlink:href="#wave" y="436.5"/>
+    <use xlink:href="#wave" y="450"/>
+    <use xlink:href="#wave" y="464"/>
+    <use xlink:href="#wave" y="478"/>
   </g>
   <path d="M178.5 435H458L491 407 563.5 268.5H253L178.5 407Z" fill="#ffffff"/>
   <path d="M139.5 274.5H252V422.5H77V394.5Z" fill="#ffffff"/>
@@ -31,10 +31,10 @@
     <path d="M154.5 274.5H139.5L77 394.5V422.5H179.5M77 394.5H185M238.5 274.5H251"/>
     <path d="M156.5 224.5 188.5 162.5H251.5L237.5 229 235 290 203 352.5V362.5H156.5Z" fill="#ffffff" stroke="none"/>
     <path d="M156.5 224.5 188.5 162.5H251.5L219 224.5ZM156.5 224.5V362.5H203V294.5H156.5M219 224.5 202.5 294.5 237.5 229M251.5 162.5 237.5 229V296"/>
-    <path d="M206 193V82H250.5V93"/>
+    <path d="M529.5 335Q570 345 640 346M206 193V82H250.5V95"/>
   </g>
   <!-- The day marks -->
-  <circle cx="250.5" cy="124.5" r="31" fill="#fad201" stroke="#000000" stroke-width="2"/>
-  <path d="M221 122.5Q250.5 143.5 280 122.5M250.5 94Q229.5 124.5 250.5 154.5" fill="none" stroke="#000000" stroke-width="2"/>
+  <circle cx="250.5" cy="126" r="31" fill="#fad201" stroke="#000000" stroke-width="2"/>
+  <path d="M221 125Q250.5 146 280 125M250.5 96Q229.5 126 250.5 156" fill="none" stroke="#000000" stroke-width="2"/>
   <rect x="2" y="2" width="636" height="484" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

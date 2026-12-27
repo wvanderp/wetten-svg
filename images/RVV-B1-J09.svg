@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="350" viewBox="0 0 400 350">
   <title>J9: Rotonde</title>
   <desc>Rotonde.</desc>
-  <polygon points="200,12 388,338 12,338" fill="#bb1e10" stroke="#bb1e10" stroke-width="24" stroke-linejoin="round"/>
-  <polygon points="200,12 388,338 12,338" fill="#bb1e10" stroke="#ffffff" stroke-width="15" stroke-linejoin="round"/>
-  <polygon points="200,12 388,338 12,338" fill="#bb1e10"/>
+  <polygon points="200,11 389,339 11,339" fill="#bb1e10" stroke="#bb1e10" stroke-width="22" stroke-linejoin="round"/>
+  <polygon points="200,11 389,339 11,339" fill="#bb1e10" stroke="#ffffff" stroke-width="13" stroke-linejoin="round"/>
+  <polygon points="200,12.5 387.5,338 12.5,338" fill="#bb1e10"/>
   <polygon points="200,85 326,302.5 74,302.5" fill="#ffffff"/>
   <path d="M211 176C208 176 207 177 208 180L220 211.5C221 215 224 214 224.5 210.5L228.5 201C239 210.5 244 225 241.5 238.5L258.5 241.5C262 221.5 254.5 200.5 239 187L245.5 181C248 179 248.5 176 245 176zM180 176.5C161 183.5 146.5 200 142.5 220.5H143L134.5 218C131.5 216.5 129 218 130.5 221L147 250.5C148.5 253 150 253 152 250.5L174 224.5C176 222 173.5 220 170.5 221L160 222.5C163 208.5 173 197.5 186.5 192.5zM207.5 258C204.5 258 204.5 261 206.5 263L213 271C199.5 275.5 184.5 272.5 174 263.5L163 277C179 290 200.5 294 220 287L222 296C222 299 224.5 300.5 226.5 298L243.5 268.5C245 266 244.5 264.5 241.5 264z" fill="#000000"/>
 </svg>

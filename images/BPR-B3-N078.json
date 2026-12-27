@@ -57,19 +57,18 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-26",
     "method": "seeded",
     "last_score": {
       "values": {
         "blurred_ssim": 0.959,
-        "chamfer": 0.999,
+        "chamfer": 0.998,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "fee95eaba3374e2ec8ab3c350102a7b810d256fd603e678b2a8b8dab77626a6a",
+      "svg_sha256": "eb2f64634379c5b38b5d0c9207476226d62f2b687fe6e19b107fe23bbe8b0d4c",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
-    "fidelity_waiver": "The scan is slightly slanted: the water slopes and the upper right light sits lower. Drawn level, with the lights of a row at one height, a few places differ by a few pixels.",
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",

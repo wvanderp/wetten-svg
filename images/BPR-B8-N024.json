@@ -68,15 +68,14 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.953,
-        "chamfer": 0.998,
-        "hausdorff95": 0.996
+        "blurred_ssim": 0.982,
+        "chamfer": 0.999,
+        "hausdorff95": 0.998
       },
-      "svg_sha256": "3d35d1ce147b37d8d9144932c1cac8576b8075af77edcd4d6222f1ba187840ea",
+      "svg_sha256": "0b52f6124d5d65ae93a436f1855cc1695724c11c3cf4df3031bd12c8ca661046",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The dashes in the print are uneven and run together in the light. They are drawn with one length, all starting at the light."
+      "date": "2026-12-26"
+    }
   },
   "relations": {
     "composite_parent": null,

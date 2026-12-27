@@ -39,10 +39,10 @@
     },
     "ignore": [
       {
-        "x": 490,
+        "x": 492,
         "y": 61,
-        "width": 8,
-        "height": 7
+        "width": 4,
+        "height": 4
       }
     ]
   },
@@ -56,7 +56,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "notes": "Het genegeerde vlakje is een stofje op de scan."
   },
   "commons": {
     "categories": [],
@@ -68,16 +68,15 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "In the scan the water drops 4 units from left to right, and a notch is missing from the green light. Drawn level and whole, those places differ by a few units at most.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.976,
-        "chamfer": 0.999,
-        "hausdorff95": 0.997
+        "blurred_ssim": 0.973,
+        "chamfer": 0.998,
+        "hausdorff95": 0.995
       },
-      "svg_sha256": "306877736b45436d08ca678e334b1878bfafd1f3678791efdf6900dbb430cfd0",
+      "svg_sha256": "a1633040a5862c6d1e130ec5c8ed62c0d53ac017ca6b6be501f75afa68ea7254",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

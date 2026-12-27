@@ -3,7 +3,7 @@
   <desc>Er zal weldra worden gespuid/ingelaten en/of ingelaten. Tekst: spuien.</desc>
   <rect x="6" y="16" width="78.5" height="29.5" fill="#005a8c"/>
   <g transform="translate(13 36) scale(1.02)" fill="none" stroke="#ffffff" stroke-width="2.7">
-    <path d="M7-8.5C6-9 5-9 4-9C2-9 1-8 1-7C1-4.5 7-5.5 7-3C7-1.5 5.5-1 4-1C3-1 1.5-1 0.5-1.5"/>
+    <path d="M7-8.5C6-8.5 5.5-9 4-9C2-9 1-8 1-7C1-4.5 7-5.5 7-3C7-1.5 5.5-1 4-1C2.5-1 2-1.5 0.5-1.5"/>
     <path d="M13.5 3.5V-10M13.5-7.5C14-8.5 15.5-9 17-9C19-9 20-7.5 20-5S19-1 17-1C15.5-1 14-1.5 13.5-2.5"/>
     <path d="M26-10V-4C26-2 27-1 28.5-1C30.5-1 32-2 32-4M32-10V0"/>
     <path d="M38.5 0V-10"/>

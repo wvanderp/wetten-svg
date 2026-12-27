@@ -30,7 +30,15 @@
     "pixel_size": {
       "width": 339,
       "height": 401
-    }
+    },
+    "ignore": [
+      {
+        "x": 137,
+        "y": 121,
+        "width": 7,
+        "height": 9
+      }
+    ]
   },
   "semantics": {
     "colors": [
@@ -42,7 +50,7 @@
     "meaning_nl": "Voorwegwijzer langs autosnelweg voor de afgaande richting, met afstandaanduiding, afritnummer, interlokale doelen (bovenste doel = afritnaam), verwijzing naar vliegveld/luchthaven en routenummer niet-autosnelweg",
     "category": "information",
     "text_content": "1200 m, Arnhem, Apeldoorn, Terlet, N 50",
-    "notes": null
+    "notes": "Het genegeerde vlakje is een witte kras in de druk, naast de h van Arnhem."
   },
   "commons": {
     "categories": [],
@@ -63,7 +71,6 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "imported",
-    "fidelity_waiver": "There is a white scratch of a few pixels beside the h of Arnhem in the print.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.99,

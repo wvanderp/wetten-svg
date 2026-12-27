@@ -72,21 +72,20 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The source is a very coarse digital image with large stepped pixels. Drawn with straight and smooth edges, the shapes differ by a few units.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.954,
-        "chamfer": 0.997,
-        "hausdorff95": 0.991
+        "blurred_ssim": 0.962,
+        "chamfer": 0.998,
+        "hausdorff95": 0.992
       },
-      "svg_sha256": "41e87e6d5496b1d0e823c49a5dba031dd59e2adf6cd8da3069877ad78c7ea31b",
+      "svg_sha256": "e95949e7b97512bbd1c5f9ef1028d4c7848506b6ac68b44f659efeb752a0a5be",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     }
   },
   "relations": {

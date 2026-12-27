@@ -2,15 +2,15 @@
   <title>15: Artikel 3.10, lid 2: Duwstel dat wordt geassisteerd.</title>
   <desc>Artikel 3.10, lid 2: Duwstel dat wordt geassisteerd.</desc>
   <defs>
-    <path id="wave" d="M-77 -3C-63.5 -3 -53.5 3 -40 3C-27 3 -17 -3 -3.5 -3C10 -3 20 3 33 3C46.5 3 56.5 -3 70 -3C83 -3 93 3 106.5 3C120 3 130 -3 143 -3C156.5 -3 166.5 3 180 3C193 3 203 -3 216.5 -3C230 -3 240 3 253 3C266.5 3 276.5 -3 290 -3C303 -3 313 3 326.5 3C340 3 350 -3 363 -3C376.5 -3 386.5 3 400 3C413 3 423 -3 436.5 -3C450 -3 460 3 473 3C486.5 3 496.5 -3 510 -3C523 -3 533 3 546.5 3C560 3 570 -3 583 -3C596.5 -3 606.5 3 620 3C633 3 643 -3 656.5 -3"/>
+    <path id="wave" d="M-38.5 3C-25.5 3 -15.5 -3 -2 -3C11.5 -3 21 3 34.5 3C48 3 57.5 -3 71 -3C84.5 -3 94.5 3 107.5 3C121 3 131 -3 144 -3C157.5 -3 167.5 3 181 3C194 3 204 -3 217.5 -3C230.5 -3 240.5 3 254 3C267.5 3 277 -3 290.5 -3C304 -3 314 3 327 3C340.5 3 350.5 -3 363.5 -3C377 -3 387 3 400 3C413.5 3 423.5 -3 437 -3C450 -3 460 3 473.5 3C486.5 3 496.5 -3 510 -3C523.5 -3 533 3 546.5 3C560 3 570 -3 583 -3C596.5 -3 606.5 3 619.5 3C633 3 643 -3 656.5 -3"/>
     <clipPath id="water"><rect x="0" y="0" width="640" height="488"/></clipPath>
   </defs>
   <rect width="640" height="488" fill="#000000"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
-  <g fill="none" stroke="#ffffff" stroke-width="5.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="295.5"/>
-    <use xlink:href="#wave" y="309.5"/>
-    <use xlink:href="#wave" y="323.5"/>
+  <g fill="none" stroke="#ffffff" stroke-width="6" clip-path="url(#water)">
+    <use xlink:href="#wave" y="295"/>
+    <use xlink:href="#wave" y="309"/>
+    <use xlink:href="#wave" y="323"/>
     <use xlink:href="#wave" y="337"/>
     <use xlink:href="#wave" y="351"/>
     <use xlink:href="#wave" y="365"/>
@@ -21,8 +21,8 @@
     <use xlink:href="#wave" y="435"/>
     <use xlink:href="#wave" y="449"/>
     <use xlink:href="#wave" y="463"/>
-    <use xlink:href="#wave" y="476.5"/>
-    <use xlink:href="#wave" y="490.5"/>
+    <use xlink:href="#wave" y="477"/>
+    <use xlink:href="#wave" y="491"/>
   </g>
   <path d="M180.5 441.5H465L499 412.5 572.5 270H256.5L180.5 412.5Z" fill="#000000"/>
   <path d="M141 276.5H256.5V430.5H76.5V401Z" fill="#000000"/>
@@ -31,7 +31,7 @@
     <path d="M156.5 276.5H141L76.5 401V430.5H182M76.5 401H187.5M242.5 276.5H255.5"/>
     <path d="M157.5 226 190 162.5H254.5L240.5 231 238 293 205.5 357.5V367.5H157.5Z" fill="#000000" stroke="none"/>
     <path d="M157.5 226 190 162.5H254.5L221.5 226ZM157.5 226V367.5H205.5V297.5H157.5M221.5 226 205 297.5 240.5 231M254.5 162.5 240.5 231V299"/>
-    <path d="M557.5 32H529.5V156M530 202V301M111 212.5H141V280M325.5 233H295V271M82 270H111.5V337M496 289.5H468V374M45.5 337.5H69.5V349M247 376.5H218.5V414M573 74H553L497.5 179H527M46 337H78V400M541 338Q569.5 342 602 350.5"/>
+    <path d="M557.5 32H529.5V156M530 202V301M111 212.5H141V280M325.5 233H295V271M82 270H111.5V337M496 289.5H468V374M45.5 337.5H69.5V349M247 376.5H218.5V414M573 74H553L497.5 179H527M46 337H78V400M537.5 336.5Q565 347.5 640 351.5"/>
   </g>
   <!-- The lights; those with a dot are hidden from the viewer -->
   <rect x="305" y="213" width="40.5" height="40.5" fill="#e8112d"/>

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="350" viewBox="0 0 400 350">
   <title>J39: Waarschuwing voor elektrische in- en uitschuifbare paal in de rijbaan (poller) waarmee toegankelijkheid van straten en gebieden kan worden geregeld.</title>
   <desc>Waarschuwing voor elektrische in- en uitschuifbare paal in de rijbaan (poller) waarmee toegankelijkheid van straten en gebieden kan worden geregeld.</desc>
-  <polygon points="200,12 388,338 12,338" fill="#bb1e10" stroke="#bb1e10" stroke-width="24" stroke-linejoin="round"/>
-  <polygon points="200,12 388,338 12,338" fill="#bb1e10" stroke="#ffffff" stroke-width="15" stroke-linejoin="round"/>
-  <polygon points="200,12 388,338 12,338" fill="#bb1e10"/>
+  <polygon points="200,11 389,339 11,339" fill="#bb1e10" stroke="#bb1e10" stroke-width="22" stroke-linejoin="round"/>
+  <polygon points="200,11 389,339 11,339" fill="#bb1e10" stroke="#ffffff" stroke-width="13" stroke-linejoin="round"/>
+  <polygon points="200,12.5 387.5,338 12.5,338" fill="#bb1e10"/>
   <polygon points="200,85 326,302.5 74,302.5" fill="#ffffff"/>
   <path d="M207 211L179.5 227H133.5L130.5 240.5L145 246.5C145 246.5 151 232.5 166 235.5 179 238.5 180.5 252.5 179.5 258.5 172.5 260 171.5 266.5 171.5 266.5V289H112V291.5H300V289H194.5V266.5C194.5 266.5 194 263.5 191.5 261L239 271.5C241 265.5 247.5 254.5 260 257.5 272.5 260 275 271 275 276.5L286 275.5L290.5 256L269 246L252.5 221zM208 214L231.5 219.5L227.5 238L183 228zM236.5 220.5L251 223.5L266 246.5L232.5 239zM161.5 240.5A13 13 0 0 0 149 253A13 13 0 0 0 161.5 266A13 13 0 0 0 174.5 253A13 13 0 0 0 161.5 240.5zM257.5 261.5A13 13 0 0 0 244.5 274A13 13 0 0 0 257.5 287A13 13 0 0 0 270 274A13 13 0 0 0 257.5 261.5z" fill="#000000"/>
 </svg>

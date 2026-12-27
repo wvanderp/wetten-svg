@@ -59,18 +59,17 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-26",
     "method": "imported",
-    "fidelity_waiver": "The printed circle is not quite round. Drawn as a true circle, its thin line differs by about a unit at the right.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.975,
+        "blurred_ssim": 0.982,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "d015dce6e117c96b4d04bf1d106f84839ded6d6f5984018b90b78ccfb6484b1b",
+      "svg_sha256": "9c8d7d098dbb945170866e24aa94d2053171bb0d1923169a7097f3a206cb7fc9",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

@@ -67,15 +67,15 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.979,
-        "chamfer": 0.998,
-        "hausdorff95": 0.996
+        "blurred_ssim": 0.983,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "8d45a5b469e9b9446332bec792df27fe60860f7ed0bb46f0d9fe75f2acaf4cb1",
+      "svg_sha256": "81268ae2e03802d1bf8dcefa7182e688cd23faebaf095b7836821648eac76dcc",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
-    "fidelity_waiver": "The printed lines and the scan are slightly uneven and turned. Drawn straight, level and in one line width, the shapes differ by a few pixels at the feet and the edges."
+    "fidelity_waiver": "A white speck without ink, about 3 pixels wide, lies in the green of the spar buoy just below the line between red and green. The drawing leaves it out."
   },
   "relations": {
     "composite_parent": null,

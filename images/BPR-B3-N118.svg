@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="489" viewBox="0 0 640 489">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="490" viewBox="0 0 640 490">
   <title>64: Artikel 3.30 Schip dat in nood verkeert en hulp wenst te ontvangen.</title>
   <desc>Artikel 3.30 Schip dat in nood verkeert en hulp wenst te ontvangen.</desc>
   <defs>
     <path id="wave" d="M-23.5 -3C-10.5 -3 -0.5 3 12.5 3C26 3 35.5 -3 49 -3C62 -3 71.5 3 85 3C98 3 108 -3 121 -3C134 -3 144 3 157 3C170.5 3 180 -3 193.5 -3C206.5 -3 216.5 3 229.5 3C242.5 3 252.5 -3 265.5 -3C279 -3 288.5 3 302 3C315 3 324.5 -3 338 -3C351 -3 361 3 374 3C387 3 397 -3 410 -3C423.5 -3 433 3 446.5 3C459.5 3 469.5 -3 482.5 -3C495.5 -3 505.5 3 518.5 3C532 3 541.5 -3 555 -3C568 -3 577.5 3 591 3C604 3 614 -3 627 -3C640 -3 650 3 663 3"/>
-    <polygon id="star" points="0,-5 1,-1.5 5,-1.5 2,0.5 3,4 0,2 -3,4 -2,0.5 -5,-1.5 -1,-1.5"/>
+    <polygon id="star" points="0,-6 1.5,-2 6,-2 2.5,1 3.5,5 0,2.5 -3.5,5 -2.5,1 -6,-2 -1.5,-2"/>
     <polygon id="star-medium" points="0,-4.5 1,-1.5 4.5,-1.5 2,0.5 2.5,3.5 0,2 -2.5,3.5 -2,0.5 -4.5,-1.5 -1,-1.5"/>
     <polygon id="star-small" points="0,-3.5 1,-1 3.5,-1 1.5,0.5 2,3 0,1.5 -2,3 -1.5,0.5 -3.5,-1 -1,-1"/>
   </defs>
-  <rect width="640" height="489" fill="#ffffff"/>
+  <rect width="640" height="490" fill="#ffffff"/>
   <!-- The water behind the hull, the hull, and the water in front of it -->
   <g fill="none" stroke="#000000" stroke-width="5.5">
     <use xlink:href="#wave" y="386"/>
@@ -35,9 +35,9 @@
   <path d="M136 184.5L97.5 134.5C97.5 110 116 96 136 96C158 96 177.5 112 177.5 133.5ZM136 184.5L111.5 135C111.5 118 122 104 136 96C150 103 160 117 160 134ZM136 96V184.5M97.5 134.5Q104 129 111.5 135Q124 127.5 136 134.5Q149 127.5 160 134Q169 128 177.5 133.5" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="136.5" cy="208.5" r="23.5" fill="#bb1e10" stroke="#000000" stroke-width="1"/>
   <!-- The rocket with its stars -->
-  <path d="M205.5 81Q211 63 224 50L218 74Z" fill="#bb1e10"/>
-  <path d="M214 60Q255 0 329 21M216 60Q262 13 324 47.5M215 66Q250 33 294 56.5M213 73Q246 49 286 71" fill="none" stroke="#bb1e10" stroke-width="7"/>
-  <path d="M205.5 81Q253 -2 323 47.5M205.5 81Q241 33 289 56.5M205.5 81Q244 47 281 70.5" fill="none" stroke="#000000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M205.5 81Q207 70 209 61L218 62L215 74Z" fill="#bb1e10"/>
+  <path d="M212 63Q255 1 329 22M215 62Q262 15 324 48.5M213 69Q250 35 294 57.5M212 74.5Q246 50.5 286 72" fill="none" stroke="#bb1e10" stroke-width="7"/>
+  <path d="M205.5 81C232 35 272 18 322 47M205.5 81Q241 33 289 56.5M205.5 81Q244 47 281 70.5" fill="none" stroke="#000000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
   <g fill="#fad201" stroke="#000000">
     <use xlink:href="#star" x="335" y="25"/>
     <use xlink:href="#star" x="364" y="50"/>
@@ -62,38 +62,38 @@
   <path d="M343 29.5L360 43M335 61L346.5 78M305 67L316.5 84M298 83L304 93M310 109L311 112" fill="none" stroke="#000000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
   <!-- The man who swings a red flag -->
   <path d="M305 213L328 278M332 293L335 300M314 226Q343 183 391 193M301 269.5Q302 288 310 305" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M328.5 283.5L347.5 283L369.5 263.5L379.5 261L380 259Q387.5 257.5 396.5 258.5L397 263L405.5 268L422.5 293L418.5 322Q417.5 327.5 412.5 327.5L408.5 327.5Q404.5 326 405 321L409 315L414.5 316M409 315L411 296L403.5 285.5L396.5 311.5Q378.5 312 367 306.5L364.5 274.5M332.5 292Q335.5 296 349.5 296L364.5 285M367 306.5L344.5 333L337.5 371Q324.5 372 323 375Q327.5 378 341.5 377.5Q345.5 380 351.5 380L357.5 347Q358.5 342 376.5 326.5L378.5 352L399.5 378Q397.5 384 390.5 386.5L402.5 387.5L408.5 379L415.5 371L400.5 356Q395.5 351 395.5 347L396.5 311.5M396.5 258.5Q403.5 249 404.5 237M380 259L375 254L376.5 249L372 246L378 237M368.5 236.5Q375.5 233 386.5 236.5Q375.5 239 368.5 236.5ZM377.5 235.5Q391.5 235 403.5 240M377 234L377 230Q373.5 226 379.5 225Q393.5 222 407.5 230Q412.5 235 406.5 235.5L391.5 232" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M328.5 283.5L347.5 283L369.5 263.5L379.5 261L380 259Q387.5 257.5 396.5 258.5L397 263L405.5 268L422.5 293L418.5 322Q417.5 327.5 412.5 327.5L408.5 327.5Q404.5 326 405 321L409 315L414.5 316M409 315L411 296L403.5 285.5L396.5 311.5Q378.5 312 367 306.5L364.5 274.5M332.5 292Q335.5 296 349.5 296L364.5 285M367 306.5L344.5 333L337.5 371M337.5 371L345 374.5M337.5 371Q324.5 372 323 375Q327.5 378 341.5 377.5Q345.5 380 351.5 380L357.5 347Q358.5 342 376.5 326.5L378.5 352L399.5 378Q397.5 384 390.5 386.5L402.5 387.5L408.5 379L415.5 371L400.5 356Q395.5 351 395.5 347L396.5 311.5M396.5 258.5Q403.5 249 404.5 237M380 259L375 254L376.5 249L372 246L378 237M368.5 236.5Q375.5 233 386.5 236.5Q375.5 239 368.5 236.5ZM377.5 235.5Q391.5 235 403.5 240M377 234L377 230Q373.5 226 379.5 225Q393.5 222 407.5 230Q412.5 235 406.5 235.5L391.5 232" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <ellipse cx="329" cy="285" rx="6" ry="7.5" fill="none" stroke="#000000" stroke-width="1.5"/>
   <polygon points="390,189 407,197 390,196.5" fill="#000000"/>
   <polygon points="261,233 305.5,216.5 321,259.5 275,275" fill="#bb1e10" stroke="#000000" stroke-width="1.5"/>
   <!-- The fire and the smoke -->
   <path d="M263.5 379.5L263.5 388L261 395L262.5 400L260 405.5Q266.5 410 278.5 410L282.5 400L283.5 392L286.5 381ZM263.5 385L280.5 387M266.5 388L277.5 391M269.5 396L282.5 399M268.5 399L281.5 402" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M264 378Q251 357 260 333L263 348Q267 333 276 324Q282 317 282 308Q286 312 285 316Q296 312 300 299Q306 312 298 326Q291 334 292 343Q297 327 313 326.5Q303 336 302 352Q308 347 315.5 346Q312 357 303 366L304 371Q293 378 281 380Z" fill="#bb1e10" stroke="#000000" stroke-width="1.5"/>
-  <path d="M270 379Q266 372 263.5 361L267 363Q266 343 280 325L280.5 335Q287 327 293 319Q282 339 288.5 357L296 349L295 361L302 359Q297 371 281 380Z" fill="#fad201" stroke="#000000" stroke-width="1.5"/>
+  <path d="M270 379Q266 372 263.5 361L267 363Q266 343 280 325L280.5 335Q287 327 293 319Q282 339 288.5 357L296 349L295 361L302 359Q295 369 281 380Z" fill="#fad201" stroke="#000000" stroke-width="1.5"/>
   <path d="M427.5 391L445.5 394Q447.5 398.5 443.5 401L427.5 398Q423.5 394.5 427.5 391ZM426.5 398L442.5 401Q443.5 405.5 438.5 407.5L424.5 405.5Q421.5 401.5 426.5 398ZM424.5 405.5L438.5 407.5Q440.5 412.5 436.5 414.5L422.5 413Q417.5 408.5 424.5 405.5Z" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <!-- One cloud: the outlines first, then the lobes over them, then the folds -->
-  <g fill="#8d948d" stroke="#000000" stroke-width="3">
-    <circle cx="581" cy="288" r="17"/>
+  <g fill="#8d948d" stroke="#000000" stroke-width="1.5">
+    <circle cx="580" cy="288" r="16"/>
     <circle cx="551" cy="286.5" r="24.5"/>
     <circle cx="543" cy="292" r="27.5"/>
-    <circle cx="518" cy="301" r="30"/>
-    <circle cx="506" cy="324" r="31"/>
+    <circle cx="514" cy="299" r="27"/>
+    <circle cx="505.5" cy="324" r="30"/>
     <circle cx="477" cy="334" r="33"/>
     <circle cx="475" cy="340.5" r="32.5"/>
     <circle cx="437" cy="383" r="10"/>
     <circle cx="445" cy="367" r="24.5"/>
   </g>
   <g fill="#8d948d">
-    <circle cx="581" cy="288" r="17"/>
+    <circle cx="580" cy="288" r="16"/>
     <circle cx="551" cy="286.5" r="24.5"/>
     <circle cx="543" cy="292" r="27.5"/>
-    <circle cx="518" cy="301" r="30"/>
-    <circle cx="506" cy="324" r="31"/>
+    <circle cx="514" cy="299" r="27"/>
+    <circle cx="505.5" cy="324" r="30"/>
     <circle cx="477" cy="334" r="33"/>
     <circle cx="475" cy="340.5" r="32.5"/>
     <circle cx="437" cy="383" r="10"/>
     <circle cx="445" cy="367" r="24.5"/>
   </g>
-  <path d="M530.5 273Q536 276 539 281M571 273.5Q567.5 276 566 280M490 303Q495 305 498 308.5M526.5 311.5Q530 315.5 535 318M504.5 335Q507 344 502.5 353M445 342.5Q454 343.5 459 350M463 363Q466.5 366 467.5 370" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round"/>
-  <rect x="2" y="2" width="636" height="485" fill="none" stroke="#000000" stroke-width="4"/>
+  <path d="M530.5 273Q536 276 539 281M571 273.5Q567.5 276 566 280M490 303Q495 305 498 308.5M526.5 311.5Q530 315.5 535 318M505 336Q507.5 345 503.5 353.5M445 342.5Q454 343.5 459 350M463 363Q466.5 366 467.5 370" fill="none" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+  <rect x="2" y="2" width="636" height="486" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

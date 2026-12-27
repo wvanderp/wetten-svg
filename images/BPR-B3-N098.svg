@@ -2,19 +2,19 @@
   <title>54: Artikel 3.25, lid 1 onder a: In bedrijf zijnd drijvend werktuig of schip dat in het vaarwater werken uitvoert; doorvaart aan beide zijden vrij.</title>
   <desc>Artikel 3.25, lid 1 onder a: In bedrijf zijnd drijvend werktuig of schip dat in het vaarwater werken uitvoert; doorvaart aan beide zijden vrij.</desc>
   <defs>
-    <path id="wave" d="M-53.5 -3C-40 -3 -30.5 3 -17 3C-4 3 6 -3 19 -3C32.5 -3 42 3 55.5 3C68.5 3 78.5 -3 91.5 -3C105 -3 115 3 128 3C141 3 151 -3 164 -3C177.5 -3 187.5 3 200.5 3C213.5 3 223.5 -3 237 -3C250 -3 260 3 273 3C286.5 3 296 -3 309.5 -3C322.5 -3 332.5 3 345.5 3C359 3 368.5 -3 382 -3C395 -3 405 3 418 3C431.5 3 441 -3 454.5 -3C467.5 -3 477.5 3 490.5 3C504 3 514 -3 527 -3C540 -3 550 3 563.5 3C576.5 3 586.5 -3 599.5 -3C612.5 -3 622.5 3 636 3C649 3 659 -3 672 -3"/>
+    <path id="wave" d="M-55.5 -3C-42.5 -3 -32.5 3 -19.5 3C-6 3 3.5 -3 17 -3C30.5 -3 40 3 53.5 3C67 3 76.5 -3 90 -3C103 -3 113 3 126 3C139.5 3 149 -3 162.5 -3C176 -3 185.5 3 199 3C212.5 3 222 -3 235.5 -3C248.5 -3 258.5 3 271.5 3C285 3 294.5 -3 308 -3C321.5 -3 331 3 344.5 3C358 3 367.5 -3 381 -3C394 -3 404 3 417 3C430.5 3 440 -3 453.5 -3C467 -3 476.5 3 490 3C503.5 3 513 -3 526.5 -3C539.5 -3 549.5 3 562.5 3C576 3 585.5 -3 599 -3C612.5 -3 622 3 635.5 3C649 3 658.5 -3 672 -3"/>
     <clipPath id="water"><rect x="3" y="3" width="634" height="486"/></clipPath>
   </defs>
   <rect width="640" height="492" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
   <path d="M212.5 416 208.5 382 322.5 358 435 382 430 416Z" fill="#ffffff"/>
-  <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="414.5"/>
-    <use xlink:href="#wave" y="428.5"/>
-    <use xlink:href="#wave" y="442.5"/>
-    <use xlink:href="#wave" y="456.5"/>
-    <use xlink:href="#wave" y="470.5"/>
-    <use xlink:href="#wave" y="484.5"/>
+  <g fill="none" stroke="#000000" stroke-width="5.5" clip-path="url(#water)">
+    <use xlink:href="#wave" y="415"/>
+    <use xlink:href="#wave" y="429"/>
+    <use xlink:href="#wave" y="443"/>
+    <use xlink:href="#wave" y="457"/>
+    <use xlink:href="#wave" y="471"/>
+    <use xlink:href="#wave" y="485"/>
   </g>
   <g fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round">
     <path d="M212.5 416 208.5 382 322.5 358 435 382 430 416M322.5 55.5V414M263.5 370V239H381.5V370M263.5 309H381.5M277 250.5H368V297H277Z"/>

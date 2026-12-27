@@ -59,7 +59,7 @@
     "review_status": "needs-review",
     "updated": "2026-12-22",
     "method": "seeded",
-    "fidelity_waiver": "The only difference is a speck in the print, which is not part of the sign.",
+    "fidelity_waiver": "There is a white speck of 4 by 4 pixels in the blue at the lower left of the raster. It is not part of the sign.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.975,

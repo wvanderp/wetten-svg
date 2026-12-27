@@ -67,15 +67,14 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.959,
+        "blurred_ssim": 0.966,
         "chamfer": 0.998,
-        "hausdorff95": 0.995
+        "hausdorff95": 0.996
       },
-      "svg_sha256": "6af7bd3481b946f20788abfa4be70be4d2bce4750a6bc6b32c2c7ae7e965d8b9",
+      "svg_sha256": "a52ae89f1b89c05872115c62c2a42f3334690f27342a49e431e0ca45239d5cf6",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The buoys are the same shapes as in the other figures; the printed blunt buoy is about 5 units narrower at its top. The parentheses, the cross and the sign are drawn symmetrical, where the print is slightly turned."
+      "date": "2026-12-26"
+    }
   },
   "relations": {
     "composite_parent": null,

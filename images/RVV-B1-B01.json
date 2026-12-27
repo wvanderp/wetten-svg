@@ -66,18 +66,18 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-26",
     "method": "imported",
-    "fidelity_waiver": "The image shows a drop shadow along the lower edges of the sign. The shadow is not part of the sign and is not drawn.",
+    "fidelity_waiver": "The image shows a drop shadow under the sign. What still differs is the gray of the shadow below the bottom corner; the shadow is not part of the sign and is not drawn.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.981,
-        "chamfer": 0.998,
-        "hausdorff95": 0.996
+        "blurred_ssim": 0.997,
+        "chamfer": 0.999,
+        "hausdorff95": 0.998
       },
-      "svg_sha256": "fdb5c47b73fb92cdf986d6737034ee249843e08969592bf9628815001f75c43b",
+      "svg_sha256": "91a0e5740a6c83e613b2a621d56e33e4c0c9589f72aeeba4cf1db3d5b5256476",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

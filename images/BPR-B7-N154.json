@@ -52,16 +52,16 @@
     "review_status": "needs-review",
     "updated": "2026-12-22",
     "method": "seeded",
-    "fidelity_waiver": "The printed scene is drawn by hand: its lines wobble and its waves are uneven. Drawn with straight lines and even waves, they differ by about a unit.",
+    "fidelity_waiver": "The first crest of the lowest wave is printed lower than the other crests and has filled up with ink. The waves are drawn even, so the white under that crest differs.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.977,
+        "blurred_ssim": 0.975,
         "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "0333c0c58e42ef96457f27ec50d02e2b5b91a500e0b292d9c3cc3062f638994b",
+      "svg_sha256": "ad9900beaa92c7b3532b2fbe03adce4dcb5d5c0586fac1b72acdf9987de388a1",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

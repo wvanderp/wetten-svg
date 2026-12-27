@@ -2,7 +2,7 @@
   <title>49: Artikel 3.21: Bijkomende tekens van stilliggende gekoppelde samenstellen die bepaalde gevaarlijke stoffen vervoeren.</title>
   <desc>Artikel 3.21: Bijkomende tekens van stilliggende gekoppelde samenstellen die bepaalde gevaarlijke stoffen vervoeren.</desc>
   <defs>
-    <path id="wave" d="M-74.5 -3C-60.5 -3 -50.5 3 -36.5 3C-23 3 -12.5 -3 1 -3C15 -3 25 3 38.5 3C52.5 3 62.5 -3 76.5 -3C90 -3 100.5 3 114 3C128 3 138 -3 152 -3C165.5 -3 176 3 189.5 3C203 3 213.5 -3 227 -3C241 -3 251 3 265 3C278.5 3 289 -3 302.5 -3C316 -3 326.5 3 340 3C354 3 364 -3 378 -3C391.5 -3 402 3 415.5 3C429.5 3 439.5 -3 453.5 -3C467 -3 477 3 491 3C504.5 3 515 -3 528.5 -3C542.5 -3 552.5 3 566.5 3C580 3 590.5 -3 604 -3C617.5 -3 628 3 641.5 3"/>
+    <path id="wave" d="M-74.5 -3C-60.5 -3 -50.5 3 -36.5 3C-23 3 -12.5 -3 1 -3C15 -3 25 3 38.5 3C52.5 3 62.5 -3 76.5 -3C90 -3 100.5 3 114 3C128 3 138 -3 152 -3C165.5 -3 176 3 189.5 3C203 3 213.5 -3 227 -3C241 -3 251 3 265 3C278.5 3 289 -3 302.5 -3C316 -3 326.5 3 340 3C354 3 364 -3 378 -3C391.5 -3 402 3 415.5 3C429.5 3 439.5 -3 453.5 -3C467 -3 477 3 491 3C504.5 3 515 -3 528.5 -3C542.5 -3 552.5 3 566.5 3C580 3 590.5 -3 604 -3C617.5 -3 628 3 641.5 3C655 3 665.5 -3 679 -3"/>
     <clipPath id="water"><rect x="0" y="0" width="640" height="491"/></clipPath>
   </defs>
   <rect width="640" height="491" fill="#000000"/>
@@ -20,7 +20,7 @@
     <use xlink:href="#wave" y="421.5"/>
     <use xlink:href="#wave" y="435.5"/>
   </g>
-  <path d="M109.5 200H553L616 259 502.5 453.5H29.5L17 413Z" fill="#000000"/>
+  <path d="M109.5 200H553L616 259 502.5 453.5H32.5L18 413Z" fill="#000000"/>
   <g fill="none" stroke="#ffffff" stroke-width="6" clip-path="url(#water)">
     <use xlink:href="#wave" y="450"/>
     <use xlink:href="#wave" y="464"/>
@@ -28,7 +28,7 @@
     <use xlink:href="#wave" y="492.5"/>
   </g>
   <g fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round">
-    <path d="M27.5 448 17 413 113.5 200H553L616 259 504.5 449M63 307.5H542L616 259M17 413H471.5L553.5 360.5 500.5 307.5"/>
+    <path d="M30.5 448 18 413 113.5 200H553L616 259 504.5 449M63 307.5H542L616 259M18 413H471.5L556.5 359.5 504.5 307.5"/>
     <path d="M161.5 400.5H78V387L106.5 328.5H161.5M78 387H161.5" fill="#000000"/>
     <path d="M124 308 97.5 361.5C111 381 143.5 381 154 371.5L143 308" fill="#000000"/>
     <ellipse cx="133.5" cy="308" rx="9" ry="4" fill="#000000"/>

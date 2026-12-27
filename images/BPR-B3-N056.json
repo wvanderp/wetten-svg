@@ -36,15 +36,7 @@
       "y": 4,
       "width": 623,
       "height": 474
-    },
-    "ignore": [
-      {
-        "x": 430,
-        "y": 152,
-        "width": 9,
-        "height": 8
-      }
-    ]
+    }
   },
   "semantics": {
     "meaning_nl": "",
@@ -54,8 +46,7 @@
       "blue",
       "white"
     ],
-    "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "text_content": null
   },
   "commons": {
     "categories": [],
@@ -67,7 +58,6 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The lower tip of the triangle is missing in the scan, and the lowest wave runs into the frame unevenly. The triangle is drawn with its tip and the waves are drawn even.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.98,

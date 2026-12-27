@@ -3,12 +3,12 @@
   <desc>Verboden toegang aan boord.</desc>
   <rect x="2" y="2" width="296" height="296" fill="#ffffff" stroke="#000000" stroke-width="4"/>
   <circle cx="150" cy="150" r="127" fill="#ffffff" stroke="#000000" stroke-width="2"/>
-  <path d="M68 151V141C70 126 82 129 90 129C101 129 107 138 109 145L115 146L113 151L79 153M69 151C65 156 65 160 67 164C68 170 71 174 75 175C78 179 78 181 78 182L61 184.5M108 152L103 186L100 189H86M105 178L128 175M137 206L121 204L98 231M91.5 163C96 163 97 167 97 173.5S96 184 91.5 184S86 180 86 173.5S87 163 91.5 163z" fill="none" stroke="#000000" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M68 151V147C68 135 78 128.5 90 128.5C101 128.5 107 138 109 145L115 146L113 151L79 153M69 151C65 156 65 160 67 164C68 170 71 174 75 175C78 179 78 181 78 182L61 184.5M108 152L103 186L100 189H86M105 178L128 175M137 206L121 204L98 231M91.5 163C96 163 97 167 97 173.5S96 184 91.5 184S86 180 86 173.5S87 163 91.5 163z" fill="none" stroke="#000000" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
   <circle cx="150" cy="150" r="107.5" fill="none" stroke="#bb1e10" stroke-width="24"/>
   <path d="M74 74L226 226" fill="none" stroke="#bb1e10" stroke-width="20.5"/>
-  <path d="M148 149L162 148L179 150L192 160L203 166C198 178 198 184 197 190C196 198 194 207 189 214C182 222 152 222 137 204C132 192 135 182 128 174C124 167 118 163 116 160C117 154 132 156 137 161C142 167 143 177 146 177C147 168 148 158 148 149z" fill="#000000"/>
+  <path d="M148 149L162 148L179 150L192 160L203 166C198 178 198 184 197 190C196 198 194 207 189 214C182 222 149 224.5 137 206C132 192 135 182 128 174C124 167 118 163 116 160C117 154 132 156 137 161C142 167 143 177 146 177C147 168 148 158 148 149z" fill="#000000"/>
   <path d="M160 108L154.5 160" fill="none" stroke="#000000" stroke-width="12.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M182.5 100L170 160" fill="none" stroke="#000000" stroke-width="12.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M202.5 112L184 160" fill="none" stroke="#000000" stroke-width="12.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M217.5 141L195 172" fill="none" stroke="#000000" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M217.5 141L198 162L197 171Z" fill="#000000" stroke="#000000" stroke-width="8" stroke-linejoin="round"/>
 </svg>

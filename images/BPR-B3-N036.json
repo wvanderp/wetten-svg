@@ -60,18 +60,17 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "method": "seeded",
-    "fidelity_waiver": "In the scan the water rises 2 units from left to right. Drawn level, with straight lines and even waves, the lines differ from the scan by a few units at most.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.955,
+        "blurred_ssim": 0.96,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "3abe7b4849c4845092a808c0cc4afc3570892b92b51ad6c224783cd124857fcc",
+      "svg_sha256": "2569f91f01bb07047a8d0cf81b30eb19da5e5ef9a89276368acd2dae12f8d9a6",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,

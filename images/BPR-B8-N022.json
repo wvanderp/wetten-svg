@@ -66,15 +66,14 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.964,
-        "chamfer": 0.999,
+        "blurred_ssim": 0.965,
+        "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "81962363db00c923652c7dbcbf652df8ce22e30492375d386d5bc8000242a533",
+      "svg_sha256": "b69a26f4eedc23d89299857f1ed7876609a8f24f8ce5e06e126b7629a942f1c3",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The dashes of the ground line are uneven in the print. They are drawn with one length, so a few ends differ."
+      "date": "2026-12-26"
+    }
   },
   "relations": {
     "composite_parent": null,

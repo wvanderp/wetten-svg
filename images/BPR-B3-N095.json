@@ -57,18 +57,18 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-26",
     "method": "seeded",
-    "fidelity_waiver": "The scene is turned by up to a degree in the scan, and the meshes of the net are uneven and partly run together. Drawn level, with a regular net, the lines differ by a few units at most.",
+    "fidelity_waiver": "In the print the quay runs about half a degree out of level with the water and the hull. Drawn level like the water, the left end of the quay line lies just over 2 units above the print.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.957,
-        "chamfer": 0.998,
+        "blurred_ssim": 0.966,
+        "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "7540bd2621eee125ac351415c57f676ac9c149c038077501afe71eb700ec744e",
+      "svg_sha256": "3e1bbf826162b29ba888f713245764552160e011b4900bdaba2b37fdd8915d92",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

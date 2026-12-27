@@ -53,16 +53,16 @@
     "review_status": "needs-review",
     "updated": "2026-12-24",
     "method": "seeded",
-    "fidelity_waiver": "The printed frame is slightly turned with rounded corners and a little higher than wide, and its lamp is not quite in the center. Drawn square, with the lamp in the center, the lines differ by about a unit.",
+    "fidelity_waiver": "The printed frame is about 5 percent higher than wide, with rounded corners, while its lamp is round. Drawn square, the frame and the lamp cannot both fit the print, and differ by about a unit.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.923,
+        "blurred_ssim": 0.933,
         "chamfer": 0.996,
         "hausdorff95": 0.987
       },
-      "svg_sha256": "f7a818676ae66242ae58d1a21881cb337e9bd756558bc9159bddfb4041f6a229",
+      "svg_sha256": "7efaa65a4cc920e9b693c22a33cd24f816eb71f3e61d8aacff4b0acd09dd6fda",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,

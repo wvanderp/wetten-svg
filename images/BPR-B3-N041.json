@@ -76,16 +76,16 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "In the scan the water drops 5 units from left to right. Drawn level, with straight lines and even waves, the lines differ from the scan by a few units at most.",
+    "fidelity_waiver": "In the scan the water slopes about 3 units more than the ships do, from left to right, so no single placement fits both. The water and the decks are drawn level, with straight lines and even waves.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.957,
-        "chamfer": 0.998,
+        "blurred_ssim": 0.961,
+        "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "ea6ed88438ef1730903579e562611562ce7b3caec32aba2634720faadf8f9267",
+      "svg_sha256": "9a4613efb0266cba2e238acee2d151ba733c44287a072a8c1017a244aa4aed06",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

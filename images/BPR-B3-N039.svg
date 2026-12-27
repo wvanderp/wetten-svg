@@ -2,33 +2,33 @@
   <title>17: Artikel 3.11, lid 1: Gekoppeld samenstel; twee grote motorschepen.</title>
   <desc>Artikel 3.11, lid 1: Gekoppeld samenstel; twee grote motorschepen.</desc>
   <defs>
-    <path id="wave" d="M-61.5 -3C-48.5 -3 -38.5 3 -25 3C-11.5 3 -1.5 -3 12 -3C25 -3 35 3 48.5 3C62 3 72 -3 85.5 -3C98.5 -3 108.5 3 122 3C135.5 3 145.5 -3 159 -3C172 -3 182 3 195.5 3C209 3 219 -3 232.5 -3C245.5 -3 255.5 3 269 3C282.5 3 292.5 -3 306 -3C319 -3 329 3 342.5 3C356 3 366 -3 379.5 -3C392.5 -3 402.5 3 416 3C429.5 3 439.5 -3 453 -3C466 -3 476 3 489.5 3C503 3 513 -3 526.5 -3C539.5 -3 549.5 3 563 3C576.5 3 586.5 -3 600 -3C613 -3 623 3 636.5 3C650 3 660 -3 673.5 -3"/>
+    <path id="wave" d="M-60 -3C-47 -3 -37 3 -23.5 3C-10.5 3 -0.5 -3 13 -3C26.5 -3 36 3 49.5 3C63 3 72.5 -3 86 -3C99.5 -3 109.5 3 122.5 3C136 3 146 -3 159 -3C172.5 -3 182.5 3 196 3C209 3 219 -3 232.5 -3C245.5 -3 255.5 3 269 3C282.5 3 292 -3 305.5 -3C319 -3 329 3 342 3C355.5 3 365.5 -3 378.5 -3C392 -3 402 3 415 3C428.5 3 438.5 -3 452 -3C465 -3 475 3 488.5 3C501.5 3 511.5 -3 525 -3C538.5 -3 548 3 561.5 3C575 3 585 -3 598 -3C611.5 -3 621.5 3 634.5 3C648 3 658 -3 671.5 -3"/>
     <clipPath id="water"><rect x="0" y="0" width="640" height="487"/></clipPath>
   </defs>
   <rect width="640" height="487" fill="#000000"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
   <g fill="none" stroke="#ffffff" stroke-width="6" clip-path="url(#water)">
-    <use xlink:href="#wave" y="294"/>
-    <use xlink:href="#wave" y="308"/>
-    <use xlink:href="#wave" y="322"/>
-    <use xlink:href="#wave" y="336"/>
-    <use xlink:href="#wave" y="350"/>
-    <use xlink:href="#wave" y="364"/>
-    <use xlink:href="#wave" y="378"/>
-    <use xlink:href="#wave" y="392"/>
-    <use xlink:href="#wave" y="406"/>
-    <use xlink:href="#wave" y="420"/>
-    <use xlink:href="#wave" y="434"/>
+    <use xlink:href="#wave" y="293.5"/>
+    <use xlink:href="#wave" y="307.5"/>
+    <use xlink:href="#wave" y="321.5"/>
+    <use xlink:href="#wave" y="335.5"/>
+    <use xlink:href="#wave" y="349.5"/>
+    <use xlink:href="#wave" y="363.5"/>
+    <use xlink:href="#wave" y="377.5"/>
+    <use xlink:href="#wave" y="391.5"/>
+    <use xlink:href="#wave" y="405.5"/>
+    <use xlink:href="#wave" y="419.5"/>
+    <use xlink:href="#wave" y="433.5"/>
   </g>
   <path d="M130.5 196H577L629 249 531 450.5H53L40.5 408Z" fill="#000000"/>
   <g fill="none" stroke="#ffffff" stroke-width="6" clip-path="url(#water)">
-    <use xlink:href="#wave" y="448"/>
-    <use xlink:href="#wave" y="462"/>
-    <use xlink:href="#wave" y="476"/>
-    <use xlink:href="#wave" y="490"/>
+    <use xlink:href="#wave" y="447.5"/>
+    <use xlink:href="#wave" y="461.5"/>
+    <use xlink:href="#wave" y="475.5"/>
+    <use xlink:href="#wave" y="489.5"/>
   </g>
   <g fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round">
-    <path d="M51 442.5 40.5 408 137 196H577L629 249 535 443.5M86.5 303H537L629 249M40.5 408H495L577.5 355.5 524.5 303"/>
+    <path d="M55 444 41 408 137 196H577L629 249 535 443.5M86.5 303H537L629 249M40.5 408H495L577.5 355.5 524.5 303"/>
     <path d="M236 290H153V276.5L181 219H236M153 276.5H236" fill="#000000"/>
     <path d="M198.5 198 172.5 251.5C185.5 271 217.5 271 228.5 261.5L217 198" fill="#000000"/>
     <ellipse cx="208" cy="198" rx="9" ry="4" fill="#000000"/>

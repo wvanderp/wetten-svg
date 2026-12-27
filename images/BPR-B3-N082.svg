@@ -18,13 +18,15 @@
     <use xlink:href="#wave" y="432.5"/>
     <use xlink:href="#wave" y="446.5"/>
     <use xlink:href="#wave" y="461"/>
-    <use xlink:href="#wave" y="475.5"/>
-    <use xlink:href="#wave" y="489.5"/>
   </g>
   <path d="M100.5 472H517L550 444.5 619.5 307.5H173L100.5 444.5Z" fill="#000000"/>
   <path d="M63 312H169V459.5H4.5V431.5Z" fill="#000000"/>
+  <g fill="none" stroke="#ffffff" stroke-width="5" clip-path="url(#water)">
+    <use xlink:href="#wave" y="475.5"/>
+    <use xlink:href="#wave" y="489.5"/>
+  </g>
   <g fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round">
-    <path d="M100.5 472H517L550 444.5H100.5ZM550 444.5 619.5 307.5H173L100.5 444.5M139.5 369.5H587.5M319 307.5 250.5 444.5M468 307.5 395.5 444.5"/>
+    <path d="M100.5 473V444.5H550L516 473M550 444.5 619.5 307.5H173L100.5 444.5M139.5 369.5H587.5M319 307.5 250.5 444.5M468 307.5 395.5 444.5"/>
     <path d="M77.5 312H63L4.5 431.5V459.5H100.5M4.5 431.5H106M156 312H168"/>
     <path d="M78.5 265 109.5 204.5H170.5L157 269.5 154.5 328.5 124 389.5V399H78.5Z" fill="#000000" stroke="none"/>
     <path d="M78.5 265 109.5 204.5H170.5L139 265ZM78.5 265V399H124V333H78.5M139 265 123.5 333 157 269.5M170.5 204.5 157 269.5V334"/>

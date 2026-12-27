@@ -58,16 +58,15 @@
     "review_status": "needs-review",
     "updated": "2026-12-22",
     "method": "seeded",
-    "fidelity_waiver": "The red diagonal runs exactly from corner to corner, as on every sign of this kind; in the print it is about a unit off and its width varies. The letters and digits have the same regular strokes on every sign; the printed ones vary by about a unit in shape and weight.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.964,
-        "chamfer": 0.998,
+        "blurred_ssim": 0.961,
+        "chamfer": 0.997,
         "hausdorff95": 0.995
       },
-      "svg_sha256": "7e0d143e77de6c52600c94e698f26184a2e92712abfca4690b5b9ad8cb60dcca",
+      "svg_sha256": "a3f2905a24980098eee5bd808bae0388da65a670cd8bcf3298fb1e57b98b20e6",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

@@ -30,7 +30,15 @@
     "pixel_size": {
       "width": 357,
       "height": 353
-    }
+    },
+    "ignore": [
+      {
+        "x": 239,
+        "y": 280,
+        "width": 8,
+        "height": 8
+      }
+    ]
   },
   "semantics": {
     "colors": [
@@ -40,7 +48,7 @@
     "meaning_nl": "Hoogte onderdoorgang",
     "category": "information",
     "text_content": "4,2 m",
-    "notes": null
+    "notes": "Het genegeerde vlakje is een wit stofje op de scan."
   },
   "commons": {
     "categories": [],
@@ -61,7 +69,6 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "imported",
-    "fidelity_waiver": "There is a speck of a few pixels in the blue of the scan.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.99,

@@ -57,18 +57,18 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-26",
     "method": "seeded",
-    "fidelity_waiver": "The top edge of the net is interrupted in the print and drawn as a full line here.",
+    "fidelity_waiver": "The thin top edge of the net is broken in the print: ink is missing between the meshes in two places. It is drawn as one full line.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.959,
+        "blurred_ssim": 0.962,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "fe296998d0ea1b0994b6f0ed33920534f2c5907821e80e6b0019369d6a0b2424",
+      "svg_sha256": "d331e06dec23b4d0481fff98efa64e501a253284469c0589e10ba225d53f3ca6",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

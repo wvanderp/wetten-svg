@@ -72,16 +72,16 @@
         "chamfer": 0.998,
         "hausdorff95": 0.995
       },
-      "svg_sha256": "239a4f2ee8d8c1b89b831c538b70cd66aaa4bf9f50af2fe796fb80962bb856a0",
+      "svg_sha256": "a469d53f29beca8bc8c85dcd9d88eb8ae9efdde2249583aaef8259b3cc10872e",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
       "date": "2026-12-25"
     },
-    "fidelity_waiver": "The panel with the lamps is printed about a unit higher than the sign beside it. It is drawn level with the sign. The small letters are the regular strokes of the other figures."
+    "fidelity_waiver": "The panel with the lamps is printed about 2 units higher at its top than the sign beside it, and its top line is not level. It is drawn level with the sign and just as high."
   },
   "relations": {
     "composite_parent": null,

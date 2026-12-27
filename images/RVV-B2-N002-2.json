@@ -55,16 +55,16 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "One line of the trousers is broken in the print. It is drawn as a full line.",
+    "fidelity_waiver": "The outer line of the right trouser leg is interrupted in the print, about halfway down: about 11 pixels of ink are missing there. The line is drawn through that gap.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.952,
+        "blurred_ssim": 0.954,
         "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "19d8865e03e060d3d4c6d3b3e8bbb9c5c93fdd6040d3ea348c817485fac19173",
+      "svg_sha256": "0840b33f00d5dca7c70deeaab5efbd326f2216a810ee73f53d922f6796168eda",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

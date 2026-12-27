@@ -67,16 +67,15 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "imported",
-    "fidelity_waiver": "The corners of the sign are a little sharper in this image. They are drawn as the same triangle as every other warning sign.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.988,
-        "chamfer": 0.999,
-        "hausdorff95": 0.998
+        "blurred_ssim": 0.989,
+        "chamfer": 0.998,
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "40c3896a69423e199d9a633c5431f92e618c0ff9c5aeec63964c7872881c7b50",
+      "svg_sha256": "23ea5c8b21a3d80c6caf33eace994f67761df8d446c6760021b2a5803e7e58b7",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

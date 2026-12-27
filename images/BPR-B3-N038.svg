@@ -7,7 +7,7 @@
   </defs>
   <rect width="640" height="427" fill="#000000"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
-  <g fill="none" stroke="#ffffff" stroke-width="5" clip-path="url(#water)">
+  <g fill="none" stroke="#ffffff" stroke-width="5.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="263"/>
     <use xlink:href="#wave" y="275"/>
     <use xlink:href="#wave" y="287"/>
@@ -31,7 +31,7 @@
     <path d="M221.5 196.5H202L52.5 396V415.5H189.5V396H52.5M189.5 396 336.5 198.5V218.5L324.5 234.5M289.5 197.5H336.5M189.5 415.5 211 386.5M126.5 299H168.5"/>
     <path d="M167.5 380.5V269L252 160.5H299.5L288 211.5 286 264.5 200 371.5V380.5Z" fill="#000000" stroke="none"/>
     <path d="M167.5 269V380.5H200V324H167.5M167.5 269 252 160.5H299.5L218.5 269H167.5M210.5 214H259.5M218.5 269 201 324 288 211.5 299.5 161M259.5 215.5 252 258V312.5M288 211.5V266"/>
-    <path d="M595.5 22H571.5V128M340 164H310.5V198M571.5 173V263M538 204H513.5V337M136 212H163.5V250M174 362.5H148V396M571.5 61H616M614 63H588L539.5 156H565M103 260H127V297M68 307H91V345M27 354H52V395M301 162V197"/>
+    <path d="M595.5 22H571.5V128M340 164H310.5V198M571.5 173V263M538 204H513.5V337M136 212H163.5V250M174 362.5H148V396M616 63H588L539.5 156H565M103 262.5H127V297M68 307H91V345M26 355.5H52V395M301 162V197"/>
   </g>
   <!-- The lights; those with a dot are hidden from the viewer -->
   <rect x="321.5" y="145.5" width="37" height="37" fill="#e8112d"/>
@@ -42,8 +42,8 @@
   <circle cx="102.5" cy="260" r="6" fill="#000000"/>
   <rect x="50" y="288" width="37" height="37" fill="#ffffff"/>
   <circle cx="68.5" cy="306.5" r="6" fill="#000000"/>
-  <rect x="8.5" y="335" width="37" height="37" fill="#ffffff"/>
-  <circle cx="27" cy="353.5" r="6" fill="#000000"/>
+  <rect x="7.5" y="337" width="37" height="37" fill="#ffffff"/>
+  <circle cx="26" cy="355.5" r="6" fill="#000000"/>
   <rect x="155.5" y="344" width="37" height="37" fill="#00a650"/>
   <rect x="577" y="3.5" width="37" height="37" fill="#ffffff"/>
   <rect x="597.5" y="42.5" width="37" height="37" fill="#ffffff"/>

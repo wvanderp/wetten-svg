@@ -61,21 +61,20 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The letters and digits have the same regular shapes wherever they recur; the printed ones differ by about a unit at the ends of a few strokes. The green text is printed as a halftone with ragged edges.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.973,
+        "blurred_ssim": 0.977,
         "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "b62e52bca728728c1b0fdd68462563dbfdc1f6a650413f8a62efeccf48011c94",
+      "svg_sha256": "a3cbd8fa401768419bc7624312522556d5e3c33729f6da0c5070015cf34f85c1",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     }
   },
   "relations": {

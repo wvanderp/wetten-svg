@@ -2,20 +2,20 @@
   <title>63: Artikel 3.29 Schip, drijvend voorwerp of drijvende inrichting, die tegen hinderlijke waterbeweging beschermd wil worden.</title>
   <desc>Artikel 3.29 Schip, drijvend voorwerp of drijvende inrichting, die tegen hinderlijke waterbeweging beschermd wil worden.</desc>
   <defs>
-    <path id="wave" d="M-84 -4.5C-64.5 -4.5 -49.5 4.5 -30 4.5C-10.5 4.5 4 -4.5 24 -4.5C43.5 -4.5 58 4.5 77.5 4.5C97 4.5 112 -4.5 131.5 -4.5C151 -4.5 165.5 4.5 185.5 4.5C205 4.5 219.5 -4.5 239 -4.5C259 -4.5 273.5 4.5 293 4.5C312.5 4.5 327.5 -4.5 347 -4.5C366.5 -4.5 381 4.5 400.5 4.5C420.5 4.5 435 -4.5 454.5 -4.5C474 -4.5 489 4.5 508.5 4.5C528 4.5 542.5 -4.5 562.5 -4.5C582 -4.5 596.5 4.5 616 4.5C635.5 4.5 650.5 -4.5 670 -4.5"/>
+    <path id="wave" d="M-83.5 -4.5C-64 -4.5 -49.5 4.5 -30 4.5C-10.5 4.5 4.5 -4.5 24 -4.5C43.5 -4.5 58.5 4.5 78 4.5C97.5 4.5 112 -4.5 131.5 -4.5C151 -4.5 166 4.5 185.5 4.5C205 4.5 219.5 -4.5 239 -4.5C258.5 -4.5 273.5 4.5 293 4.5C312.5 4.5 327.5 -4.5 347 -4.5C366.5 -4.5 381 4.5 400.5 4.5C420 4.5 435 -4.5 454.5 -4.5C474 -4.5 488.5 4.5 508.5 4.5C528 4.5 542.5 -4.5 562 -4.5C581.5 -4.5 596.5 4.5 616 4.5C635.5 4.5 650 -4.5 669.5 -4.5"/>
     <clipPath id="water"><rect x="0" y="0" width="640" height="709"/></clipPath>
   </defs>
   <rect width="640" height="709" fill="#000000"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
   <path d="M205.5 647 199.5 596 370 559.5 539 596 531.5 647Z" fill="#000000"/>
-  <g fill="none" stroke="#ffffff" stroke-width="8.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="652.5"/>
+  <g fill="none" stroke="#ffffff" stroke-width="8" clip-path="url(#water)">
+    <use xlink:href="#wave" y="653"/>
     <use xlink:href="#wave" y="673.5"/>
     <use xlink:href="#wave" y="694.5"/>
     <use xlink:href="#wave" y="715"/>
   </g>
   <g fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round">
-    <path d="M205.5 647 199.5 596 370 559.5 539 596 531.5 647M370 185V644M282 578V380.5H458.5V578M282 486H458.5M302 398H438V468H302Z"/>
+    <path d="M205.5 647 199.5 596 370 559.5 539 596 531.5 647M370 185V380.5M370 559.5V644M282 578V380.5H458.5V578M282 486H458.5M302 398H438V468H302Z"/>
     <path d="M217.5 197H518V593"/>
   </g>
   <!-- The lights; those with a dot are hidden from the viewer -->

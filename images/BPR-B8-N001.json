@@ -65,15 +65,14 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.95,
+        "blurred_ssim": 0.953,
         "chamfer": 0.999,
-        "hausdorff95": 0.998
+        "hausdorff95": 0.999
       },
-      "svg_sha256": "26fe5bd2fd9cb54d0ca96cd32f62f7e51d0e3d8ff5b2f9fae102b6a82bfa95da",
+      "svg_sha256": "1add271575a778b79be8da0bbabcdc2598b407a310e495389be1e65bdc4878f8",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
-    },
-    "fidelity_waiver": "A rough photocopy with uneven columns and filled-in letters. The table is drawn with equal rows and columns and readable lettering; Fl is written as in the text of the law, where the source has FL."
+      "date": "2026-12-26"
+    }
   },
   "relations": {
     "composite_parent": null,

@@ -30,7 +30,15 @@
     "pixel_size": {
       "width": 923,
       "height": 253
-    }
+    },
+    "ignore": [
+      {
+        "x": 283,
+        "y": 147,
+        "width": 8,
+        "height": 10
+      }
+    ]
   },
   "semantics": {
     "meaning_nl": "Ligplaats nemen verboden op het gedeelte tussen de borden (over 2 km)",
@@ -41,7 +49,7 @@
       "white"
     ],
     "text_content": "P 2 km 2 km P",
-    "notes": null
+    "notes": "Het grijze vlekje links van 'km' op het linker bord is een stofje op de scan en hoort niet bij de figuur; het staat in source.ignore."
   },
   "commons": {
     "categories": [],
@@ -53,16 +61,15 @@
     "review_status": "needs-review",
     "updated": "2026-12-22",
     "method": "seeded",
-    "fidelity_waiver": "The red diagonal runs exactly from corner to corner, as on every sign of this kind; in the print it is about a unit off and its width varies. The letters and digits have the same regular strokes on every sign; the printed ones vary by about a unit in shape and weight.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.968,
+        "blurred_ssim": 0.987,
         "chamfer": 0.998,
-        "hausdorff95": 0.996
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "47bb66ebc5fa960b17f5264d99ea297ad035851a81bdb514c02e48209aa02a72",
+      "svg_sha256": "1e23c08e9973d222aebd90b39c9501eca7e0c21efca9dafc8627d569d5414469",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

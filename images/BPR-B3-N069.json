@@ -59,7 +59,7 @@
     "review_status": "needs-review",
     "updated": "2026-12-24",
     "method": "seeded",
-    "fidelity_waiver": "The printed frame is so pale and speckled that it does not read as a line, so the crop leaves it out while the drawing has it. The thin lines and the waves are drawn by hand and unevenly printed; they are drawn straight and level here.",
+    "fidelity_waiver": "The scan is coarse and grainy: the thin lines are pale and broken and the wave lines are frayed, which lowers the blurred SSIM without any difference in shape. The printed frame is too pale and speckled to read as a line, so the crop leaves it out while the drawing has it.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.911,

@@ -63,19 +63,18 @@
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.985,
+        "blurred_ssim": 0.986,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "dd11293c3abc7229b340437ba9c0b463f79a6055dc33c9922b1d5a7af48a2cc3",
+      "svg_sha256": "603693224be126b60ebd499fee0fa1a9c235cc4e82177db8a19e52cd2655660c",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The printed lines and the scan are slightly uneven and turned. Drawn straight, level and in one line width, the shapes differ by a few pixels. The buoys and the bound withy are the same shapes as in the other figures, while the printed ones vary."
+      "date": "2026-12-26"
+    }
   },
   "relations": {
     "composite_parent": null,

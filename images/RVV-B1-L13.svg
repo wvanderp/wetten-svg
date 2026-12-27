@@ -2,10 +2,10 @@
   <title>L13: Verkeerstunnel</title>
   <desc>Verkeerstunnel. Tekst: 17 km.</desc>
   <rect x="0" y="0" width="400" height="540" fill="#005a8c"/>
-  <rect x="57" y="51" width="286" height="278" fill="#ffffff"/>
-  <path d="M97.5 270.5V157L149.5 107.5H250.5L302.5 157V270.5z" fill="none" stroke="#000000" stroke-width="11"/>
-  <path d="M96 156L150 178M122.5 133L158 167M149 109.5L172 156M184.5 109.5V150M215.5 109.5V150M251 109.5L228 156M277.5 133L242 167M304 156L250 178" fill="none" stroke="#000000" stroke-width="7"/>
-  <path d="M96 193H140M96 219.5H140M96 246H140M260 193H304M260 219.5H304M260 246H304" fill="none" stroke="#000000" stroke-width="7"/>
+  <rect x="55" y="51.5" width="290" height="279" fill="#ffffff"/>
+  <path d="M97 271.5V159L149 110H251L303 159V271.5z" fill="none" stroke="#000000" stroke-width="11"/>
+  <path d="M96 163L150 181M121 137L158 163M149 109.5L172 156M184.5 109.5V150M215.5 109.5V150M251 109.5L228 156M279 137L242 163M304 163L250 181" fill="none" stroke="#000000" stroke-width="7"/>
+  <path d="M96 194H140M96 221H140M96 248H140M260 194H304M260 221H304M260 248H304" fill="none" stroke="#000000" stroke-width="7"/>
   <path d="M135.5 271V207.5A64.5 64.5 0 0 1 264.5 207.5V271z" fill="#000000"/>
   <path d="M91 394V490H82V421H67V414C79 413 84 407 85 394z" fill="#ffffff"/>
   <path d="M118 394H173V403C156 426 142 458 137 490H128C131 458 145 426 161.5 403H118z" fill="#ffffff"/>

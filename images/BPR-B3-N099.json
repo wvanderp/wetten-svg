@@ -36,15 +36,7 @@
       "y": 5,
       "width": 614,
       "height": 462
-    },
-    "ignore": [
-      {
-        "x": 240,
-        "y": 77,
-        "width": 6,
-        "height": 9
-      }
-    ]
+    }
   },
   "semantics": {
     "meaning_nl": "Artikel 3.25, lid 1 onder a en b: In bedrijf zijnd drijvend werktuig of schip dat in het vaarwater werken uitvoert; doorvaart aan één zijde vrij.",
@@ -55,8 +47,7 @@
       "signal-red",
       "white"
     ],
-    "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "text_content": null
   },
   "commons": {
     "categories": [],
@@ -70,20 +61,20 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.948,
+        "blurred_ssim": 0.945,
         "chamfer": 0.998,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "b5e10e253017d2bc77d3f98cf889a9c8325dcdfccd170612675efcf6c0021d1b",
+      "svg_sha256": "504fd19b56b233e03746461abc69f46ef054cb942086828184aafe62433b1c7b",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
       "date": "2026-12-25"
     },
-    "fidelity_waiver": "The green ink is printed about three units beside the white lamps. The lamps are drawn on their line. The seabed, chain and anchor are the same shapes as in the other figures of this ship; the print varies by about a unit."
+    "fidelity_waiver": "The green ink is printed about three units to the right of the mast line; the upper lamp is drawn on that line. The waves left of the anchor are printed closer together than elsewhere, and all waves slope down to the left by about four units. They are drawn level and evenly spaced."
   },
   "relations": {
     "composite_parent": null,

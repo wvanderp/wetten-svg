@@ -21,7 +21,7 @@
   </g>
   <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">
     <path d="M81.5 448 69 411.5 115 307H551.5L607 359 555 448M69 411.5H522L607 359"/>
-    <path d="M179 263H149V307M62.5 316.5H92.5V364M127.5 375H99.5V412M605 358.5Q616 367.5 634 369"/>
+    <path d="M179 265.5H149V307M62.5 316.5H92.5V364M127.5 375H99.5V412M605 358.5Q616 367.5 634 369"/>
   </g>
   <!-- The lights; those with a dot are hidden from the viewer -->
   <rect x="158.5" y="242.5" width="41" height="41" fill="#e8112d"/>

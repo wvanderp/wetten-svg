@@ -32,10 +32,10 @@
       "height": 335
     },
     "crop": {
-      "x": 15,
-      "y": 12,
-      "width": 411,
-      "height": 310
+      "x": 9,
+      "y": 6,
+      "width": 425,
+      "height": 322
     }
   },
   "semantics": {
@@ -68,16 +68,15 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "imported",
-    "fidelity_waiver": "The white panel at the left is printed about a unit beside its place, so its edge differs.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.98,
-        "chamfer": 0.998,
+        "blurred_ssim": 0.974,
+        "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "e8b85035889413d870d5f14b9c2109e0bfba1f09b0858bb85dc352b84ce43853",
+      "svg_sha256": "2c3011bac141778189426976658d5cdd0e35428efc2b188ce363ae16a5569f5a",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

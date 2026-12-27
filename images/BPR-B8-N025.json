@@ -67,15 +67,14 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.983,
+        "blurred_ssim": 0.985,
         "chamfer": 0.999,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "7e54ec0f4f5a2d427848abdd8c5ed51378d0ba22cc74fef112f14516828bad90",
+      "svg_sha256": "392bb488a3ec4cc167963ff0278cd7bf6e56b1c2f14d47df330e401ecd416552",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The lettering is drawn upright and evenly spaced, where the print varies. The south mark says Q(6)LFl.15s. as in the law, where the source has 10s."
+      "date": "2026-12-26"
+    }
   },
   "relations": {
     "composite_parent": null,

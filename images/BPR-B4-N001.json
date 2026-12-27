@@ -65,15 +65,14 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.988,
+        "blurred_ssim": 0.992,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "021c3695df3bc2ef8ec8f7c9475cda0d444c0f0540c4e45420789a4837214e64",
+      "svg_sha256": "4bb757f471432ce39ce53c1c46a5b51e73958168fbca5d66f5154b68e7ce5083",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The letters are the regular strokes of the other figures instead of the typeface in the source, so their edges differ by a few pixels."
+      "date": "2026-12-27"
+    }
   },
   "relations": {
     "composite_parent": null,

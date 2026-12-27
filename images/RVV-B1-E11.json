@@ -58,18 +58,17 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-26",
     "method": "seeded",
-    "fidelity_waiver": "The gray is printed as a coarse halftone, so its edges are ragged in the scan, and there is a shadow along the right side. Drawn with smooth edges, they differ by about a unit.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.979,
-        "chamfer": 0.998,
+        "blurred_ssim": 0.99,
+        "chamfer": 0.999,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "2a087e163bf278d6d11a3a7d4babd599bfeaed1aac7323bf84b30259e4d72743",
+      "svg_sha256": "762ec9d5cf87fde12ac6cc8ddc6d6da77d480f46541d4ef75c40e72ba3095ed9",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

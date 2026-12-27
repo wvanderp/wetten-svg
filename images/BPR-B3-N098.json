@@ -36,51 +36,7 @@
       "y": 4,
       "width": 618,
       "height": 475
-    },
-    "ignore": [
-      {
-        "x": 421,
-        "y": 108,
-        "width": 10,
-        "height": 13
-      },
-      {
-        "x": 197,
-        "y": 113,
-        "width": 9,
-        "height": 13
-      },
-      {
-        "x": 413,
-        "y": 128,
-        "width": 10,
-        "height": 13
-      },
-      {
-        "x": 208,
-        "y": 133,
-        "width": 8,
-        "height": 10
-      },
-      {
-        "x": 395,
-        "y": 215,
-        "width": 9,
-        "height": 11
-      },
-      {
-        "x": 218,
-        "y": 317,
-        "width": 6,
-        "height": 9
-      },
-      {
-        "x": 369,
-        "y": 326,
-        "width": 5,
-        "height": 13
-      }
-    ]
+    }
   },
   "semantics": {
     "meaning_nl": "Artikel 3.25, lid 1 onder a: In bedrijf zijnd drijvend werktuig of schip dat in het vaarwater werken uitvoert; doorvaart aan beide zijden vrij.",
@@ -91,7 +47,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -101,18 +57,17 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-26",
     "method": "seeded",
-    "fidelity_waiver": "Pieces are missing from the green diamonds in the print, and the printed frame is uneven. The diamonds are drawn whole and equal.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.955,
+        "blurred_ssim": 0.956,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "8911caedebef8373c2499546f4e24c0ce49c08969308d9b0f9445f6e4bf9b673",
+      "svg_sha256": "ed67576fa9c805616716ae5525782b9276b52e5095be4306865611f036325e4a",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

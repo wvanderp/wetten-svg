@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="481" viewBox="0 0 640 481">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="482" viewBox="0 0 640 482">
   <title>45: Artikel 3.20, lid 3: Geankerd duwstel.</title>
   <desc>Artikel 3.20, lid 3: Geankerd duwstel.</desc>
   <defs>
     <path id="wave" d="M-62 -3.5C-49 -3.5 -39 3.5 -25.5 3.5C-12.5 3.5 -2.5 -3.5 10.5 -3.5C24 -3.5 34 3.5 47 3.5C60.5 3.5 70 -3.5 83.5 -3.5C96.5 -3.5 106.5 3.5 120 3.5C133 3.5 143 -3.5 156.5 -3.5C169.5 -3.5 179.5 3.5 192.5 3.5C206 3.5 216 -3.5 229 -3.5C242.5 -3.5 252 3.5 265.5 3.5C278.5 3.5 288.5 -3.5 302 -3.5C315 -3.5 325 3.5 338 3.5C351.5 3.5 361.5 -3.5 374.5 -3.5C388 -3.5 398 3.5 411 3.5C424.5 3.5 434 -3.5 447.5 -3.5C460.5 -3.5 470.5 3.5 484 3.5C497 3.5 507 -3.5 520 -3.5C533.5 -3.5 543.5 3.5 556.5 3.5C570 3.5 580 -3.5 593 -3.5C606.5 -3.5 616 3.5 629.5 3.5C642.5 3.5 652.5 -3.5 666 -3.5"/>
-    <clipPath id="water"><rect x="4" y="4" width="632" height="473"/></clipPath>
+    <clipPath id="water"><rect x="4" y="4" width="632" height="474"/></clipPath>
   </defs>
-  <rect width="640" height="481" fill="#ffffff"/>
+  <rect width="640" height="482" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
   <g fill="none" stroke="#000000" stroke-width="5.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="324.5"/>
@@ -21,10 +21,10 @@
     <use xlink:href="#wave" y="461.5"/>
     <use xlink:href="#wave" y="475"/>
   </g>
-  <path d="M106.5 468.5H521.5L554.5 441.5 623.5 309H179L106.5 441.5Z" fill="#ffffff"/>
+  <path d="M106.5 468.5H520.5L553.5 441.5 623.5 309H179L106.5 441.5Z" fill="#ffffff"/>
   <path d="M69 315.5H176.5V458.5H9V431.5Z" fill="#ffffff"/>
   <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
-    <path d="M106.5 468.5H521.5L554.5 441.5H106.5ZM554.5 441.5 623.5 309H179L106.5 441.5M145.5 369H592M324 309 256 441.5M472.5 309 400.5 441.5"/>
+    <path d="M106.5 468.5H520.5L553.5 441.5H106.5ZM553.5 441.5 623.5 309H179L106.5 441.5M145.5 369H592M324 309 256 441.5M472.5 309 400.5 441.5"/>
     <path d="M83.5 315.5H69L9 431.5V458.5H107M9 431.5H112.5M163.5 315.5H175.5"/>
     <path d="M84.5 268 115 208.5H175.5L162 272 159.5 330 129 390V399.5H84.5Z" fill="#ffffff" stroke="none"/>
     <path d="M84.5 268 115 208.5H175.5L144.5 268ZM84.5 268V399.5H129V334.5H84.5M144.5 268 128.5 334.5 162 272M175.5 208.5 162 272V336"/>
@@ -44,5 +44,5 @@
   <path d="M577.5 177Q607.5 198.5 637.5 177M607.5 144.5Q586 175 607.5 205.5" fill="none" stroke="#ffffff" stroke-width="2"/>
   <circle cx="566" cy="233.5" r="31.5" fill="#000000"/>
   <path d="M536 236.5Q566 255 596 236.5M566 203Q541.5 233.5 566 264" fill="none" stroke="#ffffff" stroke-width="2"/>
-  <rect x="2" y="2" width="636" height="477" fill="none" stroke="#000000" stroke-width="4"/>
+  <rect x="2" y="2" width="636" height="478" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

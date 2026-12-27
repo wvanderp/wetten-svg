@@ -3,15 +3,15 @@
   <desc>Dichtstbijzijnde uitgang of twee dichtstbijzijnde uitgangen in de op het bord aangegeven richting en afstand. Tekst: 50 m.</desc>
   <rect x="0" y="0" width="602" height="218" fill="#000000"/>
   <rect x="15" y="15" width="572" height="188" fill="#008351"/>
-  <rect x="37" y="30" width="84" height="157" fill="#ffffff"/>
-  <g transform="translate(151 96) scale(4.2 4.143)" fill="none" stroke="#ffffff" stroke-width="3.4">
-    <path d="M8.5-13H2.5V-8H5a3.5 3.5 0 0 1 0 7H1"/>
-    <path d="M13-7a4.5 6 0 1 0 9 0a4.5 6 0 1 0-9 0z"/>
+  <rect x="37.5" y="28.5" width="83" height="158" fill="#ffffff"/>
+  <g transform="translate(152 95)" fill="none" stroke="#ffffff" stroke-width="12">
+    <path d="M43.5-52H7.5V-32H21a15 14.5 0 0 1 0 29H0"/>
+    <path d="M55.5-28a16.5 24 0 1 0 33 0a16.5 24 0 1 0-33 0z"/>
   </g>
-  <g transform="translate(277.5 96) scale(4.571 4.143)" fill="none" stroke="#ffffff" stroke-width="3.4">
-    <path d="M1 0V-10M1-6a3 3 0 0 1 6 0V0M7-6a3 3 0 0 1 6 0V0"/>
+  <g transform="translate(280.5 96.5)" fill="none" stroke="#ffffff" stroke-width="14.5">
+    <path d="M4.5 0V-43M4.5-26a13 13 0 0 1 26 0V0M30.5-26a13 13 0 0 1 26 0V0"/>
   </g>
-  <polygon points="152,145 230.5,106 230.5,126.5 345,126.5 345,163.5 230.5,163.5 230.5,184" fill="#ffffff"/>
-  <circle cx="450" cy="31" r="22.5" fill="#ffffff"/>
-  <polygon points="382.5,82 425.5,82 437.5,52 524,52 547,76.5 547,97 532,97 505,68 525,97 525,142 569.5,142 569.5,154.5 562.5,164 503,164 495,156 495,127.5 487.5,127.5 472.5,156 450,186.5 450,194 428,194 420.5,185 420.5,171.5 450,134 465,112 465,97 452.5,82 442.5,97 382.5,97" fill="#ffffff"/>
+  <polygon points="155,146 231,107 231,129 345,129 345,163 231,163 231,185" fill="#ffffff"/>
+  <circle cx="451" cy="34" r="22.5" fill="#ffffff"/>
+  <polygon points="386,82 426.5,82 450.5,50 525,50 551,80 551,96 536,96 511,65 502,68 525,96 525,144 571,144 571,157.5 558.5,163 514,163 497,158 497,128.5 489.5,128.5 470.5,157 451,185.5 451,194 430,194 420.5,190 420.5,181.5 451,133 467,114 467,96 455,82 443.5,96 386,96" fill="#ffffff"/>
 </svg>

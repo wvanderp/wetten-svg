@@ -36,21 +36,7 @@
       "y": 2,
       "width": 615,
       "height": 466
-    },
-    "ignore": [
-      {
-        "x": 461,
-        "y": 248,
-        "width": 6,
-        "height": 10
-      },
-      {
-        "x": 213,
-        "y": 249,
-        "width": 6,
-        "height": 11
-      }
-    ]
+    }
   },
   "semantics": {
     "meaning_nl": "Artikel 3.14, lid 2: Bijkomende tekens van schepen die bepaalde voor de gezondheid schadelijke stoffen vervoeren als bedoeld in het ADN en die geen deel uitmaken van een duwstel of een gekoppeld samenstel.",
@@ -60,8 +46,7 @@
       "blue",
       "white"
     ],
-    "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "text_content": null
   },
   "commons": {
     "categories": [],
@@ -73,7 +58,6 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "In the scan the water rises 3 units from left to right. Drawn level, with straight lines and even waves, the lines and the frame differ from the scan by a few units at most. This print leaves out the black outline of the blue cones; they are drawn with it, as in the other figures.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.954,

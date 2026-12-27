@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="481" height="318" viewBox="0 0 481 318">
   <title>stomp, in principe een ander betonningsvoorwerp dan gebruikt voor de hoofdbetonning</title>
   <desc>Aanvullende markering van de rechterzijde van het vaarwater: stomp, rood-wit horizontaal gestreept.</desc>
-  <g transform="translate(117 24)">
+  <g transform="translate(117.5 24)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <rect x="-16" y="-21" width="32" height="42" fill="#bb1e10"/>
     </g>
     <path d="M-29 -31Q-49 0 -29 31M29 -31Q49 0 29 31" fill="none" stroke="#000000" stroke-width="1.5"/>
   </g>
-  <g transform="translate(-32 -45)">
-    <path d="M33 144Q33 128 46 128H140.5L150.5 111L160.5 128H256Q269 128 269 144" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="translate(-33 -45)">
+    <path d="M33 144Q33 128 49 128H140.5L150.5 111L160.5 128H253Q269 128 269 144" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <g transform="translate(84 316)">
+  <g transform="translate(84 315)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
-      <polygon points="48,-97 52.5,-72.5 -52.5,-72.5 -48,-97" fill="#bb1e10"/>
-      <polygon points="52.5,-72.5 57,-48 -57,-48 -52.5,-72.5" fill="#ffffff"/>
-      <polygon points="57,-48 61.5,-23.5 -61.5,-23.5 -57,-48" fill="#bb1e10"/>
-      <polygon points="61.5,-23.5 66,0 -66,0 -61.5,-23.5" fill="#ffffff"/>
+      <polygon points="46.5,-97 51.5,-72.5 -51.5,-72.5 -46.5,-97" fill="#bb1e10"/>
+      <polygon points="51.5,-72.5 56,-48 -56,-48 -51.5,-72.5" fill="#ffffff"/>
+      <polygon points="56,-48 61,-23.5 -61,-23.5 -56,-48" fill="#bb1e10"/>
+      <polygon points="61,-23.5 66,0 -66,0 -61,-23.5" fill="#ffffff"/>
     </g>
     <path d="M-80 0H80" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <g transform="translate(209 316)">
+  <g transform="translate(209 315)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <rect x="-13.5" y="-217" width="27" height="21.5" fill="#bb1e10"/>
       <rect x="-13.5" y="-195.5" width="27" height="21.5" fill="#ffffff"/>
@@ -34,7 +34,7 @@
     </g>
     <path d="M-27.5 0H27.5" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <g transform="translate(298 316)">
+  <g transform="translate(298 315)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <rect x="-8" y="-156" width="16" height="24" fill="#ffffff"/>
       <rect x="-8" y="-132" width="16" height="24" fill="#bb1e10"/>
@@ -46,12 +46,12 @@
     </g>
     <path d="M-46.5 0H46.5" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <g transform="translate(296.5 137.5)">
+  <g transform="translate(298 138.5)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <rect x="-16" y="-21" width="32" height="42" fill="#bb1e10"/>
     </g>
   </g>
-  <g transform="translate(383 316)">
+  <g transform="translate(383 315)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <rect x="-8" y="-156" width="16" height="24" fill="#ffffff"/>
       <rect x="-8" y="-132" width="16" height="24" fill="#bb1e10"/>
@@ -63,16 +63,17 @@
     </g>
     <path d="M-22 0H22" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <g transform="translate(381.5 137.5)">
+  <g transform="translate(383 138.5)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <rect x="-16" y="-21" width="32" height="42" fill="#bb1e10"/>
     </g>
   </g>
-  <g transform="translate(441 316)">
-    <path d="M-5 0C-7 -20 -6 -35 -3 -49C-1 -58 6 -74 8 -97L3 -111L6 -112C9 -105 11 -103 13 -103C17 -104 19 -110 19 -118H22.5C22 -106 19.5 -92 17 -84C15 -73 10 -65 7 -57C2 -44 0 -24 5 0z" fill="#000000"/>
-    <path d="M16 -100C22 -122 20 -146 9 -166M0 -54L-3.5 -58" fill="none" stroke="#000000" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M9 -166L-11 -195C-16 -206 -18 -218 -14 -228M9 -164C-2 -166 -14 -171 -17 -179M9 -164C10 -182 10 -194 15 -202C18 -206 19 -210 17 -215M19 -148C26 -156 34 -170 37 -180C39 -186 37 -190 35 -192M12 -100C2 -116 -2 -124 -3 -130C-11 -140 -15 -148 -17 -157" fill="none" stroke="#000000" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M-14 -202C-22 -202 -25 -210 -27 -216M14 -197C10 -202 7 -207 7 -211M30 -166C26 -170 25 -175 25 -179M22 -110C29 -114 31 -118 35 -132M-17 -152C-24 -154 -29 -158 -31 -165M-17 -155V-157M-3 -130C-1 -136 -2 -142 -2 -147" fill="none" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="translate(440.5 315)">
+    <path d="M-4.5 0C-5.5 -20 -4.5 -34 -2.5 -46L-5 -58Q-3 -63 1 -58.5L7.5 -78C9.5 -86 9 -92 9 -100L22 -106C22 -94 19 -84 16 -76C10 -60 2 -40 3 -18L4 0z" fill="#000000"/>
+    <path d="M20 -103C23 -124 22 -140 20.5 -147.5L8 -164.5" fill="none" stroke="#000000" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M10 -166C12 -180 11 -188 15 -196C19 -202 20 -206 19 -211" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M9 -167L-12.5 -198.5C-16 -206 -15 -218 -14 -226.5M-12.5 -198.5C-19 -200 -23 -206 -25.5 -214.5M8 -163.5C-4 -165 -12 -171 -15.5 -178.5M15 -196Q8.5 -200 8.5 -209.5M20.5 -147.5C28 -160 32 -168 37 -178C40 -184 38 -188 36.5 -190.5M11 -100C2 -115 -1 -122 -2.5 -129.5C-10 -138 -13 -146 -15 -151" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M30.5 -166Q26.5 -171 26.5 -176.5M21 -112C29 -116 31 -122 37 -131M-15 -151C-23 -153 -27 -158 -29 -164.5M-15 -151V-155.5M-2.5 -129.5Q0 -136 -1 -146.5" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     <path d="M-20 0H20" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
 </svg>

@@ -22,15 +22,15 @@
   </g>
   <g fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round">
     <path d="M125.5 448.5 113 406.5 149 360C266.5 350 399.5 349 520 382L502 448.5M113 406.5C235.5 419.5 358.5 410.5 520 382"/>
-    <path d="M446 114.5C406 175.5 329 269 178 384.5L446 365Z" fill="#000000" stroke="none"/>
-    <path d="M446.5 103V383.5M446 114.5C406 175.5 329 269 178 384.5L446 365"/>
+    <path d="M446 114.5C406 175.5 329 269 175 384.5L446 365Z" fill="#000000" stroke="none"/>
+    <path d="M446.5 103V383.5M446 114.5C406 175.5 329 269 175 384.5L446 365"/>
     <path d="M444 114.5Q431.5 238.5 401 370L403.5 359.5 447 364.5M479 105H446V121"/>
   </g>
   <!-- The lights; those with a dot are hidden from the viewer -->
   <rect x="459" y="87" width="40" height="40" fill="#ffffff"/>
-  <circle cx="192.5" cy="139.5" r="90.5" fill="#000000" stroke="#ffffff" stroke-width="3"/>
-  <path d="M192.5 139.5L280 139.5A87.5 87.5 0 0 0 165.5 56.5Z" fill="#e8112d" stroke="#000000" stroke-width="1"/>
-  <path d="M192.5 139.5L165.5 56.5A87.5 87.5 0 0 0 165.5 222.5Z" fill="#ffffff" stroke="#000000" stroke-width="1"/>
-  <path d="M192.5 139.5L165.5 222.5A87.5 87.5 0 0 0 280 139.5Z" fill="#00a650" stroke="#000000" stroke-width="1"/>
+  <circle cx="192.5" cy="140.5" r="90.5" fill="#000000" stroke="#ffffff" stroke-width="3"/>
+  <path d="M192.5 140.5L280 140.5A87.5 87.5 0 0 0 165.5 57.5Z" fill="#e8112d" stroke="#000000" stroke-width="1"/>
+  <path d="M192.5 140.5L165.5 57.5A87.5 87.5 0 0 0 165.5 223.5Z" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <path d="M192.5 140.5L165.5 223.5A87.5 87.5 0 0 0 280 140.5Z" fill="#00a650" stroke="#000000" stroke-width="1"/>
   <path d="M300 116.5H381.5V106L407.5 122.5L381.5 139V128.5H300Z" fill="#ffffff"/>
 </svg>

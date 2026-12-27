@@ -67,15 +67,15 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.928,
+        "blurred_ssim": 0.93,
         "chamfer": 0.995,
         "hausdorff95": 0.978
       },
-      "svg_sha256": "ebfad3e0a2d6d6066c2ef2a0a58f911f3dca5b97f2e5b4b2a703250224d55ca8",
+      "svg_sha256": "3c14b103d10a84dd17346ee6a620ce981f2c9d866937b5fa47b5601e9d9a6b51",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
-    "fidelity_waiver": "A coarse color copy: its green reads partly as black and its thin outlines are broken. The buoys are the same shapes as in the other figures, so they differ by a few pixels."
+    "fidelity_waiver": "A coarse color copy. Its dark green reads partly as black, which costs most of the blurred SSIM. The first ball is printed off the center line of its buoy, the big ball is a little smaller than the same buoy in the other figures, and thin outlines are broken."
   },
   "relations": {
     "composite_parent": null,

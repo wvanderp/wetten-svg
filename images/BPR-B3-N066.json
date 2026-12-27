@@ -36,15 +36,7 @@
       "y": 5,
       "width": 623,
       "height": 472
-    },
-    "ignore": [
-      {
-        "x": 427,
-        "y": 245,
-        "width": 8,
-        "height": 10
-      }
-    ]
+    }
   },
   "semantics": {
     "meaning_nl": "Artikel 3.14, lid 4: Bijkomende tekens van gekoppelde samenstellen die gevaarlijke stoffen vervoeren als bedoeld in het ADN.",
@@ -54,8 +46,7 @@
       "blue",
       "white"
     ],
-    "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "text_content": null
   },
   "commons": {
     "categories": [],
@@ -67,16 +58,15 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The print is blurred and its lines are not quite straight. Drawn with straight lines and even waves, the lines and the frame differ from the scan by a few units at most.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.963,
+        "blurred_ssim": 0.964,
         "chamfer": 0.999,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "21e329f1005e25f4a913cb80ef38584bdf5de40e25b23798c702e7d5967f8e5c",
+      "svg_sha256": "0e84044cc1f1def238ab59963ac0536898fae24114ae8419d1f2a01c2fe23e9d",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

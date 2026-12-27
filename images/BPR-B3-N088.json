@@ -36,15 +36,7 @@
       "y": 7,
       "width": 607,
       "height": 462
-    },
-    "ignore": [
-      {
-        "x": 231,
-        "y": 116,
-        "width": 10,
-        "height": 6
-      }
-    ]
+    }
   },
   "semantics": {
     "meaning_nl": "Artikel 3.21 Bijkomende tekens van stilliggende duwstellen die bepaalde gevaarlijke stoffen vervoeren.",
@@ -55,7 +47,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -65,9 +57,8 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-26",
     "method": "seeded",
-    "fidelity_waiver": "In the scan the water drops 6 units from left to right. Drawn level, with straight lines and even waves, the lines differ from the scan by a few units at most. The blue light has a ragged edge in the scan.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.966,

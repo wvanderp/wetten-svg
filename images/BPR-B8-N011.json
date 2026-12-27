@@ -63,19 +63,19 @@
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.961,
+        "blurred_ssim": 0.962,
         "chamfer": 0.999,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "c62879db837aa858623d02967a37af64f8096ed38cbcfc4b7af815714c4266ec",
+      "svg_sha256": "fe14d7ccaabe097bb2deafb3e96c91463a3e1f61734da904e456bb5b02b198f6",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
-    "fidelity_waiver": "The buoys, crosses and parentheses are the same regular shapes as in the other figures. In the print they are slightly turned and vary by a few pixels."
+    "fidelity_waiver": "The four printed crosses are turned and have arms of unequal length. The drawing has one regular cross for all of them, so the end of one arm of the first cross on a beacon differs by 8 pixels."
   },
   "relations": {
     "composite_parent": null,

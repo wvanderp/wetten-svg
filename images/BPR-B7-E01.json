@@ -67,16 +67,15 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The lamps are printed beside the center of their frames. They are drawn exactly in the center, as in the separate parts of this figure.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.967,
+        "blurred_ssim": 0.969,
         "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "cc677eab56a35085f369401d8b0570d40d3ca1da760f29f69ffc3d9afe2cbec2",
+      "svg_sha256": "dcaab03ea18d52b9b626bb0d654c4d8255e0e69ee2ef5a4a3edd8f458dbffce8",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

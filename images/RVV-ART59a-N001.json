@@ -63,18 +63,18 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-26",
     "method": "seeded",
-    "fidelity_waiver": "The scan has specks, and text from the back of the page shows through.",
+    "fidelity_waiver": "Two white specks of dust lie on the blue in the scan, above the head and at the top edge of the circle. They are not part of the pictogram and are not drawn. source.ignore cannot remove them: it fills with the white of the paper.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.981,
+        "blurred_ssim": 0.982,
         "chamfer": 0.997,
         "hausdorff95": 0.981
       },
-      "svg_sha256": "ab6330026890e9b5759cd3f3b86379471baafeb1b79453ae6351e019cbb3e851",
+      "svg_sha256": "1e36fe3c882f33a42878f4fa51368802aa10473dd3c4b78721b26102590aaa0a",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

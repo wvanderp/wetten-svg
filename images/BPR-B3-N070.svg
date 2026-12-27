@@ -2,31 +2,31 @@
   <title>37: Artikel 3.16, lid 1: Niet-vrijvarende veerpont.</title>
   <desc>Artikel 3.16, lid 1: Niet-vrijvarende veerpont.</desc>
   <defs>
-    <path id="wave" d="M-70 -3C-56 -3 -45.5 3 -32 3C-18.5 3 -8 -3 5.5 -3C19.5 -3 30 3 43.5 3C57 3 67.5 -3 81 -3C95 -3 105.5 3 119 3C132.5 3 143 -3 156.5 -3C170.5 -3 181 3 194.5 3C208 3 218.5 -3 232 -3C246 -3 256.5 3 270 3C283.5 3 294 -3 307.5 -3C321.5 -3 332 3 345.5 3C359 3 369.5 -3 383 -3C397 -3 407.5 3 421 3C434.5 3 445 -3 458.5 -3C472.5 -3 483 3 496.5 3C510 3 520.5 -3 534 -3C548 -3 558.5 3 572 3C585.5 3 596 -3 609.5 -3C623.5 -3 634 3 647.5 3"/>
+    <path id="wave" d="M-71.5 -3C-57.5 -3 -47.5 3 -33.5 3C-19.5 3 -9.5 -3 4.5 -3C18.5 -3 28.5 3 42.5 3C56.5 3 66.5 -3 80.5 -3C94.5 -3 104.5 3 118.5 3C132.5 3 142.5 -3 156.5 -3C170 -3 180.5 3 194.5 3C208 3 218.5 -3 232 -3C246 -3 256.5 3 270 3C284 3 294.5 -3 308 -3C322 -3 332 3 346 3C360 3 370 -3 384 -3C398 -3 408 3 422 3C436 3 446 -3 460 -3C474 -3 484 3 498 3C512 3 522 -3 536 -3C549.5 -3 560 3 574 3C587.5 3 598 -3 612 -3C625.5 -3 636 3 649.5 3"/>
     <clipPath id="water"><rect x="0" y="0" width="640" height="496"/></clipPath>
   </defs>
   <rect width="640" height="496" fill="#000000"/>
   <!-- The water -->
-  <g fill="none" stroke="#ffffff" stroke-width="6.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="392.5"/>
-    <use xlink:href="#wave" y="407.5"/>
-    <use xlink:href="#wave" y="422"/>
-    <use xlink:href="#wave" y="437"/>
+  <g fill="none" stroke="#ffffff" stroke-width="7" clip-path="url(#water)">
+    <use xlink:href="#wave" y="393"/>
+    <use xlink:href="#wave" y="408"/>
+    <use xlink:href="#wave" y="422.5"/>
+    <use xlink:href="#wave" y="437.5"/>
   </g>
-  <path d="M42 416 88 309H607L555 416 507 452H51Z" fill="#000000"/>
+  <path d="M42 416 88 309H608.5L556.5 416 508.5 452H51Z" fill="#000000"/>
   <!-- The water in front of the hull -->
-  <g fill="none" stroke="#ffffff" stroke-width="6.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="452"/>
-    <use xlink:href="#wave" y="467"/>
+  <g fill="none" stroke="#ffffff" stroke-width="7" clip-path="url(#water)">
+    <use xlink:href="#wave" y="452.5"/>
+    <use xlink:href="#wave" y="467.5"/>
     <use xlink:href="#wave" y="482"/>
-    <use xlink:href="#wave" y="496.5"/>
+    <use xlink:href="#wave" y="497"/>
   </g>
   <!-- The horizon behind the hull, the hull and the mast -->
   <g fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round">
-    <path d="M42 416 88 309H607L555 416ZM42 416 51 452M555 416 507 452"/>
-    <path d="M500 90H485.5V363.5M500 155H485.5"/>
+    <path d="M42 416 88 309H608.5L556.5 416ZM42 416 51 452M556.5 416 508.5 452"/>
+    <path d="M500 88H485.5V363.5M500 153H485.5"/>
   </g>
   <path d="M0 363Q36 367 64.5 362.5M582 362.5Q608 371 640 369" fill="none" stroke="#ffffff" stroke-width="3"/>
-  <circle cx="521.5" cy="90" r="27.5" fill="#00a650"/>
-  <circle cx="521.5" cy="155" r="27.5" fill="#ffffff"/>
+  <circle cx="521.5" cy="88" r="27.5" fill="#00a650"/>
+  <circle cx="521.5" cy="153" r="27.5" fill="#ffffff"/>
 </svg>

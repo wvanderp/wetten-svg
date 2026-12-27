@@ -58,16 +58,16 @@
     "review_status": "needs-review",
     "updated": "2026-12-22",
     "method": "seeded",
-    "fidelity_waiver": "The source is a small digital image with stepped edges. Drawn with straight edges and equal arrowheads, the shapes differ by about a unit.",
+    "fidelity_waiver": "The bottom border is 3 pixels thicker in the source than the other three, and the lower arrowhead of the right arrow lies 2.5 units to the right of its shaft. The border is drawn with one width and the arrowhead in the middle of the shaft, like the three other arrowheads.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.975,
-        "chamfer": 0.998,
-        "hausdorff95": 0.996
+        "blurred_ssim": 0.943,
+        "chamfer": 0.995,
+        "hausdorff95": 0.93
       },
-      "svg_sha256": "728f7848a3ce709a5d8252cce28b3414bf7fb05cdd9f58d941e0ff8991e18e4f",
+      "svg_sha256": "f5ed082ef5a13682f760a9cad0304a16763a7efcc0abba6e0de909fe798fc513",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,

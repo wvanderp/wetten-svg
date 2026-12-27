@@ -36,15 +36,7 @@
       "y": 9,
       "width": 622,
       "height": 470
-    },
-    "ignore": [
-      {
-        "x": 464,
-        "y": 132,
-        "width": 13,
-        "height": 7
-      }
-    ]
+    }
   },
   "semantics": {
     "meaning_nl": "Artikel 3.36: Loodsboot.",
@@ -54,8 +46,7 @@
       "blue",
       "white"
     ],
-    "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "text_content": null
   },
   "commons": {
     "categories": [],
@@ -67,7 +58,6 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The print is blurred and its lines are not quite straight. Drawn with straight lines and even waves, the lines and the frame differ from the scan by a few units at most.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.957,

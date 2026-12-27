@@ -62,19 +62,18 @@
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.962,
-        "chamfer": 0.999,
+        "blurred_ssim": 0.976,
+        "chamfer": 0.998,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "b174e97fa5110a12b45b2ad7e4647fe0c058a7c8b90b35e9aa15fc181dc472c2",
+      "svg_sha256": "239c1282df06261a3b18581e41c6b6caa314e659738e604fc69a70769600317f",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
-    },
-    "fidelity_waiver": "The printed lines and the scan are slightly uneven and turned. Drawn straight, level and in one line width, the shapes differ by a few pixels. The withy at the edge of the page is cut off in the source and drawn complete, as in 2.2.1."
+      "date": "2026-12-26"
+    }
   },
   "relations": {
     "composite_parent": null,

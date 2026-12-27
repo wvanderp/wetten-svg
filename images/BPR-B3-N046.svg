@@ -7,29 +7,29 @@
   </defs>
   <rect width="640" height="490" fill="#000000"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
-  <g fill="none" stroke="#ffffff" stroke-width="8" clip-path="url(#water)">
+  <g fill="none" stroke="#ffffff" stroke-width="7.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="398.5"/>
     <use xlink:href="#wave" y="412.5"/>
-    <use xlink:href="#wave" y="427"/>
+    <use xlink:href="#wave" y="426.5"/>
     <use xlink:href="#wave" y="441"/>
   </g>
-  <path d="M142 447.5 129 405 165 361C284 352 419 351 540.5 382L521.5 447.5Z" fill="#000000"/>
-  <g fill="none" stroke="#ffffff" stroke-width="8" clip-path="url(#water)">
+  <path d="M142 447.5 129 405 169.5 357.5C284 350 419 351 540.5 382L521.5 447.5Z" fill="#000000"/>
+  <g fill="none" stroke="#ffffff" stroke-width="7.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="455"/>
     <use xlink:href="#wave" y="469"/>
     <use xlink:href="#wave" y="483"/>
   </g>
   <g fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">
-    <path d="M141.5 444.5 129 405 165 361C284 352 419 351 540.5 382L522.5 444.5M129 405C253 417.5 377.5 409 540.5 382"/>
+    <path d="M141.5 444.5 129 405 169.5 357.5C284 350 419 351 540.5 382L522.5 444.5M129 405C253 417.5 377.5 409 540.5 382"/>
     <path d="M184.5 409V343L231.5 287.5H289.5V354L243.5 410Z" fill="#000000" stroke="none"/>
     <path d="M184.5 409V343L231.5 287.5H289.5V354L243.5 410V343H184.5M243.5 343 289.5 287.5"/>
     <path d="M372.5 312.5H343.5V356M497 334.5H469.5V380M122.5 337H152V382M317 363H290V408"/>
   </g>
   <!-- The lights; those with a dot are hidden from the viewer -->
   <rect x="351" y="291" width="43" height="43" fill="#e8112d"/>
-  <circle cx="372.5" cy="312.5" r="6" fill="#000000"/>
+  <circle cx="372.5" cy="312.5" r="5" fill="#000000"/>
   <rect x="101" y="315.5" width="43" height="43" fill="#ffffff"/>
-  <circle cx="122.5" cy="337" r="6" fill="#000000"/>
+  <circle cx="122.5" cy="337" r="5" fill="#000000"/>
   <rect x="295" y="342.5" width="43" height="43" fill="#00a650"/>
   <rect x="475.5" y="313" width="43" height="43" fill="#ffffff"/>
 </svg>

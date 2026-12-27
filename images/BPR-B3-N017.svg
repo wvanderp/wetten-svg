@@ -12,7 +12,7 @@
     <use xlink:href="#wave" y="406"/>
     <use xlink:href="#wave" y="419.5"/>
   </g>
-  <path d="M98.5 294.5H556L614 346 559.5 437H64L50 398.5Z" fill="#000000"/>
+  <path d="M100 296.5H555.5L613.5 347.5 559 437H66L51.5 401Z" fill="#000000"/>
   <g fill="none" stroke="#ffffff" stroke-width="7.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="433.5"/>
     <use xlink:href="#wave" y="447.5"/>
@@ -21,11 +21,11 @@
     <use xlink:href="#wave" y="488.5"/>
   </g>
   <g fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">
-    <path d="M66 435 50 398.5 98.5 294.5H556L614 346 559.5 435M50 398.5H525L614 346"/>
-    <path d="M188.5 391H105V377L133 317.5H188.5M105 377H188.5" fill="#000000"/>
-    <path d="M151 296.5 124.5 351.5C138 371.5 170 371.5 180.5 361.5L169.5 296.5" fill="#000000"/>
-    <ellipse cx="160.5" cy="296.5" rx="9" ry="4" fill="#000000"/>
-    <path d="M188.5 391V311.5L217 249.5H268.5V331L240.5 391ZM188.5 311.5H240.5V391M240.5 311.5 268.5 249.5" fill="#000000"/>
+    <path d="M67.5 435 51.5 401 100 296.5H555.5L613.5 347.5 559 435M51.5 401H525L613.5 347.5"/>
+    <path d="M187 391H105V377L133 319H187M105 377H187" fill="#000000"/>
+    <path d="M150.5 298 124.5 352C138 371.5 167.5 369 178 358.5L168.5 298" fill="#000000"/>
+    <ellipse cx="159.5" cy="298" rx="9" ry="4" fill="#000000"/>
+    <path d="M187 391V312L216 250H269V331L239 391ZM187 312H239V391M239 312 269 250" fill="#000000"/>
     <path d="M537 160H503V344M384 262H354V296M334 362H299V395M46 301H78V326M229.5 132V276"/>
   </g>
   <!-- The lights; those with a dot are hidden from the viewer -->

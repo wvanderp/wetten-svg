@@ -4,8 +4,8 @@
   <rect x="0" y="0" width="100" height="100" fill="#bb1e10"/>
   <rect x="12" y="12" width="76" height="76" fill="#ffffff"/>
   <path d="M5 5L95 95" fill="none" stroke="#bb1e10" stroke-width="10.5"/>
-  <path d="M23.5 50L84 29C84 37.5 79 43.5 67 47.5L45.5 54.5L28 56z" fill="#000000"/>
-  <path d="M31.5 62.5 83 44" fill="none" stroke="#000000" stroke-width="4"/>
+  <path d="M22.5 50L84 29C84 37.5 79 43 67 49L45.5 54.5L26.5 56z" fill="#000000"/>
+  <path d="M31 62.5 84 45" fill="none" stroke="#000000" stroke-width="3.5"/>
   <circle cx="58" cy="57.5" r="5" fill="#000000"/>
   <polygon points="87.5,50.5 87.5,73.5 37,73.5 37,69" fill="#000000"/>
   <path d="M13.5 70C17.5 72.5 21.5 71.5 23.5 69.5 27 72 31 72 34 69L39 70.5" fill="none" stroke="#000000" stroke-width="2.5"/>

@@ -36,27 +36,7 @@
       "y": 6,
       "width": 602,
       "height": 461
-    },
-    "ignore": [
-      {
-        "x": 210,
-        "y": 128,
-        "width": 6,
-        "height": 11
-      },
-      {
-        "x": 396,
-        "y": 128,
-        "width": 7,
-        "height": 10
-      },
-      {
-        "x": 187,
-        "y": 169,
-        "width": 7,
-        "height": 10
-      }
-    ]
+    }
   },
   "semantics": {
     "meaning_nl": "Artikel 3.25, lid 1 onder a: In bedrijf zijnd drijvend werktuig of schip dat in het vaarwater werken uitvoert; doorvaart aan beide zijden vrij.",
@@ -67,7 +47,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "notes": null
   },
   "commons": {
     "categories": [],
@@ -77,9 +57,8 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-26",
     "method": "seeded",
-    "fidelity_waiver": "The green ink is printed slightly beside the lamps, and the line between two lamps is lost in it.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.985,

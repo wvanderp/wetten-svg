@@ -30,7 +30,15 @@
     "pixel_size": {
       "width": 497,
       "height": 323
-    }
+    },
+    "ignore": [
+      {
+        "x": 89,
+        "y": 34,
+        "width": 7,
+        "height": 7
+      }
+    ]
   },
   "semantics": {
     "meaning_nl": "Vooraanduiding (vóór een vertakking)",
@@ -41,7 +49,7 @@
       "white"
     ],
     "text_content": "Tilburg Eindhoven Oosterhout Breda",
-    "notes": null
+    "notes": "Het genegeerde vlakje is een stofje op de scan."
   },
   "commons": {
     "categories": [],
@@ -51,18 +59,17 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-26",
     "method": "seeded",
-    "fidelity_waiver": "The printed sign is slightly turned and the ink has spread, so its edges are uneven. Drawn straight and sharp, they differ by about a unit. The letters and digits have the same regular strokes on every sign; the printed ones vary by about a unit in shape and weight.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.984,
+        "blurred_ssim": 0.988,
         "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "7a574dba046c1f90bfe452f87ce20bdc1c673a142a06b55eca09dfa96af20d10",
+      "svg_sha256": "93827162b90bb6247e46dfc0280b289f592b47ebd862107a4f25f6750fe3bd01",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

@@ -2,33 +2,33 @@
   <title>35: Artikel 3.14, lid 4: Bijkomende tekens van gekoppelde samenstellen die gevaarlijke stoffen vervoeren als bedoeld in het ADN.</title>
   <desc>Artikel 3.14, lid 4: Bijkomende tekens van gekoppelde samenstellen die gevaarlijke stoffen vervoeren als bedoeld in het ADN.</desc>
   <defs>
-    <path id="wave" d="M-48.5 -3C-35.5 -3 -26 3 -13 3C0 3 10 -3 23 -3C36 -3 46 3 59 3C72 3 81.5 -3 94.5 -3C108 -3 117.5 3 130.5 3C143.5 3 153.5 -3 166.5 -3C179.5 -3 189.5 3 202.5 3C215.5 3 225 -3 238 -3C251 -3 261 3 274 3C287 3 297 -3 310 -3C323 -3 332.5 3 346 3C359 3 368.5 -3 381.5 -3C394.5 -3 404.5 3 417.5 3C430.5 3 440.5 -3 453.5 -3C466.5 -3 476 3 489 3C502.5 3 512 -3 525 -3C538 -3 548 3 561 3C574 3 584 -3 597 -3C610 -3 619.5 3 632.5 3C645.5 3 655.5 -3 668.5 -3"/>
+    <path id="wave" d="M-47.5 -3C-34.5 -3 -24.5 3 -11.5 3C1.5 3 11 -3 24 -3C37.5 -3 47 3 60 3C73 3 82.5 -3 96 -3C109 -3 118.5 3 131.5 3C144.5 3 154.5 -3 167.5 -3C180.5 -3 190 3 203.5 3C216.5 3 226 -3 239 -3C252 -3 262 3 275 3C288 3 297.5 -3 311 -3C324 -3 333.5 3 346.5 3C359.5 3 369.5 -3 382.5 -3C395.5 -3 405 3 418 3C431.5 3 441 -3 454 -3C467 -3 477 3 490 3C503 3 512.5 -3 525.5 -3C539 -3 548.5 3 561.5 3C574.5 3 584.5 -3 597.5 -3C610.5 -3 620 3 633 3C646.5 3 656 -3 669 -3"/>
     <clipPath id="water"><rect x="4" y="4" width="632" height="477"/></clipPath>
   </defs>
   <rect width="640" height="485" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
   <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="287.5"/>
-    <use xlink:href="#wave" y="301.5"/>
-    <use xlink:href="#wave" y="315"/>
-    <use xlink:href="#wave" y="328.5"/>
-    <use xlink:href="#wave" y="342.5"/>
-    <use xlink:href="#wave" y="356"/>
-    <use xlink:href="#wave" y="369.5"/>
-    <use xlink:href="#wave" y="383.5"/>
-    <use xlink:href="#wave" y="397"/>
+    <use xlink:href="#wave" y="287"/>
+    <use xlink:href="#wave" y="300.5"/>
+    <use xlink:href="#wave" y="314.5"/>
+    <use xlink:href="#wave" y="328"/>
+    <use xlink:href="#wave" y="342"/>
+    <use xlink:href="#wave" y="355.5"/>
+    <use xlink:href="#wave" y="369"/>
+    <use xlink:href="#wave" y="383"/>
+    <use xlink:href="#wave" y="396.5"/>
     <use xlink:href="#wave" y="410.5"/>
-    <use xlink:href="#wave" y="424.5"/>
+    <use xlink:href="#wave" y="424"/>
   </g>
-  <path d="M119.5 198.5H550.5L611 255.5 501 443.5H41.5L30 404.5Z" fill="#ffffff"/>
+  <path d="M119.5 198.5H550.5L611 255.5 501 443.5H45L31.5 404.5Z" fill="#ffffff"/>
   <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="438"/>
+    <use xlink:href="#wave" y="437.5"/>
     <use xlink:href="#wave" y="451.5"/>
-    <use xlink:href="#wave" y="465.5"/>
+    <use xlink:href="#wave" y="465"/>
     <use xlink:href="#wave" y="479"/>
   </g>
   <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
-    <path d="M40 438 30 404.5 123 198.5H550.5L611 255.5 503 438.5M74.5 302.5H539.5L611 255.5M30 404.5H470.5L551 353.5 499 302.5"/>
+    <path d="M43.5 438 31.5 404.5 123 198.5H550.5L611 255.5 503 438.5M74.5 302.5H539.5L611 255.5M31.5 404.5H470.5L551.5 353 502.5 302.5"/>
     <path d="M171 392.5H90V379L117.5 323H171M90 379H171" fill="#ffffff"/>
     <path d="M134.5 303 109 355C122 374 153 374 163.5 364.5L152.5 303" fill="#ffffff"/>
     <ellipse cx="144" cy="303" rx="9" ry="4" fill="#ffffff"/>

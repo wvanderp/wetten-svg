@@ -61,16 +61,15 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The yellow ink is printed slightly beside the buoy. The seabed, chain and anchor are the same shapes as in the other figures of this ship; the print varies by about a unit.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.975,
+        "blurred_ssim": 0.98,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "eaa3bdd4747549c32b73b6d6244db2ac045eaca1c3dead8d04e7e8f872771248",
+      "svg_sha256": "90c1eec493b09a152fb77e044601e05fefd91643a8d774194dc7c873f7d2dc95",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,

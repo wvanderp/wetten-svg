@@ -48,35 +48,35 @@
       <polygon points="132,0 147,-8 147,8" fill="#005a8c"/>
       <polygon points="818,0 803,-8 803,8" fill="#005a8c"/>
     </g>
-    <g transform="translate(6.5 88) scale(0.93)" fill="none" stroke="#8d948d" stroke-width="3">
-      <path d="M0-14H2.5L5-4L7.5-14H9.5L12-4L14.5-14H17L13 0H11L8.5-10L6 0H4z" fill="#8d948d" stroke="none"/>
+    <g transform="translate(4.5 88) scale(0.9)" fill="none" stroke="#8d948d" stroke-width="3.5">
+      <path d="M0-14H4L7-5.5L9.5-14H13L15.5-5.5L18.5-14H22.5L17.5 0H13.5L11.5-7L9 0H5z" fill="#8d948d" stroke="none"/>
     </g>
-    <g transform="translate(56.5 32) scale(0.93)" fill="none" stroke="#8d948d" stroke-width="3">
-      <path d="M10.5-10.5C9.5-12 8-13 6.5-13a5.5 6 0 0 0 0 12C8-1 9.5-2 10.5-3.5"/>
+    <g transform="translate(55 32) scale(0.9)" fill="none" stroke="#8d948d" stroke-width="3.5">
+      <path d="M12.5-10.5C11-12 9.5-12.5 8-12.5a6 5.5 0 0 0 0 11C9.5-1.5 11-2 12.5-3.5"/>
     </g>
-    <g transform="translate(59 107) scale(0.93)" fill="none" stroke="#8d948d" stroke-width="3">
-      <path d="M1-13V-1H4.5a5.5 6 0 0 0 0-12z"/>
+    <g transform="translate(58.5 107) scale(0.9)" fill="none" stroke="#8d948d" stroke-width="3.5">
+      <path d="M2-12.5V-1.5H6.5a6 5.5 0 0 0 0-11z"/>
     </g>
-    <g transform="translate(157.5 208.5) scale(0.93)" fill="none" stroke="#8d948d" stroke-width="3">
-      <path d="M1-7H5.5a3 3 0 0 0 0-6H1V-1H5.5a3 3 0 0 0 0-6"/>
+    <g transform="translate(157 208) scale(0.9)" fill="none" stroke="#8d948d" stroke-width="3.5">
+      <path d="M2-7H7a3 3 0 0 0 0-5.5H2V-1.5H7.5a3 3 0 0 0 0-5.5"/>
     </g>
-    <g transform="translate(484 209) scale(0.93)" fill="none" stroke="#8d948d" stroke-width="3">
-      <path d="M0 0L5-14H7L12 0H9.5L8.5-3H3.5L2.5 0zM4-5H8L6-11z" fill="#8d948d" stroke="none"/>
+    <g transform="translate(482.5 208.5) scale(0.9)" fill="none" stroke="#8d948d" stroke-width="3.5">
+      <path d="M0 0L6-14H10L16 0H11.5L10.5-3H5.5L4.5 0zM6.5-6H9.5L8-10z" fill="#8d948d" stroke="none"/>
     </g>
-    <g transform="translate(452 246) scale(0.93)" fill="none" stroke="#8d948d" stroke-width="3">
-      <path d="M1-14V-1H8"/>
+    <g transform="translate(451 246) scale(0.9)" fill="none" stroke="#8d948d" stroke-width="3.5">
+      <path d="M2-14V-1.5H11.5"/>
     </g>
-    <g transform="translate(238 52) scale(0.93)" fill="none" stroke="#8d948d" stroke-width="2.9">
-      <path d="M0 0L5-14H7L12 0H9.5L8.5-3H3.5L2.5 0zM4-5H8L6-11z" fill="#8d948d" stroke="none"/>
-      <path d="M15.5 0V-10M15.5-5.5a3.5 3.5 0 0 1 7 0V0"/>
-      <path d="M28.5-13V-3.5a2.5 2.5 0 0 0 2.5 2.5H32.5M26-9H32.5"/>
-      <path d="M36.5-5H44.5a4 4 0 1 0-1 2.5"/>
-      <path d="M49 0V-10M49-5.5a3.5 3.5 0 0 1 7 0V0"/>
-      <path d="M60.5 0V-10M60.5-5.5a3.5 3.5 0 0 1 7 0V0"/>
-      <path d="M72-5H80a4 4 0 1 0-1 2.5"/>
-      <path d="M101.5-10.5C100.5-12 99-13 97-13a5.5 6 0 0 0 0 12C99.5-1 101.5-2.5 102-6.5H97.5"/>
-      <path d="M106.5 0V-13H110.5a3.5 3.5 0 0 1 0 7H106.5"/>
-      <path d="M125.5-11.5C124.5-12.5 123.5-13 122-13C120-13 118.5-12 118.5-10C118.5-6 126-8 126-4C126-2 124.5-1 122-1C120.5-1 119.5-1.5 118-2.5"/>
+    <g transform="translate(238.5 52) scale(0.87)" fill="none" stroke="#8d948d" stroke-width="3">
+      <path d="M0 0L6-14H10L16 0H11.5L10.5-3H5.5L4.5 0zM6.5-6H9.5L8-10z" fill="#8d948d" stroke="none"/>
+      <path d="M18 0V-9M18-5.5a3.5 2.5 0 0 1 7 0V0"/>
+      <path d="M31-12.5V-3.5a2 2 0 0 0 2 2H35.5M28.5-7.5H35.5"/>
+      <path d="M38-4.5H46a4 3.5 0 1 0-1 2.5" stroke-width="2"/>
+      <path d="M51 0V-9M51-5.5a3.5 2.5 0 0 1 7 0V0"/>
+      <path d="M62.5 0V-9M62.5-5.5a3.5 2.5 0 0 1 7 0V0"/>
+      <path d="M73.5-4.5H81.5a4 3.5 0 1 0-1 2.5" stroke-width="2"/>
+      <path d="M103.5-12.5H99a7 5.5 0 0 0 0 11H103V-6.5H97.5"/>
+      <path d="M110 0V-12.5H114a3.5 3.5 0 0 1 0 7H110"/>
+      <path d="M130.5-11.5C129-12.5 127.5-12.5 126.5-12.5C121.5-12.5 121.5-8.5 125-7.5L128-6.5C132-5 131-1.5 126.5-1.5C125-1.5 123.5-2 122.5-2.5"/>
     </g>
   </g>
 </svg>

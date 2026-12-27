@@ -66,16 +66,15 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The print is blurred and its lines are not quite straight. Drawn with straight lines and even waves, the lines and the frame differ from the scan by a few units at most.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.966,
+        "blurred_ssim": 0.962,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "31f59bc02b65e83a1e16c917dba9db49167721b1b99a1f4f064d0cf883ff56ec",
+      "svg_sha256": "dc85d2af687d37dbdaafeb5357f98589f7b77f1b2526bfd3aeec2914d5a731ed",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,

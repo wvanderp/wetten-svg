@@ -55,18 +55,18 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-27",
     "method": "seeded",
-    "fidelity_waiver": "The ink has run together in the sharp corners of the print. Drawn with open corners, only those corners differ.",
+    "fidelity_waiver": "The ink has run together in the sharp corners of the print, where the struts meet the horizontal edge: two wedges at the left and right corner and two smaller ones at the outer corners are filled. The lines measure 6 to 7.4 units, so thicker lines, which would close those wedges, would be wrong.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.958,
         "chamfer": 0.998,
-        "hausdorff95": 0.992
+        "hausdorff95": 0.991
       },
-      "svg_sha256": "ad27a9b891185c32a4485ce3bad7df7ab27a83073aa81ff98031e5f6086e8337",
+      "svg_sha256": "67e68442305723337f41d7f9c151e72bd5a3f60c7bb97987402c99d61ba3f8aa",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,

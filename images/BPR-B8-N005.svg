@@ -1,71 +1,71 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="477" height="395" viewBox="0 0 477 395">
   <title>bolvormige boei of ton, sparboei, drijfbaken, kopbaken of walbaken</title>
   <desc>Splitsing of kruising, hoofdvaarwater links: rood boven en groen onder, met een rode cilinder (en een rode bol) als topteken en een rood flikkerlicht.</desc>
-  <g transform="translate(75 178.5)">
+  <g transform="translate(76 178.5)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <rect x="-16" y="-21" width="32" height="42" fill="#bb1e10"/>
     </g>
   </g>
-  <g transform="translate(75 345.5)">
+  <g transform="translate(76 345)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <path d="M-73 -57A73 73 0 0 1 73 -57z" fill="#bb1e10"/>
       <path d="M-73 -57H73A73 73 0 0 1 45.5 0H-45.5A73 73 0 0 1 -73 -57z" fill="#008351"/>
     </g>
     <path d="M-62 0H62" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <g transform="translate(218 23)">
+  <g transform="translate(219 23)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <rect x="-16" y="-21" width="32" height="42" fill="#bb1e10"/>
     </g>
   </g>
-  <g transform="translate(218 86)">
+  <g transform="translate(219 86)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <circle cx="0" cy="0" r="24" fill="#bb1e10"/>
     </g>
   </g>
-  <g transform="translate(219 345.5)">
+  <g transform="translate(219 345)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <rect x="-13.5" y="-216" width="27" height="108" fill="#bb1e10"/>
       <rect x="-13.5" y="-108" width="27" height="108" fill="#008351"/>
     </g>
     <path d="M-27.5 0H27.5" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <g transform="translate(336.5 75)">
+  <g transform="translate(337.5 75)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <rect x="-16" y="-21" width="32" height="42" fill="#bb1e10"/>
     </g>
   </g>
-  <g transform="translate(336.5 138.5)">
+  <g transform="translate(337.5 138.5)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <circle cx="0" cy="0" r="24" fill="#bb1e10"/>
     </g>
   </g>
-  <g transform="translate(337.5 345.5)">
+  <g transform="translate(337.5 345)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <rect x="-8" y="-163" width="16" height="79" fill="#bb1e10"/>
       <polygon points="8,-84 8,-49 32.5,-49 32.5,0 -32.5,0 -32.5,-49 -8,-49 -8,-84" fill="#008351"/>
     </g>
     <path d="M-46.5 0H46.5" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <g transform="translate(447 75)">
+  <g transform="translate(449.5 75)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <rect x="-16" y="-21" width="32" height="42" fill="#bb1e10"/>
     </g>
   </g>
-  <g transform="translate(447 138.5)">
+  <g transform="translate(449.5 138.5)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <circle cx="0" cy="0" r="24" fill="#bb1e10"/>
     </g>
   </g>
-  <g transform="translate(449.5 345.5)">
+  <g transform="translate(449.5 345)">
     <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
       <rect x="-8" y="-163" width="16" height="79" fill="#bb1e10"/>
       <rect x="-8" y="-84" width="16" height="84" fill="#008351"/>
     </g>
     <path d="M-22 0H22" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <g transform="translate(63 367.5)">
-    <rect x="0" y="0" width="357" height="25" fill="#000000"/>
-    <path d="M3.5 23.5L13.5 6L23.5 23.5zM27 23.5L37 6L47 23.5zM50.5 23.5L60.5 6L70.5 23.5zM74 23.5L84 6L94 23.5zM97.5 23.5L107.5 6L117.5 23.5zM121.5 23.5L131.5 6L141.5 23.5zM145 23.5L155 6L165 23.5zM168.5 23.5L178.5 6L188.5 23.5zM192 23.5L202 6L212 23.5zM215.5 23.5L225.5 6L235.5 23.5zM239.5 23.5L249.5 6L259.5 23.5zM263 23.5L273 6L283 23.5zM286.5 23.5L296.5 6L306.5 23.5zM310 23.5L320 6L330 23.5zM333.5 23.5L343.5 6L353.5 23.5z" fill="#e8112d"/>
+  <g transform="translate(62 367.5)">
+    <rect x="0" y="0" width="354" height="25" fill="#000000"/>
+    <path d="M2.5 23L12.5 7L22.5 23zM26 23L36 7L46 23zM49.5 23L59.5 7L69.5 23zM73 23L83 7L93 23zM96.5 23L106.5 7L116.5 23zM120 23L130 7L140 23zM143.5 23L153.5 7L163.5 23zM167 23L177 7L187 23zM190.5 23L200.5 7L210.5 23zM214 23L224 7L234 23zM237.5 23L247.5 7L257.5 23zM261 23L271 7L281 23zM284.5 23L294.5 7L304.5 23zM308 23L318 7L328 23zM331.5 23L341.5 7L351.5 23z" fill="#e8112d"/>
   </g>
 </svg>

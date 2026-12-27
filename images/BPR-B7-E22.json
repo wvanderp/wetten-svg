@@ -59,16 +59,15 @@
     "review_status": "needs-review",
     "updated": "2026-12-22",
     "method": "seeded",
-    "fidelity_waiver": "The source is a small blurred digital image. Drawn with sharp edges, the shapes differ by about a unit.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.981,
+        "blurred_ssim": 0.984,
         "chamfer": 0.999,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "6aa9835036e31e1cdc43daf67974b1168342fbe942448c27f7858b5912de2399",
+      "svg_sha256": "97488238198ce786e15c6fac69759f2f11ffd1b0dff28e7e98c9330400ac3aa5",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,

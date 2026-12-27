@@ -3,11 +3,11 @@
   <desc>Vooraanduiding (vóór een vertakking). Tekst: Tilburg Eindhoven Oosterhout Breda.</desc>
   <rect x="0" y="0" width="240" height="150" fill="#008351"/>
   <rect x="1" y="1" width="238" height="148" fill="#ffffff"/>
-  <rect x="3" y="3" width="234" height="144" fill="#008351"/>
-  <path d="M110 141.5V85.5M110 101.5H186M142.5 101.5V61.5" fill="none" stroke="#ffffff" stroke-width="6"/>
-  <polygon points="197,102 185,112.5 181,112.5 185.5,102 181,91.5 185,91.5" fill="#ffffff"/>
-  <polygon points="143,52 153.5,63.5 153.5,68.5 143,63.5 132.5,68.5 132.5,63.5" fill="#ffffff"/>
-  <rect x="102.5" y="77.5" width="14" height="9" fill="#bb1e10"/>
+  <rect x="3.5" y="3.5" width="233" height="143" fill="#008351"/>
+  <path d="M110 140V85.5M110 101.5H186M143.5 101.5V61.5" fill="none" stroke="#ffffff" stroke-width="6.5"/>
+  <polygon points="197,101.5 188,110.5 182,110.5 186.5,101.5 182,92.5 188,92.5" fill="#ffffff"/>
+  <polygon points="143.5,51.5 153,60.5 153,66.5 143.5,62 134,66.5 134,60.5" fill="#ffffff"/>
+  <rect x="102.5" y="77" width="15" height="8.5" fill="#bb1e10"/>
   <g transform="translate(133.5 23) scale(0.92)" fill="none" stroke="#ffffff" stroke-width="2.4">
     <path d="M0-12H10M5-12V0"/>
     <path d="M15 0V-10"/>
@@ -31,9 +31,9 @@
     <path d="M95.5 0V-10M95.5-6C95.5-8 97-9 99-9C101-9 101.5-8 101.5-6V0"/>
   </g>
   <g transform="translate(10 68.5) scale(0.92)" fill="none" stroke="#ffffff" stroke-width="2.4">
-    <path d="M1-6.5a4.5 5.5 0 1 0 9 0a4.5 5.5 0 1 0-9 0z"/>
+    <path d="M1.5-6.5a4.5 5.5 0 1 0 9 0a4.5 5.5 0 1 0-9 0z"/>
     <path d="M15.5-5a3.5 4 0 1 0 7 0a3.5 4 0 1 0-7 0z"/>
-    <path d="M34-8.5C33-9 32-9 31-9C29-9 28-8 28-7C28-4.5 34-5.5 34-3C34-1.5 32.5-1 31-1C30-1 28.5-1 27.5-1.5"/>
+    <path d="M34-8.5C33-8.5 32.5-9 31-9C29-9 28-8 28-7C28-4.5 34-5.5 34-3C34-1.5 32.5-1 31-1C29.5-1 29-1.5 27.5-1.5"/>
     <path d="M41-11.5H42V-10H45V-8H42V-3.5C42-2.5 42.5-2 43.5-2H45V0H43C40.5 0 39.5-1 39.5-3V-8H38.5V-9.5z" fill="#ffffff" stroke="none"/>
     <path d="M50-5H57C57-7.5 55.5-9 53.5-9C51.5-9 50-7.5 50-5S51.5-1 54-1C55.5-1 56.5-1 57.5-1.5"/>
     <path d="M63 0V-10M63-6C63-8 64.5-9 66.5-9H68"/>

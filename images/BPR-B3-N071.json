@@ -59,16 +59,16 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "The boat is slightly tilted in the scan. It is drawn level and symmetrical, so its ends differ by a few units.",
+    "fidelity_waiver": "In the scan the boat is tilted by almost 1 degree while the water is level, so its left tip is about 3.5 units lower and its right tip 3.5 units higher. The boat is drawn level and symmetrical.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.979,
+        "blurred_ssim": 0.98,
         "chamfer": 0.998,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "1164f30bb14e217843829bceaf8f4aca3794b975cd34d1d3fccd6b34c7826d7b",
+      "svg_sha256": "7d599dac507d9f003ca72c1becc6e0edb27eb49d01ebf65fb2b4e58671c3de13",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

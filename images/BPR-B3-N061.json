@@ -36,21 +36,7 @@
       "y": 9,
       "width": 605,
       "height": 459
-    },
-    "ignore": [
-      {
-        "x": 193,
-        "y": 175,
-        "width": 11,
-        "height": 6
-      },
-      {
-        "x": 206,
-        "y": 222,
-        "width": 10,
-        "height": 10
-      }
-    ]
+    }
   },
   "semantics": {
     "meaning_nl": "Artikel 3.14, lid 3: Bijkomende tekens van schepen die bepaalde ontplofbare stoffen vervoeren als bedoeld in het ADN en die geen deel uitmaken van een duwstel of een gekoppeld samenstel.",
@@ -60,8 +46,7 @@
       "signal-blue",
       "white"
     ],
-    "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "text_content": null
   },
   "commons": {
     "categories": [],
@@ -73,7 +58,6 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "In the scan the water drops 3 units from left to right. Drawn level, with straight lines and even waves, the lines differ from the scan by a few units at most. The blue lights have ragged edges in the scan.",
     "last_score": {
       "values": {
         "blurred_ssim": 0.971,

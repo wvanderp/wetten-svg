@@ -20,7 +20,7 @@
     <use xlink:href="#wave" y="420.5"/>
     <use xlink:href="#wave" y="434.5"/>
   </g>
-  <path d="M118 198.5H560L622.5 257.5 509.5 450.5H38.5L26 410.5Z" fill="#000000"/>
+  <path d="M118 198.5H558.5L621.5 258.5 509.5 450.5H41.5L27 410.5Z" fill="#000000"/>
   <g fill="none" stroke="#ffffff" stroke-width="6" clip-path="url(#water)">
     <use xlink:href="#wave" y="448.5"/>
     <use xlink:href="#wave" y="462.5"/>
@@ -28,7 +28,7 @@
     <use xlink:href="#wave" y="490.5"/>
   </g>
   <g fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round">
-    <path d="M36.5 444.5 26 410.5 122 198.5H560L622.5 257.5 511.5 445.5M72 305.5H548.5L622.5 257.5M26 410.5H478.5L560.5 358 507.5 305.5"/>
+    <path d="M39.5 444.5 27 410.5 122 198.5H558.5L621.5 258.5 511.5 445.5M72 305.5H548.5L621.5 258.5M27 410.5H478.5L560.5 358 507.5 305.5"/>
     <path d="M171 397.5H87.5V384L116 326.5H171M87.5 384H171" fill="#000000"/>
     <path d="M133.5 306 107.5 359C120.5 378.5 153 378.5 163.5 369L152.5 306" fill="#000000"/>
     <ellipse cx="143" cy="306" rx="9" ry="4" fill="#000000"/>

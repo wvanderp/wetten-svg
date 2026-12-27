@@ -72,18 +72,17 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-26",
     "method": "imported",
-    "fidelity_waiver": "The top of the letter d differs by a few pixels where it meets the diagonal bar. The letter has the same shape as on sign H1.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.993,
+        "blurred_ssim": 0.994,
         "chamfer": 0.999,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "c981e55541a4a450191317b4b0ee2f8f4fedc41623a7ea0cbf40332ebf32d97b",
+      "svg_sha256": "308f2e9fea70310371277faeeb4e41fbe90639c9e41a524b3491ec7c1b936a35",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

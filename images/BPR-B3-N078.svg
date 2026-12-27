@@ -2,29 +2,29 @@
   <title>42: Artikel 3.19 Varend drijvend voorwerp of drijvende inrichting.</title>
   <desc>Artikel 3.19 Varend drijvend voorwerp of drijvende inrichting.</desc>
   <defs>
-    <path id="wave" d="M-45.5 3C-32 3 -22 -3 -8 -3C5.5 -3 15.5 3 29 3C42.5 3 53 -3 66.5 -3C80 -3 90 3 103.5 3C117.5 3 127.5 -3 141 -3C154.5 -3 164.5 3 178.5 3C192 3 202 -3 215.5 -3C229 -3 239.5 3 253 3C266.5 3 276.5 -3 290 -3C304 -3 314 3 327.5 3C341 3 351 -3 365 -3C378.5 -3 388.5 3 402 3C415.5 3 426 -3 439.5 -3C453 -3 463 3 476.5 3C490.5 3 500.5 -3 514 -3C527.5 -3 537.5 3 551.5 3C565 3 575 -3 588.5 -3C602 -3 612.5 3 626 3C639.5 3 649.5 -3 663 -3"/>
+    <path id="wave" d="M-80.5 -3C-67 -3 -56.5 3 -43 3C-29.5 3 -19.5 -3 -6 -3C7.5 -3 18 3 31.5 3C45 3 55.5 -3 69 -3C82.5 -3 92.5 3 106 3C119.5 3 130 -3 143.5 -3C157 -3 167.5 3 181 3C194.5 3 204.5 -3 218 -3C231.5 -3 242 3 255.5 3C269 3 279.5 -3 293 -3C306.5 -3 317 3 330.5 3C344 3 354 -3 367.5 -3C381 -3 391.5 3 405 3C418.5 3 429 -3 442.5 -3C456 -3 466 3 479.5 3C493 3 503.5 -3 517 -3C530.5 -3 541 3 554.5 3C568 3 578.5 -3 592 -3C605.5 -3 615.5 3 629 3C642.5 3 653 -3 666.5 -3"/>
   </defs>
   <rect width="640" height="494" fill="#000000"/>
   <!-- The water behind the hull, the hull, and the water in front of it -->
-  <g fill="none" stroke="#ffffff" stroke-width="6">
-    <use xlink:href="#wave" y="294.5"/>
-    <use xlink:href="#wave" y="308.5"/>
-    <use xlink:href="#wave" y="323"/>
-    <use xlink:href="#wave" y="337"/>
-    <use xlink:href="#wave" y="351"/>
-    <use xlink:href="#wave" y="365"/>
-    <use xlink:href="#wave" y="379"/>
-    <use xlink:href="#wave" y="393.5"/>
-    <use xlink:href="#wave" y="407.5"/>
-    <use xlink:href="#wave" y="421.5"/>
-    <use xlink:href="#wave" y="435.5"/>
+  <g fill="none" stroke="#ffffff" stroke-width="7">
+    <use xlink:href="#wave" y="295"/>
+    <use xlink:href="#wave" y="309"/>
+    <use xlink:href="#wave" y="323.5"/>
+    <use xlink:href="#wave" y="337.5"/>
+    <use xlink:href="#wave" y="351.5"/>
+    <use xlink:href="#wave" y="365.5"/>
+    <use xlink:href="#wave" y="379.5"/>
+    <use xlink:href="#wave" y="394"/>
+    <use xlink:href="#wave" y="408"/>
+    <use xlink:href="#wave" y="422"/>
+    <use xlink:href="#wave" y="436"/>
   </g>
   <polygon points="132.5,258 78,345.5 83,345.5 49.5,413 49.5,448 525.5,448 592.5,324 592.5,287.5" fill="#000000"/>
-  <g fill="none" stroke="#ffffff" stroke-width="6">
-    <use xlink:href="#wave" y="450"/>
-    <use xlink:href="#wave" y="464"/>
-    <use xlink:href="#wave" y="478"/>
-    <use xlink:href="#wave" y="492"/>
+  <g fill="none" stroke="#ffffff" stroke-width="7">
+    <use xlink:href="#wave" y="450.5"/>
+    <use xlink:href="#wave" y="464.5"/>
+    <use xlink:href="#wave" y="478.5"/>
+    <use xlink:href="#wave" y="492.5"/>
   </g>
   <!-- The hull and the deckhouse -->
   <g fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
@@ -32,7 +32,7 @@
     <path d="M132.5 258L168 243.5L527.5 243.5L491 258.5"/>
     <polygon points="132.5,258.5 491,258.5 476.5,345.5 78,345.5"/>
     <path d="M476.5 345.5L527.5 243.5M108 345.5L108 398L462 398L462 345.5M462 398L515 295L515 268.5"/>
-    <path d="M94.5 357L1 371M541 352L638 360.5"/>
+    <path d="M94.5 359.5L0 374M542.5 351.5L640 360"/>
   </g>
   <!-- The six lights on their masts -->
   <path d="M114.5 66.5V284M350 66.5V243.5M592 66.5V287.5M49 192.5V446M287.5 192.5V413M527.5 192.5V447" fill="none" stroke="#ffffff" stroke-width="2.5"/>

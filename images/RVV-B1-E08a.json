@@ -50,18 +50,18 @@
   "qa": {
     "authors": [],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-26",
     "method": "seeded",
-    "fidelity_waiver": "The image has a small watermark at the lower edge. It is not part of the sign and is not drawn.",
+    "fidelity_waiver": "The image has a small gray watermark in the white line at the lower edge. It is not part of the sign and is not drawn. source.ignore cannot remove it: it fills with the blue of the sign.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.987,
+        "blurred_ssim": 0.988,
         "chamfer": 0.998,
-        "hausdorff95": 0.997
+        "hausdorff95": 0.998
       },
-      "svg_sha256": "87b712a67479ae46820c7a2708f90667e6c67d7b87063f3609bc0db671bfd1fa",
+      "svg_sha256": "27c2ae77e7593c356524979f5bdc6bb5610187f1402f535c6830bbbedd9bdc7d",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

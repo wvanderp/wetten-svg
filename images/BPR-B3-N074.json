@@ -36,15 +36,7 @@
       "y": 8,
       "width": 606,
       "height": 460
-    },
-    "ignore": [
-      {
-        "x": 118,
-        "y": 231,
-        "width": 9,
-        "height": 9
-      }
-    ]
+    }
   },
   "semantics": {
     "meaning_nl": "Artikel 3.18, lid 1: Bijkomende tekens van schepen die onmanoeuvreerbaar worden.",
@@ -54,8 +46,7 @@
       "signal-red",
       "white"
     ],
-    "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "text_content": null
   },
   "commons": {
     "categories": [],
@@ -67,16 +58,15 @@
     "review_status": "needs-review",
     "updated": "2026-12-23",
     "method": "seeded",
-    "fidelity_waiver": "In the scan the water drops 4 units from left to right. Drawn level, with straight lines and even waves, the lines differ from the scan by a few units at most. The red light has a ragged edge in the scan.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.98,
+        "blurred_ssim": 0.976,
         "chamfer": 0.998,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "68dd3a35a1a75ef3f598ff8cf70d6c5129d12b1a6b3641c4b178e269386ba610",
+      "svg_sha256": "a301c2e778225cd11893394df042f0eb564709cf7e80906acf3c8c7b9d201f36",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-26"
     },
     "last_lint": {
       "passed": true,

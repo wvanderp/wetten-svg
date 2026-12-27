@@ -2,47 +2,47 @@
   <title>49: Artikel 3.21: Bijkomende tekens van stilliggende gekoppelde samenstellen die bepaalde gevaarlijke stoffen vervoeren.</title>
   <desc>Artikel 3.21: Bijkomende tekens van stilliggende gekoppelde samenstellen die bepaalde gevaarlijke stoffen vervoeren.</desc>
   <defs>
-    <path id="wave" d="M-73.5 -3C-60 -3 -50 3 -36.5 3C-23.5 3 -13.5 -3 0 -3C13.5 -3 23 3 36.5 3C50 3 60 -3 73 -3C86.5 -3 96.5 3 110 3C123 3 133 -3 146.5 -3C160 -3 170 3 183 3C196.5 3 206.5 -3 219.5 -3C233 -3 243 3 256.5 3C269.5 3 279.5 -3 293 -3C306.5 -3 316.5 3 329.5 3C343 3 353 -3 366.5 -3C379.5 -3 389.5 3 403 3C416.5 3 426 -3 439.5 -3C453 -3 463 3 476 3C489.5 3 499.5 -3 513 -3C526 -3 536 3 549.5 3C563 3 573 -3 586 -3C599.5 -3 609.5 3 622.5 3C636 3 646 -3 659.5 -3"/>
+    <path id="wave" d="M-73 -3C-59.5 -3 -50 3 -36.5 3C-23 3 -13.5 -3 0 -3C13.5 -3 23.5 3 37 3C50.5 3 60 -3 73.5 -3C87 -3 96.5 3 110 3C123.5 3 133 -3 146.5 -3C160 -3 170 3 183.5 3C197 3 206.5 -3 220 -3C233.5 -3 243 3 256.5 3C270 3 279.5 -3 293 -3C306.5 -3 316.5 3 330 3C343.5 3 353 -3 366.5 -3C380 -3 389.5 3 403 3C416.5 3 426 -3 439.5 -3C453 -3 462.5 3 476 3C489.5 3 499.5 -3 513 -3C526.5 -3 536 3 549.5 3C563 3 572.5 -3 586 -3C599.5 -3 609 3 622.5 3C636 3 646 -3 659.5 -3"/>
     <clipPath id="water"><rect x="4" y="4" width="632" height="484"/></clipPath>
   </defs>
   <rect width="640" height="492" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
-  <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="291.5"/>
-    <use xlink:href="#wave" y="305.5"/>
-    <use xlink:href="#wave" y="319.5"/>
-    <use xlink:href="#wave" y="333"/>
-    <use xlink:href="#wave" y="347"/>
-    <use xlink:href="#wave" y="361"/>
-    <use xlink:href="#wave" y="375"/>
-    <use xlink:href="#wave" y="389"/>
-    <use xlink:href="#wave" y="403"/>
-    <use xlink:href="#wave" y="417"/>
-    <use xlink:href="#wave" y="430.5"/>
+  <g fill="none" stroke="#000000" stroke-width="5.5" clip-path="url(#water)">
+    <use xlink:href="#wave" y="290.5"/>
+    <use xlink:href="#wave" y="304.5"/>
+    <use xlink:href="#wave" y="318.5"/>
+    <use xlink:href="#wave" y="332"/>
+    <use xlink:href="#wave" y="346"/>
+    <use xlink:href="#wave" y="360"/>
+    <use xlink:href="#wave" y="374"/>
+    <use xlink:href="#wave" y="388"/>
+    <use xlink:href="#wave" y="402"/>
+    <use xlink:href="#wave" y="416"/>
+    <use xlink:href="#wave" y="429.5"/>
   </g>
-  <path d="M119.5 200H551.5L612.5 257.5 502 448H41.5L29.5 408.5Z" fill="#ffffff"/>
-  <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="444.5"/>
-    <use xlink:href="#wave" y="458.5"/>
-    <use xlink:href="#wave" y="472.5"/>
-    <use xlink:href="#wave" y="486.5"/>
+  <path d="M119.5 199.5H551.5L612.5 257 502 447.5H45L31 408Z" fill="#ffffff"/>
+  <g fill="none" stroke="#000000" stroke-width="5.5" clip-path="url(#water)">
+    <use xlink:href="#wave" y="443.5"/>
+    <use xlink:href="#wave" y="457.5"/>
+    <use xlink:href="#wave" y="471.5"/>
+    <use xlink:href="#wave" y="486"/>
   </g>
   <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
-    <path d="M40 442 29.5 408.5 123.5 200H551.5L612.5 257.5 504 443M74.5 305H540.5L612.5 257.5M29.5 408.5H471.5L552 356.5 500 305"/>
-    <path d="M171 396.5H90V383L117.5 326.5H171M90 383H171" fill="#ffffff"/>
-    <path d="M135 306 109 358.5C122 377.5 153.5 377.5 164 368.5L153 306" fill="#ffffff"/>
-    <ellipse cx="144" cy="306" rx="9" ry="4" fill="#ffffff"/>
-    <path d="M171 396.5V320.5L199 261H249.5V339L222 396.5ZM171 320.5H222V396.5M222 320.5 249.5 261" fill="#ffffff"/>
-    <path d="M609 259.5L624 272.5L638 285"/>
-    <circle cx="624" cy="272.5" r="6" fill="#ffffff"/>
-    <path d="M554.5 355.5L567.5 368.5L586 386.5L604 404.5L622.5 422.5"/>
-    <circle cx="567.5" cy="368.5" r="6" fill="#ffffff"/>
-    <circle cx="586" cy="386.5" r="6" fill="#ffffff"/>
-    <circle cx="604" cy="404.5" r="6" fill="#ffffff"/>
-    <circle cx="622.5" cy="422.5" r="6" fill="#ffffff"/>
-    <path d="M465 100V356M515 47V260M488 79L425 213V224M425 278V408"/>
+    <path d="M43.5 441.5 31 408 123.5 199.5H551.5L612.5 257 504 442.5M74.5 304.5H540.5L612.5 257M31 408H471.5L554.5 355 504 304.5"/>
+    <path d="M171 396H90V382.5L117.5 326H171M90 382.5H171" fill="#ffffff"/>
+    <path d="M135 305.5 109 358C122 377 153.5 377 164 368L153 305.5" fill="#ffffff"/>
+    <ellipse cx="144" cy="305.5" rx="9" ry="4" fill="#ffffff"/>
+    <path d="M171 396V320L199 260.5H249.5V338.5L222 396ZM171 320H222V396M222 320 249.5 260.5" fill="#ffffff"/>
+    <path d="M609 259L624 272L638 284.5"/>
+    <circle cx="624" cy="272" r="6" fill="#ffffff"/>
+    <path d="M554.5 355L567.5 368L586 386L604 404L622.5 422"/>
+    <circle cx="567.5" cy="368" r="6" fill="#ffffff"/>
+    <circle cx="586" cy="386" r="6" fill="#ffffff"/>
+    <circle cx="604" cy="404" r="6" fill="#ffffff"/>
+    <circle cx="622.5" cy="422" r="6" fill="#ffffff"/>
+    <path d="M465 99.5V355.5M515 46.5V259.5M488 78.5L425 212.5V223.5M425 277.5V407.5"/>
   </g>
   <!-- The day marks -->
-  <polygon points="393.5,223 455.5,223 424.5,279" fill="#005a8c" stroke="#000000" stroke-width="2"/>
+  <polygon points="393.5,222.5 455.5,222.5 424.5,278.5" fill="#005a8c" stroke="#000000" stroke-width="2"/>
   <rect x="2" y="2" width="636" height="488" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

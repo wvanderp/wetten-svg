@@ -3,33 +3,25 @@
   <desc>Einde parkeerschijf-zone met verplicht gebruik van parkeerschijf. Tekst: ZONE P max 2h.</desc>
   <rect x="0" y="0" width="500" height="622" fill="#000000"/>
   <rect x="1.5" y="1.5" width="497" height="619" fill="#ffffff"/>
-  <g transform="translate(158 100) scale(3.4 3.179)" fill="none" stroke="#8d948d" stroke-width="2.2">
-    <path d="M0.5-14H9.5V-12L3.5-2H9.5V0H0V-2L6.5-12H0.5z" fill="#8d948d" stroke="none"/>
-    <path d="M14-7a6 6 0 1 0 12 0a6 6 0 1 0-12 0z"/>
-    <path d="M31 0V-14H33.5L40-4V-14H42V0H39.5L33-10V0z" fill="#8d948d" stroke="none"/>
-    <path d="M53.5-13H46.5V-1H53.5M46.5-7H52.5"/>
+  <path d="M155.5 50H194V59L167 91.5H194V100H153.5V91L180 58.5H155.5z" fill="#8d948d"/>
+  <ellipse cx="225" cy="75" rx="16.5" ry="21" fill="none" stroke="#8d948d" stroke-width="8.5"/>
+  <path d="M258 100V50H267L290 83V50H298.5V100H290L266 66V100z" fill="#8d948d"/>
+  <path d="M311 50H347.5V58.5H320V70H335V78H320V92H347.5V100H311z" fill="#8d948d"/>
+  <path d="M173 550V513M173 530C173 520 177 516.5 184 516.5S193.5 520 193.5 527V550M193.5 530C193.5 520 199 516.5 206 516.5S218 520 218.5 527V550" fill="none" stroke="#8d948d" stroke-width="9.5"/>
+  <path d="M239.5 516.5H250C258 516.5 262 521 262 528V550M262 531H249C242 531 239.5 534.5 239.5 538.5S242 546 249 546C257 546 262 542 262 536" fill="none" stroke="#8d948d" stroke-width="9.5"/>
+  <polygon points="276,550 289,531 277,512.5 288.5,512.5 295,523.5 301,512.5 312,512.5 300.5,531 314,550 303,550 295,538 287,550" fill="#8d948d"/>
+  <path d="M342.5 518.5C346 514.5 352 512.5 358 512.5C368 512.5 374.5 517 374.5 524C374.5 537 358 535.5 354.5 541H374V550H342.5C342.5 529.5 365 530.5 365 524.5C365 522 362 521 358.5 521C354.5 521 351 522.5 348.5 525.5z" fill="#8d948d"/>
+  <path d="M392.5 550V500M392.5 530C392.5 521 398 517 404 517S415.5 521 415.5 529V550" fill="none" stroke="#8d948d" stroke-width="9.5"/>
+  <rect x="80" y="126" width="341" height="340" rx="13" fill="#8d948d"/>
+  <path d="M184.5 422V191H265.5a57 57 0 0 1 0 114H184.5" fill="none" stroke="#ffffff" stroke-width="42"/>
+  <rect x="79.5" y="491" width="61" height="79" fill="#8d948d"/>
+  <path d="M91 537L99 529Q110 538.5 121 529L129 537Q110 553 91 537z" fill="#ffffff"/>
+  <polygon points="105.5,516 114.5,516 110,527" fill="#ffffff"/>
+  <g transform="translate(106 564) scale(0.786)" fill="none" stroke="#ffffff" stroke-width="2.4">
+    <path d="M1 0V-13H5a3.5 3.5 0 0 1 0 7H1"/>
   </g>
-  <g transform="translate(172 550.5) scale(3.6 3.571)" fill="none" stroke="#8d948d" stroke-width="2.8">
-    <path d="M1 0V-10M1-6a3 3 0 0 1 6 0V0M7-6a3 3 0 0 1 6 0V0"/>
-    <path d="M20-9H22.5a3 3 0 0 1 3 3V0M25.5-6H21.5a2.5 2.5 0 0 0 0 5H22.5a3 3 0 0 0 3-3"/>
-    <path d="M30.5 0L34-5L30.5-10H33L35-7L37-10H39.5L36-5L39.5 0H37L35-3L33 0z" fill="#8d948d" stroke="none"/>
+  <g transform="translate(250 311) rotate(39)">
+    <path d="M-25.5-354V334M0-355V355M25.5-334V354" fill="none" stroke="#000000" stroke-width="15"/>
   </g>
-  <g transform="translate(341 550.5) scale(3.4 2.714)" fill="none" stroke="#8d948d" stroke-width="2.8">
-    <path d="M1-10C1.5-12 3-12.5 4.5-12.5C7.5-12.5 8.5-11 8.5-9.5C8.5-7 4-4.5 1.5-1H10"/>
-  </g>
-  <g transform="translate(390 550.5) scale(3.4 3.571)" fill="none" stroke="#8d948d" stroke-width="2.8">
-    <path d="M1 0V-14M1-5.5a3.5 3.5 0 0 1 7 0V0"/>
-  </g>
-  <rect x="81" y="127" width="341" height="340" rx="13" fill="#8d948d"/>
-  <path d="M184.5 424V192H266a57 57 0 0 1 0 114H184.5" fill="none" stroke="#ffffff" stroke-width="42"/>
-  <rect x="81" y="497" width="61" height="75" fill="#8d948d"/>
-  <g transform="translate(-2 6)">
-    <path d="M95 536Q113 548 132 536L128 530Q113 540 99 530z" fill="#ffffff"/>
-    <polygon points="108,517 119,517 113.5,528" fill="#ffffff"/>
-    <g transform="translate(109.5 564) scale(0.786)" fill="none" stroke="#ffffff" stroke-width="2.4">
-      <path d="M1 0V-13H5a3.5 3.5 0 0 1 0 7H1"/>
-    </g>
-  </g>
-  <path d="M20 595L480 33M20 555L459 19M45 603L480 72" fill="none" stroke="#000000" stroke-width="14"/>
-  <rect x="20" y="19" width="460" height="584" rx="30" fill="none" stroke="#000000" stroke-width="12"/>
+  <rect x="20" y="20" width="460" height="582" rx="30" fill="none" stroke="#000000" stroke-width="12"/>
 </svg>
