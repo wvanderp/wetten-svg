@@ -32,10 +32,10 @@
       "height": 476
     },
     "crop": {
-      "x": 1,
-      "y": 4,
-      "width": 612,
-      "height": 470
+      "x": 0,
+      "y": 0,
+      "width": 615,
+      "height": 476
     }
   },
   "semantics": {
@@ -61,18 +61,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.961,
-        "chamfer": 0.998,
+        "blurred_ssim": 0.972,
+        "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "e13fd181b3c6317daa724c42f0be30eb727d0eca2973f70295b691b5d726d840",
+      "svg_sha256": "b3313fff9abe8928636230e7bd9f6de8ec2aa3f2eda0c1a5a064ced75b1fa8f8",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -81,15 +81,15 @@
     "families": [
       {
         "name": "bpr-vessel-barge",
-        "svg_sha256": "e13fd181b3c6317daa724c42f0be30eb727d0eca2973f70295b691b5d726d840"
+        "svg_sha256": "b3313fff9abe8928636230e7bd9f6de8ec2aa3f2eda0c1a5a064ced75b1fa8f8"
       },
       {
         "name": "bpr-person-with-signal",
-        "svg_sha256": "e13fd181b3c6317daa724c42f0be30eb727d0eca2973f70295b691b5d726d840"
+        "svg_sha256": "b3313fff9abe8928636230e7bd9f6de8ec2aa3f2eda0c1a5a064ced75b1fa8f8"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "e13fd181b3c6317daa724c42f0be30eb727d0eca2973f70295b691b5d726d840"
+        "svg_sha256": "b3313fff9abe8928636230e7bd9f6de8ec2aa3f2eda0c1a5a064ced75b1fa8f8"
       }
     ]
   }

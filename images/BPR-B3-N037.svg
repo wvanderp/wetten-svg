@@ -2,7 +2,7 @@
   <title>15: Artikel 3.10, lid 2: Duwstel dat wordt geassisteerd.</title>
   <desc>Artikel 3.10, lid 2: Duwstel dat wordt geassisteerd.</desc>
   <defs>
-    <path id="wave" d="M-65 -3C-52 -3 -42 3 -29 3C-16 3 -6 -3 7 -3C20 -3 30 3 43 3C56 3 66 -3 79 -3C92 -3 102 3 115 3C128 3 138 -3 151 -3C164 -3 174 3 187 3C200 3 210 -3 223 -3C236 -3 246 3 259 3C272 3 282 -3 295 -3C308 -3 318 3 331 3C344 3 354 -3 367 -3C380 -3 390 3 403 3C416 3 426 -3 439 -3C452 -3 462 3 475 3C488 3 498 -3 511 -3C524 -3 534 3 547 3C560 3 570 -3 583 -3C596 -3 606 3 619 3C632 3 642 -3 655 -3"/>
+    <path id="wave" d="M-30.5 3C-17.5 3 -7.5 -3 5.5 -3C18.5 -3 29 3 42 3C55 3 65 -3 78 -3C91 -3 101 3 114 3C127 3 137.5 -3 150.5 -3C163.5 -3 173.5 3 186.5 3C199.5 3 209.5 -3 222.5 -3C235.5 -3 245.5 3 258.5 3C271.5 3 282 -3 295 -3C308 -3 318 3 331 3C344 3 354 -3 367 -3C380 -3 390.5 3 403.5 3C416.5 3 426.5 -3 439.5 -3C452.5 -3 462.5 3 475.5 3C488.5 3 499 -3 512 -3C525 -3 535 3 548 3C561 3 571 -3 584 -3C597 -3 607 3 620 3C633 3 643.5 -3 656.5 -3C669.5 -3 679.5 3 692.5 3"/>
     <clipPath id="water"><rect x="4" y="4" width="632" height="480"/></clipPath>
   </defs>
   <rect width="640" height="488" fill="#ffffff"/>
@@ -10,31 +10,31 @@
   <g fill="none" stroke="#000000" stroke-width="5.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="284"/>
     <use xlink:href="#wave" y="298"/>
-    <use xlink:href="#wave" y="311.5"/>
-    <use xlink:href="#wave" y="325.5"/>
+    <use xlink:href="#wave" y="312"/>
+    <use xlink:href="#wave" y="326"/>
     <use xlink:href="#wave" y="339.5"/>
-    <use xlink:href="#wave" y="353"/>
-    <use xlink:href="#wave" y="367"/>
+    <use xlink:href="#wave" y="353.5"/>
+    <use xlink:href="#wave" y="367.5"/>
     <use xlink:href="#wave" y="381"/>
     <use xlink:href="#wave" y="395"/>
-    <use xlink:href="#wave" y="408.5"/>
+    <use xlink:href="#wave" y="409"/>
     <use xlink:href="#wave" y="422.5"/>
     <use xlink:href="#wave" y="436.5"/>
-    <use xlink:href="#wave" y="450"/>
-    <use xlink:href="#wave" y="464"/>
+    <use xlink:href="#wave" y="450.5"/>
+    <use xlink:href="#wave" y="464.5"/>
     <use xlink:href="#wave" y="478"/>
   </g>
-  <path d="M178.5 435H458L491 407 563.5 268.5H253L178.5 407Z" fill="#ffffff"/>
-  <path d="M139.5 274.5H252V422.5H77V394.5Z" fill="#ffffff"/>
+  <path d="M178.5 435H458L491 407.5 563.5 268.5H253L178.5 407.5Z" fill="#ffffff"/>
+  <path d="M139 275.5H252V423.5H77V396Z" fill="#ffffff"/>
   <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
-    <path d="M178.5 435H458L491 407H178.5ZM491 407 563.5 268.5H253L178.5 407M219 332.5H529M407.5 268.5 333.5 407V435"/>
-    <path d="M154.5 274.5H139.5L77 394.5V422.5H179.5M77 394.5H185M238.5 274.5H251"/>
-    <path d="M156.5 224.5 188.5 162.5H251.5L237.5 229 235 290 203 352.5V362.5H156.5Z" fill="#ffffff" stroke="none"/>
-    <path d="M156.5 224.5 188.5 162.5H251.5L219 224.5ZM156.5 224.5V362.5H203V294.5H156.5M219 224.5 202.5 294.5 237.5 229M251.5 162.5 237.5 229V296"/>
-    <path d="M529.5 335Q570 345 640 346M206 193V82H250.5V95"/>
+    <path d="M178.5 435H458L491 407.5H178.5ZM491 407.5 563.5 268.5H253L178.5 407.5M219 332.5H529M407.5 268.5 333.5 407.5V435"/>
+    <path d="M154.5 275.5H139L77 396V423.5H179.5M77 396H185M238.5 275.5H251"/>
+    <path d="M156.5 225 188.5 162.5H251.5L237.5 229 235 290 203.5 352.5V362.5H156.5Z" fill="#ffffff" stroke="none"/>
+    <path d="M156.5 225 188.5 162.5H251.5L219 225ZM156.5 225V362.5H203.5V295H156.5M219 225 202.5 295 237.5 229M251.5 162.5 237.5 229V296"/>
+    <path d="M529.5 335.5Q570 345.5 640 346.5M206.5 193V82H250.5V95"/>
   </g>
   <!-- The day marks -->
-  <circle cx="250.5" cy="126" r="31" fill="#fad201" stroke="#000000" stroke-width="2"/>
-  <path d="M221 125Q250.5 146 280 125M250.5 96Q229.5 126 250.5 156" fill="none" stroke="#000000" stroke-width="2"/>
+  <circle cx="250.5" cy="125.5" r="31" fill="#fad201" stroke="#000000" stroke-width="2"/>
+  <path d="M221 124.5Q250.5 145.5 280 124.5M250.5 95.5Q229.5 125.5 250.5 155.5" fill="none" stroke="#000000" stroke-width="2"/>
   <rect x="2" y="2" width="636" height="484" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

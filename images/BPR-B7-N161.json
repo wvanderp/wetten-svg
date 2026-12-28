@@ -55,18 +55,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.964,
-        "chamfer": 0.998,
-        "hausdorff95": 0.995
+        "blurred_ssim": 0.976,
+        "chamfer": 0.999,
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "6744ca396c11d0de39d02806d82a3a6d0fec5a8d2cd10e68690f0f9b46398115",
+      "svg_sha256": "a48e9f2462d8bf62d0209e9fed156123bcb6fc1cc4706c8f1fc840b7659845fd",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -75,11 +75,11 @@
     "families": [
       {
         "name": "bpr-lock",
-        "svg_sha256": "6744ca396c11d0de39d02806d82a3a6d0fec5a8d2cd10e68690f0f9b46398115"
+        "svg_sha256": "a48e9f2462d8bf62d0209e9fed156123bcb6fc1cc4706c8f1fc840b7659845fd"
       },
       {
         "name": "bpr-bridge-water",
-        "svg_sha256": "6744ca396c11d0de39d02806d82a3a6d0fec5a8d2cd10e68690f0f9b46398115"
+        "svg_sha256": "a48e9f2462d8bf62d0209e9fed156123bcb6fc1cc4706c8f1fc840b7659845fd"
       }
     ]
   }

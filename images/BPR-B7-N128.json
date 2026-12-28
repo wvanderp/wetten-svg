@@ -55,18 +55,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.967,
+        "blurred_ssim": 0.972,
         "chamfer": 0.998,
         "hausdorff95": 0.995
       },
-      "svg_sha256": "c7c381c253fb1e1216b0b2829a028679d4987323fc66bcb7a26f1f95808698cb",
+      "svg_sha256": "6778a6b464122ea96e4874cb993d9a7f7edb89cb25ba4d0e9f7064999edae566",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -75,15 +75,15 @@
     "families": [
       {
         "name": "bpr-red-square",
-        "svg_sha256": "c7c381c253fb1e1216b0b2829a028679d4987323fc66bcb7a26f1f95808698cb"
+        "svg_sha256": "6778a6b464122ea96e4874cb993d9a7f7edb89cb25ba4d0e9f7064999edae566"
       },
       {
         "name": "bpr-caution-bar",
-        "svg_sha256": "c7c381c253fb1e1216b0b2829a028679d4987323fc66bcb7a26f1f95808698cb"
+        "svg_sha256": "6778a6b464122ea96e4874cb993d9a7f7edb89cb25ba4d0e9f7064999edae566"
       },
       {
         "name": "bpr-additional-plate",
-        "svg_sha256": "c7c381c253fb1e1216b0b2829a028679d4987323fc66bcb7a26f1f95808698cb"
+        "svg_sha256": "6778a6b464122ea96e4874cb993d9a7f7edb89cb25ba4d0e9f7064999edae566"
       }
     ]
   }

@@ -30,20 +30,20 @@
     <path d="M77.5 312H63L4.5 431.5V459.5H100.5M4.5 431.5H106M156 312H168"/>
     <path d="M78.5 265 109.5 204.5H170.5L157 269.5 154.5 328.5 124 389.5V399H78.5Z" fill="#000000" stroke="none"/>
     <path d="M78.5 265 109.5 204.5H170.5L139 265ZM78.5 265V399H124V333H78.5M139 265 123.5 333 157 269.5M170.5 204.5 157 269.5V334"/>
-    <path d="M603 339.5L617.5 353.5L635 369.5"/>
-    <circle cx="617.5" cy="353.5" r="6" fill="#000000"/>
-    <circle cx="635" cy="369.5" r="6" fill="#000000"/>
-    <path d="M566 404L581.5 419.5L597.5 437.5L616 455L632.5 472.5"/>
-    <circle cx="581.5" cy="419.5" r="6" fill="#000000"/>
-    <circle cx="597.5" cy="437.5" r="6" fill="#000000"/>
-    <circle cx="616" cy="455" r="6" fill="#000000"/>
-    <circle cx="632.5" cy="472.5" r="6" fill="#000000"/>
+    <path d="M603 339.5L617 353.5L636 369.5"/>
+    <circle cx="617" cy="353.5" r="8" fill="#000000"/>
+    <circle cx="636" cy="369.5" r="8" fill="#000000"/>
+    <path d="M566 404L581 420L597.5 437L616 455L633 472.5"/>
+    <circle cx="581" cy="420" r="8" fill="#000000"/>
+    <circle cx="597.5" cy="437" r="8" fill="#000000"/>
+    <circle cx="616" cy="455" r="8" fill="#000000"/>
+    <circle cx="633" cy="472.5" r="8" fill="#000000"/>
     <path d="M569 199V337M271 202V337M124.5 204V231M526 251V404M226.5 253V400"/>
   </g>
   <!-- The lights; those with a dot are hidden from the viewer -->
-  <circle cx="567.5" cy="169.5" r="26.5" fill="#ffffff"/>
-  <circle cx="269" cy="172.5" r="26.5" fill="#ffffff"/>
-  <circle cx="123" cy="174.5" r="26.5" fill="#ffffff"/>
-  <circle cx="524.5" cy="222" r="26.5" fill="#ffffff"/>
-  <circle cx="225.5" cy="223.5" r="26.5" fill="#ffffff"/>
+  <circle cx="567.5" cy="171.5" r="26.5" fill="#ffffff"/>
+  <circle cx="269" cy="173" r="26.5" fill="#ffffff"/>
+  <circle cx="123" cy="175.5" r="26.5" fill="#ffffff"/>
+  <circle cx="524.5" cy="223" r="26.5" fill="#ffffff"/>
+  <circle cx="225.5" cy="224" r="26.5" fill="#ffffff"/>
 </svg>

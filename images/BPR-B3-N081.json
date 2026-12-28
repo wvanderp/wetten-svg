@@ -32,10 +32,10 @@
       "height": 496
     },
     "crop": {
-      "x": 11,
-      "y": 15,
-      "width": 624,
-      "height": 471
+      "x": 7,
+      "y": 11,
+      "width": 632,
+      "height": 479
     }
   },
   "semantics": {
@@ -60,18 +60,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.95,
+        "blurred_ssim": 0.974,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "2b6882076bfd38133782c6bf4a489f84c817eac241b84018d928606403774624",
+      "svg_sha256": "689afad1acdbe35eeda73be138936dcf2b96341a7fd5b91e2ddf1efd024109ab",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -80,15 +80,15 @@
     "families": [
       {
         "name": "bpr-vessel-motor",
-        "svg_sha256": "2b6882076bfd38133782c6bf4a489f84c817eac241b84018d928606403774624"
+        "svg_sha256": "689afad1acdbe35eeda73be138936dcf2b96341a7fd5b91e2ddf1efd024109ab"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "2b6882076bfd38133782c6bf4a489f84c817eac241b84018d928606403774624"
+        "svg_sha256": "689afad1acdbe35eeda73be138936dcf2b96341a7fd5b91e2ddf1efd024109ab"
       },
       {
         "name": "bpr-mark-ball",
-        "svg_sha256": "2b6882076bfd38133782c6bf4a489f84c817eac241b84018d928606403774624"
+        "svg_sha256": "689afad1acdbe35eeda73be138936dcf2b96341a7fd5b91e2ddf1efd024109ab"
       }
     ]
   }

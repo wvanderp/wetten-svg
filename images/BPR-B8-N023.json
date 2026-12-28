@@ -36,7 +36,15 @@
       "y": 19,
       "width": 402,
       "height": 381
-    }
+    },
+    "ignore": [
+      {
+        "x": 0,
+        "y": 272,
+        "width": 2,
+        "height": 18
+      }
+    ]
   },
   "semantics": {
     "meaning_nl": "Lichtenlijn: twee lichten die, boven elkaar gezien, de as van een aanlooproute of het diepste gedeelte van een vaargeul aangeven",
@@ -46,7 +54,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "Het genegeerde vlakje is een vlekje aan de rand van de scan."
   },
   "commons": {
     "categories": [],
@@ -61,17 +69,17 @@
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-28"
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.951,
+        "blurred_ssim": 0.97,
         "chamfer": 0.998,
-        "hausdorff95": 0.996
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "e77e79160544280ab083f93c52a75f59a112beb3d0e6511f647d31e8d6f6c727",
+      "svg_sha256": "dec87f6a3481f6340cd67853b4984a91d502d523c2aba782a76385f8877c508c",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-27"
     }
   },
   "relations": {

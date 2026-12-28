@@ -32,10 +32,10 @@
       "height": 476
     },
     "crop": {
-      "x": 3,
-      "y": 3,
-      "width": 616,
-      "height": 472
+      "x": 0,
+      "y": 0,
+      "width": 620,
+      "height": 476
     }
   },
   "semantics": {
@@ -61,18 +61,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.968,
-        "chamfer": 0.998,
+        "blurred_ssim": 0.967,
+        "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "631ceadbe4454dcb282b71a8ef4509c297adf88b0b24a47d4741a1c4d3dce2f1",
+      "svg_sha256": "0ce7586212de2e56715a4b03aef6a4906110d324f45ce24ce9d2dbabf77bcc5a",
       "tool_version": "0.1.0",
       "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -81,27 +81,27 @@
     "families": [
       {
         "name": "bpr-vessel-bow-view",
-        "svg_sha256": "631ceadbe4454dcb282b71a8ef4509c297adf88b0b24a47d4741a1c4d3dce2f1"
+        "svg_sha256": "0ce7586212de2e56715a4b03aef6a4906110d324f45ce24ce9d2dbabf77bcc5a"
       },
       {
         "name": "bpr-anchor-on-bed",
-        "svg_sha256": "631ceadbe4454dcb282b71a8ef4509c297adf88b0b24a47d4741a1c4d3dce2f1"
+        "svg_sha256": "0ce7586212de2e56715a4b03aef6a4906110d324f45ce24ce9d2dbabf77bcc5a"
       },
       {
         "name": "bpr-anchor-buoy",
-        "svg_sha256": "631ceadbe4454dcb282b71a8ef4509c297adf88b0b24a47d4741a1c4d3dce2f1"
+        "svg_sha256": "0ce7586212de2e56715a4b03aef6a4906110d324f45ce24ce9d2dbabf77bcc5a"
       },
       {
         "name": "bpr-radar-reflector",
-        "svg_sha256": "631ceadbe4454dcb282b71a8ef4509c297adf88b0b24a47d4741a1c4d3dce2f1"
+        "svg_sha256": "0ce7586212de2e56715a4b03aef6a4906110d324f45ce24ce9d2dbabf77bcc5a"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "631ceadbe4454dcb282b71a8ef4509c297adf88b0b24a47d4741a1c4d3dce2f1"
+        "svg_sha256": "0ce7586212de2e56715a4b03aef6a4906110d324f45ce24ce9d2dbabf77bcc5a"
       },
       {
         "name": "bpr-mark-red-white-flag",
-        "svg_sha256": "631ceadbe4454dcb282b71a8ef4509c297adf88b0b24a47d4741a1c4d3dce2f1"
+        "svg_sha256": "0ce7586212de2e56715a4b03aef6a4906110d324f45ce24ce9d2dbabf77bcc5a"
       }
     ]
   }

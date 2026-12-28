@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="396" height="373" viewBox="0 0 396 373">
   <title>Lichtenlijnen (geleidelichten)</title>
   <desc>Lichtenlijn: twee lichten die, boven elkaar gezien, de as van een aanlooproute of het diepste gedeelte van een vaargeul aangeven.</desc>
-  <g transform="translate(198 334.5)">
-    <path d="M-198 36.5L198 -36.5" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="35 24.5"/>
+  <g transform="translate(198 333.5)">
+    <path d="M-198.5 37.5L198.5 -37.5" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="35 24.5"/>
   </g>
   <g transform="translate(68 358.5)">
-    <path d="M-6.5 0V-186M6.5 0V-186" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M-5.5 0V-186M5.5 0V-186" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
     <g transform="translate(0 -221.5)">
       <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
         <circle cx="0" cy="0" r="35.5" fill="#ffffff"/>
@@ -13,8 +13,8 @@
       <path d="M0 0L-25 -25A35.5 35.5 0 0 0 -25 25zM0 0L25 -25A35.5 35.5 0 0 1 25 25z" fill="#000000"/>
     </g>
   </g>
-  <g transform="translate(309.5 314)">
-    <path d="M-6.5 0V-241.5M6.5 0V-241.5" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="translate(309 314)">
+    <path d="M-5.5 0V-241.5M5.5 0V-241.5" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
     <g transform="translate(0 -277)">
       <g stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
         <circle cx="0" cy="0" r="35.5" fill="#ffffff"/>

@@ -2,7 +2,7 @@
   <title>F9: Einde van alle op een elektronisch signaleringsbord aangegeven verboden</title>
   <desc>Einde van alle op een elektronisch signaleringsbord aangegeven verboden.</desc>
   <rect x="0" y="0" width="500" height="400" fill="#000000"/>
-  <rect x="28.5" y="21.5" width="450" height="355" rx="15" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="2 2"/>
+  <rect x="26.5" y="21" width="450.5" height="357.5" rx="12" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="4 2"/>
   <circle cx="187.5" cy="50" r="6" fill="#ffffff"/>
   <circle cx="308" cy="50" r="6" fill="#ffffff"/>
   <circle cx="217.5" cy="50.5" r="6" fill="#ffffff"/>

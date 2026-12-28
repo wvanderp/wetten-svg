@@ -61,18 +61,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.988,
+        "blurred_ssim": 0.989,
         "chamfer": 0.999,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "7c282796b43ca42a1560dee8c7f04cedbf10b1dc320df486065ab1d3392d024c",
+      "svg_sha256": "9dca6075bbe43aeff11b216c4e199af64347fb12ae2d74ae44a8f52ebc473834",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -81,15 +81,15 @@
     "families": [
       {
         "name": "bpr-pushed-convoy",
-        "svg_sha256": "7c282796b43ca42a1560dee8c7f04cedbf10b1dc320df486065ab1d3392d024c"
+        "svg_sha256": "9dca6075bbe43aeff11b216c4e199af64347fb12ae2d74ae44a8f52ebc473834"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "7c282796b43ca42a1560dee8c7f04cedbf10b1dc320df486065ab1d3392d024c"
+        "svg_sha256": "9dca6075bbe43aeff11b216c4e199af64347fb12ae2d74ae44a8f52ebc473834"
       },
       {
         "name": "bpr-mark-cone",
-        "svg_sha256": "7c282796b43ca42a1560dee8c7f04cedbf10b1dc320df486065ab1d3392d024c"
+        "svg_sha256": "9dca6075bbe43aeff11b216c4e199af64347fb12ae2d74ae44a8f52ebc473834"
       }
     ]
   }

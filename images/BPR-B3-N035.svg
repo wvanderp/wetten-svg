@@ -2,12 +2,12 @@
   <title>14: Artikel 3.10 lid 1 onder c: 2e: Duwstel waarbij op de schepen (aan de buitenzijden), die van achteren over de volle breedte zichtbaar zijn, heklichten worden gevoerd.</title>
   <desc>Artikel 3.10 lid 1 onder c: 2e: Duwstel waarbij op de schepen (aan de buitenzijden), die van achteren over de volle breedte zichtbaar zijn, heklichten worden gevoerd.</desc>
   <defs>
-    <path id="wave" d="M-60 -3C-49 -3 -40 3 -29 3C-17.5 3 -9 -3 2.5 -3C13.5 -3 22.5 3 33.5 3C45 3 53.5 -3 65 -3C76 -3 85 3 96 3C107.5 3 116 -3 127.5 -3C138.5 -3 147.5 3 158.5 3C170 3 178.5 -3 190 -3C201 -3 210 3 221 3C232.5 3 241 -3 252.5 -3C263.5 -3 272.5 3 283.5 3C295 3 303.5 -3 315 -3C326 -3 335 3 346 3C357.5 3 366 -3 377.5 -3C388.5 -3 397.5 3 408.5 3C420 3 428.5 -3 440 -3C451 -3 460 3 471 3C482.5 3 491 -3 502.5 -3C513.5 -3 522.5 3 533.5 3C545 3 553.5 -3 565 -3C576 -3 585 3 596 3C607.5 3 616 -3 627.5 -3C638.5 -3 647.5 3 658.5 3"/>
+    <path id="wave" d="M-34 3C-22.5 3 -13.5 -3 -2 -3C9.5 -3 18.5 3 30 3C41.5 3 50 -3 61.5 -3C73 -3 82 3 93.5 3C105 3 114 -3 125.5 -3C137 -3 145.5 3 157 3C168.5 3 177.5 -3 189 -3C200.5 -3 209.5 3 221 3C232.5 3 241 -3 252.5 -3C264 -3 273 3 284.5 3C296 3 305 -3 316.5 -3C328 -3 336.5 3 348 3C359.5 3 368.5 -3 380 -3C391.5 -3 400.5 3 412 3C423.5 3 432 -3 443.5 -3C455 -3 464 3 475.5 3C487 3 496 -3 507.5 -3C519 -3 527.5 3 539 3C550.5 3 559.5 -3 571 -3C582.5 -3 591.5 3 603 3C614.5 3 623.5 -3 635 -3C646.5 -3 655 3 666.5 3"/>
     <clipPath id="water"><rect x="0" y="0" width="640" height="486"/></clipPath>
   </defs>
   <rect width="640" height="486" fill="#000000"/>
   <!-- The water -->
-  <g fill="none" stroke="#ffffff" stroke-width="5.5" clip-path="url(#water)">
+  <g fill="none" stroke="#ffffff" stroke-width="4" clip-path="url(#water)">
     <use xlink:href="#wave" y="326"/>
     <use xlink:href="#wave" y="338"/>
     <use xlink:href="#wave" y="350"/>
@@ -24,36 +24,36 @@
     <use xlink:href="#wave" y="484"/>
   </g>
   <!-- The push boat and the barges in front of it -->
-  <path d="M122 318.5H600L555 403.5 530 430H507L494 453.5 465 479H181V449L187 432H79.5V403.5Z" fill="#000000"/>
+  <path d="M121.5 318.5H599L554 403.5 529 430H506L493 453.5 464 479H180V449L186 432.5H78.5V403.5Z" fill="#000000"/>
   <g fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round">
-    <path d="M281 268.5H591L565 318.5M218.5 318.5H600L555 403.5 530 430M281 268.5 181 449V479H465L494 453.5 520 403.5M181 453.5H494M79.5 403.5H555M343.5 453.5V479"/>
-    <path d="M442 268.5 416 318.5M436 318.5 390 403.5M369 403.5 346 448M218.5 318.5 181.5 386M122 318.5 79.5 403.5"/>
-    <path d="M181.5 318.5V391M217 256V313.5M217 256 182.5 318.5"/>
+    <path d="M280 267.5H590L564 318.5M217.5 318.5H599L554 403.5 529 430M280 267.5 180 449V479H464L493 453.5 519 403.5M180 453.5H493M78.5 403.5H554M343.5 453.5V479"/>
+    <path d="M442 267.5 416 318.5M435.5 318.5 389.5 403.5M369 403.5 346 448M217.5 318.5 180.5 386M121.5 318.5 78.5 403.5"/>
+    <path d="M180.5 318.5V391M216 256V313.5M216 256 181.5 318.5"/>
   </g>
   <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">
-    <path d="M135.5 252.5 168 189.5H230L196 252.5ZM135.5 252.5V383M196 252.5 182.5 318.5H122M230 189.5 217 256M79.5 403.5V432H187"/>
-    <path d="M555 18H537V290M580 61.5H564L510 164H530"/>
-    <path d="M330 230H316V271M250 250H270V287M100 262H122V318.5M80 300.5H100V364M60 343H78V403.5M165 397H190V432M235 416H218.5V455M575 291H554V355M485 358.5H463V426"/>
+    <path d="M134.5 252.5 166.5 190H229L195 252.5ZM134.5 252.5V383M195 252.5 181.5 318.5H121.5M229 190 216 256M78.5 403.5V432.5H186"/>
+    <path d="M554 18H537V290M580 61.5H564L510 164H529"/>
+    <path d="M330 229.5H316V271M250 250H270V287M100 262H121.5V318.5M80 300.5H100V364M60 343H78V403.5M165 397H190V432.5M235.5 416H217.5V455M575 291H554V355M485 358.5H463V426"/>
   </g>
   <!-- The lights; those with a dot are hidden from the viewer -->
   <g>
-    <rect x="323.5" y="210" width="40" height="40" fill="#e8112d"/>
-    <circle cx="343.5" cy="230" r="6" fill="#000000"/>
+    <rect x="323.5" y="209.5" width="40" height="40" fill="#e8112d"/>
+    <circle cx="343.5" cy="229.5" r="5.5" fill="#000000"/>
     <rect x="222.5" y="231" width="38" height="38" fill="#ffffff"/>
-    <circle cx="241.5" cy="250" r="6" fill="#000000"/>
+    <circle cx="241.5" cy="250" r="5.5" fill="#000000"/>
     <rect x="76" y="242.5" width="38" height="38" fill="#ffffff"/>
-    <circle cx="95" cy="261.5" r="6" fill="#000000"/>
-    <rect x="51.5" y="281.5" width="38" height="38" fill="#ffffff"/>
-    <circle cx="70.5" cy="300.5" r="6" fill="#000000"/>
+    <circle cx="95" cy="261.5" r="5.5" fill="#000000"/>
+    <rect x="51" y="281.5" width="38" height="38" fill="#ffffff"/>
+    <circle cx="70" cy="300.5" r="5.5" fill="#000000"/>
     <rect x="31" y="324" width="38" height="38" fill="#ffffff"/>
-    <circle cx="50" cy="343" r="6" fill="#000000"/>
-    <rect x="142" y="377.5" width="38" height="38" fill="#ffffff"/>
-    <circle cx="161" cy="396.5" r="6" fill="#000000"/>
-    <rect x="225.5" y="397" width="40" height="40" fill="#00a650"/>
+    <circle cx="50" cy="343" r="5.5" fill="#000000"/>
+    <rect x="141.5" y="378" width="38" height="38" fill="#ffffff"/>
+    <circle cx="160.5" cy="397" r="5.5" fill="#000000"/>
+    <rect x="225" y="397" width="40" height="40" fill="#00a650"/>
     <rect x="548" y="-0.5" width="38" height="38" fill="#ffffff"/>
     <rect x="573.5" y="42.5" width="38" height="38" fill="#ffffff"/>
     <rect x="520.5" y="144.5" width="38" height="38" fill="#ffffff"/>
     <rect x="562.5" y="271" width="38" height="38" fill="#ffffff"/>
-    <rect x="473.5" y="340" width="38" height="38" fill="#ffffff"/>
+    <rect x="473" y="340" width="38" height="38" fill="#ffffff"/>
   </g>
 </svg>

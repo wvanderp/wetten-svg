@@ -22,10 +22,10 @@
   </g>
   <g fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round">
     <path d="M70 436.5 57.5 401 103 300H532L586.5 350 535.5 436.5M57.5 401H503L586.5 350"/>
-    <path d="M481 347V204H530V217.5M171.5 350V207.5H220.5V219.5"/>
+    <path d="M481 347V204H530V219M171.5 350V207.5H220.5V221"/>
   </g>
   <!-- The day marks -->
-  <polygon points="498,219 562,219 530,284.5" fill="#005a8c" stroke="#000000" stroke-width="1"/>
-  <polygon points="189,221 252,221 220.5,286.5" fill="#005a8c" stroke="#000000" stroke-width="1"/>
+  <polygon points="498,219 562,219 530,284.5" fill="#005a8c"/>
+  <polygon points="189,221 252,221 220.5,286.5" fill="#005a8c"/>
   <rect x="1.5" y="1.5" width="637" height="484" fill="none" stroke="#000000" stroke-width="3"/>
 </svg>

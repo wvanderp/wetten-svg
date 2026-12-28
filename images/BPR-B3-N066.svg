@@ -2,8 +2,8 @@
   <title>35: Artikel 3.14, lid 4: Bijkomende tekens van gekoppelde samenstellen die gevaarlijke stoffen vervoeren als bedoeld in het ADN.</title>
   <desc>Artikel 3.14, lid 4: Bijkomende tekens van gekoppelde samenstellen die gevaarlijke stoffen vervoeren als bedoeld in het ADN.</desc>
   <defs>
-    <path id="wave" d="M-47.5 -3C-34.5 -3 -24.5 3 -11.5 3C1.5 3 11 -3 24 -3C37.5 -3 47 3 60 3C73 3 82.5 -3 96 -3C109 -3 118.5 3 131.5 3C144.5 3 154.5 -3 167.5 -3C180.5 -3 190 3 203.5 3C216.5 3 226 -3 239 -3C252 -3 262 3 275 3C288 3 297.5 -3 311 -3C324 -3 333.5 3 346.5 3C359.5 3 369.5 -3 382.5 -3C395.5 -3 405 3 418 3C431.5 3 441 -3 454 -3C467 -3 477 3 490 3C503 3 512.5 -3 525.5 -3C539 -3 548.5 3 561.5 3C574.5 3 584.5 -3 597.5 -3C610.5 -3 620 3 633 3C646.5 3 656 -3 669 -3"/>
-    <clipPath id="water"><rect x="4" y="4" width="632" height="477"/></clipPath>
+    <path id="wave" d="M-49 -3C-36 -3 -26 3 -13 3C0 3 10 -3 23 -3C36 -3 46 3 59 3C72 3 82 -3 95 -3C108 -3 118 3 131 3C144 3 154 -3 167 -3C180 -3 190 3 203 3C216 3 226 -3 239 -3C252 -3 262 3 275 3C288 3 298 -3 311 -3C324 -3 333.5 3 346.5 3C359.5 3 369.5 -3 382.5 -3C395.5 -3 405.5 3 418.5 3C431.5 3 441.5 -3 454.5 -3C467.5 -3 477.5 3 490.5 3C503.5 3 513.5 -3 526.5 -3C539.5 -3 549.5 3 562.5 3C575.5 3 585.5 -3 598.5 -3C611.5 -3 621.5 3 634.5 3C647.5 3 657.5 -3 670.5 -3"/>
+    <clipPath id="water"><rect x="3" y="3" width="634" height="479"/></clipPath>
   </defs>
   <rect width="640" height="485" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
@@ -20,7 +20,7 @@
     <use xlink:href="#wave" y="410.5"/>
     <use xlink:href="#wave" y="424"/>
   </g>
-  <path d="M119.5 198.5H550.5L611 255.5 501 443.5H45L31.5 404.5Z" fill="#ffffff"/>
+  <path d="M119.5 198.5H550.5L611 255.5 501 443.5H45L31.5 405Z" fill="#ffffff"/>
   <g fill="none" stroke="#000000" stroke-width="5" clip-path="url(#water)">
     <use xlink:href="#wave" y="437.5"/>
     <use xlink:href="#wave" y="451.5"/>
@@ -28,14 +28,14 @@
     <use xlink:href="#wave" y="479"/>
   </g>
   <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
-    <path d="M43.5 438 31.5 404.5 123 198.5H550.5L611 255.5 503 438.5M74.5 302.5H539.5L611 255.5M31.5 404.5H470.5L551.5 353 502.5 302.5"/>
-    <path d="M171 392.5H90V379L117.5 323H171M90 379H171" fill="#ffffff"/>
-    <path d="M134.5 303 109 355C122 374 153 374 163.5 364.5L152.5 303" fill="#ffffff"/>
-    <ellipse cx="144" cy="303" rx="9" ry="4" fill="#ffffff"/>
-    <path d="M171 392.5V317.5L199 259H248.5V336L221.5 392.5ZM171 317.5H221.5V392.5M221.5 317.5 248.5 259" fill="#ffffff"/>
-    <path d="M463 95V353M513 46V256M488 78L424 210V222M424 276V403"/>
+    <path d="M43.5 438 31.5 405 123 198.5H550.5L611 255.5 503 438.5M74.5 303H539.5L611 255.5M31.5 405H470.5L552 353 502.5 303"/>
+    <path d="M171.5 392.5H90V379.5L117.5 323H171.5M90 379.5H171.5" fill="#ffffff"/>
+    <path d="M134.5 304 109 356C122 375 153 375 163.5 365.5L152.5 304" fill="#ffffff"/>
+    <ellipse cx="144" cy="304" rx="9" ry="4" fill="#ffffff"/>
+    <path d="M171.5 392.5V317.5L199 258.5H248.5V336L221.5 392.5ZM171.5 317.5H221.5V392.5M221.5 317.5 248.5 258.5" fill="#ffffff"/>
+    <path d="M463 95V353M513 46V256M488.5 78L424.5 210V222M424.5 276V403"/>
   </g>
   <!-- The day marks -->
   <polygon points="393.5,222 455.5,222 424.5,277" fill="#005a8c" stroke="#000000" stroke-width="2"/>
-  <rect x="2" y="2" width="636" height="481" fill="none" stroke="#000000" stroke-width="4"/>
+  <rect x="1.5" y="1.5" width="637" height="482" fill="none" stroke="#000000" stroke-width="3"/>
 </svg>

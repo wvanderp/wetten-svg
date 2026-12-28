@@ -2,7 +2,7 @@
   <title>33: Artikel 3.14, lid 3: Bijkomende tekens van schepen die bepaalde ontplofbare stoffen vervoeren als bedoeld in het ADN en die geen deel uitmaken van een duwstel of een gekoppeld samenstel.</title>
   <desc>Artikel 3.14, lid 3: Bijkomende tekens van schepen die bepaalde ontplofbare stoffen vervoeren als bedoeld in het ADN en die geen deel uitmaken van een duwstel of een gekoppeld samenstel.</desc>
   <defs>
-    <path id="wave" d="M-35 -3C-22 -3 -12.5 3 1 3C14 3 24 -3 37 -3C50 -3 60 3 73 3C86 3 96 -3 109 -3C122 -3 132 3 145 3C158 3 168 -3 181 -3C194 -3 204 3 217 3C230 3 240 -3 253 -3C266 -3 276 3 289 3C302 3 312 -3 325 -3C338.5 -3 348 3 361 3C374.5 3 384 -3 397 -3C410.5 -3 420 3 433.5 3C446.5 3 456 -3 469.5 -3C482.5 -3 492 3 505.5 3C518.5 3 528.5 -3 541.5 -3C554.5 -3 564.5 3 577.5 3C590.5 3 600.5 -3 613.5 -3C626.5 -3 636.5 3 649.5 3"/>
+    <path id="wave" d="M-29 -3C-16 -3 -6 3 7 3C20 3 30 -3 43 -3C56 -3 66 3 79 3C92 3 102 -3 115 -3C128 -3 138 3 151 3C164 3 174 -3 187 -3C200 -3 210 3 223 3C236 3 245.5 -3 258.5 -3C271.5 -3 281.5 3 294.5 3C307.5 3 317.5 -3 330.5 -3C343.5 -3 353.5 3 366.5 3C379.5 3 389.5 -3 402.5 -3C415.5 -3 425.5 3 438.5 3C451.5 3 461.5 -3 474.5 -3C487.5 -3 497.5 3 510.5 3C523.5 3 533.5 -3 546.5 -3C559.5 -3 569.5 3 582.5 3C595.5 3 605.5 -3 618.5 -3C631.5 -3 641.5 3 654.5 3C667.5 3 677.5 -3 690.5 -3"/>
     <clipPath id="water"><rect x="4" y="4" width="632" height="476"/></clipPath>
   </defs>
   <rect width="640" height="484" fill="#ffffff"/>
@@ -11,22 +11,22 @@
     <use xlink:href="#wave" y="380.5"/>
     <use xlink:href="#wave" y="394"/>
     <use xlink:href="#wave" y="408"/>
-    <use xlink:href="#wave" y="422"/>
+    <use xlink:href="#wave" y="421.5"/>
   </g>
-  <path d="M103 298.5H530.5L585 349.5 534 439.5H71L58 401.5Z" fill="#ffffff"/>
+  <path d="M102.5 299H530L584.5 349.5 534.5 439.5H70.5L57.5 401.5Z" fill="#ffffff"/>
   <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="435.5"/>
-    <use xlink:href="#wave" y="449"/>
+    <use xlink:href="#wave" y="449.5"/>
     <use xlink:href="#wave" y="463"/>
     <use xlink:href="#wave" y="477"/>
   </g>
-  <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
-    <path d="M70 437.5 58 401.5 103 298.5H530.5L585 349.5 534 437.5M58 401.5H501.5L585 349.5"/>
-    <path d="M393.5 350V47H443.5V63.5M444 90.5V159.5M445 159.5V232"/>
+  <g fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round">
+    <path d="M69 437.5 57.5 401.5 102.5 299H530L584.5 349.5 534.5 437.5M57.5 401.5H501L584.5 349.5"/>
+    <path d="M394 350.5V47.5H445V64M445 90.5V232"/>
   </g>
   <!-- The day marks -->
-  <polygon points="412,64 475,64 443.5,120" fill="#005a8c" stroke="#000000" stroke-width="2"/>
-  <polygon points="413,133 476,133 444.5,189" fill="#005a8c" stroke="#000000" stroke-width="2"/>
-  <polygon points="413.5,205.5 476.5,205.5 445,261.5" fill="#005a8c" stroke="#000000" stroke-width="2"/>
+  <polygon points="413.5,66.5 476.5,66.5 445,122.5" fill="#005a8c" stroke="#000000" stroke-width="2"/>
+  <polygon points="413.5,133 476.5,133 445,189" fill="#005a8c" stroke="#000000" stroke-width="2"/>
+  <polygon points="413.5,206 476.5,206 445,262" fill="#005a8c" stroke="#000000" stroke-width="2"/>
   <rect x="2" y="2" width="636" height="480" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

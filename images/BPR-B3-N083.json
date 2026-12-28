@@ -32,10 +32,10 @@
       "height": 493
     },
     "crop": {
-      "x": 14,
-      "y": 12,
-      "width": 623,
-      "height": 468
+      "x": 10,
+      "y": 8,
+      "width": 631,
+      "height": 476
     },
     "ignore": [
       {
@@ -68,18 +68,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.964,
+        "blurred_ssim": 0.976,
         "chamfer": 0.999,
-        "hausdorff95": 0.997
+        "hausdorff95": 0.998
       },
-      "svg_sha256": "c6ef7b83bfca438b6dc19b6754cd8335fa7b704669ccae27043f7c80158f4f97",
+      "svg_sha256": "548556e7204dabc0884eba5b602fb27762627313321d7b0476ae8c1cfe1c1d00",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -88,15 +88,15 @@
     "families": [
       {
         "name": "bpr-pushed-convoy",
-        "svg_sha256": "c6ef7b83bfca438b6dc19b6754cd8335fa7b704669ccae27043f7c80158f4f97"
+        "svg_sha256": "548556e7204dabc0884eba5b602fb27762627313321d7b0476ae8c1cfe1c1d00"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "c6ef7b83bfca438b6dc19b6754cd8335fa7b704669ccae27043f7c80158f4f97"
+        "svg_sha256": "548556e7204dabc0884eba5b602fb27762627313321d7b0476ae8c1cfe1c1d00"
       },
       {
         "name": "bpr-mark-ball",
-        "svg_sha256": "c6ef7b83bfca438b6dc19b6754cd8335fa7b704669ccae27043f7c80158f4f97"
+        "svg_sha256": "548556e7204dabc0884eba5b602fb27762627313321d7b0476ae8c1cfe1c1d00"
       }
     ]
   }

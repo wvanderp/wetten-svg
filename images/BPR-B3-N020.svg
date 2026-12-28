@@ -2,30 +2,30 @@
   <title>5: Artikel 3.09, lid 1: Motorschip dat sleept of assisteert.</title>
   <desc>Artikel 3.09, lid 1: Motorschip dat sleept of assisteert.</desc>
   <defs>
-    <path id="wave" d="M-66 -3C-52.5 -3 -43 3 -29.5 3C-16.5 3 -6.5 -3 6.5 -3C20 -3 30 3 43 3C56 3 66 -3 79.5 -3C92.5 -3 102.5 3 115.5 3C129 3 138.5 -3 152 -3C165 -3 175 3 188 3C201.5 3 211.5 -3 224.5 -3C237.5 -3 247.5 3 261 3C274 3 284 -3 297 -3C310.5 -3 320 3 333.5 3C346.5 3 356.5 -3 369.5 -3C383 -3 393 3 406 3C419 3 429 -3 442.5 -3C455.5 -3 465.5 3 478.5 3C492 3 501.5 -3 515 -3C528 -3 538 3 551 3C564.5 3 574.5 -3 587.5 -3C600.5 -3 610.5 3 624 3C637 3 647 -3 660 -3"/>
+    <path id="wave" d="M-26 3C-13 3 -2.5 -3 10.5 -3C23.5 -3 33.5 3 46.5 3C59.5 3 70 -3 83 -3C96 -3 106 3 119 3C132 3 142.5 -3 155.5 -3C168.5 -3 178.5 3 191.5 3C204.5 3 215 -3 228 -3C241 -3 251.5 3 264.5 3C277.5 3 287.5 -3 300.5 -3C313.5 -3 324 3 337 3C350 3 360 -3 373 -3C386 -3 396.5 3 409.5 3C422.5 3 433 -3 446 -3C459 -3 469 3 482 3C495 3 505.5 -3 518.5 -3C531.5 -3 541.5 3 554.5 3C567.5 3 578 -3 591 -3C604 -3 614 3 627 3C640 3 650.5 -3 663.5 -3"/>
     <clipPath id="water"><rect x="4" y="4" width="632" height="478"/></clipPath>
   </defs>
   <rect width="640" height="486" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
-  <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
+  <g fill="none" stroke="#000000" stroke-width="4" clip-path="url(#water)">
     <use xlink:href="#wave" y="396"/>
     <use xlink:href="#wave" y="410"/>
     <use xlink:href="#wave" y="424"/>
   </g>
-  <path d="M106 301H530.5L584.5 352.5 534 443.5H74L61 405Z" fill="#ffffff"/>
-  <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
+  <path d="M106.5 301H530.5L584.5 352.5 534 443.5H74L61.5 405Z" fill="#ffffff"/>
+  <g fill="none" stroke="#000000" stroke-width="4" clip-path="url(#water)">
     <use xlink:href="#wave" y="438"/>
     <use xlink:href="#wave" y="452"/>
     <use xlink:href="#wave" y="466"/>
     <use xlink:href="#wave" y="480"/>
   </g>
   <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
-    <path d="M76 441.5 61 405 106 301H530.5L584.5 352.5 534 441.5M61 405H502L584.5 352.5"/>
-    <path d="M202 393H121V379.5L148.5 323.5H202M121 379.5H202" fill="#ffffff"/>
+    <path d="M76 441 61.5 405 106.5 301H530.5L584.5 352.5 534 441M61.5 405H502L584.5 352.5"/>
+    <path d="M202.5 391.5H121.5V379.5L149 323.5H202.5M121.5 379.5H202.5" fill="#ffffff"/>
     <path d="M165.5 303 140 355C153 374.5 184 374.5 194.5 365L183.5 303" fill="#ffffff"/>
     <ellipse cx="175" cy="303" rx="9" ry="4" fill="#ffffff"/>
-    <path d="M202 393V317.5L230 258.5H279.5V336L252.5 393ZM202 317.5H252.5V393M252.5 317.5 279.5 258.5" fill="#ffffff"/>
-    <path d="M80 406V387H90V406M80 387L125 293H134.5V303M90 387L134.5 293M485 135H516.5V150M485 351V135M6 342.5Q55 348 104 342.5"/>
+    <path d="M202.5 391.5V317L230.5 258.5H280.5V335.5L253 391.5ZM202.5 317H253V391.5M253 317 280.5 258.5" fill="#ffffff"/>
+    <path d="M80 406V386.5H90V406M80 386.5L125.5 293H134V303M90 386.5L134 293M485.5 135H517V150M485.5 351V135M6 343Q55 348.5 104 343"/>
   </g>
   <!-- The day marks -->
   <rect x="490.5" y="150" width="50" height="74.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>

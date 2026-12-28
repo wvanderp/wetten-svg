@@ -62,17 +62,17 @@
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-28"
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.966,
+        "blurred_ssim": 0.972,
         "chamfer": 0.999,
-        "hausdorff95": 0.996
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "e2fea92af141843b98cdb4235d4edb8e467d08e771a4ee90283d9f83281478e1",
+      "svg_sha256": "63868853084bff9b98326ab1baac05918dcf14847b2845aac0f691d307fb0b75",
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -81,11 +81,11 @@
     "families": [
       {
         "name": "bpr-light-bar",
-        "svg_sha256": "e2fea92af141843b98cdb4235d4edb8e467d08e771a4ee90283d9f83281478e1"
+        "svg_sha256": "63868853084bff9b98326ab1baac05918dcf14847b2845aac0f691d307fb0b75"
       },
       {
         "name": "bpr-bank-board",
-        "svg_sha256": "e2fea92af141843b98cdb4235d4edb8e467d08e771a4ee90283d9f83281478e1"
+        "svg_sha256": "63868853084bff9b98326ab1baac05918dcf14847b2845aac0f691d307fb0b75"
       }
     ]
   }

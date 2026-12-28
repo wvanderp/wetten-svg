@@ -249,7 +249,8 @@ Libraries: `lxml` (parsing and linting), `resvg` (the reference renderer), `libr
   decimals per coordinate, and a maximum file size. A warning is given when a `path` could be written as a primitive.
 - **Fidelity:** every fidelity score (§7.2) meets its threshold in `budgets.json`, which is 0.95. The linter
   computes the scores itself and does not trust `qa.last_score`. It stops looking for a better fit once every
-  score passes, so only `wetsvg score` gives the best scores. The result of a drawing is kept, outside the project, under
+  score passes, so only `wetsvg score` gives the best scores. If nothing passes, it also
+  tries the placement of `wetsvg score`. The result of a drawing is kept, outside the project, under
   a hash of everything it depends on (drawing, sidecar, raster, config, linter and libraries), so that the next run only
   compares what changed. `--no-cache` compares everything again.
 - **Families:** no member changed since its family was confirmed (§4.4), and every family is in `config/families.json`.

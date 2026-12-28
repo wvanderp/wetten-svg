@@ -2,13 +2,13 @@
   <title>48: Artikel 3.21 Bijkomende tekens van stilliggende duwstellen die bepaalde gevaarlijke stoffen vervoeren.</title>
   <desc>Artikel 3.21 Bijkomende tekens van stilliggende duwstellen die bepaalde gevaarlijke stoffen vervoeren.</desc>
   <defs>
-    <path id="wave" d="M-83.5 -3C-70 -3 -60 3 -46.5 3C-33 3 -23 -3 -9 -3C4.5 -3 14.5 3 28 3C41.5 3 52 -3 65.5 -3C79 -3 89 3 102.5 3C116 3 126.5 -3 140 -3C153.5 -3 163.5 3 177 3C191 3 201 -3 214.5 -3C228 -3 238 3 251.5 3C265.5 3 275.5 -3 289 -3C302.5 -3 312.5 3 326.5 3C340 3 350 -3 363.5 -3C377 -3 387.5 3 401 3C414.5 3 424.5 -3 438 -3C451.5 -3 462 3 475.5 3C489 3 499 -3 512.5 -3C526.5 -3 536.5 3 550 3C563.5 3 573.5 -3 587 -3C601 -3 611 3 624.5 3C638 3 648 -3 662 -3"/>
+    <path id="wave" d="M-45 3C-31.5 3 -21 -3 -7.5 -3C6 -3 16 3 29.5 3C43 3 53.5 -3 67 -3C80.5 -3 90.5 3 104 3C117.5 3 128 -3 141.5 -3C155 -3 165 3 178.5 3C192 3 202.5 -3 216 -3C229.5 -3 239.5 3 253 3C266.5 3 277 -3 290.5 -3C304 -3 314.5 3 328 3C341.5 3 351.5 -3 365 -3C378.5 -3 389 3 402.5 3C416 3 426 -3 439.5 -3C453 -3 463.5 3 477 3C490.5 3 500.5 -3 514 -3C527.5 -3 538 3 551.5 3C565 3 575 -3 588.5 -3C602 -3 612.5 3 626 3C639.5 3 650 -3 663.5 -3"/>
     <clipPath id="water"><rect x="0" y="0" width="640" height="487"/></clipPath>
   </defs>
   <rect width="640" height="487" fill="#000000"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
-  <g fill="none" stroke="#ffffff" stroke-width="6" clip-path="url(#water)">
-    <use xlink:href="#wave" y="306.5"/>
+  <g fill="none" stroke="#ffffff" stroke-width="6.5" clip-path="url(#water)">
+    <use xlink:href="#wave" y="307"/>
     <use xlink:href="#wave" y="321"/>
     <use xlink:href="#wave" y="335"/>
     <use xlink:href="#wave" y="349"/>
@@ -21,29 +21,29 @@
     <use xlink:href="#wave" y="447.5"/>
     <use xlink:href="#wave" y="461.5"/>
     <use xlink:href="#wave" y="475.5"/>
-    <use xlink:href="#wave" y="490"/>
+    <use xlink:href="#wave" y="489.5"/>
   </g>
-  <path d="M176 455.5H459L493 427 566.5 284.5H251.5L176 427Z" fill="#000000"/>
-  <path d="M136 291.5H250V444.5H72.5V415.5Z" fill="#000000"/>
+  <path d="M175 455.5H458.5L492.5 427 566 285H251L175 427Z" fill="#000000"/>
+  <path d="M135.5 291.5H249.5V444H72V415.5Z" fill="#000000"/>
   <g fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round">
-    <path d="M176 455.5H459L493 427H176ZM493 427 566.5 284.5H251.5L176 427M217 350.5H531.5M408 284.5 333 427V455.5"/>
-    <path d="M151.5 291.5H136L72.5 415.5V444.5H176.5M72.5 415.5H182M236 291.5H249"/>
-    <path d="M152.5 241.5 184.5 177.5H249L235 246 232.5 308 200 372.5V382.5H152.5Z" fill="#000000" stroke="none"/>
-    <path d="M152.5 241.5 184.5 177.5H249L216 241.5ZM152.5 241.5V382.5H200V312.5H152.5M216 241.5 199.5 312.5 235 246M249 177.5 235 246V314"/>
-    <path d="M556 323.5L564 332.5L581.5 350.5L600 367.5L618.5 386.5L636.5 405"/>
+    <path d="M175 455.5H458.5L492.5 427H175ZM492.5 427 566 285H251L175 427M217 350.5H531.5M407.5 285 332.5 427V455.5"/>
+    <path d="M151 291.5H135.5L72 415.5V444H176M72 415.5H181.5M236 291.5H249"/>
+    <path d="M152.5 241.5 185 177.5H249L235.5 246 232.5 308 200 372.5V383H152.5Z" fill="#000000" stroke="none"/>
+    <path d="M152.5 241.5 185 177.5H249L215.5 241.5ZM152.5 241.5V383H200V312.5H152.5M215.5 241.5 199.5 312.5 235.5 246M249 177.5 235.5 246V314"/>
+    <path d="M556 323.5L564 332.5L581 350.5L600 367.5L618.5 386L636 405"/>
     <circle cx="564" cy="332.5" r="6" fill="#000000"/>
-    <circle cx="581.5" cy="350.5" r="6" fill="#000000"/>
+    <circle cx="581" cy="350.5" r="6" fill="#000000"/>
     <circle cx="600" cy="367.5" r="6" fill="#000000"/>
-    <circle cx="618.5" cy="386.5" r="6" fill="#000000"/>
-    <circle cx="636.5" cy="405" r="6" fill="#000000"/>
-    <path d="M513.5 389L526 402.5L544.5 420.5L562 438L580 456.5L599 474"/>
-    <circle cx="526" cy="402.5" r="6" fill="#000000"/>
+    <circle cx="618.5" cy="386" r="6" fill="#000000"/>
+    <circle cx="636" cy="405" r="6" fill="#000000"/>
+    <path d="M513.5 389L526.5 402.5L544.5 420.5L562 438L580.5 456L599 475"/>
+    <circle cx="526.5" cy="402.5" r="6" fill="#000000"/>
     <circle cx="544.5" cy="420.5" r="6" fill="#000000"/>
     <circle cx="562" cy="438" r="6" fill="#000000"/>
-    <circle cx="580" cy="456.5" r="6" fill="#000000"/>
-    <circle cx="599" cy="474" r="6" fill="#000000"/>
-    <path d="M240.5 144H205V209"/>
+    <circle cx="580.5" cy="456" r="6" fill="#000000"/>
+    <circle cx="599" cy="475" r="6" fill="#000000"/>
+    <path d="M241 144H205V209"/>
   </g>
   <!-- The lights; those with a dot are hidden from the viewer -->
-  <circle cx="240.5" cy="144" r="27" fill="#0072ce"/>
+  <circle cx="241" cy="144" r="27" fill="#0072ce"/>
 </svg>

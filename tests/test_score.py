@@ -1,5 +1,6 @@
 import io
 import json
+from dataclasses import replace
 
 import numpy as np
 import pytest
@@ -422,3 +423,22 @@ def test_a_result_that_cannot_be_recorded_is_reported(project, figure, monkeypat
     monkeypatch.setattr("wetsvg.lint.write_sidecar", locked)
     main(["--root", str(project.root), "lint", str(figure)])
     assert "warning: [record]" in capsys.readouterr().out
+
+
+def test_a_placement_that_passes_in_score_also_passes_in_lint(project, figure, monkeypatch):
+    good = score.compare(figure, project)
+    bad = replace(good, render=np.full_like(good.render, score.RED))
+    searches = []
+
+    def register(render, target, accept=None):
+        searches.append(accept)
+        if accept:
+            accept(bad)
+        return bad if accept else good
+
+    monkeypatch.setattr(score, "register", register)
+    assert score.compare(figure, project, lambda c: c is good) is good
+    assert score.compare(figure, project, lambda c: False) is bad
+    searches.clear()
+    score.compare(figure, project, lambda c: True)
+    assert len(searches) == 1  # Nothing more to look for.

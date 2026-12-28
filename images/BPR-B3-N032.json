@@ -32,10 +32,10 @@
       "height": 478
     },
     "crop": {
-      "x": 5,
-      "y": 6,
-      "width": 620,
-      "height": 471
+      "x": 1,
+      "y": 2,
+      "width": 627,
+      "height": 476
     },
     "ignore": [
       {
@@ -69,18 +69,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.961,
-        "chamfer": 0.998,
-        "hausdorff95": 0.997
+        "blurred_ssim": 0.97,
+        "chamfer": 0.999,
+        "hausdorff95": 0.998
       },
-      "svg_sha256": "84a984218422c165cd5b71fc534a5e80a6d1ed4ee608605fe628688449f57be2",
+      "svg_sha256": "d6d11a32b241ac7c4a8f24ddbb42e1e60d8f7d8d826c91a0d866e51b34d48bbc",
       "tool_version": "0.1.0",
       "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -89,15 +89,15 @@
     "families": [
       {
         "name": "bpr-vessels-abreast",
-        "svg_sha256": "84a984218422c165cd5b71fc534a5e80a6d1ed4ee608605fe628688449f57be2"
+        "svg_sha256": "d6d11a32b241ac7c4a8f24ddbb42e1e60d8f7d8d826c91a0d866e51b34d48bbc"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "84a984218422c165cd5b71fc534a5e80a6d1ed4ee608605fe628688449f57be2"
+        "svg_sha256": "d6d11a32b241ac7c4a8f24ddbb42e1e60d8f7d8d826c91a0d866e51b34d48bbc"
       },
       {
         "name": "bpr-mark-ball",
-        "svg_sha256": "84a984218422c165cd5b71fc534a5e80a6d1ed4ee608605fe628688449f57be2"
+        "svg_sha256": "d6d11a32b241ac7c4a8f24ddbb42e1e60d8f7d8d826c91a0d866e51b34d48bbc"
       }
     ]
   }

@@ -60,18 +60,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.964,
+        "blurred_ssim": 0.965,
         "chamfer": 0.999,
-        "hausdorff95": 0.998
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "0e84044cc1f1def238ab59963ac0536898fae24114ae8419d1f2a01c2fe23e9d",
+      "svg_sha256": "fbecf121ca825fd5b6f1acd0b51bd3171b8f4afcd1aad15f93fa595a4cf876b5",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2026-12-28"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -80,15 +80,15 @@
     "families": [
       {
         "name": "bpr-coupled-vessels",
-        "svg_sha256": "0e84044cc1f1def238ab59963ac0536898fae24114ae8419d1f2a01c2fe23e9d"
+        "svg_sha256": "fbecf121ca825fd5b6f1acd0b51bd3171b8f4afcd1aad15f93fa595a4cf876b5"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "0e84044cc1f1def238ab59963ac0536898fae24114ae8419d1f2a01c2fe23e9d"
+        "svg_sha256": "fbecf121ca825fd5b6f1acd0b51bd3171b8f4afcd1aad15f93fa595a4cf876b5"
       },
       {
         "name": "bpr-mark-cone",
-        "svg_sha256": "0e84044cc1f1def238ab59963ac0536898fae24114ae8419d1f2a01c2fe23e9d"
+        "svg_sha256": "fbecf121ca825fd5b6f1acd0b51bd3171b8f4afcd1aad15f93fa595a4cf876b5"
       }
     ]
   }

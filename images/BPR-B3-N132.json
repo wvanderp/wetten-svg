@@ -63,18 +63,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.966,
+        "blurred_ssim": 0.969,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "bf278ea42f99f664f8ff6f7476af8124491280ba31d16f89f5a18bb093f1bc8b",
+      "svg_sha256": "7d13ade34885f49d53db2ad7aeca35966f2f6dc0cca83f48f0ca7e1b01da3bc0",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -83,19 +83,19 @@
     "families": [
       {
         "name": "bpr-vessel-motor",
-        "svg_sha256": "bf278ea42f99f664f8ff6f7476af8124491280ba31d16f89f5a18bb093f1bc8b"
+        "svg_sha256": "7d13ade34885f49d53db2ad7aeca35966f2f6dc0cca83f48f0ca7e1b01da3bc0"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "bf278ea42f99f664f8ff6f7476af8124491280ba31d16f89f5a18bb093f1bc8b"
+        "svg_sha256": "7d13ade34885f49d53db2ad7aeca35966f2f6dc0cca83f48f0ca7e1b01da3bc0"
       },
       {
         "name": "bpr-light-all-round",
-        "svg_sha256": "bf278ea42f99f664f8ff6f7476af8124491280ba31d16f89f5a18bb093f1bc8b"
+        "svg_sha256": "7d13ade34885f49d53db2ad7aeca35966f2f6dc0cca83f48f0ca7e1b01da3bc0"
       },
       {
         "name": "bpr-light-sector",
-        "svg_sha256": "bf278ea42f99f664f8ff6f7476af8124491280ba31d16f89f5a18bb093f1bc8b"
+        "svg_sha256": "7d13ade34885f49d53db2ad7aeca35966f2f6dc0cca83f48f0ca7e1b01da3bc0"
       }
     ]
   }

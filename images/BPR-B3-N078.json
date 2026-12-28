@@ -61,18 +61,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.959,
-        "chamfer": 0.998,
-        "hausdorff95": 0.997
+        "blurred_ssim": 0.971,
+        "chamfer": 0.999,
+        "hausdorff95": 0.998
       },
-      "svg_sha256": "eb2f64634379c5b38b5d0c9207476226d62f2b687fe6e19b107fe23bbe8b0d4c",
+      "svg_sha256": "47aa4419dbbceae135d3e00ab3481be8dfd3f6f6a5d50d40bcad4ef3d4c44bb1",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -81,11 +81,11 @@
     "families": [
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "eb2f64634379c5b38b5d0c9207476226d62f2b687fe6e19b107fe23bbe8b0d4c"
+        "svg_sha256": "47aa4419dbbceae135d3e00ab3481be8dfd3f6f6a5d50d40bcad4ef3d4c44bb1"
       },
       {
         "name": "bpr-light-all-round",
-        "svg_sha256": "eb2f64634379c5b38b5d0c9207476226d62f2b687fe6e19b107fe23bbe8b0d4c"
+        "svg_sha256": "47aa4419dbbceae135d3e00ab3481be8dfd3f6f6a5d50d40bcad4ef3d4c44bb1"
       }
     ]
   }

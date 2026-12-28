@@ -63,18 +63,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.963,
-        "chamfer": 0.998,
-        "hausdorff95": 0.997
+        "blurred_ssim": 0.981,
+        "chamfer": 0.999,
+        "hausdorff95": 0.998
       },
-      "svg_sha256": "60536420ec41439353b003006a335db1d45b2fe053ecd1eefa025dadb9059786",
+      "svg_sha256": "1acf058ef95b14da4372e85367b8dcc6da5f877247563bcb8a5d53e3cd0b47be",
       "tool_version": "0.1.0",
       "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -83,15 +83,15 @@
     "families": [
       {
         "name": "bpr-pushed-convoy",
-        "svg_sha256": "60536420ec41439353b003006a335db1d45b2fe053ecd1eefa025dadb9059786"
+        "svg_sha256": "1acf058ef95b14da4372e85367b8dcc6da5f877247563bcb8a5d53e3cd0b47be"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "60536420ec41439353b003006a335db1d45b2fe053ecd1eefa025dadb9059786"
+        "svg_sha256": "1acf058ef95b14da4372e85367b8dcc6da5f877247563bcb8a5d53e3cd0b47be"
       },
       {
         "name": "bpr-light-sector",
-        "svg_sha256": "60536420ec41439353b003006a335db1d45b2fe053ecd1eefa025dadb9059786"
+        "svg_sha256": "1acf058ef95b14da4372e85367b8dcc6da5f877247563bcb8a5d53e3cd0b47be"
       }
     ]
   }

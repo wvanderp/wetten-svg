@@ -2,32 +2,32 @@
   <title>40: Artikel 3.17 Schip dat recht van voorrang heeft.</title>
   <desc>Artikel 3.17 Schip dat recht van voorrang heeft.</desc>
   <defs>
-    <path id="wave" d="M-27 -3C-14 -3 -4 3 9.5 3C23 3 33 -3 46 -3C59.5 -3 69.5 3 82.5 3C96 3 106 -3 119.5 -3C132.5 -3 142.5 3 156 3C169 3 179 -3 192.5 -3C206 -3 215.5 3 229 3C242.5 3 252.5 -3 265.5 -3C279 -3 289 3 302 3C315.5 3 325.5 -3 339 -3C352 -3 362 3 375.5 3C388.5 3 398.5 -3 412 -3C425.5 -3 435.5 3 448.5 3C462 3 472 -3 485 -3C498.5 -3 508.5 3 522 3C535 3 545 -3 558.5 -3C571.5 -3 581.5 3 595 3C608.5 3 618 -3 631.5 -3C645 -3 655 3 668 3"/>
+    <path id="wave" d="M-28 -3.5C-14.5 -3.5 -4.5 3.5 9 3.5C22.5 3.5 32 -3.5 45.5 -3.5C59 -3.5 68.5 3.5 82 3.5C95.5 3.5 105.5 -3.5 119 -3.5C132.5 -3.5 142 3.5 155.5 3.5C169 3.5 178.5 -3.5 192 -3.5C205.5 -3.5 215.5 3.5 229 3.5C242.5 3.5 252 -3.5 265.5 -3.5C279 -3.5 288.5 3.5 302 3.5C315.5 3.5 325.5 -3.5 339 -3.5C352.5 -3.5 362 3.5 375.5 3.5C389 3.5 399 -3.5 412.5 -3.5C426 -3.5 435.5 3.5 449 3.5C462.5 3.5 472 -3.5 485.5 -3.5C499 -3.5 509 3.5 522.5 3.5C536 3.5 545.5 -3.5 559 -3.5C572.5 -3.5 582 3.5 595.5 3.5C609 3.5 619 -3.5 632.5 -3.5C646 -3.5 655.5 3.5 669 3.5"/>
     <clipPath id="water"><rect x="4" y="4" width="632" height="474"/></clipPath>
   </defs>
   <rect width="640" height="482" fill="#ffffff"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
   <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="392.5"/>
-    <use xlink:href="#wave" y="406"/>
-    <use xlink:href="#wave" y="419.5"/>
+    <use xlink:href="#wave" y="393"/>
+    <use xlink:href="#wave" y="406.5"/>
+    <use xlink:href="#wave" y="420"/>
   </g>
-  <path d="M106 296.5H531L585 347.5 534.5 437.5H74L61 399.5Z" fill="#ffffff"/>
+  <path d="M106.5 296.5H531L585 347.5 534.5 437.5H74L61 399.5Z" fill="#ffffff"/>
   <g fill="none" stroke="#000000" stroke-width="4.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="433"/>
-    <use xlink:href="#wave" y="446.5"/>
+    <use xlink:href="#wave" y="433.5"/>
+    <use xlink:href="#wave" y="447"/>
     <use xlink:href="#wave" y="460"/>
-    <use xlink:href="#wave" y="474"/>
+    <use xlink:href="#wave" y="473.5"/>
   </g>
-  <g fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round">
-    <path d="M76 435.5 61 399.5 106 296.5H531L585 347.5 534.5 435.5M61 399.5H502.5L585 347.5"/>
-    <path d="M202 387.5H121V374.5L148.5 318.5H202M121 374.5H202" fill="#ffffff"/>
-    <path d="M165.5 298.5 140 350C153 369 184.5 369 194.5 359.5L184 298.5" fill="#ffffff"/>
-    <ellipse cx="175" cy="298.5" rx="9" ry="4" fill="#ffffff"/>
-    <path d="M202 387.5V312.5L230 254H280V331L252.5 387.5ZM202 312.5H252.5V387.5M252.5 312.5 280 254" fill="#ffffff"/>
+  <g fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M76 435.5 61 399.5 106.5 296.5H531L585 347.5 534.5 435.5M61 399.5H502.5L585 347.5"/>
+    <path d="M202 387.5H121.5V375.5L148.5 319H202M121.5 375.5H202" fill="#ffffff"/>
+    <path d="M164.5 299.5 139 351C152 370 183.5 370 193.5 360.5L183 299.5" fill="#ffffff"/>
+    <ellipse cx="175" cy="299.5" rx="9" ry="4" fill="#ffffff"/>
+    <path d="M202 387.5V313L230 254.5H279.5V331.5L252 387.5ZM202 313H252V387.5M252 313 279.5 254.5" fill="#ffffff"/>
     <path d="M513.5 158V341"/>
   </g>
   <!-- The day marks -->
-  <polygon points="513,170 381,215.5 513,234.5" fill="#bb1e10" stroke="#000000" stroke-width="1"/>
+  <polygon points="514.5,170.5 382.5,216 514.5,235" fill="#bb1e10" stroke="#000000" stroke-width="1"/>
   <rect x="2" y="2" width="636" height="478" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

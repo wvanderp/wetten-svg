@@ -903,7 +903,24 @@ def compare(
     rgb = _shrunk(without_screen(_rgb(load_source(sidecar, project))))
     target = _Target(without_specks(families(rgb)), rgb)
     # A render of about the size of the source keeps the anti-aliasing the same.
-    return register(_rgb(render_svg(svg, rgb.shape[1])), target, accept)
+    render = _rgb(render_svg(svg, rgb.shape[1]))
+    if not accept:
+        return register(render, target)
+    accepted = False
+
+    def check(comparison: Comparison) -> bool:
+        nonlocal accepted
+        accepted = accept(comparison)
+        return accepted
+
+    found = register(render, target, check)
+    if not accepted:
+        # The search for the least difference in shape can miss a placement that passes, and that
+        # the search for the best scores does find.
+        best = register(render, target)
+        if accept(best):
+            return best
+    return found
 
 
 def _shrunk(rgb: np.ndarray) -> np.ndarray:

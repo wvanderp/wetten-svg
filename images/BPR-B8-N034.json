@@ -64,17 +64,17 @@
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-28"
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.957,
-        "chamfer": 0.998,
+        "blurred_ssim": 0.972,
+        "chamfer": 0.999,
         "hausdorff95": 0.995
       },
-      "svg_sha256": "993e151b46b3ebf935e52b470b37afc199da39cbc785ad2d71239fb0a7e2d829",
+      "svg_sha256": "39a99be790dd5b5aa221b1043a5c09cc47da64c30c48689fa0617b540d1595f7",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-27"
     }
   },
   "relations": {
@@ -83,7 +83,7 @@
     "families": [
       {
         "name": "bpr-banded-pole",
-        "svg_sha256": "993e151b46b3ebf935e52b470b37afc199da39cbc785ad2d71239fb0a7e2d829"
+        "svg_sha256": "39a99be790dd5b5aa221b1043a5c09cc47da64c30c48689fa0617b540d1595f7"
       }
     ]
   }

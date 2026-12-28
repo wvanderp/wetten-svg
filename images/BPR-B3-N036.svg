@@ -2,49 +2,49 @@
   <title>15: Artikel 3.10, lid 2: Duwstel dat wordt geassisteerd.</title>
   <desc>Artikel 3.10, lid 2: Duwstel dat wordt geassisteerd.</desc>
   <defs>
-    <path id="wave" d="M-38.5 3C-25.5 3 -15.5 -3 -2 -3C11.5 -3 21 3 34.5 3C48 3 57.5 -3 71 -3C84.5 -3 94.5 3 107.5 3C121 3 131 -3 144 -3C157.5 -3 167.5 3 181 3C194 3 204 -3 217.5 -3C230.5 -3 240.5 3 254 3C267.5 3 277 -3 290.5 -3C304 -3 314 3 327 3C340.5 3 350.5 -3 363.5 -3C377 -3 387 3 400 3C413.5 3 423.5 -3 437 -3C450 -3 460 3 473.5 3C486.5 3 496.5 -3 510 -3C523.5 -3 533 3 546.5 3C560 3 570 -3 583 -3C596.5 -3 606.5 3 619.5 3C633 3 643 -3 656.5 -3"/>
+    <path id="wave" d="M-40.5 3C-27 3 -17.5 -3 -4 -3C9.5 -3 19 3 32.5 3C46 3 55.5 -3 69 -3C82.5 -3 92 3 105.5 3C119 3 128.5 -3 142 -3C155.5 -3 165.5 3 179 3C192.5 3 202 -3 215.5 -3C229 -3 238.5 3 252 3C265.5 3 275 -3 288.5 -3C302 -3 311.5 3 325 3C338.5 3 348 -3 361.5 -3C375 -3 384.5 3 398 3C411.5 3 421.5 -3 435 -3C448.5 -3 458 3 471.5 3C485 3 494.5 -3 508 -3C521.5 -3 531 3 544.5 3C558 3 567.5 -3 581 -3C594.5 -3 604 3 617.5 3C631 3 641 -3 654.5 -3C668 -3 677.5 3 691 3"/>
     <clipPath id="water"><rect x="0" y="0" width="640" height="488"/></clipPath>
   </defs>
   <rect width="640" height="488" fill="#000000"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
   <g fill="none" stroke="#ffffff" stroke-width="6" clip-path="url(#water)">
-    <use xlink:href="#wave" y="295"/>
-    <use xlink:href="#wave" y="309"/>
-    <use xlink:href="#wave" y="323"/>
-    <use xlink:href="#wave" y="337"/>
-    <use xlink:href="#wave" y="351"/>
+    <use xlink:href="#wave" y="295.5"/>
+    <use xlink:href="#wave" y="309.5"/>
+    <use xlink:href="#wave" y="323.5"/>
+    <use xlink:href="#wave" y="337.5"/>
+    <use xlink:href="#wave" y="351.5"/>
     <use xlink:href="#wave" y="365"/>
     <use xlink:href="#wave" y="379"/>
     <use xlink:href="#wave" y="393"/>
     <use xlink:href="#wave" y="407"/>
     <use xlink:href="#wave" y="421"/>
-    <use xlink:href="#wave" y="435"/>
-    <use xlink:href="#wave" y="449"/>
-    <use xlink:href="#wave" y="463"/>
-    <use xlink:href="#wave" y="477"/>
-    <use xlink:href="#wave" y="491"/>
+    <use xlink:href="#wave" y="434.5"/>
+    <use xlink:href="#wave" y="448.5"/>
+    <use xlink:href="#wave" y="462.5"/>
+    <use xlink:href="#wave" y="476.5"/>
+    <use xlink:href="#wave" y="490.5"/>
   </g>
-  <path d="M180.5 441.5H465L499 412.5 572.5 270H256.5L180.5 412.5Z" fill="#000000"/>
-  <path d="M141 276.5H256.5V430.5H76.5V401Z" fill="#000000"/>
+  <path d="M181.5 442H465.5L499.5 412.5 573 270H257L181.5 412.5Z" fill="#000000"/>
+  <path d="M140.5 276.5H257V430.5H76V401Z" fill="#000000"/>
   <g fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round">
-    <path d="M180.5 441.5H465L499 412.5H180.5ZM499 412.5 572.5 270H256.5L180.5 412.5M222 336.5H537.5M413.5 270 338.5 412.5V441.5"/>
-    <path d="M156.5 276.5H141L76.5 401V430.5H182M76.5 401H187.5M242.5 276.5H255.5"/>
-    <path d="M157.5 226 190 162.5H254.5L240.5 231 238 293 205.5 357.5V367.5H157.5Z" fill="#000000" stroke="none"/>
-    <path d="M157.5 226 190 162.5H254.5L221.5 226ZM157.5 226V367.5H205.5V297.5H157.5M221.5 226 205 297.5 240.5 231M254.5 162.5 240.5 231V299"/>
-    <path d="M557.5 32H529.5V156M530 202V301M111 212.5H141V280M325.5 233H295V271M82 270H111.5V337M496 289.5H468V374M45.5 337.5H69.5V349M247 376.5H218.5V414M573 74H553L497.5 179H527M46 337H78V400M537.5 336.5Q565 347.5 640 351.5"/>
+    <path d="M181.5 442H465.5L499.5 412.5H181.5ZM499.5 412.5 573 270H257L181.5 412.5M222.5 336.5H538M413.5 270 338.5 412.5V442"/>
+    <path d="M156 276.5H140.5L76 401V430.5H181.5M76 401H187M242.5 276.5H255.5"/>
+    <path d="M157.5 226.5 190 162.5H254.5L240.5 231 238 293 205.5 357.5V367.5H157.5Z" fill="#000000" stroke="none"/>
+    <path d="M157.5 226.5 190 162.5H254.5L221 226.5ZM157.5 226.5V367.5H205.5V297.5H157.5M221 226.5 205 297.5 240.5 231M254.5 162.5 240.5 231V299"/>
+    <path d="M557 32H529V156M530 202V301M111 213H140.5V280M326 233H295.5V271M82 270H111.5V337M496 289H468V373.5M45.5 337.5H69.5V349M247.5 376.5H219V414M573 74H553L497.5 179H527M46 337H78V400M538 336.5Q565.5 347.5 640 351.5" stroke-width="2"/>
   </g>
   <!-- The lights; those with a dot are hidden from the viewer -->
   <rect x="305" y="213" width="40.5" height="40.5" fill="#e8112d"/>
-  <circle cx="325.5" cy="233" r="6" fill="#000000"/>
-  <rect x="91" y="192" width="40.5" height="40.5" fill="#ffdd00"/>
-  <circle cx="111" cy="212.5" r="6" fill="#000000"/>
+  <circle cx="326" cy="233" r="6" fill="#000000"/>
+  <rect x="91" y="192.5" width="40.5" height="40.5" fill="#ffdd00"/>
+  <circle cx="111" cy="213" r="6" fill="#000000"/>
   <rect x="62" y="250" width="40.5" height="40.5" fill="#ffdd00"/>
   <circle cx="82" cy="270" r="6" fill="#000000"/>
   <rect x="25" y="317" width="40.5" height="40.5" fill="#ffdd00"/>
   <circle cx="45.5" cy="337.5" r="6" fill="#000000"/>
   <rect x="227" y="356" width="40.5" height="40.5" fill="#00a650"/>
-  <rect x="537" y="12" width="40.5" height="40.5" fill="#ffffff"/>
-  <rect x="563" y="53" width="40.5" height="40.5" fill="#ffffff"/>
-  <rect x="476" y="269" width="40.5" height="40.5" fill="#ffffff"/>
-  <rect x="507" y="159" width="40.5" height="40.5" fill="#ffffff"/>
+  <rect x="536" y="12" width="40.5" height="40.5" fill="#ffffff"/>
+  <rect x="561" y="53" width="40.5" height="40.5" fill="#ffffff"/>
+  <rect x="475" y="269" width="40.5" height="40.5" fill="#ffffff"/>
+  <rect x="507.5" y="159" width="40.5" height="40.5" fill="#ffffff"/>
 </svg>

@@ -65,14 +65,14 @@
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "1bb20ad44863733120f161a3593d9de6eda59c177dff64889ec3444b1c6843b9",
+      "svg_sha256": "dc3881e323e72c8b0a516acc5a21a53b560f2a29e5c163dfdc7af85bcca69ec1",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -81,19 +81,19 @@
     "families": [
       {
         "name": "bpr-floating-object-moored",
-        "svg_sha256": "1bb20ad44863733120f161a3593d9de6eda59c177dff64889ec3444b1c6843b9"
+        "svg_sha256": "dc3881e323e72c8b0a516acc5a21a53b560f2a29e5c163dfdc7af85bcca69ec1"
       },
       {
         "name": "bpr-quay",
-        "svg_sha256": "1bb20ad44863733120f161a3593d9de6eda59c177dff64889ec3444b1c6843b9"
+        "svg_sha256": "dc3881e323e72c8b0a516acc5a21a53b560f2a29e5c163dfdc7af85bcca69ec1"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "1bb20ad44863733120f161a3593d9de6eda59c177dff64889ec3444b1c6843b9"
+        "svg_sha256": "dc3881e323e72c8b0a516acc5a21a53b560f2a29e5c163dfdc7af85bcca69ec1"
       },
       {
         "name": "bpr-light-all-round",
-        "svg_sha256": "1bb20ad44863733120f161a3593d9de6eda59c177dff64889ec3444b1c6843b9"
+        "svg_sha256": "dc3881e323e72c8b0a516acc5a21a53b560f2a29e5c163dfdc7af85bcca69ec1"
       }
     ]
   }

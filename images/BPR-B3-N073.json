@@ -32,10 +32,10 @@
       "height": 474
     },
     "crop": {
-      "x": 5,
-      "y": 3,
-      "width": 624,
-      "height": 470
+      "x": 1,
+      "y": 0,
+      "width": 629,
+      "height": 474
     }
   },
   "semantics": {
@@ -60,18 +60,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.961,
+        "blurred_ssim": 0.974,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "6b84b443663561726e880d7f6a0c8999986bcfafec4e2f2d9babd3704d1b9f03",
+      "svg_sha256": "51bb63a2d570df596fc52eede372c816cb422907365342cf1f695f16fb598b40",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -80,15 +80,15 @@
     "families": [
       {
         "name": "bpr-vessel-motor",
-        "svg_sha256": "6b84b443663561726e880d7f6a0c8999986bcfafec4e2f2d9babd3704d1b9f03"
+        "svg_sha256": "51bb63a2d570df596fc52eede372c816cb422907365342cf1f695f16fb598b40"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "6b84b443663561726e880d7f6a0c8999986bcfafec4e2f2d9babd3704d1b9f03"
+        "svg_sha256": "51bb63a2d570df596fc52eede372c816cb422907365342cf1f695f16fb598b40"
       },
       {
         "name": "bpr-mark-pennant",
-        "svg_sha256": "6b84b443663561726e880d7f6a0c8999986bcfafec4e2f2d9babd3704d1b9f03"
+        "svg_sha256": "51bb63a2d570df596fc52eede372c816cb422907365342cf1f695f16fb598b40"
       }
     ]
   }

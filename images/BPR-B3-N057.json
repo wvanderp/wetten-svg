@@ -61,18 +61,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.992,
+        "blurred_ssim": 0.994,
         "chamfer": 0.999,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "cd8076702f663823b76ea2862541bbc18b05dd041407de381ccb03ebfa40e2de",
+      "svg_sha256": "16b4391183560d1b50728842f757dfff57d75707863fb6a950953edde4ddc5df",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -81,15 +81,15 @@
     "families": [
       {
         "name": "bpr-vessel-barge",
-        "svg_sha256": "cd8076702f663823b76ea2862541bbc18b05dd041407de381ccb03ebfa40e2de"
+        "svg_sha256": "16b4391183560d1b50728842f757dfff57d75707863fb6a950953edde4ddc5df"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "cd8076702f663823b76ea2862541bbc18b05dd041407de381ccb03ebfa40e2de"
+        "svg_sha256": "16b4391183560d1b50728842f757dfff57d75707863fb6a950953edde4ddc5df"
       },
       {
         "name": "bpr-mark-cone",
-        "svg_sha256": "cd8076702f663823b76ea2862541bbc18b05dd041407de381ccb03ebfa40e2de"
+        "svg_sha256": "16b4391183560d1b50728842f757dfff57d75707863fb6a950953edde4ddc5df"
       }
     ]
   }

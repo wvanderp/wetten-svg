@@ -60,18 +60,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.968,
+        "blurred_ssim": 0.97,
         "chamfer": 0.998,
         "hausdorff95": 0.995
       },
-      "svg_sha256": "b949f8a5a11284031643ef352b0dabad0c768b4f9f42a50b315f11a2da1e150f",
+      "svg_sha256": "a99832eea0ee67101594b528ce1ce269058831dfc4a6f31e61a8cb6604267f78",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -80,7 +80,7 @@
     "families": [
       {
         "name": "bpr-mark-ball",
-        "svg_sha256": "b949f8a5a11284031643ef352b0dabad0c768b4f9f42a50b315f11a2da1e150f"
+        "svg_sha256": "a99832eea0ee67101594b528ce1ce269058831dfc4a6f31e61a8cb6604267f78"
       }
     ]
   }

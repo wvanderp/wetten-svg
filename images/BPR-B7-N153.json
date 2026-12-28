@@ -54,18 +54,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.968,
+        "blurred_ssim": 0.975,
         "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "b8c557103d3483a5a82bc68686b1902e091236a02bb13a81ec59e3837d6b391f",
+      "svg_sha256": "08b2b0dd06a939b005b4f02de501bcce6d38900ff530d56f12da0e4db1be7aec",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -74,11 +74,11 @@
     "families": [
       {
         "name": "bpr-bridge-movable-open",
-        "svg_sha256": "b8c557103d3483a5a82bc68686b1902e091236a02bb13a81ec59e3837d6b391f"
+        "svg_sha256": "08b2b0dd06a939b005b4f02de501bcce6d38900ff530d56f12da0e4db1be7aec"
       },
       {
         "name": "bpr-bridge-water",
-        "svg_sha256": "b8c557103d3483a5a82bc68686b1902e091236a02bb13a81ec59e3837d6b391f"
+        "svg_sha256": "08b2b0dd06a939b005b4f02de501bcce6d38900ff530d56f12da0e4db1be7aec"
       }
     ]
   }

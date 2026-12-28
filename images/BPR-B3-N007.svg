@@ -2,5 +2,5 @@
   <title>bol (artikel 3.04)</title>
   <desc>bol.</desc>
   <circle cx="85" cy="85" r="83.5" fill="#ffffff" stroke="#000000" stroke-width="3"/>
-  <path d="M82 1.5Q37.5 85 82 168.5M1.5 83Q65 125 168.5 83" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M82 1.5Q38.5 85 82 168.5M1.5 83Q65 125 168.5 83" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

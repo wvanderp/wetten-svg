@@ -2,42 +2,42 @@
   <title>11: Artikel 3.09, lid 4: Laatste lengte van een sleep bestaande uit meer dan twee langszijde van elkaar vastgemaakte schepen</title>
   <desc>Artikel 3.09, lid 4: Laatste lengte van een sleep bestaande uit meer dan twee langszijde van elkaar vastgemaakte schepen.</desc>
   <defs>
-    <path id="wave" d="M-64 3C-50.5 3 -40.5 -3 -27 -3C-14 -3 -4 3 9.5 3C23 3 33 -3 46 -3C59.5 -3 69.5 3 83 3C96 3 106 -3 119.5 -3C133 -3 142.5 3 156 3C169.5 3 179.5 -3 193 -3C206 -3 216 3 229.5 3C243 3 252.5 -3 266 -3C279.5 -3 289.5 3 302.5 3C316 3 326 -3 339.5 -3C352.5 -3 362.5 3 376 3C389.5 3 399.5 -3 412.5 -3C426 -3 436 3 449.5 3C462.5 3 472.5 -3 486 -3C499.5 -3 509 3 522.5 3C536 3 546 -3 559 -3C572.5 -3 582.5 3 596 3C609.5 3 619 -3 632.5 -3C646 -3 656 3 669 3"/>
+    <path id="wave" d="M-27 -3C-13.5 -3 -4 3 9.5 3C23 3 33 -3 46.5 -3C60 -3 69.5 3 83 3C96.5 3 106 -3 119.5 -3C133 -3 142.5 3 156 3C169.5 3 179.5 -3 193 -3C206.5 -3 216 3 229.5 3C243 3 252.5 -3 266 -3C279.5 -3 289 3 302.5 3C316 3 326 -3 339.5 -3C353 -3 362.5 3 376 3C389.5 3 399 -3 412.5 -3C426 -3 435.5 3 449 3C462.5 3 472.5 -3 486 -3C499.5 -3 509 3 522.5 3C536 3 545.5 -3 559 -3C572.5 -3 582 3 595.5 3C609 3 619 -3 632.5 -3C646 -3 655.5 3 669 3"/>
     <clipPath id="water"><rect x="0" y="0" width="640" height="484"/></clipPath>
   </defs>
   <rect width="640" height="484" fill="#000000"/>
   <!-- The water behind the ship, the ship, and the water in front of it -->
   <g fill="none" stroke="#ffffff" stroke-width="6.5" clip-path="url(#water)">
-    <use xlink:href="#wave" y="251"/>
-    <use xlink:href="#wave" y="265"/>
-    <use xlink:href="#wave" y="279.5"/>
-    <use xlink:href="#wave" y="293.5"/>
-    <use xlink:href="#wave" y="307.5"/>
+    <use xlink:href="#wave" y="251.5"/>
+    <use xlink:href="#wave" y="265.5"/>
+    <use xlink:href="#wave" y="280"/>
+    <use xlink:href="#wave" y="294"/>
+    <use xlink:href="#wave" y="308"/>
     <use xlink:href="#wave" y="322"/>
     <use xlink:href="#wave" y="336"/>
-    <use xlink:href="#wave" y="350"/>
-    <use xlink:href="#wave" y="364"/>
+    <use xlink:href="#wave" y="350.5"/>
+    <use xlink:href="#wave" y="364.5"/>
     <use xlink:href="#wave" y="378.5"/>
     <use xlink:href="#wave" y="392.5"/>
-    <use xlink:href="#wave" y="406.5"/>
+    <use xlink:href="#wave" y="407"/>
     <use xlink:href="#wave" y="421"/>
     <use xlink:href="#wave" y="435"/>
   </g>
-  <path d="M209 179.5H547.5L585 223.5 448.5 456H74.5L64.5 425.5Z" fill="#000000"/>
+  <path d="M210.5 180H547L582.5 223.5 448 456.5H74L64.5 426Z" fill="#000000"/>
   <g fill="none" stroke="#ffffff" stroke-width="6.5" clip-path="url(#water)">
     <use xlink:href="#wave" y="449"/>
     <use xlink:href="#wave" y="463"/>
     <use xlink:href="#wave" y="477.5"/>
   </g>
   <g fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">
-    <path d="M73.5 454 64.5 425.5 209 179.5H547.5L585 223.5 450.5 453M161.5 260.5H519.5L585 223.5M499 260.5 538.5 302 471 342.5H113M450.5 342.5 490.5 385 418.5 425.5H64.5"/>
-    <path d="M152 181H183V223M501 26.5H463V219M53 343.5H88V376M408 188H372V380M585 223.5Q612 235 640 244M538.5 302Q580 324 640 341M490.5 385Q560 411 640 428"/>
+    <path d="M73 454.5 64.5 426 210.5 180H547L582.5 223.5 450 453.5M161 261.5H519L582.5 223.5M497.5 261.5 537 303 469.5 343H111.5M450 343 490 385 418 426H64.5"/>
+    <path d="M153.5 181.5H184V223M501 27.5H463V218.5M53 343.5H88V376M408.5 188H372.5V379M582.5 223.5Q611.5 235.5 640 244.5M537 303Q578.5 324.5 640 341.5M490 385Q558.5 413 640 428.5" stroke-width="2"/>
   </g>
   <!-- The lights; those with a dot are hidden from the viewer -->
-  <rect x="132" y="161" width="40" height="40" fill="#ffffff"/>
-  <circle cx="152" cy="181" r="6" fill="#000000"/>
-  <rect x="33.5" y="323.5" width="40" height="40" fill="#ffffff"/>
-  <circle cx="53.5" cy="343.5" r="6" fill="#000000"/>
-  <circle cx="501" cy="26.5" r="27" fill="#ffffff"/>
-  <circle cx="409" cy="188" r="27" fill="#ffffff"/>
+  <rect x="133" y="161.5" width="40" height="40" fill="#ffffff"/>
+  <circle cx="153.5" cy="181.5" r="6" fill="#000000"/>
+  <rect x="33" y="323.5" width="40" height="40" fill="#ffffff"/>
+  <circle cx="53" cy="343.5" r="6" fill="#000000"/>
+  <circle cx="501" cy="27.5" r="26.5" fill="#ffffff"/>
+  <circle cx="409" cy="188" r="26.5" fill="#ffffff"/>
 </svg>

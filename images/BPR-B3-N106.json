@@ -32,10 +32,10 @@
       "height": 473
     },
     "crop": {
-      "x": 3,
-      "y": 2,
-      "width": 622,
-      "height": 468
+      "x": 0,
+      "y": 0,
+      "width": 626,
+      "height": 473
     }
   },
   "semantics": {
@@ -65,14 +65,14 @@
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "9ca95986e7c6c0bf139d01b57b66ba300d78d54f2ad605246ed2982c5f40d88c",
+      "svg_sha256": "4f17d3282f7a0c08964a583220eab8a19351a2840c143b104e2b01848c4f5fbd",
       "tool_version": "0.1.0",
       "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -81,23 +81,23 @@
     "families": [
       {
         "name": "bpr-vessel-bow-view",
-        "svg_sha256": "9ca95986e7c6c0bf139d01b57b66ba300d78d54f2ad605246ed2982c5f40d88c"
+        "svg_sha256": "4f17d3282f7a0c08964a583220eab8a19351a2840c143b104e2b01848c4f5fbd"
       },
       {
         "name": "bpr-anchor-on-bed",
-        "svg_sha256": "9ca95986e7c6c0bf139d01b57b66ba300d78d54f2ad605246ed2982c5f40d88c"
+        "svg_sha256": "4f17d3282f7a0c08964a583220eab8a19351a2840c143b104e2b01848c4f5fbd"
       },
       {
         "name": "bpr-anchor-buoy",
-        "svg_sha256": "9ca95986e7c6c0bf139d01b57b66ba300d78d54f2ad605246ed2982c5f40d88c"
+        "svg_sha256": "4f17d3282f7a0c08964a583220eab8a19351a2840c143b104e2b01848c4f5fbd"
       },
       {
         "name": "bpr-radar-reflector",
-        "svg_sha256": "9ca95986e7c6c0bf139d01b57b66ba300d78d54f2ad605246ed2982c5f40d88c"
+        "svg_sha256": "4f17d3282f7a0c08964a583220eab8a19351a2840c143b104e2b01848c4f5fbd"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "9ca95986e7c6c0bf139d01b57b66ba300d78d54f2ad605246ed2982c5f40d88c"
+        "svg_sha256": "4f17d3282f7a0c08964a583220eab8a19351a2840c143b104e2b01848c4f5fbd"
       }
     ]
   }

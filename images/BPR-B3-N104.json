@@ -32,10 +32,10 @@
       "height": 477
     },
     "crop": {
-      "x": 2,
-      "y": 4,
-      "width": 622,
-      "height": 472
+      "x": 0,
+      "y": 0,
+      "width": 625,
+      "height": 477
     },
     "ignore": [
       {
@@ -69,18 +69,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.958,
+        "blurred_ssim": 0.973,
         "chamfer": 0.999,
-        "hausdorff95": 0.997
+        "hausdorff95": 0.998
       },
-      "svg_sha256": "9bd00a15a0b06173ba3a2db372fe26774cbf2c2ae0a2a32c066cb3edc03abad7",
+      "svg_sha256": "3f8cd4ccd466b5208aeecd7eedb29d78db5863883416529904527b96404437e1",
       "tool_version": "0.1.0",
       "date": "2026-12-27"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "relations": {
@@ -89,15 +89,15 @@
     "families": [
       {
         "name": "bpr-vessel-bow-view",
-        "svg_sha256": "9bd00a15a0b06173ba3a2db372fe26774cbf2c2ae0a2a32c066cb3edc03abad7"
+        "svg_sha256": "3f8cd4ccd466b5208aeecd7eedb29d78db5863883416529904527b96404437e1"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "9bd00a15a0b06173ba3a2db372fe26774cbf2c2ae0a2a32c066cb3edc03abad7"
+        "svg_sha256": "3f8cd4ccd466b5208aeecd7eedb29d78db5863883416529904527b96404437e1"
       },
       {
         "name": "bpr-mark-red-white-flag",
-        "svg_sha256": "9bd00a15a0b06173ba3a2db372fe26774cbf2c2ae0a2a32c066cb3edc03abad7"
+        "svg_sha256": "3f8cd4ccd466b5208aeecd7eedb29d78db5863883416529904527b96404437e1"
       }
     ]
   }
