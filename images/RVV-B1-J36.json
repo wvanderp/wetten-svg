@@ -39,12 +39,16 @@
       "white"
     ],
     "meaning_nl": "IJzel of sneeuw",
+    "meaning_en": "Black ice or snow",
     "category": "information",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Black ice or snow (Netherlands RVV-B1-J36).svg",
+    "categories": [
+      "Category:SVG warning road signs of the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -66,7 +70,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

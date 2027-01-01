@@ -48,6 +48,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.37: Vissersschip.",
+    "meaning_en": "Article 3.37: Fishing vessel.",
     "category": "day-mark",
     "colors": [
       "black",
@@ -57,14 +58,20 @@
     "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Fishing vessel, day marks (Netherlands BPR-B3-N135).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling",
+      "Category:Day shapes"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Toestemming te meren voor het onmiddellijk van of aan boord zetten van een auto",
+    "meaning_en": "Making fast permitted for immediately putting a car ashore or on board",
     "category": "information",
     "colors": [
       "blue",
@@ -43,7 +44,10 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Making fast permitted for loading or unloading a car (Netherlands BPR-B7-E07_01).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -55,9 +59,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

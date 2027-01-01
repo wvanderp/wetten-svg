@@ -39,12 +39,17 @@
       "white"
     ],
     "meaning_nl": "Lage beslissingwegwijzer langs autosnelweg voor de doorgaande richting, met interlokale doelen en routenummer autosnelweg",
+    "meaning_en": "Low direction sign at the decision point along a motorway for the through direction, with interlocal destinations and motorway route number",
     "category": "information",
     "text_content": "A 44, Haarlem 23, Amsterdam 34",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Low motorway direction sign for the through direction (Netherlands RVV-B1-K01).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, direction",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -60,7 +65,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

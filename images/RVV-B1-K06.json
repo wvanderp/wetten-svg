@@ -40,12 +40,17 @@
       "yellow"
     ],
     "meaning_nl": "Beslissingswegwijzer langs niet-autosnelweg met interlokale doelen en routenummer niet-autosnelweg",
+    "meaning_en": "Direction sign at the decision point along a non-motorway with interlocal destinations and non-motorway route number",
     "category": "information",
     "text_content": "N 212, Montfoort 7, Woerden 14",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Direction sign on a non-motorway (Netherlands RVV-B1-K06).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, direction",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -67,7 +72,7 @@
       "SAMnl"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

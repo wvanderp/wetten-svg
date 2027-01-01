@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.21: Bijkomende tekens van stilliggende gekoppelde samenstellen die bepaalde gevaarlijke stoffen vervoeren.",
+    "meaning_en": "Article 3.21: Additional marks of stationary side-by-side formations carrying certain dangerous substances.",
     "category": "day-mark",
     "colors": [
       "black",
@@ -50,14 +51,20 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Stationary side-by-side formation carrying dangerous substances, day marks (Netherlands BPR-B3-N091).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling",
+      "Category:Day shapes"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-26",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

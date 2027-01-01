@@ -41,19 +41,26 @@
       "black"
     ],
     "meaning_nl": "Teken tot snelheid verminderen",
+    "meaning_en": "Signal to reduce speed",
     "category": "other",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Traffic controller, reduce speed (Netherlands RVV-B2-N002-3).svg",
+    "categories": [
+      "Category:Hand signals",
+      "Category:Traffic controllers"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

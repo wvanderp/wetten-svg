@@ -41,12 +41,16 @@
       "yellow"
     ],
     "meaning_nl": "Verkeerslichten",
+    "meaning_en": "Traffic lights",
     "category": "information",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Traffic lights (Netherlands RVV-B1-J32).svg",
+    "categories": [
+      "Category:SVG warning road signs of the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -64,9 +68,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

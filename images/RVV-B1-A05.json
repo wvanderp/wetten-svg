@@ -39,12 +39,17 @@
       "white"
     ],
     "meaning_nl": "Einde adviessnelheid",
+    "meaning_en": "End of advisory speed",
     "category": "information",
     "text_content": "50 km/h",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:End of advisory speed (Netherlands RVV-B1-A05).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, speed restrictions",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -66,7 +71,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

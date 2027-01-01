@@ -38,12 +38,17 @@
       "white"
     ],
     "meaning_nl": "Verplicht gebruik passeerbaan of passeerstrook (rijbaan of -strook om ingehaald te kunnen worden), uitsluitend bestemd voor landbouw- en bosbouwtrekkers, motorrijtuigen met beperkte snelheid en mobiele machines",
+    "meaning_en": "Mandatory use of the passing carriageway or lane (a carriageway or lane on which to be overtaken), intended only for agricultural and forestry tractors, motor vehicles with limited speed and mobile machinery",
     "category": "mandatory",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Mandatory passing lane for tractors and slow vehicles (Netherlands RVV-B1-F11).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, other signs giving orders",
+      "Category:SVG mandatory road signs of the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -59,7 +64,7 @@
       "Fry1989"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

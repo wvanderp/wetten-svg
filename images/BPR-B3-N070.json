@@ -48,6 +48,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.16, lid 1: Niet-vrijvarende veerpont.",
+    "meaning_en": "Article 3.16(1): Ferry not moving independently.",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -59,14 +60,19 @@
     "notes": "Het genegeerde vlakje is een stofje op de scan."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Ferry not moving independently, lights (Netherlands BPR-B3-N070).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

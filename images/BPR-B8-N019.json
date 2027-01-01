@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Overgang van de vaargeul vanaf de rechteroever: geel onderbroken licht",
+    "meaning_en": "Channel crossing over from the right bank: yellow occulting light",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -49,14 +50,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Channel crossing over from the right bank, light (Netherlands BPR-B8-N019).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

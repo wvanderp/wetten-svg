@@ -45,6 +45,7 @@
   },
   "semantics": {
     "meaning_nl": "Varende veerpont die met de andere schepen geen marifooncontact tot stand kan brengen",
+    "meaning_en": "Ferry under way that cannot make VHF radio contact with the other vessels",
     "category": "sound-signal",
     "colors": [
       "black"
@@ -53,14 +54,20 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Ferry under way that cannot make VHF radio contact with the other vessels (Netherlands BPR-B6-N037).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling",
+      "Category:Sound signals"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

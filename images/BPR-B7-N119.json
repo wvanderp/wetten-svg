@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Ligplaats nemen toegestaan op het gedeelte tussen de borden",
+    "meaning_en": "Berthing permitted on the section between the signs",
     "category": "information",
     "colors": [
       "black",
@@ -44,14 +45,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Berthing permitted on the section between the signs (Netherlands BPR-B7-N119).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-27",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

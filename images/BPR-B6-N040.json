@@ -38,6 +38,7 @@
   },
   "semantics": {
     "meaning_nl": "Schip, duwstel of gekoppeld samenstel dat in het vaarwater of in de nabijheid daarvan op een gevaarlijke plaats stilligt of is vastgevaren, wanneer het per marifoon verneemt dat andere schepen naderen of wanneer en zolang het het geluidssein van een naderend schip hoort",
+    "meaning_en": "Vessel, pushed convoy or side-by-side formation that is stationary or aground at a dangerous place in or near the fairway, when it learns by VHF radio that other vessels are approaching, or when and for as long as it hears the sound signal of an approaching vessel",
     "category": "sound-signal",
     "colors": [
       "black"
@@ -46,14 +47,20 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Vessel stationary or aground at a dangerous place (Netherlands BPR-B6-N040).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling",
+      "Category:Sound signals"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-24",
+    "updated": "2027-01-01",
     "method": "seeded",
     "user_waiver": {
       "reason": "The row of dots is printed 3 pixels to the right of the middle between the two bells. The user chose to draw it exactly in the middle.",

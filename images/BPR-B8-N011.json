@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Bijzondere markering: gele sparboei, drijfbaken of kopbaken, met een geel liggend kruis of, bij een verboden gebied, het verbodsteken A.1 als topteken",
+    "meaning_en": "Special marking: yellow spar buoy, floating beacon or beacon on a groyne, with a yellow diagonal cross as topmark or, for a prohibited area, prohibition sign A.1",
     "category": "buoy",
     "colors": [
       "black",
@@ -51,14 +52,21 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Special marking, spar buoys and beacons (Netherlands BPR-B8-N011).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands",
+      "Category:Diagrams of buoys",
+      "Category:Special marks"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

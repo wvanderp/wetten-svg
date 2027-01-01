@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "vast licht dat schijnt over een beperkte boog van de horizon Een voor de waarnemer niet zichtbaar licht is met een punt in het midden aangeduid.",
+    "meaning_en": "Fixed light that shines over a limited arc of the horizon. A light that is not visible to the observer is marked with a dot in the centre.",
     "category": "other",
     "colors": [
       "black",
@@ -49,14 +50,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Symbol for a fixed light over a limited arc (Netherlands BPR-B3-N002).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

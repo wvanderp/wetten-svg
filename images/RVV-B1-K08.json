@@ -40,12 +40,17 @@
       "white"
     ],
     "meaning_nl": "Wegwijzer voor fietsers en bromfietsers (stapelbord), met interlokale doelen en een via een alternatieve route te bereiken doel (cursief)",
+    "meaning_en": "Direction sign for cyclists and moped riders (stacked sign), with interlocal destinations and a destination that can be reached by an alternative route (italic)",
     "category": "information",
     "text_content": "Esbeek 2, Reusel 12, Esbeek 3, Middelbeers 8",
     "notes": "Het groen is in het raster gedrukt als blauwe punten op geel."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Stacked direction sign for cyclists and moped riders (Netherlands RVV-B1-K08).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, direction",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -57,9 +62,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

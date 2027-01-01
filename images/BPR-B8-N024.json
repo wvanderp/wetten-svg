@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Sectorlicht: de witte sector geeft de ligging van het vaarwater aan, de rode en groene sectoren dekken ondiepten en oevers",
+    "meaning_en": "Sector light: the white sector shows the position of the fairway, the red and green sectors cover shallows and banks",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -52,14 +53,20 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Sector light (Netherlands BPR-B8-N024).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands",
+      "Category:Sector lights"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

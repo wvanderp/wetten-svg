@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Toestemming gebruik te maken van spudpalen aan de zijde van de vaarweg waar het bord is geplaatst",
+    "meaning_en": "Use of spuds permitted on the side of the waterway where the sign is placed",
     "category": "information",
     "colors": [
       "blue",
@@ -43,14 +44,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Use of spuds permitted (Netherlands BPR-B7-E06_01).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

@@ -38,6 +38,7 @@
   },
   "semantics": {
     "meaning_nl": "Verboden hinderlijke waterbeweging te veroorzaken",
+    "meaning_en": "Do not create wash",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -49,14 +50,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Do not create wash (Netherlands BPR-B7-A09-2).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

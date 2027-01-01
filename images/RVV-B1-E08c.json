@@ -44,19 +44,26 @@
       "white"
     ],
     "meaning_nl": "Parkeergelegenheid alleen bestemd voor het opladen van elektrische voertuigen",
+    "meaning_en": "Parking facility only for charging electric vehicles",
     "category": "information",
     "text_content": "P",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Parking facility only for charging electric vehicles (Netherlands RVV-B1-E08c).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, parking and stopping",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-26",
+    "updated": "2027-01-01",
     "method": "seeded",
     "fidelity_waiver": "The image is a photo-like picture with a raised rim, and light reflects on the rim in the upper right corner. The reflection is not a line of the sign, which is drawn in even blue.",
     "last_score": {

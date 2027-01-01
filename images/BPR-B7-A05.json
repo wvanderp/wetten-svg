@@ -32,6 +32,7 @@
   },
   "semantics": {
     "meaning_nl": "Verboden ligplaats te nemen (ankeren en meren) aan de zijde van de vaarweg waar het bord is geplaatst",
+    "meaning_en": "No berthing (anchoring and making fast) on the side of the waterway where the sign is placed",
     "category": "prohibition",
     "colors": [
       "black",
@@ -42,7 +43,10 @@
     "notes": "In de bron schijnt de rode baan door het zwarte symbool heen; dat is een drukeffect."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:No berthing (Netherlands BPR-B7-A05).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -66,9 +70,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-27",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

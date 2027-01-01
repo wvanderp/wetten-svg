@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Verkeerstunnel",
+    "meaning_en": "Road tunnel",
     "category": "information",
     "colors": [
       "black",
@@ -50,7 +51,11 @@
     "notes": "Buiten de uitsnede ligt alleen de lichte rand van de scan."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Road tunnel (Netherlands RVV-B1-L13).svg",
+    "categories": [
+      "Category:Diagrams of information road signs of the Netherlands",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -68,10 +73,12 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
     "fidelity_waiver": "The raster is a small JPEG with strong noise. The white panel is lilac with gray and green specks, and the letters have dark and colored fringes. The four differences that are left are three such specks in the panel and the dark fringe under the bar of the 7, and the noise keeps the blurred SSIM at about 0.90.",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

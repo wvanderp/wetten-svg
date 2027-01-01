@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Markering van een afzonderlijk gevaar: wit groepschitterlicht met twee schitteringen, Fl(2)",
+    "meaning_en": "Marking of an isolated danger: white group-flashing light with two flashes, Fl(2)",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -49,14 +50,20 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Isolated danger mark, light (Netherlands BPR-B8-N027).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands",
+      "Category:Isolated danger marks"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

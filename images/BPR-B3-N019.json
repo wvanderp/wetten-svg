@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.09, lid 1: Motorschip dat sleept of assisteert.",
+    "meaning_en": "Article 3.09(1): Motor vessel towing or assisting.",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -53,14 +54,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Motor vessel towing or assisting, lights (Netherlands BPR-B3-N019).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.13, lid 5: Klein zeilschip korter dan 7 m. Het tweede licht uitsluitend te tonen bij het naderen van een ander schip bij gevaar voor aanvaring.",
+    "meaning_en": "Article 3.13(5): Small sailing vessel shorter than 7 m. The second light is to be shown only when another vessel approaches and there is a risk of collision.",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -50,14 +51,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Small sailing vessel shorter than 7 m, lights (Netherlands BPR-B3-N053).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

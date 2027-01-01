@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "kegel",
+    "meaning_en": "Cone",
     "category": "other",
     "colors": [
       "black"
@@ -48,14 +49,20 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Symbol for a cone day shape (Netherlands BPR-B3-N009).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling",
+      "Category:Day shapes"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

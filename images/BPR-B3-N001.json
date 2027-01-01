@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "vast licht dat rondomschijnend is (een licht dat schijnt over een boog van de horizon van 360°)",
+    "meaning_en": "Fixed light visible from all directions (a light that shines over an arc of the horizon of 360°)",
     "category": "other",
     "colors": [
       "black",
@@ -49,14 +50,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Symbol for a fixed all-round light (Netherlands BPR-B3-N001).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

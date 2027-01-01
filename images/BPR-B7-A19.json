@@ -32,6 +32,7 @@
   },
   "semantics": {
     "meaning_nl": "Verboden schepen te water te laten en uit het water te halen",
+    "meaning_en": "No launching of vessels or taking them out of the water",
     "category": "prohibition",
     "colors": [
       "black",
@@ -42,14 +43,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:No launching of vessels or taking them out of the water (Netherlands BPR-B7-A19).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

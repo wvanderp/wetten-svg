@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Verbod evenwijdig aan het schip ligplaats te nemen binnen de afstand in meters die op het bord staat",
+    "meaning_en": "No berthing parallel to the vessel within the distance in metres shown on the board",
     "category": "prohibition",
     "colors": [
       "black",
@@ -50,14 +51,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:No berthing parallel to the vessel within the distance in metres shown on the board (Netherlands BPR-B3-N125).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

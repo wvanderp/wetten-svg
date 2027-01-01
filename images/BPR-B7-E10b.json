@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Het gevolgde vaarwater geldt als nevenvaarwater ten opzichte van het vaarwater waarin het uitmondt",
+    "meaning_en": "The fairway being followed is a secondary fairway in relation to the fairway that it joins",
     "category": "information",
     "colors": [
       "blue",
@@ -43,14 +44,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Secondary fairway joining a main fairway (Netherlands BPR-B7-E10b).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

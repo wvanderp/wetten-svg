@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.16, lid 3: Vrijvarende veerpont.",
+    "meaning_en": "Article 3.16(3): Ferry moving independently.",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -52,14 +53,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Ferry moving independently, lights (Netherlands BPR-B3-N072).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

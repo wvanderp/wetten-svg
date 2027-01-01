@@ -41,12 +41,17 @@
       "yellow"
     ],
     "meaning_nl": "Voorwegwijzer langs niet-autosnelweg, met interlokale doelen, routenummers, viaductsymbool en aanduiding industrieterrein",
+    "meaning_en": "Advance direction sign along a non-motorway, with interlocal destinations, route numbers, viaduct symbol and indication of an industrial estate",
     "category": "information",
     "text_content": "Boekmeer, Driebergen, N 225, A 12, Arnhem, A 12, Utrecht",
     "notes": "Het viaductsymbool is geel, zoals in het raster; in het Commons-bestand is het wit."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Advance direction sign on a non-motorway (Netherlands RVV-B1-K05).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, direction",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -62,7 +67,7 @@
       "SAMnl"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

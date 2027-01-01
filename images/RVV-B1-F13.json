@@ -38,12 +38,17 @@
       "white"
     ],
     "meaning_nl": "Rijbaan of -strook uitsluitend ten behoeve van lijnbussen",
+    "meaning_en": "Carriageway or lane only for scheduled buses",
     "category": "mandatory",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Carriageway or lane only for scheduled buses (Netherlands RVV-B1-F13).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, other signs giving orders",
+      "Category:SVG mandatory road signs of the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -59,7 +64,7 @@
       "Fry1989"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

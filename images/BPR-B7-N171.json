@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Referentietekens bij een hoogteschaal: tekens D.2 die de vaargeulbreedte begrenzen",
+    "meaning_en": "Reference marks for a height gauge: D.2 signs that mark the limits of the channel width",
     "category": "information",
     "colors": [
       "green",
@@ -43,14 +44,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Reference marks for a height gauge, D.2 signs (Netherlands BPR-B7-N171).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

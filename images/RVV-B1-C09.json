@@ -39,12 +39,17 @@
       "white"
     ],
     "meaning_nl": "Gesloten voor ruiters, vee, wagens, landbouw- en bosbouwtrekkers, motorrijtuigen met beperkte snelheid, mobiele machines, brommobielen, fietsen, snorfietsen, bromfietsen en gehandicaptenvoertuigen",
+    "meaning_en": "Closed to riders, livestock, wagons, agricultural and forestry tractors, motor vehicles with limited speed, mobile machinery, moped cars, bicycles, light mopeds, mopeds and vehicles for disabled persons",
     "category": "prohibition",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Closed to riders, livestock, slow vehicles, cycles and mopeds (Netherlands RVV-B1-C09).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, road closed warnings",
+      "Category:SVG prohibitory road signs of the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -66,7 +71,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

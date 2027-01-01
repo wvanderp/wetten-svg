@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Beperkte doorvaarthoogte; beschikbare hoogte verminderd met 1,80 m",
+    "meaning_en": "Limited headroom; available height reduced by 1.80 m",
     "category": "restriction",
     "colors": [
       "black",
@@ -44,14 +45,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Limited headroom; available height reduced by 1.80 m (Netherlands BPR-B7-N126).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-26",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

@@ -38,12 +38,17 @@
       "white"
     ],
     "meaning_nl": "Spitsstrook open",
+    "meaning_en": "Peak-hour lane open",
     "category": "information",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Peak-hour lane open (Netherlands RVV-B1-C23_01).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, road closed warnings",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -59,7 +64,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

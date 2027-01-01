@@ -39,12 +39,16 @@
       "white"
     ],
     "meaning_nl": "Voorrangskruispunt Zijweg rechts",
+    "meaning_en": "Priority junction, side road on the right",
     "category": "information",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Priority junction, side road on the right (Netherlands RVV-B1-B05).svg",
+    "categories": [
+      "Category:SVG priority road signs of the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -66,7 +70,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

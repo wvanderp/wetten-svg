@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Invaren haven enz. (nog) verboden, wordt aanstonds toegestaan (teken geplaatst langs een vaarweg, nabij een daaraan gelegen haven of vertakking)",
+    "meaning_en": "Entering the harbour etc. (still) prohibited, will be permitted shortly (sign placed along a waterway, near a harbour or branch on it)",
     "category": "prohibition",
     "colors": [
       "black",
@@ -45,14 +46,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Entering the harbour prohibited, will be permitted shortly (Netherlands BPR-B7-N122).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "aanbevolen doorvaartopening (brug over stuw), voor tegenliggende vaart verboden",
+    "meaning_en": "Recommended opening (bridge over a weir), prohibited for oncoming traffic",
     "category": "recommendation",
     "colors": [
       "black",
@@ -43,14 +44,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Recommended opening (bridge over a weir), prohibited for oncoming traffic (Netherlands BPR-B7-N159).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "fidelity_waiver": "The yellow is printed out of register: it lies up and to the left of the black outlines, and leaves a white strip inside the right diamond. The diamonds are filled up to their outlines.",
     "last_score": {

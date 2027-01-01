@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Waarschuwing voor uitvarende of langsvarende schepen flikkerlicht",
+    "meaning_en": "Warning of departing or passing vessels, flashing light",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -44,14 +45,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Warning of departing or passing vessels, flashing light (Netherlands BPR-B7-E12_01).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-27",
+    "updated": "2027-01-01",
     "method": "seeded",
     "fidelity_waiver": "The printed frame is about 5 percent higher than wide, with rounded corners, while its lamp is round. Drawn square, the frame and the lamp cannot both fit the print, and differ by about a unit.",
     "last_score": {

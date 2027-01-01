@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.10 lid 1 onder c: 2e: Duwstel waarbij op de schepen (aan de buitenzijden), die van achteren over de volle breedte zichtbaar zijn, heklichten worden gevoerd.",
+    "meaning_en": "Article 3.10(1)(c)(2): Pushed convoy in which stern lights are carried on the vessels (on the outer sides) that are visible from astern over their full width.",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -52,14 +53,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Pushed convoy with stern lights on the outer vessels, lights (Netherlands BPR-B3-N035).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-27",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

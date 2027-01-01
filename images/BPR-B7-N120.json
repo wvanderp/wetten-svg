@@ -42,6 +42,7 @@
   },
   "semantics": {
     "meaning_nl": "Ligplaats nemen verboden op het gedeelte tussen de borden (over 2 km)",
+    "meaning_en": "Berthing prohibited on the section between the signs (over 2 km)",
     "category": "prohibition",
     "colors": [
       "black",
@@ -52,14 +53,19 @@
     "notes": "Het grijze vlekje links van 'km' op het linker bord is een stofje op de scan en hoort niet bij de figuur; het staat in source.ignore."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Berthing prohibited on the section between the signs (over 2 km) (Netherlands BPR-B7-N120).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-27",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

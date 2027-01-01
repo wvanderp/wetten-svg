@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.09, lid 3 onder a: Gesleept schip langer dan 110 m.",
+    "meaning_en": "Article 3.09(3)(a): Towed vessel longer than 110 m.",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -50,14 +51,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Towed vessel longer than 110 m, lights (Netherlands BPR-B3-N025).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

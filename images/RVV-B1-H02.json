@@ -45,12 +45,17 @@
       "white"
     ],
     "meaning_nl": "Einde bebouwde kom",
+    "meaning_en": "End of built-up area",
     "category": "information",
     "text_content": "Helmond",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:End of built-up area (Netherlands RVV-B1-H02).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, built-up area",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -72,7 +77,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-26",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Splitsing of kruising van vaarwaters van gelijk belang: rood-groen horizontaal gestreept, met een rood-groene bol als topteken en een wit snel isofaselicht",
+    "meaning_en": "Bifurcation or crossing of fairways of equal importance: red and green horizontal stripes, with a red and green ball as topmark and a white quick isophase light",
     "category": "buoy",
     "colors": [
       "black",
@@ -51,14 +52,20 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Bifurcation of fairways of equal importance (Netherlands BPR-B8-N004).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands",
+      "Category:Diagrams of buoys"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

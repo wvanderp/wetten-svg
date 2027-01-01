@@ -41,12 +41,17 @@
       "yellow"
     ],
     "meaning_nl": "Voorsorteren op niet-autosnelweg. Bord met interlokale doelen, routenummers en verwijzing naar autosnelweg",
+    "meaning_en": "Lane selection on a non-motorway. Sign with interlocal destinations, route numbers and reference to a motorway",
     "category": "information",
     "text_content": "Den Haag (A 12), Woerden, N 212, Utrecht, A 12",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Lane selection sign on a non-motorway (Netherlands RVV-B1-K11).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, direction",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -62,7 +67,7 @@
       "SAMnl"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

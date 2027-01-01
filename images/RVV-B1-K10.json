@@ -45,12 +45,17 @@
       "white"
     ],
     "meaning_nl": "Voorwegwijzer binnen de bebouwde kom met interlokaal doel, lokaal doel, een dagrecreatiecentrum, objecten en stadsroutenummers",
+    "meaning_en": "Advance direction sign within a built-up area with an interlocal destination, a local destination, a day recreation centre, points of interest and urban route numbers",
     "category": "information",
     "text_content": "Den Haag, Centrum, s 101, s 101, Oude Maas, P Centrum, H Dijkzicht",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Advance direction sign within a built-up area (Netherlands RVV-B1-K10).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, direction",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -66,7 +71,7 @@
       "SAMnl"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

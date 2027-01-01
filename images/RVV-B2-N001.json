@@ -35,19 +35,26 @@
       "black"
     ],
     "meaning_nl": "Algemeen stopteken; Stopteken voor het verkeer, dat de verkeersregelaar van voren nadert; Stopteken voor het verkeer, dat de verkeersregelaar van achteren nadert; Stopteken zowel voor het verkeer dat de verkeersregelaar van voren, als voor het verkeer dat hem van achteren nadert",
+    "meaning_en": "General stop signal; Stop signal for traffic approaching the traffic controller from the front; Stop signal for traffic approaching the traffic controller from behind; Stop signal both for traffic approaching the traffic controller from the front and for traffic approaching from behind",
     "category": "other",
     "text_content": "Aanwijzing, Omschrijving, 1 Algemeen stopteken, 2 Stopteken voor het verkeer, dat de verkeersregelaar van voren nadert, 3 Stopteken voor het verkeer, dat de verkeersregelaar van achteren nadert, 4 Stopteken zowel voor het verkeer dat de verkeersregelaar van voren, als voor het verkeer dat hem van achteren nadert",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Traffic controller signals 1 to 4 (Netherlands RVV-B2-N001).svg",
+    "categories": [
+      "Category:Hand signals",
+      "Category:Traffic controllers"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

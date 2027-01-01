@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Splitsing of kruising, hoofdvaarwater rechts: groen boven en rood onder, met een groene kegel (en een groene bol) als topteken en een groen flikkerlicht",
+    "meaning_en": "Bifurcation or crossing, main fairway on the right: green above and red below, with a green cone (and a green ball) as topmark and a green flashing light",
     "category": "buoy",
     "colors": [
       "black",
@@ -51,14 +52,20 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Bifurcation, main fairway on the right (Netherlands BPR-B8-N006).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands",
+      "Category:Diagrams of buoys"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

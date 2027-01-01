@@ -39,12 +39,17 @@
       "white"
     ],
     "meaning_nl": "Verbod voor bestuurders door te gaan bij nadering van verkeer uit tegengestelde richting",
+    "meaning_en": "Drivers are prohibited from proceeding when traffic approaches from the opposite direction",
     "category": "prohibition",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Give way to oncoming traffic (Netherlands RVV-B1-F05).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, other signs giving orders",
+      "Category:SVG prohibitory road signs of the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -66,7 +71,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

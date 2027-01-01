@@ -48,6 +48,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.09, lid 1: Motorschip dat sleept of assisteert.",
+    "meaning_en": "Article 3.09(1): Motor vessel towing or assisting.",
     "category": "day-mark",
     "colors": [
       "black",
@@ -58,14 +59,20 @@
     "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Motor vessel towing or assisting, day marks (Netherlands BPR-B3-N020).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling",
+      "Category:Day shapes"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-27",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

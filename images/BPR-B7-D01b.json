@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "doorvaart uit de tegengestelde richting verboden",
+    "meaning_en": "Passage from the opposite direction prohibited",
     "category": "recommendation",
     "colors": [
       "black",
@@ -44,14 +45,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Recommended passage, passage from the opposite direction prohibited (Netherlands BPR-B7-D01b).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

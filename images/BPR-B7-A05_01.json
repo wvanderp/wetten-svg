@@ -32,6 +32,7 @@
   },
   "semantics": {
     "meaning_nl": "Verboden ligplaats te nemen (ankeren en meren) binnen de in meters aangegeven breedte te rekenen vanaf het bord",
+    "meaning_en": "No berthing (anchoring and making fast) within the width indicated in metres, measured from the sign",
     "category": "prohibition",
     "colors": [
       "black",
@@ -42,7 +43,10 @@
     "notes": "In de bron schijnt de rode baan door het zwarte symbool heen; dat is een drukeffect."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:No berthing within the indicated width (Netherlands BPR-B7-A05_01).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -66,9 +70,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "fidelity_waiver": "The lower right corner of the white field, beside the diagonal, is filled with ink and blunt in the print, and the left edge of the 0 is a little ragged where it crosses the diagonal. The corner is drawn sharp and the diagonal has the same width as on the other square signs.",
     "last_score": {

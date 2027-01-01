@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.10, lid 3: Twee duwboten.",
+    "meaning_en": "Article 3.10(3): Two pushers.",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -52,14 +53,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Two pushers, lights (Netherlands BPR-B3-N038).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-27",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

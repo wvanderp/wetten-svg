@@ -39,12 +39,17 @@
       "white"
     ],
     "meaning_nl": "Wijkwegwijzer binnen de bebouwde kom, met wijknamen (in verkeersgebieden)",
+    "meaning_en": "District direction sign within a built-up area, with district names (in traffic zones)",
     "category": "information",
     "text_content": "Bomenwijk, Vogelwijk, Planetenwijk, Molenwijk",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:District direction sign with names (Netherlands RVV-B1-K12).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, direction",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -60,7 +65,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

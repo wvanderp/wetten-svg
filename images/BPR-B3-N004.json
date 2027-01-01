@@ -66,6 +66,7 @@
   },
   "semantics": {
     "meaning_nl": "facultatief licht",
+    "meaning_en": "Optional light",
     "category": "other",
     "colors": [
       "black"
@@ -74,14 +75,19 @@
     "notes": "De genegeerde vlakjes zijn blauwe kleurranden van de scan langs de zwarte lijnen."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Symbol for an optional light (Netherlands BPR-B3-N004).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Bijzondere markering: voorbeeld van een pictogram dat de betekenis van het gebied aangeeft, hier waterskiën",
+    "meaning_en": "Special marking: example of a pictogram that shows the meaning of the area, here water-skiing",
     "category": "information",
     "colors": [
       "black",
@@ -50,14 +51,20 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Special marking, water-skiing pictogram (Netherlands BPR-B8-N013).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands",
+      "Category:Special marks"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

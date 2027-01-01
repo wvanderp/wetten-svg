@@ -48,12 +48,17 @@
       "yellow"
     ],
     "meaning_nl": "Voorwegwijzer langs autosnelweg voor de afgaande richting, met afstandaanduiding, afritnummer, interlokale doelen (bovenste doel = afritnaam), verwijzing naar vliegveld/luchthaven en routenummer niet-autosnelweg",
+    "meaning_en": "Advance direction sign along a motorway for the exit direction, with distance, exit number, interlocal destinations (top destination = name of the exit), reference to an airfield or airport and non-motorway route number",
     "category": "information",
     "text_content": "1200 m, Arnhem, Apeldoorn, Terlet, N 50",
     "notes": "Het genegeerde vlakje is een witte kras in de druk, naast de h van Arnhem."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Advance motorway direction sign for the exit (Netherlands RVV-B1-K02).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, direction",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -69,7 +74,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

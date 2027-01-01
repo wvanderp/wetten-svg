@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "invaart verboden, wordt aanstonds toegestaan",
+    "meaning_en": "Entry prohibited, will be permitted shortly",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -44,14 +45,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Entry prohibited, will be permitted shortly (Netherlands BPR-B7-N161).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Zeilplanken toegestaan",
+    "meaning_en": "Sailboards permitted",
     "category": "information",
     "colors": [
       "blue",
@@ -43,7 +44,10 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Sailboards permitted (Netherlands BPR-B7-E20).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -55,9 +59,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

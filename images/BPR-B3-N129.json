@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.34, lid 2: Beperkt manoeuvreerbaar schip; vaarwater slechts aan één zijde vrij.",
+    "meaning_en": "Article 3.34(2): Vessel with restricted manoeuvrability; fairway clear on one side only.",
     "category": "day-mark",
     "colors": [
       "black",
@@ -49,14 +50,20 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Vessel with restricted manoeuvrability; fairway clear on one side only, day marks (Netherlands BPR-B3-N129).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling",
+      "Category:Day shapes"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

@@ -40,12 +40,17 @@
       "white"
     ],
     "meaning_nl": "Hoge beslissingswegwijzer langs autosnelweg met rijstrookpaneel voor de doorgaande richting en aftakkingspaneel voor de afgaande richting, met interlokale doelen, routenummers autosnelwegen en Europese hoofdroutes",
+    "meaning_en": "High direction sign at the decision point along a motorway with a lane panel for the through direction and a branch panel for the exit direction, with interlocal destinations, motorway route numbers and European main routes",
     "category": "information",
     "text_content": "Arnhem, Utrecht, A 12, E 30",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:High motorway direction sign with lane panels (Netherlands RVV-B1-N157).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, direction",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -61,7 +66,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

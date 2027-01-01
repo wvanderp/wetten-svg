@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Bij sommige vaarwegen wordt de beschikbare waterdiepte aangegeven op een dieptebord",
+    "meaning_en": "On some waterways the available water depth is shown on a depth board",
     "category": "information",
     "colors": [
       "black",
@@ -43,14 +44,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Depth board (Netherlands BPR-B7-N174).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-27",
+    "updated": "2027-01-01",
     "method": "seeded",
     "fidelity_waiver": "The yellow triangle is printed about one unit to the left of the middle of the sign, while the digits and the border are centered. It is drawn in the middle; with only the triangle moved one unit to the left no difference in shape is left and the blurred SSIM is 0.949.",
     "last_score": {

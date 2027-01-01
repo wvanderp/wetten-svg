@@ -46,12 +46,17 @@
       "white"
     ],
     "meaning_nl": "Hoogte onderdoorgang",
+    "meaning_en": "Height of underpass",
     "category": "information",
     "text_content": "4,2 m",
     "notes": "Het genegeerde vlakje is een wit stofje op de scan."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Height of underpass (Netherlands RVV-B1-L01).svg",
+    "categories": [
+      "Category:Diagrams of information road signs of the Netherlands",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -67,7 +72,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

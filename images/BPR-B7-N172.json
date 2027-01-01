@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Indien op een bepaald punt van een overspanning meer of minder hoogte beschikbaar is dan de hoogteschaal aanwijst, dan kan dit zijn aangegeven met een teken waarin de betreffende over- of ondermaat in meters is vermeld.",
+    "meaning_en": "If more or less height is available at a certain point of a span than the height gauge shows, this may be indicated by a sign that gives the difference in metres.",
     "category": "information",
     "colors": [
       "black",
@@ -43,14 +44,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Difference in height from the height gauge (Netherlands BPR-B7-N172).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-26",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

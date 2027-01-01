@@ -80,6 +80,7 @@
   },
   "semantics": {
     "meaning_nl": "Korte stoot, tijdsduur ongeveer 1 seconde",
+    "meaning_en": "Short blast, lasting about 1 second",
     "category": "sound-signal",
     "colors": [
       "black"
@@ -88,14 +89,20 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Short blast, lasting about 1 second (Netherlands BPR-B6-N002).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling",
+      "Category:Sound signals"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

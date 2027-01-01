@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Beperkte waterdiepte; eventueel de beschikbare diepte aangegeven in centimeters",
+    "meaning_en": "Limited water depth; the available depth may be indicated in centimetres",
     "category": "restriction",
     "colors": [
       "black",
@@ -44,7 +45,10 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Limited water depth (Netherlands BPR-B7-C01).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -56,9 +60,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

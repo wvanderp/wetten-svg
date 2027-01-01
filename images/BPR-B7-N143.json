@@ -42,6 +42,7 @@
   },
   "semantics": {
     "meaning_nl": "aanbevolen doorvaartopening, voor tegenliggende vaart verboden",
+    "meaning_en": "Recommended bridge opening, prohibited for oncoming traffic",
     "category": "recommendation",
     "colors": [
       "black",
@@ -51,14 +52,19 @@
     "notes": "Het genegeerde vlakje is een stofje op de scan."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Recommended bridge opening, prohibited for oncoming traffic (Netherlands BPR-B7-N143).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

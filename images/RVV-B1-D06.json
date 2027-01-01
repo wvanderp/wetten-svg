@@ -38,12 +38,16 @@
       "white"
     ],
     "meaning_nl": "Gebod tot het volgen van één van de rijrichtingen die op het bord zijn aangegeven",
+    "meaning_en": "Mandatory to follow one of the directions of travel indicated on the sign",
     "category": "mandatory",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Mandatory to follow one of the indicated directions (Netherlands RVV-B1-D06).svg",
+    "categories": [
+      "Category:SVG mandatory road signs of the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -59,7 +63,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

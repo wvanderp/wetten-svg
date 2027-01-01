@@ -38,12 +38,17 @@
       "white"
     ],
     "meaning_nl": "Gesloten in beide richtingen voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee",
+    "meaning_en": "Closed in both directions to vehicles, riders and persons leading riding animals, draught animals or livestock",
     "category": "prohibition",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Closed in both directions to vehicles, riders and livestock (Netherlands RVV-B1-C01).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, road closed warnings",
+      "Category:SVG prohibitory road signs of the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -65,7 +70,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

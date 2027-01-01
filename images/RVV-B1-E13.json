@@ -38,12 +38,17 @@
       "white"
     ],
     "meaning_nl": "Parkeergelegenheid ten behoeve van carpoolers",
+    "meaning_en": "Parking facility for carpoolers",
     "category": "information",
     "text_content": "P carpool",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Parking facility for carpoolers (Netherlands RVV-B1-E13).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, parking and stopping",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -65,7 +70,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

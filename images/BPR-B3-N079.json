@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.20, leden 1 en 4: Gemeerd schip",
+    "meaning_en": "Article 3.20(1) and (4): Moored vessel",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -50,14 +51,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Moored vessel, lights (Netherlands BPR-B3-N079).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

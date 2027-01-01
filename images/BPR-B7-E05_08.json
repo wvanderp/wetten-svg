@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Toestemming ligplaats te nemen (ankeren en meren) uitsluitend voor andere schepen dan duwvaart die geen blauwe kegels of lichten behoeven te voeren, aan de zijde van de vaarweg waar het bord is geplaatst",
+    "meaning_en": "Berthing (anchoring and making fast) permitted only for vessels other than push-towing vessels that are not required to carry blue cones or lights, on the side of the waterway where the sign is placed",
     "category": "information",
     "colors": [
       "blue",
@@ -43,14 +44,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Berthing permitted only for non-pushing vessels without blue cones (Netherlands BPR-B7-E05_08).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

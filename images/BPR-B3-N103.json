@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.25, lid 1 onder c en d: In bedrijf zijnd drijvend werktuig, vastgevaren of gezonken schip dat in het vaarwater werken uitvoert; doorvaart slechts aan één zijde vrij. Tevens verplichting hinderlijke waterbeweging te vermijden.",
+    "meaning_en": "Article 3.25(1)(c) and (d): Floating equipment in operation, or grounded or sunken vessel, carrying out work in the fairway; passage clear on one side only. Also an obligation to avoid creating wash.",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -51,14 +52,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Working, grounded or sunken vessel, passage clear on one side, avoid wash, lights (Netherlands BPR-B3-N103).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

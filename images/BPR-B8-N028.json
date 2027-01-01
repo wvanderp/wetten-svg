@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Markering van veilig vaarwater: rood-wit verticaal gestreepte bolvormige boei of ton, of sparboei",
+    "meaning_en": "Marking of safe water: spherical buoy or spar buoy with red and white vertical stripes",
     "category": "buoy",
     "colors": [
       "black",
@@ -50,14 +51,21 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Safe water marks (Netherlands BPR-B8-N028).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands",
+      "Category:Diagrams of buoys",
+      "Category:Safe water marks"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

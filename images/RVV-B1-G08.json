@@ -39,12 +39,17 @@
       "white"
     ],
     "meaning_nl": "Einde voetpad",
+    "meaning_en": "End of footpath",
     "category": "information",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:End of footpath (Netherlands RVV-B1-G08).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, traffic regulations",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -60,7 +65,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

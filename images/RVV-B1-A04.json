@@ -38,12 +38,17 @@
       "white"
     ],
     "meaning_nl": "Adviessnelheid",
+    "meaning_en": "Advisory speed",
     "category": "recommendation",
     "text_content": "50 km/h",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Advisory speed (Netherlands RVV-B1-A04).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, speed restrictions",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -59,7 +64,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-26",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

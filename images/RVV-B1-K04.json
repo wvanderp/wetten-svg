@@ -40,12 +40,17 @@
       "white"
     ],
     "meaning_nl": "Hoge beslissingswegwijzer langs autosnelweg met rijstrookpaneel voor de doorgaande richting en aftakkingspaneel voor de afgaande richting, met interlokale doelen, routenummers autosnelwegen en Europese hoofdroutes",
+    "meaning_en": "High direction sign at the decision point along a motorway with a lane panel for the through direction and a branch panel for the exit direction, with interlocal destinations, motorway route numbers and European main routes",
     "category": "information",
     "text_content": "E 31, Rotterdam, A 15, E 311, Gorinchem, Schoonhoven, Utrecht, Breda, A 27",
     "notes": "Het groen is in het raster gedrukt als blauwe punten op geel."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:High motorway direction sign with lane panels (Netherlands RVV-B1-K04).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, direction",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -57,9 +62,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

@@ -39,12 +39,17 @@
       "white"
     ],
     "meaning_nl": "Einde parkeerschijf-zone met verplicht gebruik van parkeerschijf",
+    "meaning_en": "End of parking disc zone with mandatory use of a parking disc",
     "category": "information",
     "text_content": "ZONE P max 2h",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:End of parking disc zone (Netherlands RVV-B1-E11).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, parking and stopping",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -56,9 +61,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-26",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

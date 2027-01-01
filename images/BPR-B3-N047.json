@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.13, lid 1: Alleenvarend klein motorschip dat de boordlichten onmiddellijk naast elkaar of in één lantaarn verenigd aan of nabij de boeg voert.",
+    "meaning_en": "Article 3.13(1): Small motor vessel proceeding alone that carries the side lights immediately next to each other or combined in one lantern at or near the bow.",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -52,14 +53,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Small motor vessel with combined side lights at the bow, lights (Netherlands BPR-B3-N047).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

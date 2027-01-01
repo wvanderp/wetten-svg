@@ -44,19 +44,26 @@
       "white"
     ],
     "meaning_nl": "Parkeergelegenheid voor het parkeren met twee wielen op het trottoir",
+    "meaning_en": "Parking facility for parking with two wheels on the pavement",
     "category": "information",
     "text_content": "P",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Parking facility for parking with two wheels on the pavement (Netherlands RVV-B1-E08b).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, parking and stopping",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "doorvaart verboden (stuw gesloten)",
+    "meaning_en": "Passage prohibited (weir closed)",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -43,14 +44,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Passage prohibited (weir closed) (Netherlands BPR-B7-N154).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "fidelity_waiver": "The first crest of the lowest wave is printed lower than the other crests and has filled up with ink. The waves are drawn even, so the white under that crest differs.",
     "last_score": {

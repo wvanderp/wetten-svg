@@ -45,12 +45,17 @@
       "white"
     ],
     "meaning_nl": "Dichtstbijzijnde uitgang of twee dichtstbijzijnde uitgangen in de op het bord aangegeven richting en afstand",
+    "meaning_en": "Nearest exit or two nearest exits in the direction and at the distance indicated on the sign",
     "category": "information",
     "text_content": "50 m",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Nearest exits (Netherlands RVV-B1-L19-1).svg",
+    "categories": [
+      "Category:Diagrams of information road signs of the Netherlands",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -68,9 +73,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

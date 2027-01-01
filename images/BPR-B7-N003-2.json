@@ -46,6 +46,7 @@
   },
   "semantics": {
     "meaning_nl": "In-, uit-, of doorvaren verboden (algemeen teken)",
+    "meaning_en": "No entry, exit or passage (general sign)",
     "category": "day-mark",
     "colors": [
       "black",
@@ -55,14 +56,19 @@
     "notes": "De verwijzing naar een voetnoot in de bron is weggelaten."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:No entry, exit or passage (general sign) (Netherlands BPR-B7-N003-2).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

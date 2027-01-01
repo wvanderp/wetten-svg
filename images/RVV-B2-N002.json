@@ -35,19 +35,26 @@
       "black"
     ],
     "meaning_nl": "Stopteken voor het verkeer dat de verkeersregelaar van rechts nadert; Stopteken voor het verkeer in de vrije richtingen. Opletten voor het verkeer in de stopgezette richtingen. Kruispunt vrijmaken; Teken tot snelheid verminderen; Stopteken door verkeersbrigadier met toepassing van bord F10",
+    "meaning_en": "Stop signal for traffic approaching the traffic controller from the right; Stop signal for traffic in the free directions. Watch out for traffic in the stopped directions. Clear the junction; Signal to reduce speed; Stop signal by a school crossing patrol using sign F10",
     "category": "other",
     "text_content": "Aanwijzing, Omschrijving, 5 Stopteken voor het verkeer dat de verkeersregelaar van rechts nadert, 6 Stopteken voor het verkeer in de vrije richtingen. Opletten voor het verkeer in de stopgezette richtingen. Kruispunt vrijmaken, 7 Teken tot snelheid verminderen, 8 Stopteken door verkeersbrigadier met toepassing van bord F10",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Traffic controller signals 5 to 8 (Netherlands RVV-B2-N002).svg",
+    "categories": [
+      "Category:Hand signals",
+      "Category:Traffic controllers"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

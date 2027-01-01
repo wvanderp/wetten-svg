@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Cardinale markering: de tekens en lichten van het noord-, oost-, zuid- en westkwadrant rond een te markeren punt",
+    "meaning_en": "Cardinal marking: the marks and lights of the north, east, south and west quadrants around a point to be marked",
     "category": "buoy",
     "colors": [
       "black",
@@ -51,14 +52,21 @@
     "notes": "De bron schrijft bij het zuidkwadrant Q(6)LFl.10s.; de wet zegt 15 s. en de balk is ook 15 seconden lang, dus de tekening heeft 15s."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Cardinal marks (Netherlands BPR-B8-N025).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands",
+      "Category:Diagrams of buoys",
+      "Category:Cardinal marks"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

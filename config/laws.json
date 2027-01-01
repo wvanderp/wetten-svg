@@ -11,13 +11,12 @@
       "license_template": "PD-NL-Gov"
     },
     {
-      "$comment": "TODO commons_categories: look up the exact names of the Dutch road-sign diagram categories on Wikimedia Commons (SPEC §6.2).",
       "prefix": "RVV",
       "name": "Reglement verkeersregels en verkeerstekens 1990",
       "bwb_id": "BWBR0004825",
       "baseline_date": "2026-07-01",
       "url": "https://wetten.overheid.nl/BWBR0004825/2026-07-01",
-      "commons_categories": ["TODO"],
+      "commons_categories": ["Category:Diagrams of road signs of the Netherlands"],
       "license_template": "PD-NL-Gov"
     }
   ]

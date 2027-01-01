@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.24 Stilliggend visserschip met netten of uitleggers.",
+    "meaning_en": "Article 3.24: Stationary fishing vessel with nets or outriggers.",
     "category": "day-mark",
     "colors": [
       "black",
@@ -50,14 +51,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Stationary fishing vessel with nets or outriggers, day marks (Netherlands BPR-B3-N096).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-26",
+    "updated": "2027-01-01",
     "method": "seeded",
     "fidelity_waiver": "The thin top edge of the net is broken in the print: ink is missing between the meshes in two places. It is drawn as one full line.",
     "last_score": {

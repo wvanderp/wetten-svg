@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Aanvullende markering van de rechterzijde van het vaarwater: stomp, rood-wit horizontaal gestreept",
+    "meaning_en": "Additional marking of the right side of the fairway: can-shaped, red and white horizontal stripes",
     "category": "buoy",
     "colors": [
       "black",
@@ -50,14 +51,21 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Additional marking of the right side of the fairway (Netherlands BPR-B8-N008).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands",
+      "Category:Diagrams of buoys",
+      "Category:Lateral marks"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

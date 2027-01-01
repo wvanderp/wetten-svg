@@ -32,6 +32,7 @@
   },
   "semantics": {
     "meaning_nl": "In-, uit-, of doorvaren verboden (algemeen teken)",
+    "meaning_en": "No entry, exit or passage (general sign)",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -42,14 +43,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:No entry, exit or passage (general sign) (Netherlands BPR-B7-N002).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-24",
+    "updated": "2027-01-01",
     "method": "seeded",
     "fidelity_waiver": "The left lamp is printed 2.5 units above and 1.5 units left of the center of its frame, and both frames differ by up to 3 units in height from the separate figures. The lamps are drawn exactly in the center and the frames as in those figures.",
     "last_score": {

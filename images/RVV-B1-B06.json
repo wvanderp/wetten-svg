@@ -38,12 +38,16 @@
       "white"
     ],
     "meaning_nl": "Verleen voorrang aan bestuurders op de kruisende weg",
+    "meaning_en": "Give way to drivers on the intersecting road",
     "category": "mandatory",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Give way to drivers on the intersecting road (Netherlands RVV-B1-B06).svg",
+    "categories": [
+      "Category:SVG priority road signs of the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -65,7 +69,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

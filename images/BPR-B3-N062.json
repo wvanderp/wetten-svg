@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.14, lid 3: Bijkomende tekens van schepen die bepaalde ontplofbare stoffen vervoeren als bedoeld in het ADN en die geen deel uitmaken van een duwstel of een gekoppeld samenstel.",
+    "meaning_en": "Article 3.14(3): Additional marks of vessels carrying certain explosive substances as referred to in the ADN and not forming part of a pushed convoy or side-by-side formation.",
     "category": "day-mark",
     "colors": [
       "black",
@@ -50,14 +51,20 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Vessel carrying explosive substances, day marks (Netherlands BPR-B3-N062).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling",
+      "Category:Day shapes"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

@@ -48,6 +48,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.08, lid 1: Alleenvarend groot motorschip.",
+    "meaning_en": "Article 3.08(1): Large motor vessel proceeding alone.",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -60,14 +61,19 @@
     "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Large motor vessel proceeding alone, lights (Netherlands BPR-B3-N013).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

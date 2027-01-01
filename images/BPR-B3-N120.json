@@ -48,6 +48,7 @@
   },
   "semantics": {
     "meaning_nl": "Verboden toegang aan boord",
+    "meaning_en": "No boarding",
     "category": "prohibition",
     "colors": [
       "black",
@@ -58,14 +59,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:No boarding (Netherlands BPR-B3-N120).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

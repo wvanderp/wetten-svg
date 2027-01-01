@@ -38,6 +38,7 @@
   },
   "semantics": {
     "meaning_nl": "Verzoek om medische hulp",
+    "meaning_en": "Request for medical assistance",
     "category": "sound-signal",
     "colors": [
       "black"
@@ -46,14 +47,20 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Request for medical assistance (Netherlands BPR-B6-N011).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling",
+      "Category:Sound signals"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

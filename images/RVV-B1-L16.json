@@ -45,12 +45,17 @@
       "white"
     ],
     "meaning_nl": "Noodtelefoon",
+    "meaning_en": "Emergency telephone",
     "category": "information",
     "text_content": "S.O.S.",
     "notes": "Het raster toont ook de witte buitenrand van het bord; die is niet getekend (source.crop)."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Emergency telephone (Netherlands RVV-B1-L16).svg",
+    "categories": [
+      "Category:Diagrams of information road signs of the Netherlands",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -72,7 +77,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

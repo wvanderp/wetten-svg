@@ -32,6 +32,7 @@
   },
   "semantics": {
     "meaning_nl": "In-, uit- of doorvaren, wordt aanstonds toegestaan",
+    "meaning_en": "Entry, exit or passage will be permitted shortly",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -43,14 +44,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Entry, exit or passage will be permitted shortly (Netherlands BPR-B7-A11).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-24",
+    "updated": "2027-01-01",
     "method": "seeded",
     "user_waiver": {
       "reason": "The lamps are printed beside the center of the frame, which is slightly turned. The user chose to draw them exactly in the center.",

@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Beperkte breedte van doorvaart of vaarwater; eventueel de beschikbare breedte aangegeven in meters",
+    "meaning_en": "Limited width of the passage or fairway; the available width may be indicated in metres",
     "category": "restriction",
     "colors": [
       "black",
@@ -50,14 +51,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Limited width of the passage or fairway (Netherlands BPR-B7-C03-1).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-27",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

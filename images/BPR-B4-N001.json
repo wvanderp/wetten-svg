@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Verklaring van de waarden W, L, A, B, C en D voor een schip: de plaats van de GPS-antenne ten opzichte van boeg, achterschip en zijden",
+    "meaning_en": "Explanation of the values W, L, A, B, C and D for a vessel: the position of the GPS antenna relative to the bow, stern and sides",
     "category": "other",
     "colors": [
       "blue",
@@ -49,14 +50,20 @@
     "notes": "Onder de L staat in de bron een tweede, half afgesneden L. Dat is een fout in het beeld; die is weggelaten."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:AIS dimensions of a vessel relative to the GPS antenna (Netherlands BPR-B4-N001).svg",
+    "categories": [
+      "Category:Automatic Identification System",
+      "Category:Diagrams of ships"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Deze is geplaatst aan de stuurboordzijde of aan beide zijden van de doorvaartopening van een kunstwerk. Een hoogteschaal is verdeeld in blokken van 1 meter; afhankelijk van de plaatselijke situatie kan eveneens een onderverdeling in halve meters en decimeters zijn toegepast.",
+    "meaning_en": "Height gauge, placed on the starboard side or on both sides of the opening of a structure. A height gauge is divided into blocks of 1 metre; depending on the local situation, a subdivision into half metres and decimetres may also be used.",
     "category": "information",
     "colors": [
       "black",
@@ -43,14 +44,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Height gauge at a bridge opening (Netherlands BPR-B7-N168).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-26",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

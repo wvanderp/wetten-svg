@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Kenteken van schepen die vloeibaar aardgas (LNG) als brandstof gebruiken",
+    "meaning_en": "Mark of vessels that use liquefied natural gas (LNG) as fuel",
     "category": "information",
     "colors": [
       "black",
@@ -50,14 +51,19 @@
     "notes": "De bron toont hetzelfde bord twee keer, voor de kolommen Lichten en Dagtekens, met het nummer 64a en het bijschrift. Het bord is één keer getekend."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Mark of vessels that use liquefied natural gas (LNG) as fuel (Netherlands BPR-B3-N119).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

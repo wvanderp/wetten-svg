@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 6.04a en 6.05: Ontmoeten stuurboord op stuurboord.",
+    "meaning_en": "Articles 6.04a and 6.05: Meeting starboard to starboard.",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -50,14 +51,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Meeting starboard to starboard, lights (Netherlands BPR-B3-N137).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

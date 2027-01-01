@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Hoofdmarkering van de linkerzijde van het vaarwater: groene spitse boei of ton, sparboei, drijfbaken, kopbaken, walbaken of bijeengebonden steekbaken, met groen isofaselicht of lang schitterlicht",
+    "meaning_en": "Main marking of the left side of the fairway: green conical buoy, spar buoy, floating beacon, beacon on a groyne, shore beacon or bound withy, with a green isophase light or long-flashing light",
     "category": "buoy",
     "colors": [
       "black",
@@ -51,14 +52,21 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Main marking of the left side of the fairway (Netherlands BPR-B8-N003).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands",
+      "Category:Diagrams of buoys",
+      "Category:Lateral marks"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-27",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.14, lid 4: Bijkomende tekens van duwstellen die gevaarlijke stoffen vervoeren als bedoeld in het ADN.",
+    "meaning_en": "Article 3.14(4): Additional marks of pushed convoys carrying dangerous substances as referred to in the ADN.",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -50,14 +51,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Pushed convoy carrying dangerous substances, lights (Netherlands BPR-B3-N063).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

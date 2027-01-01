@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "De artikelen 3.08, lid 5, en 3.13, lid 7: Schip dat onder zeil vaart en tegelijkertijd zijn mechanische middelen tot voortbeweging gebruikt.",
+    "meaning_en": "Articles 3.08(5) and 3.13(7): Vessel under sail that is also using its mechanical means of propulsion.",
     "category": "day-mark",
     "colors": [
       "black",
@@ -49,14 +50,20 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Vessel under sail that is also using its mechanical means of propulsion, day marks (Netherlands BPR-B3-N045).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling",
+      "Category:Day shapes"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "fidelity_waiver": "In the scan the lowest wave crest at the bottom right has filled in with ink and runs into the frame. It is drawn open, like the other crests.",
     "last_score": {

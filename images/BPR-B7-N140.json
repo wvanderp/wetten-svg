@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "aanbeveling binnen de aangegeven begrenzing te varen (D.2)",
+    "meaning_en": "Recommendation to navigate within the marked limits (D.2)",
     "category": "recommendation",
     "colors": [
       "black",
@@ -44,14 +45,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Recommendation to navigate within the marked limits (D.2) (Netherlands BPR-B7-N140).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

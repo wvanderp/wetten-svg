@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Splitsing of kruising, hoofdvaarwater links: rood boven en groen onder, met een rode cilinder (en een rode bol) als topteken en een rood flikkerlicht",
+    "meaning_en": "Bifurcation or crossing, main fairway on the left: red above and green below, with a red cylinder (and a red ball) as topmark and a red flashing light",
     "category": "buoy",
     "colors": [
       "black",
@@ -51,14 +52,20 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Bifurcation, main fairway on the left (Netherlands BPR-B8-N005).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands",
+      "Category:Diagrams of buoys"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-27",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

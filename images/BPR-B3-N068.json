@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.14, lid 5: Bijkomende tekens van een duwstel dat door twee duwboten naast elkaar wordt voortbewogen en dat gevaarlijke stoffen vervoert als bedoeld in het ADN.",
+    "meaning_en": "Article 3.14(5): Additional marks of a pushed convoy propelled by two pushers side by side and carrying dangerous substances as referred to in the ADN.",
     "category": "day-mark",
     "colors": [
       "black",
@@ -50,14 +51,20 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Pushed convoy with two pushers carrying dangerous substances, day marks (Netherlands BPR-B3-N068).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling",
+      "Category:Day shapes"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

@@ -38,6 +38,7 @@
   },
   "semantics": {
     "meaning_nl": "Verzoek tot het bedienen van een beweegbare brug of van een sluis",
+    "meaning_en": "Request to operate a movable bridge or a lock",
     "category": "sound-signal",
     "colors": [
       "black"
@@ -46,14 +47,20 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Request to operate a movable bridge or a lock (Netherlands BPR-B6-N014).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling",
+      "Category:Sound signals"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

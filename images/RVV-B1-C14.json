@@ -39,12 +39,17 @@
       "white"
     ],
     "meaning_nl": "Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor",
+    "meaning_en": "Closed to bicycles and to vehicles for disabled persons without an engine",
     "category": "prohibition",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Closed to bicycles (Netherlands RVV-B1-C14).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, road closed warnings",
+      "Category:SVG prohibitory road signs of the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -66,7 +71,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

@@ -39,12 +39,17 @@
       "white"
     ],
     "meaning_nl": "Parkeerverbod",
+    "meaning_en": "No parking",
     "category": "prohibition",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:No parking (Netherlands RVV-B1-E01).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, parking and stopping",
+      "Category:SVG prohibitory road signs of the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -66,7 +71,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

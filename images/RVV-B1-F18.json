@@ -39,12 +39,17 @@
       "white"
     ],
     "meaning_nl": "Einde bus- en trambaan of -strook",
+    "meaning_en": "End of bus and tram carriageway or lane",
     "category": "information",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:End of bus and tram carriageway or lane (Netherlands RVV-B1-F18).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, other signs giving orders",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -60,7 +65,7 @@
       "Fry1989"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

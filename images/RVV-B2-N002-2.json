@@ -41,19 +41,26 @@
       "black"
     ],
     "meaning_nl": "Stopteken voor het verkeer in de vrije richtingen. Opletten voor het verkeer in de stopgezette richtingen. Kruispunt vrijmaken",
+    "meaning_en": "Stop signal for traffic in the free directions. Watch out for traffic in the stopped directions. Clear the junction",
     "category": "other",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Traffic controller, clear the junction (Netherlands RVV-B2-N002-2).svg",
+    "categories": [
+      "Category:Hand signals",
+      "Category:Traffic controllers"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "fidelity_waiver": "The outer line of the right trouser leg is interrupted in the print, about halfway down: about 11 pixels of ink are missing there. The line is drawn through that gap.",
     "last_score": {

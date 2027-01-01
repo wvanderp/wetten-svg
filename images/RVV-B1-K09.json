@@ -40,12 +40,17 @@
       "yellow"
     ],
     "meaning_nl": "Omleiding. Maatregel op voorwegwijzer langs niet-autosnelweg",
+    "meaning_en": "Diversion. Measure on an advance direction sign along a non-motorway",
     "category": "information",
     "text_content": "Montfoort, Woerden, N 212, N 210, IJsselstein, Utrecht, 400 m, Woerden",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Diversion on an advance direction sign (Netherlands RVV-B1-K09).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, direction",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -61,7 +66,7 @@
       "SAMnl"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

@@ -39,12 +39,17 @@
       "white"
     ],
     "meaning_nl": "Parkeerschijf-zone met verplicht gebruik van parkeerschijf, tevens parkeerverbod indien er langer wordt geparkeerd dan de parkeerduur die op het bord is aangegeven",
+    "meaning_en": "Parking disc zone with mandatory use of a parking disc; parking for longer than the time indicated on the sign is also prohibited",
     "category": "information",
     "text_content": "ZONE P max 2h",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Parking disc zone (Netherlands RVV-B1-E10).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, parking and stopping",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -56,9 +61,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-27",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

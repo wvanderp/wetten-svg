@@ -42,6 +42,7 @@
   },
   "semantics": {
     "meaning_nl": "Stuurboordszijde van de ingang van een haven of aftakking: groen-wit horizontaal gestreepte kegelvormige lichtopstand",
+    "meaning_en": "Starboard side of the entrance to a harbour or branch: conical light structure with green and white horizontal stripes",
     "category": "day-mark",
     "colors": [
       "black",
@@ -52,14 +53,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Starboard side of a harbour entrance, light structure (Netherlands BPR-B8-N032).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-27",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

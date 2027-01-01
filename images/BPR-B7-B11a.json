@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Verplichting gebruik te maken van marifoon overeenkomstig de daartoe bij algemene regeling vastgestelde voorschriften, dan wel zich te melden op het aangegeven marifoonkanaal",
+    "meaning_en": "Obligation to use VHF radio in accordance with the rules laid down for it by general regulation, or to report on the indicated VHF channel",
     "category": "mandatory",
     "colors": [
       "black",
@@ -44,7 +45,10 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Obligation to use VHF radio (Netherlands BPR-B7-B11a).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -56,9 +60,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

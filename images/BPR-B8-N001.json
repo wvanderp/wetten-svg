@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Overzicht van de lichtkarakters: de periode in seconden, de internationale aanduiding en de toepassing met de kleur van het licht (R rood, G groen, W wit, Y geel)",
+    "meaning_en": "Overview of the light characters: the period in seconds, the international abbreviation and the use with the colour of the light (R red, G green, W white, Y yellow)",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -49,14 +50,19 @@
     "notes": "De twee vlekken bij R en G in de regel Iso 2s. zijn de sterretjes van de voetnoot. De bron schrijft FL 5s. en FL 10s.; de afkorting is Fl, zoals in de tekst van de wet."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Overview of light characters (Netherlands BPR-B8-N001).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

@@ -38,12 +38,17 @@
       "white"
     ],
     "meaning_nl": "Einde van alle door verkeersborden aangegeven verboden",
+    "meaning_en": "End of all prohibitions indicated by road signs",
     "category": "information",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:End of all prohibitions indicated by road signs (Netherlands RVV-B1-F08).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, other signs giving orders",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -59,7 +64,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-26",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

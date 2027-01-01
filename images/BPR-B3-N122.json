@@ -48,6 +48,7 @@
   },
   "semantics": {
     "meaning_nl": "Verboden te roken en onbeschermd licht of vuur te gebruiken",
+    "meaning_en": "No smoking and no unprotected light or fire",
     "category": "prohibition",
     "colors": [
       "black",
@@ -58,14 +59,19 @@
     "notes": "Het bord is in de bron 7% in de hoogte uitgerekt. Het is getekend als het bord van artikel 3.31: met een ronde schijf in een vierkant kader."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:No smoking and no unprotected light or fire (Netherlands BPR-B3-N122).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

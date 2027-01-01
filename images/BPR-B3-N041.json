@@ -54,6 +54,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.11, lid 2: Gekoppeld samenstel dat wordt geassisteerd.",
+    "meaning_en": "Article 3.11(2): Side-by-side formation being assisted.",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -67,14 +68,19 @@
     "notes": "De genegeerde vlakjes zijn stofjes op de scan."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Side-by-side formation being assisted, lights (Netherlands BPR-B3-N041).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "fidelity_waiver": "In the scan the water slopes about 3 units more than the ships do, from left to right, so no single placement fits both. The water and the decks are drawn level, with straight lines and even waves.",
     "last_score": {

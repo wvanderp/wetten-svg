@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.16, lid 2: Meest bovenstrooms gelegen ankerschuit of drijver van een veerpont aan een langskabel.",
+    "meaning_en": "Article 3.16(2): Anchored boat or float lying furthest upstream of a ferry on a longitudinal cable.",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -50,14 +51,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Anchored boat or float lying furthest upstream of a ferry on a longitudinal cable, lights (Netherlands BPR-B3-N071).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "fidelity_waiver": "In the scan the boat is tilted by almost 1 degree while the water is level, so its left tip is about 3.5 units lower and its right tip 3.5 units higher. The boat is drawn level and symmetrical.",
     "last_score": {

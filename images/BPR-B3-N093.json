@@ -48,6 +48,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.22, lid 2: Op zijn aanlegplaats stilliggende vrijvarende veerpont die dienst doet.",
+    "meaning_en": "Article 3.22(2): Ferry moving independently, in service and stationary at its landing place.",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -60,14 +61,19 @@
     "notes": "Het genegeerde vlakje is een stofje op de scan, naast het groene licht."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Ferry moving independently, in service and stationary at its landing place, lights (Netherlands BPR-B3-N093).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-26",
+    "updated": "2027-01-01",
     "method": "hand",
     "last_score": {
       "values": {

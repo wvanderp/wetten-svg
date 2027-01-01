@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Er wordt gespuid",
+    "meaning_en": "Water is being discharged through a sluice",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -45,14 +46,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Water is being discharged (Netherlands BPR-B7-H03a).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-27",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

@@ -38,12 +38,17 @@
       "white"
     ],
     "meaning_nl": "Taxistandplaats",
+    "meaning_en": "Taxi rank",
     "category": "information",
     "text_content": "P taxi",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Taxi rank (Netherlands RVV-B1-E05).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, parking and stopping",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -59,7 +64,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

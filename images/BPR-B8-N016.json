@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Ligging van de vaargeul langs de linkeroever: vierkant teken op de punt, groen boven en wit onder",
+    "meaning_en": "Channel lying along the left bank: square sign standing on its point, green above and white below",
     "category": "day-mark",
     "colors": [
       "black",
@@ -50,14 +51,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Channel along the left bank, sign (Netherlands BPR-B8-N016).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

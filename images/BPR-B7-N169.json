@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Deze tekens geven de plaats van de overspanning aan waarop de aanwijzing van de hoogteschaal betrekking heeft;",
+    "meaning_en": "These signs mark the place on the span to which the reading of the height gauge refers",
     "category": "information",
     "colors": [
       "black",
@@ -43,14 +44,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Reference marks for a height gauge (Netherlands BPR-B7-N169).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

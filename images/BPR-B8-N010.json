@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Bijzondere markering: gele stompe, spitse of bolvormige boei of ton",
+    "meaning_en": "Special marking: yellow can, conical or spherical buoy",
     "category": "buoy",
     "colors": [
       "black",
@@ -51,14 +52,21 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Special marking, yellow buoys (Netherlands BPR-B8-N010).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands",
+      "Category:Diagrams of buoys",
+      "Category:Special marks"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

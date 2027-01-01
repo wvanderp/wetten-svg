@@ -38,12 +38,17 @@
       "white"
     ],
     "meaning_nl": "Aantal doorgaande rijstroken",
+    "meaning_en": "Number of through lanes",
     "category": "information",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Number of through lanes (Netherlands RVV-B1-L07).svg",
+    "categories": [
+      "Category:Diagrams of information road signs of the Netherlands",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -59,7 +64,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

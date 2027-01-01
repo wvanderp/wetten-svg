@@ -39,12 +39,17 @@
       "white"
     ],
     "meaning_nl": "Gesloten voor voertuigen en samenstellen van voertuigen die, met inbegrip van de lading, langer zijn dan op het bord is aangegeven",
+    "meaning_en": "Closed to vehicles and combinations of vehicles that, including the load, are longer than indicated on the sign",
     "category": "prohibition",
     "text_content": "10 m",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Closed to vehicles longer than indicated (Netherlands RVV-B1-C17).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, road closed warnings",
+      "Category:SVG prohibitory road signs of the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -66,7 +71,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

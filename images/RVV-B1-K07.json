@@ -39,12 +39,17 @@
       "white"
     ],
     "meaning_nl": "Wegwijzer voor fietsers en bromfietsers (handwijzer), met lokaal doel, interlokaal doel, stedelijk fietsroutenummer (boven), en met interlokale doelen en interlokaal fietsroutenummer (onder)",
+    "meaning_en": "Direction sign for cyclists and moped riders (fingerpost), with a local destination, an interlocal destination and an urban cycle route number (top), and with interlocal destinations and an interlocal cycle route number (bottom)",
     "category": "information",
     "text_content": "Centrum 1, Brielle 32, route 18, Delft 6, Den Haag 16, route 254",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Fingerposts for cyclists and moped riders (Netherlands RVV-B1-K07).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, direction",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -62,9 +67,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

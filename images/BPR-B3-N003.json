@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "flikkerlicht",
+    "meaning_en": "Flashing light",
     "category": "other",
     "colors": [
       "black",
@@ -49,14 +50,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Symbol for a flashing light (Netherlands BPR-B3-N003).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-27",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

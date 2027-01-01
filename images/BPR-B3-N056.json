@@ -39,7 +39,8 @@
     }
   },
   "semantics": {
-    "meaning_nl": "",
+    "meaning_nl": "Artikel 3.14, lid 1: Bijkomende tekens van schepen die bepaalde brandbare stoffen vervoeren als bedoeld in het ADN en die geen deel uitmaken van een duwstel of een gekoppeld samenstel.",
+    "meaning_en": "Article 3.14(1): Additional marks of vessels carrying certain flammable substances as referred to in the ADN and not forming part of a pushed convoy or side-by-side formation.",
     "category": "day-mark",
     "colors": [
       "black",
@@ -49,24 +50,30 @@
     "text_content": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Vessel carrying flammable substances, day marks (Netherlands BPR-B3-N056).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling",
+      "Category:Day shapes"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.98,
+        "blurred_ssim": 0.979,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "303411151004ca4be597cfd7e14115f43d8159517d96077b1144699a0ef1b19f",
+      "svg_sha256": "c6a4f8b3a12ec188c40355613693bc7b33fda153372bc66008f6de7b73bb5d3f",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2027-01-01"
     },
     "last_lint": {
       "passed": true,
@@ -80,15 +87,15 @@
     "families": [
       {
         "name": "bpr-vessel-barge",
-        "svg_sha256": "303411151004ca4be597cfd7e14115f43d8159517d96077b1144699a0ef1b19f"
+        "svg_sha256": "c6a4f8b3a12ec188c40355613693bc7b33fda153372bc66008f6de7b73bb5d3f"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "303411151004ca4be597cfd7e14115f43d8159517d96077b1144699a0ef1b19f"
+        "svg_sha256": "c6a4f8b3a12ec188c40355613693bc7b33fda153372bc66008f6de7b73bb5d3f"
       },
       {
         "name": "bpr-mark-cone",
-        "svg_sha256": "303411151004ca4be597cfd7e14115f43d8159517d96077b1144699a0ef1b19f"
+        "svg_sha256": "c6a4f8b3a12ec188c40355613693bc7b33fda153372bc66008f6de7b73bb5d3f"
       }
     ]
   }

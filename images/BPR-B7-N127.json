@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Beperkte waterdiepte; de actuele waterdiepte is 2,20 m",
+    "meaning_en": "Limited water depth; the current water depth is 2.20 m",
     "category": "restriction",
     "colors": [
       "black",
@@ -44,14 +45,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Limited water depth; the current water depth is 2.20 m (Netherlands BPR-B7-N127).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-27",
+    "updated": "2027-01-01",
     "method": "seeded",
     "fidelity_waiver": "The digits 2 on this plate are printed wider, with a rounder bowl, than the 2 on the other signs. They have the same shape here as on every sign, so the bowls and the feet differ by about a unit.",
     "last_score": {

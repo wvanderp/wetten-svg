@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.15: Varend passagiersschip waarvan de maximale lengte van de romp minder is dan 20 m.",
+    "meaning_en": "Article 3.15: Passenger vessel under way whose hull has a maximum length of less than 20 m.",
     "category": "day-mark",
     "colors": [
       "black",
@@ -50,14 +51,20 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Passenger vessel under way whose hull has a maximum length of less than 20 m, day marks (Netherlands BPR-B3-N069).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling",
+      "Category:Day shapes"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-24",
+    "updated": "2027-01-01",
     "method": "seeded",
     "fidelity_waiver": "The scan is coarse and grainy: the thin lines are pale and broken and the wave lines are frayed, which lowers the blurred SSIM without any difference in shape. The printed frame is too pale and speckled to read as a line, so the crop leaves it out while the drawing has it.",
     "last_score": {

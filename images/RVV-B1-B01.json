@@ -39,12 +39,16 @@
       "yellow"
     ],
     "meaning_nl": "Voorrangsweg",
+    "meaning_en": "Priority road",
     "category": "information",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Priority road (Netherlands RVV-B1-B01).svg",
+    "categories": [
+      "Category:SVG priority road signs of the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -66,7 +70,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-26",
+    "updated": "2026-12-31",
     "method": "imported",
     "fidelity_waiver": "The image shows a drop shadow under the sign. What still differs is the gray of the shadow below the bottom corner; the shadow is not part of the sign and is not drawn.",
     "last_score": {

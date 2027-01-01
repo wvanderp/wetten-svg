@@ -41,19 +41,26 @@
       "black"
     ],
     "meaning_nl": "Stopteken voor het verkeer, dat de verkeersregelaar van achteren nadert",
+    "meaning_en": "Stop signal for traffic approaching the traffic controller from behind",
     "category": "other",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Traffic controller, stop signal for traffic from behind (Netherlands RVV-B2-N001-3).svg",
+    "categories": [
+      "Category:Hand signals",
+      "Category:Traffic controllers"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

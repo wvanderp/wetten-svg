@@ -44,12 +44,17 @@
       "white"
     ],
     "meaning_nl": "Pictogram dat aangeeft dat het dragen van de autogordel verplicht is",
+    "meaning_en": "Pictogram indicating that wearing a seat belt is mandatory",
     "category": "mandatory",
     "text_content": null,
     "notes": "Het raster is een scan met doorschijnende tekst om het pictogram; die is niet getekend (source.crop)."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Seat belt mandatory pictogram (Netherlands RVV-ART59a-N001).svg",
+    "categories": [
+      "Category:Seat belts mandatory signs",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -61,9 +66,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-26",
+    "updated": "2027-01-01",
     "method": "seeded",
     "fidelity_waiver": "Two white specks of dust lie on the blue in the scan, above the head and at the top edge of the circle. They are not part of the pictogram and are not drawn. source.ignore cannot remove them: it fills with the white of the paper.",
     "last_score": {

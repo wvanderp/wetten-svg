@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Markering van een afzonderlijk gevaar: zwart met een brede rode horizontale band, met twee zwarte bollen boven elkaar als topteken",
+    "meaning_en": "Marking of an isolated danger: black with a broad red horizontal band, with two black balls one above the other as topmark",
     "category": "buoy",
     "colors": [
       "black",
@@ -49,14 +50,21 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Isolated danger marks (Netherlands BPR-B8-N026).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands",
+      "Category:Diagrams of buoys",
+      "Category:Isolated danger marks"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

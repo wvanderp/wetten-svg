@@ -39,7 +39,8 @@
     }
   },
   "semantics": {
-    "meaning_nl": "",
+    "meaning_nl": "Artikel 3.14, lid 1: Bijkomende tekens van schepen die bepaalde brandbare stoffen vervoeren als bedoeld in het ADN en die geen deel uitmaken van een duwstel of een gekoppeld samenstel.",
+    "meaning_en": "Article 3.14(1): Additional marks of vessels carrying certain flammable substances as referred to in the ADN and not forming part of a pushed convoy or side-by-side formation.",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -50,14 +51,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Vessel carrying flammable substances, lights (Netherlands BPR-B3-N055).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {
@@ -65,9 +71,9 @@
         "chamfer": 0.999,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "f2270a52077ce8959245a14b5511596aa8ae8c2cc7d0f3914e5f117ad5fa30cd",
+      "svg_sha256": "94ee01373989d488c3838f48e9e8655e3211e383df791ed8d84506296da109a2",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2027-01-01"
     },
     "last_lint": {
       "passed": true,
@@ -81,15 +87,15 @@
     "families": [
       {
         "name": "bpr-vessel-barge",
-        "svg_sha256": "f2270a52077ce8959245a14b5511596aa8ae8c2cc7d0f3914e5f117ad5fa30cd"
+        "svg_sha256": "94ee01373989d488c3838f48e9e8655e3211e383df791ed8d84506296da109a2"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "f2270a52077ce8959245a14b5511596aa8ae8c2cc7d0f3914e5f117ad5fa30cd"
+        "svg_sha256": "94ee01373989d488c3838f48e9e8655e3211e383df791ed8d84506296da109a2"
       },
       {
         "name": "bpr-light-all-round",
-        "svg_sha256": "f2270a52077ce8959245a14b5511596aa8ae8c2cc7d0f3914e5f117ad5fa30cd"
+        "svg_sha256": "94ee01373989d488c3838f48e9e8655e3211e383df791ed8d84506296da109a2"
       }
     ]
   }

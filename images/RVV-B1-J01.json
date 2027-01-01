@@ -39,12 +39,16 @@
       "white"
     ],
     "meaning_nl": "Slecht wegdek",
+    "meaning_en": "Poor road surface",
     "category": "information",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Poor road surface (Netherlands RVV-B1-J01).svg",
+    "categories": [
+      "Category:SVG warning road signs of the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -66,7 +70,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

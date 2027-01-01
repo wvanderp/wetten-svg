@@ -32,6 +32,7 @@
   },
   "semantics": {
     "meaning_nl": "Verboden voor waterscooters",
+    "meaning_en": "Prohibited for personal watercraft",
     "category": "prohibition",
     "colors": [
       "black",
@@ -42,7 +43,10 @@
     "notes": "In de bron schijnt de rode baan door het zwarte symbool heen; dat is een drukeffect."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Prohibited for personal watercraft (Netherlands BPR-B7-A20).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -60,9 +64,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

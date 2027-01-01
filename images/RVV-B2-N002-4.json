@@ -41,19 +41,25 @@
       "black"
     ],
     "meaning_nl": "Stopteken door verkeersbrigadier met toepassing van bord F10",
+    "meaning_en": "Stop signal by a school crossing patrol using sign F10",
     "category": "other",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:School crossing patrol, stop signal with sign F10 (Netherlands RVV-B2-N002-4).svg",
+    "categories": [
+      "Category:Hand signals"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

@@ -39,12 +39,16 @@
       "yellow"
     ],
     "meaning_nl": "Einde voorrangsweg",
+    "meaning_en": "End of priority road",
     "category": "information",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:End of priority road (Netherlands RVV-B1-B02).svg",
+    "categories": [
+      "Category:SVG priority road signs of the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -66,7 +70,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-26",
+    "updated": "2026-12-31",
     "method": "imported",
     "fidelity_waiver": "The image is blurred and shows a drop shadow under the sign. What still differs is the gray of the shadow along the lower edges and the blurred tip of the top corner. Neither is part of the sign.",
     "last_score": {

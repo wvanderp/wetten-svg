@@ -43,12 +43,18 @@
       "white"
     ],
     "meaning_nl": "Onderbord bij C22e: milieuzone voor vrachtauto’s, toegankelijk voor vrachtauto’s emissieklasse 6",
+    "meaning_en": "Additional panel for C22e: low-emission zone for lorries, accessible to lorries of emission class 6",
     "category": "information",
     "text_content": "diesel 0 1 2 3 4 5",
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Additional panel for C22e, low-emission zone for lorries, accessible to lorries of emission class 6 (Netherlands RVV-B1-N043).svg",
+    "categories": [
+      "Category:Diagrams of additional road signs of the Netherlands",
+      "Category:Diagrams of low emission zone road signs",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -60,9 +66,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

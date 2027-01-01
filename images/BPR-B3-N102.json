@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Artikel 3.25, lid 1 onder c: In bedrijf zijnd drijvend werktuig, vastgevaren of gezonken schip dat in het vaarwater werken uitvoert; doorvaart aan beide zijden vrij. Tevens verplichting hinderlijke waterbeweging te vermijden.",
+    "meaning_en": "Article 3.25(1)(c): Floating equipment in operation, or grounded or sunken vessel, carrying out work in the fairway; passage clear on both sides. Also an obligation to avoid creating wash.",
     "category": "day-mark",
     "colors": [
       "black",
@@ -50,14 +51,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Working, grounded or sunken vessel, passage clear on both sides, avoid wash, day marks (Netherlands BPR-B3-N102).svg",
+    "categories": [
+      "Category:Diagrams of watercraft signalling"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

@@ -48,6 +48,7 @@
   },
   "semantics": {
     "meaning_nl": "Lichtenlijn: twee lichten die, boven elkaar gezien, de as van een aanlooproute of het diepste gedeelte van een vaargeul aangeven",
+    "meaning_en": "Line of leading lights: two lights that, seen above each other, mark the axis of an approach route or the deepest part of a channel",
     "category": "light-configuration",
     "colors": [
       "black",
@@ -57,14 +58,20 @@
     "notes": "Het genegeerde vlakje is een vlekje aan de rand van de scan."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Leading lights (Netherlands BPR-B8-N023).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands",
+      "Category:Leading lights"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

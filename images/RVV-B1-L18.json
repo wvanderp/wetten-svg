@@ -45,12 +45,17 @@
       "white"
     ],
     "meaning_nl": "Noodtelefoon en brandblusapparaat",
+    "meaning_en": "Emergency telephone and fire extinguisher",
     "category": "information",
     "text_content": "S.O.S.",
     "notes": "Het raster toont ook de achtergrond om het bord; die is niet getekend (source.crop)."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Emergency telephone and fire extinguisher (Netherlands RVV-B1-L18).svg",
+    "categories": [
+      "Category:Diagrams of information road signs of the Netherlands",
+      "Category:SVG road signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -62,9 +67,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

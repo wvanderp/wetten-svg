@@ -38,12 +38,17 @@
       "white"
     ],
     "meaning_nl": "Verplicht fietspad",
+    "meaning_en": "Mandatory cycle path",
     "category": "mandatory",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Mandatory cycle path (Netherlands RVV-B1-G11).svg",
+    "categories": [
+      "Category:Diagrams of road signs of the Netherlands, traffic regulations",
+      "Category:SVG mandatory road signs of the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -59,7 +64,7 @@
       "Bouwe Brouwer"
     ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-31",
     "method": "imported",
     "last_score": {
       "values": {

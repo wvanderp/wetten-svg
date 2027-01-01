@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Hoofdmarkering van de rechterzijde van het vaarwater: rode stompe boei of ton, sparboei, drijfbaken, kopbaken, walbaken of los steekbaken, met rood isofaselicht of lang schitterlicht",
+    "meaning_en": "Main marking of the right side of the fairway: red can buoy, spar buoy, floating beacon, beacon on a groyne, shore beacon or loose withy, with a red isophase light or long-flashing light",
     "category": "buoy",
     "colors": [
       "black",
@@ -50,14 +51,21 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Main marking of the right side of the fairway (Netherlands BPR-B8-N002).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands",
+      "Category:Diagrams of buoys",
+      "Category:Lateral marks"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-27",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,

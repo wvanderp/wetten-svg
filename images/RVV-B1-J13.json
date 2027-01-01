@@ -39,12 +39,16 @@
       "white"
     ],
     "meaning_nl": "Overweg met twee of meer sporen",
+    "meaning_en": "Level crossing with two or more tracks",
     "category": "information",
     "text_content": null,
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Level crossing with two or more tracks (Netherlands RVV-B1-J13).svg",
+    "categories": [
+      "Category:SVG warning road signs of the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -56,9 +60,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

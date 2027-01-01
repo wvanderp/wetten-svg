@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "verboden buiten de aangegeven begrenzing te varen (A.10)",
+    "meaning_en": "No navigation outside the marked limits (A.10)",
     "category": "prohibition",
     "colors": [
       "black",
@@ -44,14 +45,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:No navigation outside the marked limits (A.10) (Netherlands BPR-B7-N139).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

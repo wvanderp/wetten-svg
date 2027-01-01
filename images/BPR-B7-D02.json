@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Aanbeveling binnen de aangegeven begrenzing te varen",
+    "meaning_en": "Recommendation to navigate within the marked limits",
     "category": "recommendation",
     "colors": [
       "black",
@@ -44,7 +45,10 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Recommendation to navigate within the marked limits (Netherlands BPR-B7-D02).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -56,9 +60,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "fidelity_waiver": "The printed horizontal dashes are uneven: they are 8 to 12 units long and start 13 to 17 units apart. Drawn in one regular rhythm, two dash ends differ.",
     "last_score": {

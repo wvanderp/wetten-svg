@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Verplichting niet het hoofdvaarwater op te varen of over te steken, indien daardoor schepen op het hoofdvaarwater zouden worden genoodzaakt hun koers of snelheid te wijzigen",
+    "meaning_en": "Obligation not to enter or cross the main fairway if this would force vessels on the main fairway to change their course or speed",
     "category": "mandatory",
     "colors": [
       "black",
@@ -44,7 +45,10 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Obligation to give way to vessels on the main fairway (Netherlands BPR-B7-B09a).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": [
       {
@@ -56,9 +60,11 @@
     ]
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

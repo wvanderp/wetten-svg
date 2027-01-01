@@ -34,6 +34,7 @@
   },
   "semantics": {
     "meaning_nl": "Naamgeving vaarwater of object (haven, brug, sluis, e.d.",
+    "meaning_en": "Name of a fairway or object (harbour, bridge, lock, etc.)",
     "category": "information",
     "colors": [
       "blue",
@@ -43,14 +44,19 @@
     "notes": null
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:Name sign of a fairway or object (Netherlands BPR-B7-N182).svg",
+    "categories": [
+      "Category:Diagrams of water transport signs in the Netherlands"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-22",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_score": {
       "values": {

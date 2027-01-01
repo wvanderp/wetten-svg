@@ -40,6 +40,7 @@
   },
   "semantics": {
     "meaning_nl": "Verklaring van de waarden W, L, A, B, C en D voor een samenstel: de plaats van de GPS-antenne ten opzichte van de buitenkanten van het samenstel",
+    "meaning_en": "Explanation of the values W, L, A, B, C and D for a convoy: the position of the GPS antenna relative to the outer edges of the convoy",
     "category": "other",
     "colors": [
       "blue",
@@ -50,14 +51,20 @@
     "notes": "De maten B en L lopen in de bron een paar pixels voorbij het achterschip; hier precies tot het achterschip."
   },
   "commons": {
-    "categories": [],
+    "target_title": "File:AIS dimensions of a convoy relative to the GPS antenna (Netherlands BPR-B4-N002).svg",
+    "categories": [
+      "Category:Automatic Identification System",
+      "Category:Diagrams of ships"
+    ],
     "license_template": "PD-NL-Gov",
     "existing_files": []
   },
   "qa": {
-    "authors": [],
+    "authors": [
+      "wvdp"
+    ],
     "review_status": "needs-review",
-    "updated": "2026-12-25",
+    "updated": "2027-01-01",
     "method": "seeded",
     "last_lint": {
       "passed": true,
