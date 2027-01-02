@@ -64,8 +64,8 @@
     "authors": [
       "wvdp"
     ],
-    "review_status": "needs-review",
-    "updated": "2027-01-01",
+    "review_status": "reviewed",
+    "updated": "2027-01-02",
     "method": "seeded",
     "last_lint": {
       "passed": true,

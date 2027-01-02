@@ -79,8 +79,8 @@
     "authors": [
       "wvdp"
     ],
-    "review_status": "needs-review",
-    "updated": "2027-01-01",
+    "review_status": "reviewed",
+    "updated": "2027-01-02",
     "method": "seeded",
     "fidelity_waiver": "In the scan the water slopes about 3 units more than the ships do, from left to right, so no single placement fits both. The water and the decks are drawn level, with straight lines and even waves.",
     "last_score": {

@@ -63,8 +63,8 @@
     "authors": [
       "wvdp"
     ],
-    "review_status": "needs-review",
-    "updated": "2027-01-01",
+    "review_status": "reviewed",
+    "updated": "2027-01-02",
     "method": "seeded",
     "fidelity_waiver": "The green light is printed in such a pale halftone (average color 109, 146, 86) that part of it reads as gray instead of green. That one square is the only difference; it is drawn in the green of the other figures.",
     "last_score": {

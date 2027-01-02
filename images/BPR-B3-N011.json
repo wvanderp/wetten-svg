@@ -60,8 +60,8 @@
     "authors": [
       "wvdp"
     ],
-    "review_status": "needs-review",
-    "updated": "2027-01-01",
+    "review_status": "reviewed",
+    "updated": "2027-01-02",
     "method": "seeded",
     "fidelity_waiver": "The ink has run together in the sharp corners of the print, where the struts meet the horizontal edge: two wedges at the left and right corner and two smaller ones at the outer corners are filled. The lines measure 6 to 7.4 units, so thicker lines, which would close those wedges, would be wrong.",
     "last_score": {
