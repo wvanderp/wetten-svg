@@ -51,7 +51,7 @@
     "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
-    "target_title": "File:Passenger vessel under way whose hull has a maximum length of less than 20 m, day marks (Netherlands BPR-B3-N069).svg",
+    "target_title": "File:Binnenvaartpolitiereglement bijlage 3 figuur 36a.svg",
     "categories": [
       "Category:Diagrams of watercraft signalling",
       "Category:Day shapes"
@@ -64,7 +64,7 @@
       "wvdp"
     ],
     "review_status": "needs-review",
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "method": "seeded",
     "fidelity_waiver": "The scan is coarse and grainy: the thin lines are pale and broken and the wave lines are frayed, which lowers the blurred SSIM without any difference in shape.",
     "last_score": {

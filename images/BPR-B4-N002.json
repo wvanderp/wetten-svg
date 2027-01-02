@@ -51,7 +51,7 @@
     "notes": "De maten B en L lopen in de bron een paar pixels voorbij het achterschip; hier precies tot het achterschip."
   },
   "commons": {
-    "target_title": "File:AIS dimensions of a convoy relative to the GPS antenna (Netherlands BPR-B4-N002).svg",
+    "target_title": "File:Binnenvaartpolitiereglement bijlage 4 afbeelding 2.svg",
     "categories": [
       "Category:Automatic Identification System",
       "Category:Diagrams of ships"
@@ -64,7 +64,7 @@
       "wvdp"
     ],
     "review_status": "needs-review",
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "method": "seeded",
     "last_lint": {
       "passed": true,

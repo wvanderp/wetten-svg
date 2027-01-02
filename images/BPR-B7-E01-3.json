@@ -52,7 +52,7 @@
     "own_border": "The black edge is that of the white box that holds the lights (family bpr-light-box)."
   },
   "commons": {
-    "target_title": "File:Entry, exit or passage permitted (general sign) (Netherlands BPR-B7-E01-3).svg",
+    "target_title": "File:Binnenvaartpolitiereglement E.1 deel 3.svg",
     "categories": [
       "Category:Diagrams of water transport signs in the Netherlands"
     ],
@@ -64,7 +64,7 @@
       "wvdp"
     ],
     "review_status": "needs-review",
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "method": "seeded",
     "user_waiver": {
       "reason": "The lamps are printed beside the center of the frame, which is slightly turned. The user chose to draw them exactly in the center.",

@@ -87,6 +87,7 @@ No change to the core tooling, the schema or the folder layout should be needed.
 │   ├── wetsvg/             # Python package `wetsvg` + CLI (§7)
 │   │   └── locations/      # location parsers: the shared default and per-law plugins (§1.2)
 │   └── seed/               # one-shot seed generators (§6)
+├── docs/adr/               # architecture decision records
 ├── tests/                  # pytest, with fixtures for several laws
 ├── reports/                # generated (gitignored; published as a CI artifact or on Pages)
 ├── .github/workflows/
@@ -133,8 +134,8 @@ There is one `.json` file per SVG with the same basename, and it must validate a
   recommendation, information, light-configuration, day-mark, sound-signal, buoy, other),
   `colors[]` (palette names), `text_content` (the text that is drawn as outlines), `own_border` (§5.2), `cevni_code`
   (if there is one), `notes`.
-- **`commons`**: `target_title`, `categories[]`, `license_template`, `wikidata_qid`,
-  `existing_files[]` (each with `title`, `url` (direct link to the file), `relation`: `imported-from` | `supersedes` | `equivalent`
+- **`commons`**: `target_title` ([ADR 1](docs/adr/0001-commons-titles-and-updates.md)), `categories[]`,
+  `license_template`, `wikidata_qid`, `existing_files[]` (each with `title`, `url` (direct link to the file), `relation`: `imported-from` | `supersedes` | `equivalent`
   | `related`, and `license`).
 - **`qa`**: `method` (`hand` | `seeded` | `imported`), `authors[]`, `review_status`
   (`draft` | `needs-review` | `reviewed` | `stale`), `last_lint`, `last_score` (values, the hash of the drawing and the tool
@@ -342,8 +343,8 @@ CI publishes it as an artifact (and optionally on GitHub Pages).
 ## 10. Phase 2: Wikimedia Commons (deferred)
 
 This phase is not designed yet. The sidecars already collect what it needs (`commons.*`). The plan is
-to upload only files that are `reviewed` and to handle overwriting existing Commons files as a
-separate decision.
+to upload only files that are `reviewed`. [ADR 1](docs/adr/0001-commons-titles-and-updates.md) decides the titles, and
+that a drawing updates the existing Commons file of the same sign when there is one.
 
 ## 11. Open questions
 

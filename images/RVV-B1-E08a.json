@@ -44,7 +44,7 @@
     "notes": null
   },
   "commons": {
-    "target_title": "File:Parking facility only for motorhomes (Netherlands RVV-B1-E08a).svg",
+    "target_title": "File:RVV 1990 E8a.svg",
     "categories": [
       "Category:Diagrams of road signs of the Netherlands, parking and stopping",
       "Category:SVG road signs in the Netherlands"
@@ -57,7 +57,7 @@
       "wvdp"
     ],
     "review_status": "needs-review",
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "method": "seeded",
     "fidelity_waiver": "The image has a small gray watermark in the white line at the lower edge. It is not part of the sign and is not drawn. source.ignore cannot remove it: it fills with the blue of the sign.",
     "last_score": {

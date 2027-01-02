@@ -44,7 +44,7 @@
     "notes": null
   },
   "commons": {
-    "target_title": "File:Depth board (Netherlands BPR-B7-N174).svg",
+    "target_title": "File:Binnenvaartpolitiereglement bijlage 7 afbeelding 174.svg",
     "categories": [
       "Category:Diagrams of water transport signs in the Netherlands"
     ],
@@ -56,7 +56,7 @@
       "wvdp"
     ],
     "review_status": "needs-review",
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "method": "seeded",
     "fidelity_waiver": "The yellow triangle is printed about one unit to the left of the middle of the sign, while the digits and the border are centered. It is drawn in the middle; with only the triangle moved one unit to the left no difference in shape is left and the blurred SSIM is 0.949.",
     "last_score": {
