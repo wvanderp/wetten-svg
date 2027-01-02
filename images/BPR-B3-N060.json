@@ -32,10 +32,10 @@
       "height": 470
     },
     "crop": {
-      "x": 1,
-      "y": 0,
-      "width": 621,
-      "height": 470
+      "x": 10,
+      "y": 7,
+      "width": 605,
+      "height": 456
     }
   },
   "semantics": {
@@ -47,7 +47,8 @@
       "blue",
       "white"
     ],
-    "text_content": null
+    "text_content": null,
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Vessel carrying substances harmful to health, day marks (Netherlands BPR-B3-N060).svg",
@@ -67,13 +68,13 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.988,
+        "blurred_ssim": 0.968,
         "chamfer": 0.999,
-        "hausdorff95": 0.998
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "3fef9cfc5e4c6eaa6d99c5d011b8dfbc45b47d0257f262277af0a27af0cb5ca6",
+      "svg_sha256": "4ef474ee947e2232173500e6dc6bf3617eaea58a9394a274a0e760b7287b449d",
       "tool_version": "0.1.0",
-      "date": "2026-12-28"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
@@ -87,15 +88,15 @@
     "families": [
       {
         "name": "bpr-vessel-barge",
-        "svg_sha256": "3fef9cfc5e4c6eaa6d99c5d011b8dfbc45b47d0257f262277af0a27af0cb5ca6"
+        "svg_sha256": "4ef474ee947e2232173500e6dc6bf3617eaea58a9394a274a0e760b7287b449d"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "3fef9cfc5e4c6eaa6d99c5d011b8dfbc45b47d0257f262277af0a27af0cb5ca6"
+        "svg_sha256": "4ef474ee947e2232173500e6dc6bf3617eaea58a9394a274a0e760b7287b449d"
       },
       {
         "name": "bpr-mark-cone",
-        "svg_sha256": "3fef9cfc5e4c6eaa6d99c5d011b8dfbc45b47d0257f262277af0a27af0cb5ca6"
+        "svg_sha256": "4ef474ee947e2232173500e6dc6bf3617eaea58a9394a274a0e760b7287b449d"
       }
     ]
   }

@@ -32,10 +32,10 @@
       "height": 476
     },
     "crop": {
-      "x": 0,
-      "y": 0,
-      "width": 620,
-      "height": 476
+      "x": 8,
+      "y": 9,
+      "width": 605,
+      "height": 460
     }
   },
   "semantics": {
@@ -48,7 +48,8 @@
       "white",
       "yellow"
     ],
-    "text_content": null
+    "text_content": null,
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Floating equipment in operation whose anchors may be a danger to navigation, day marks (Netherlands BPR-B3-N110).svg",
@@ -67,13 +68,13 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.967,
+        "blurred_ssim": 0.965,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "0ce7586212de2e56715a4b03aef6a4906110d324f45ce24ce9d2dbabf77bcc5a",
+      "svg_sha256": "dec9a515af11f93878b307e1e2ec5998fc3aa6516d9a921e21fec7e2b59cbca6",
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
@@ -87,27 +88,27 @@
     "families": [
       {
         "name": "bpr-vessel-bow-view",
-        "svg_sha256": "0ce7586212de2e56715a4b03aef6a4906110d324f45ce24ce9d2dbabf77bcc5a"
+        "svg_sha256": "dec9a515af11f93878b307e1e2ec5998fc3aa6516d9a921e21fec7e2b59cbca6"
       },
       {
         "name": "bpr-anchor-on-bed",
-        "svg_sha256": "0ce7586212de2e56715a4b03aef6a4906110d324f45ce24ce9d2dbabf77bcc5a"
+        "svg_sha256": "dec9a515af11f93878b307e1e2ec5998fc3aa6516d9a921e21fec7e2b59cbca6"
       },
       {
         "name": "bpr-anchor-buoy",
-        "svg_sha256": "0ce7586212de2e56715a4b03aef6a4906110d324f45ce24ce9d2dbabf77bcc5a"
+        "svg_sha256": "dec9a515af11f93878b307e1e2ec5998fc3aa6516d9a921e21fec7e2b59cbca6"
       },
       {
         "name": "bpr-radar-reflector",
-        "svg_sha256": "0ce7586212de2e56715a4b03aef6a4906110d324f45ce24ce9d2dbabf77bcc5a"
+        "svg_sha256": "dec9a515af11f93878b307e1e2ec5998fc3aa6516d9a921e21fec7e2b59cbca6"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "0ce7586212de2e56715a4b03aef6a4906110d324f45ce24ce9d2dbabf77bcc5a"
+        "svg_sha256": "dec9a515af11f93878b307e1e2ec5998fc3aa6516d9a921e21fec7e2b59cbca6"
       },
       {
         "name": "bpr-mark-red-white-flag",
-        "svg_sha256": "0ce7586212de2e56715a4b03aef6a4906110d324f45ce24ce9d2dbabf77bcc5a"
+        "svg_sha256": "dec9a515af11f93878b307e1e2ec5998fc3aa6516d9a921e21fec7e2b59cbca6"
       }
     ]
   }

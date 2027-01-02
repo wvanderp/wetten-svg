@@ -23,5 +23,4 @@
   <!-- The boat, the mast and the day mark -->
   <path d="M65.5 373.5L104.5 295H167M129 394L142 350.5L187.5 254.5H339.5L376.5 295.5L327.5 394L290.5 354L339.5 254.5M140 354H290.5M376.5 295.5H510C544 300 564.5 323.5 578.5 345.5C557.5 366.5 519 390.5 489 394.5H57.5M65.5 373.5L57.5 386.5V398.5L63.5 426.5M578.5 345.5L565.5 368.5L527 426.5M476 342.5V80.5H525.5V99.5" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <polygon points="525.5,99.5 547.5,133 525.5,166.5 503.5,133" fill="#fad201" stroke="#000000" stroke-width="1.5"/>
-  <rect x="1.5" y="1.5" width="637" height="482" fill="none" stroke="#000000" stroke-width="3"/>
 </svg>

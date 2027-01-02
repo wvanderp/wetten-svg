@@ -131,7 +131,7 @@ There is one `.json` file per SVG with the same basename, and it must validate a
   mark; `semantics.notes` says why).
 - **`semantics`**: `meaning_nl`, `meaning_en`, `category` (prohibition, mandatory, restriction,
   recommendation, information, light-configuration, day-mark, sound-signal, buoy, other),
-  `colors[]` (palette names), `text_content` (the text that is drawn as outlines), `cevni_code`
+  `colors[]` (palette names), `text_content` (the text that is drawn as outlines), `own_border` (§5.2), `cevni_code`
   (if there is one), `notes`.
 - **`commons`**: `target_title`, `categories[]`, `license_template`, `wikidata_qid`,
   `existing_files[]` (each with `title`, `url` (direct link to the file), `relation`: `imported-from` | `supersedes` | `equivalent`
@@ -188,11 +188,15 @@ These are not the families of `wetsvg seed` (§6), which are groups of figures t
 - Each image class has its own fixed viewBox in `config/grids.json` (or the per-law override) (e.g. square signs
   `0 0 100 100`, and fixed grids for rectangular signs and light diagrams).
 - Coordinates are integers or multiples of 0.5. Stroke widths come from a short list for each class.
-- The *frame* is the edge of a squarish sign, or the border around a whole image. The sign may be turned (a
-  diamond) and its corners may be rounded, but its straight sides are at exactly 90° to each other. A buoy or tower that
-  is wider at its foot, and the same on the left and the right, is not a frame. The rule also holds
-  for each sign of several in one image. A frame that surrounds the image lies on the edge of the viewBox: no white or
-  transparent margin around it, and no part cut off. With a stroke, the outside of the stroke counts.
+- Leave decorative borders around the image to the consumer, including borders printed in the source.
+  Such a border only separates the picture from the page: the box around a vessel scene, or a hairline
+  around a sign that has an edge of its own. Keep a border that belongs to the thing that is drawn, such as
+  the black edge of a sign, number plate or light box, or the boundary of a table grid. The `canvas-border`
+  lint rule reports outlines and thin bands around the canvas. It cannot see what they mean, so a drawing
+  that owns its border says why in `semantics.own_border`.
+- A squarish sign may be turned (a diamond) and its corners may be rounded. Its straight sides meet
+  at 90°, including when several signs share an image. If the sign itself fills the canvas, its edge
+  lies on the viewBox, measured to the outside of any stroke.
 - Set `width`/`height` to match the viewBox. Do not set `preserveAspectRatio` unless it is needed.
 
 ### 5.3 Structure
@@ -244,7 +248,7 @@ Libraries: `lxml` (parsing and linting), `resvg` (the reference renderer), `libr
 ### 7.1 Lint rules (pass or fail)
 
 - **Structural hygiene:** the rules in §5.3, palette-only colors for the file's law (§5.1), the viewBox matches the class grid, the
-  coordinate grid and the frame (§5.2), the filename grammar (§4.1).
+  coordinate grid, sign edges and decorative canvas borders (§5.2), the filename grammar (§4.1).
 - **Complexity budget** (per class, in `budgets.json`): a maximum number of elements, path commands and
   decimals per coordinate, and a maximum file size. A warning is given when a `path` could be written as a primitive.
 - **Fidelity:** every fidelity score (§7.2) meets its threshold in `budgets.json`, which is 0.95. The linter

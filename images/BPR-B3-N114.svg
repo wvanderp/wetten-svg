@@ -30,5 +30,4 @@
   <circle cx="229" cy="245" r="26" fill="#fad201"/>
   <path d="M229 245L229 219A26 26 0 0 1 247.5 226.5ZM229 245L255 245A26 26 0 0 1 247.5 263.5ZM229 245L229 271A26 26 0 0 1 210.5 263.5ZM229 245L203 245A26 26 0 0 1 210.5 226.5Z" fill="#000000"/>
   <circle cx="229" cy="245" r="26" fill="none" stroke="#000000" stroke-width="1.5"/>
-  <rect x="2" y="2" width="636" height="487" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

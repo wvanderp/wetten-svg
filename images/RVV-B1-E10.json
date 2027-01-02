@@ -30,6 +30,12 @@
     "pixel_size": {
       "width": 352,
       "height": 432
+    },
+    "crop": {
+      "x": 10,
+      "y": 8,
+      "width": 335,
+      "height": 418
     }
   },
   "semantics": {
@@ -42,7 +48,7 @@
     "meaning_en": "Parking disc zone with mandatory use of a parking disc; parking for longer than the time indicated on the sign is also prohibited",
     "category": "information",
     "text_content": "ZONE P max 2h",
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Parking disc zone (Netherlands RVV-B1-E10).svg",
@@ -69,13 +75,13 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.993,
+        "blurred_ssim": 0.994,
         "chamfer": 0.999,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "443db1461ed36b83555a7e72d90085c32af1b260fbe456ca300f0a9138f3ce8b",
+      "svg_sha256": "2e823d3399143511699e689a0cacce551cb2997dca9f6f191cac040e333d1d6f",
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
@@ -89,7 +95,7 @@
     "families": [
       {
         "name": "rvv-parking-p",
-        "svg_sha256": "443db1461ed36b83555a7e72d90085c32af1b260fbe456ca300f0a9138f3ce8b"
+        "svg_sha256": "2e823d3399143511699e689a0cacce551cb2997dca9f6f191cac040e333d1d6f"
       }
     ]
   }

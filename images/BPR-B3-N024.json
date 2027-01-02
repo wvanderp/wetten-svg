@@ -32,10 +32,10 @@
       "height": 481
     },
     "crop": {
-      "x": 4,
-      "y": 5,
-      "width": 621,
-      "height": 470
+      "x": 11,
+      "y": 12,
+      "width": 607,
+      "height": 456
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "yellow"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Towed vessel, day marks (Netherlands BPR-B3-N024).svg",
@@ -63,23 +63,23 @@
     "authors": [
       "wvdp"
     ],
-    "review_status": "needs-review",
-    "updated": "2027-01-01",
+    "review_status": "draft",
+    "updated": "2027-01-02",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.992,
+        "blurred_ssim": 0.984,
         "chamfer": 0.999,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "91e8bb2232a994814e4c23c5f060c3cdc09803e81bd6aba47836d4b2634088de",
+      "svg_sha256": "da5c0a786cc5ebbe80777d901c2ef14ce7e69ddd44054df39d974d3b09fa4126",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2027-01-02"
     }
   },
   "relations": {
@@ -88,15 +88,15 @@
     "families": [
       {
         "name": "bpr-vessel-barge",
-        "svg_sha256": "91e8bb2232a994814e4c23c5f060c3cdc09803e81bd6aba47836d4b2634088de"
+        "svg_sha256": "da5c0a786cc5ebbe80777d901c2ef14ce7e69ddd44054df39d974d3b09fa4126"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "91e8bb2232a994814e4c23c5f060c3cdc09803e81bd6aba47836d4b2634088de"
+        "svg_sha256": "da5c0a786cc5ebbe80777d901c2ef14ce7e69ddd44054df39d974d3b09fa4126"
       },
       {
         "name": "bpr-mark-ball",
-        "svg_sha256": "91e8bb2232a994814e4c23c5f060c3cdc09803e81bd6aba47836d4b2634088de"
+        "svg_sha256": "da5c0a786cc5ebbe80777d901c2ef14ce7e69ddd44054df39d974d3b09fa4126"
       }
     ]
   }

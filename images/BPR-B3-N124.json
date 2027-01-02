@@ -32,10 +32,10 @@
       "height": 473
     },
     "crop": {
-      "x": 0,
-      "y": 0,
-      "width": 337,
-      "height": 473
+      "x": 8,
+      "y": 8,
+      "width": 320,
+      "height": 456
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "white"
     ],
     "text_content": "P 10",
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:No berthing parallel to the vessel within the distance in metres shown on the board (Netherlands BPR-B3-N124).svg",
@@ -72,13 +72,13 @@
     },
     "last_score": {
       "values": {
-        "blurred_ssim": 0.976,
-        "chamfer": 0.998,
-        "hausdorff95": 0.997
+        "blurred_ssim": 0.955,
+        "chamfer": 0.997,
+        "hausdorff95": 0.996
       },
-      "svg_sha256": "99a9f546d980f8c549811bddb7152dc20594e3b45761e1c1351f375b1b3802e9",
+      "svg_sha256": "5af2367feb1fb24d6abfab392dd44d9cd1a840d93fe99ed45bf4788953229558",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2027-01-02"
     }
   },
   "relations": {
@@ -87,19 +87,19 @@
     "families": [
       {
         "name": "bpr-berthing-distance-sign",
-        "svg_sha256": "99a9f546d980f8c549811bddb7152dc20594e3b45761e1c1351f375b1b3802e9"
+        "svg_sha256": "5af2367feb1fb24d6abfab392dd44d9cd1a840d93fe99ed45bf4788953229558"
       },
       {
         "name": "bpr-parking-p",
-        "svg_sha256": "99a9f546d980f8c549811bddb7152dc20594e3b45761e1c1351f375b1b3802e9"
+        "svg_sha256": "5af2367feb1fb24d6abfab392dd44d9cd1a840d93fe99ed45bf4788953229558"
       },
       {
         "name": "bpr-red-diagonal",
-        "svg_sha256": "99a9f546d980f8c549811bddb7152dc20594e3b45761e1c1351f375b1b3802e9"
+        "svg_sha256": "5af2367feb1fb24d6abfab392dd44d9cd1a840d93fe99ed45bf4788953229558"
       },
       {
         "name": "bpr-red-square",
-        "svg_sha256": "99a9f546d980f8c549811bddb7152dc20594e3b45761e1c1351f375b1b3802e9"
+        "svg_sha256": "5af2367feb1fb24d6abfab392dd44d9cd1a840d93fe99ed45bf4788953229558"
       }
     ]
   }

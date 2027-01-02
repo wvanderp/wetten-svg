@@ -30,11 +30,16 @@
     "pixel_size": {
       "width": 513,
       "height": 337
+    },
+    "crop": {
+      "x": 11,
+      "y": 14,
+      "width": 491,
+      "height": 313
     }
   },
   "semantics": {
     "colors": [
-      "black",
       "green",
       "red",
       "white"
@@ -43,7 +48,7 @@
     "meaning_en": "Direction sign for cyclists and moped riders (stacked sign), with interlocal destinations and a destination that can be reached by an alternative route (italic)",
     "category": "information",
     "text_content": "Esbeek 2, Reusel 12, Esbeek 3, Middelbeers 8",
-    "notes": "Het groen is in het raster gedrukt als blauwe punten op geel."
+    "notes": "Het groen is in het raster gedrukt als blauwe punten op geel. De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Stacked direction sign for cyclists and moped riders (Netherlands RVV-B1-K08).svg",
@@ -70,13 +75,13 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.977,
+        "blurred_ssim": 0.98,
         "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "a3cbd8fa401768419bc7624312522556d5e3c33729f6da0c5070015cf34f85c1",
+      "svg_sha256": "c57d100c4e43b81385c93cab790ba60e64d66ed50e1bf992ce07afa30db3731b",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,

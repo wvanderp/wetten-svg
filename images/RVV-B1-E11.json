@@ -30,6 +30,12 @@
     "pixel_size": {
       "width": 352,
       "height": 432
+    },
+    "crop": {
+      "x": 8,
+      "y": 7,
+      "width": 337,
+      "height": 419
     }
   },
   "semantics": {
@@ -42,7 +48,7 @@
     "meaning_en": "End of parking disc zone with mandatory use of a parking disc",
     "category": "information",
     "text_content": "ZONE P max 2h",
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:End of parking disc zone (Netherlands RVV-B1-E11).svg",
@@ -69,13 +75,13 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.99,
+        "blurred_ssim": 0.991,
         "chamfer": 0.999,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "762ec9d5cf87fde12ac6cc8ddc6d6da77d480f46541d4ef75c40e72ba3095ed9",
+      "svg_sha256": "268e92abf437e0ffe267450fa6a9b0365c3b974c189651b3963e360f3756fcab",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
@@ -89,7 +95,7 @@
     "families": [
       {
         "name": "rvv-parking-p",
-        "svg_sha256": "762ec9d5cf87fde12ac6cc8ddc6d6da77d480f46541d4ef75c40e72ba3095ed9"
+        "svg_sha256": "268e92abf437e0ffe267450fa6a9b0365c3b974c189651b3963e360f3756fcab"
       }
     ]
   }

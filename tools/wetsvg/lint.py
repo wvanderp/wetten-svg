@@ -136,6 +136,13 @@ def record(path: Path, project: Project, passed: bool) -> list[Issue]:
     return []
 
 
+def _has_own_border(path: Path) -> bool:
+    """Whether the sidecar says that the border is part of the drawing (SPEC §5.2)."""
+    with suppress(OSError, ValueError, KeyError, TypeError, AttributeError):
+        return bool(json.loads(path.with_suffix(".json").read_bytes())["semantics"]["own_border"])
+    return False
+
+
 def needs_score(path: Path, project: Project) -> bool:
     """Whether the drawing changed since it was scored. False if it cannot be scored."""
     with suppress(OSError, ValueError, KeyError, TypeError, AttributeError, InvalidName):
@@ -174,7 +181,7 @@ def _lint_fidelity(path: Path, project: Project, config: LawConfig) -> Iterator[
         waived = waiver is not None and value >= score.waiver_floor(path)
         if waived:
             message += f" (waived: {waiver})"
-        yield Issue(path, "fidelity", message, warning=waived)
+        yield Issue(path, "fidelity", message, warning=bool(waived))
     for message in _shape_messages(path, comparison):
         if waiver is not None:
             message += f" (waived: {waiver})"
@@ -422,8 +429,14 @@ class _SvgLinter:
             return found
 
         white = config.colors.get("white")
-        for message, element in frame_faults(self.root, self.elements, value, white):
-            self.report("frame", message, element)
+        for rule, message, element in frame_faults(
+            self.root,
+            self.elements,
+            value,
+            white,
+            own_border=_has_own_border(self.path),
+        ):
+            self.report(rule, message, element)
 
     def _check_coordinates(self, element: etree._Element, step: Decimal) -> None:
         for name in sorted(LENGTH_ATTRIBUTES & set(element.attrib)):

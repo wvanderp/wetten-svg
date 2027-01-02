@@ -32,10 +32,10 @@
       "height": 477
     },
     "crop": {
-      "x": 0,
-      "y": 0,
-      "width": 451,
-      "height": 477
+      "x": 7,
+      "y": 6,
+      "width": 436,
+      "height": 465
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Meeting starboard to starboard, day marks (Netherlands BPR-B3-N138).svg",
@@ -67,19 +67,20 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.958,
-        "chamfer": 0.999,
+        "blurred_ssim": 0.941,
+        "chamfer": 0.998,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "18552010ea516420f73ff6c3c166865c8ca3909306bc10efba450da87906934c",
+      "svg_sha256": "caded617bf0da5604ead178c5cb0563c9f8b6ce2f66572b99c0d9445d6f3266e",
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-28"
-    }
+      "date": "2027-01-02"
+    },
+    "fidelity_waiver": "The scan has faint show-through above the wheelhouse and variable wave strokes. The drawing omits the print frame and keeps clean linework."
   },
   "relations": {
     "composite_parent": null,
@@ -87,15 +88,15 @@
     "families": [
       {
         "name": "bpr-vessel-bow-view",
-        "svg_sha256": "18552010ea516420f73ff6c3c166865c8ca3909306bc10efba450da87906934c"
+        "svg_sha256": "caded617bf0da5604ead178c5cb0563c9f8b6ce2f66572b99c0d9445d6f3266e"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "18552010ea516420f73ff6c3c166865c8ca3909306bc10efba450da87906934c"
+        "svg_sha256": "caded617bf0da5604ead178c5cb0563c9f8b6ce2f66572b99c0d9445d6f3266e"
       },
       {
         "name": "bpr-flicker-light",
-        "svg_sha256": "18552010ea516420f73ff6c3c166865c8ca3909306bc10efba450da87906934c"
+        "svg_sha256": "caded617bf0da5604ead178c5cb0563c9f8b6ce2f66572b99c0d9445d6f3266e"
       }
     ]
   }

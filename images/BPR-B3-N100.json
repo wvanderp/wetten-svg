@@ -32,10 +32,10 @@
       "height": 475
     },
     "crop": {
-      "x": 3,
-      "y": 2,
-      "width": 623,
-      "height": 471
+      "x": 10,
+      "y": 9,
+      "width": 609,
+      "height": 457
     }
   },
   "semantics": {
@@ -49,7 +49,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Vessel working in the fairway, passage clear on one side, day marks (Netherlands BPR-B3-N100).svg",
@@ -69,13 +69,13 @@
     "method": "hand",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.941,
-        "chamfer": 0.999,
+        "blurred_ssim": 0.942,
+        "chamfer": 0.998,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "1a88a7c0d4b26fe6b4e606ff8eedfad0cf6fd6c576de3fb18ed4d98198a60e29",
+      "svg_sha256": "25d74140b6397ab0d37e381118fdbcb8e5d9252dbf4c88e69ff65a4d05f5800b",
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
@@ -90,23 +90,23 @@
     "families": [
       {
         "name": "bpr-vessel-bow-view",
-        "svg_sha256": "1a88a7c0d4b26fe6b4e606ff8eedfad0cf6fd6c576de3fb18ed4d98198a60e29"
+        "svg_sha256": "25d74140b6397ab0d37e381118fdbcb8e5d9252dbf4c88e69ff65a4d05f5800b"
       },
       {
         "name": "bpr-anchor-on-bed",
-        "svg_sha256": "1a88a7c0d4b26fe6b4e606ff8eedfad0cf6fd6c576de3fb18ed4d98198a60e29"
+        "svg_sha256": "25d74140b6397ab0d37e381118fdbcb8e5d9252dbf4c88e69ff65a4d05f5800b"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "1a88a7c0d4b26fe6b4e606ff8eedfad0cf6fd6c576de3fb18ed4d98198a60e29"
+        "svg_sha256": "25d74140b6397ab0d37e381118fdbcb8e5d9252dbf4c88e69ff65a4d05f5800b"
       },
       {
         "name": "bpr-mark-ball",
-        "svg_sha256": "1a88a7c0d4b26fe6b4e606ff8eedfad0cf6fd6c576de3fb18ed4d98198a60e29"
+        "svg_sha256": "25d74140b6397ab0d37e381118fdbcb8e5d9252dbf4c88e69ff65a4d05f5800b"
       },
       {
         "name": "bpr-mark-diamond",
-        "svg_sha256": "1a88a7c0d4b26fe6b4e606ff8eedfad0cf6fd6c576de3fb18ed4d98198a60e29"
+        "svg_sha256": "25d74140b6397ab0d37e381118fdbcb8e5d9252dbf4c88e69ff65a4d05f5800b"
       }
     ]
   }

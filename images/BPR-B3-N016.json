@@ -32,10 +32,10 @@
       "height": 499
     },
     "crop": {
-      "x": 15,
-      "y": 11,
-      "width": 622,
-      "height": 473
+      "x": 22,
+      "y": 18,
+      "width": 608,
+      "height": 459
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "yellow"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Large motor vessel being assisted, day marks (Netherlands BPR-B3-N016).svg",
@@ -63,24 +63,25 @@
     "authors": [
       "wvdp"
     ],
-    "review_status": "needs-review",
-    "updated": "2027-01-01",
+    "review_status": "draft",
+    "updated": "2027-01-02",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.943,
+        "blurred_ssim": 0.937,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "886b40548756b9adf7fac5d6c157482817cd25e95a376475e7cf36f657921502",
+      "svg_sha256": "04cb0a3158843fc42de2337ff5c1cdc3413901d626979bdec5147831a56bdb9a",
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
-    }
+      "date": "2027-01-02"
+    },
+    "fidelity_waiver": "The pale, broken lines of the hull and the blurred waves register less closely after the printed frame is omitted."
   },
   "relations": {
     "composite_parent": null,
@@ -88,15 +89,15 @@
     "families": [
       {
         "name": "bpr-vessel-motor",
-        "svg_sha256": "886b40548756b9adf7fac5d6c157482817cd25e95a376475e7cf36f657921502"
+        "svg_sha256": "04cb0a3158843fc42de2337ff5c1cdc3413901d626979bdec5147831a56bdb9a"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "886b40548756b9adf7fac5d6c157482817cd25e95a376475e7cf36f657921502"
+        "svg_sha256": "04cb0a3158843fc42de2337ff5c1cdc3413901d626979bdec5147831a56bdb9a"
       },
       {
         "name": "bpr-mark-ball",
-        "svg_sha256": "886b40548756b9adf7fac5d6c157482817cd25e95a376475e7cf36f657921502"
+        "svg_sha256": "04cb0a3158843fc42de2337ff5c1cdc3413901d626979bdec5147831a56bdb9a"
       }
     ]
   }

@@ -32,10 +32,10 @@
       "height": 463
     },
     "crop": {
-      "x": 4,
-      "y": 3,
-      "width": 602,
-      "height": 458
+      "x": 10,
+      "y": 9,
+      "width": 590,
+      "height": 446
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Vessel carrying flammable substances, day marks (Netherlands BPR-B3-N057).svg",
@@ -68,18 +68,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.994,
+        "blurred_ssim": 0.976,
         "chamfer": 0.999,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "16b4391183560d1b50728842f757dfff57d75707863fb6a950953edde4ddc5df",
+      "svg_sha256": "292cb7e04531a66b6dbf8786d23f4c3d23241652cf3c9a12fc7ecaf645cec699",
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-28"
+      "date": "2027-01-02"
     }
   },
   "relations": {
@@ -88,15 +88,15 @@
     "families": [
       {
         "name": "bpr-vessel-barge",
-        "svg_sha256": "16b4391183560d1b50728842f757dfff57d75707863fb6a950953edde4ddc5df"
+        "svg_sha256": "292cb7e04531a66b6dbf8786d23f4c3d23241652cf3c9a12fc7ecaf645cec699"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "16b4391183560d1b50728842f757dfff57d75707863fb6a950953edde4ddc5df"
+        "svg_sha256": "292cb7e04531a66b6dbf8786d23f4c3d23241652cf3c9a12fc7ecaf645cec699"
       },
       {
         "name": "bpr-mark-cone",
-        "svg_sha256": "16b4391183560d1b50728842f757dfff57d75707863fb6a950953edde4ddc5df"
+        "svg_sha256": "292cb7e04531a66b6dbf8786d23f4c3d23241652cf3c9a12fc7ecaf645cec699"
       }
     ]
   }

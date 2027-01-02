@@ -32,10 +32,10 @@
       "height": 477
     },
     "crop": {
-      "x": 3,
-      "y": 4,
-      "width": 625,
-      "height": 470
+      "x": 10,
+      "y": 11,
+      "width": 611,
+      "height": 456
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "yellow"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Last section of a tow, day marks (Netherlands BPR-B3-N030).svg",
@@ -63,18 +63,18 @@
     "authors": [
       "wvdp"
     ],
-    "review_status": "needs-review",
-    "updated": "2027-01-01",
+    "review_status": "draft",
+    "updated": "2027-01-02",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.99,
+        "blurred_ssim": 0.981,
         "chamfer": 0.999,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "878b6c02e62c669c868566831bc6f9fdd7da383d4caa6f65db740917cef9352a",
+      "svg_sha256": "cc9f0dbd1792d342969030b7fda4e387bd7676b9e2be3b74af2916b0221363df",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
@@ -88,15 +88,15 @@
     "families": [
       {
         "name": "bpr-vessel-barge",
-        "svg_sha256": "878b6c02e62c669c868566831bc6f9fdd7da383d4caa6f65db740917cef9352a"
+        "svg_sha256": "cc9f0dbd1792d342969030b7fda4e387bd7676b9e2be3b74af2916b0221363df"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "878b6c02e62c669c868566831bc6f9fdd7da383d4caa6f65db740917cef9352a"
+        "svg_sha256": "cc9f0dbd1792d342969030b7fda4e387bd7676b9e2be3b74af2916b0221363df"
       },
       {
         "name": "bpr-mark-ball",
-        "svg_sha256": "878b6c02e62c669c868566831bc6f9fdd7da383d4caa6f65db740917cef9352a"
+        "svg_sha256": "cc9f0dbd1792d342969030b7fda4e387bd7676b9e2be3b74af2916b0221363df"
       }
     ]
   }

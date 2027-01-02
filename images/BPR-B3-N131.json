@@ -32,10 +32,10 @@
       "height": 493
     },
     "crop": {
-      "x": 18,
-      "y": 11,
-      "width": 621,
-      "height": 477
+      "x": 25,
+      "y": 18,
+      "width": 607,
+      "height": 463
     }
   },
   "semantics": {
@@ -47,7 +47,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Vessel engaged in mine clearance, day marks (Netherlands BPR-B3-N131).svg",
@@ -67,13 +67,13 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.97,
+        "blurred_ssim": 0.95,
         "chamfer": 0.999,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "01acaab492e15eadb475d6ec3f4bd0566e7cd395b74fc1f07afc9b999ab88fe2",
+      "svg_sha256": "760c3d5da710b5a715590eafd0e7330f167403afc5b4d4a7bd7c3bad966d1acd",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
@@ -87,15 +87,15 @@
     "families": [
       {
         "name": "bpr-vessel-bow-view-wide",
-        "svg_sha256": "01acaab492e15eadb475d6ec3f4bd0566e7cd395b74fc1f07afc9b999ab88fe2"
+        "svg_sha256": "760c3d5da710b5a715590eafd0e7330f167403afc5b4d4a7bd7c3bad966d1acd"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "01acaab492e15eadb475d6ec3f4bd0566e7cd395b74fc1f07afc9b999ab88fe2"
+        "svg_sha256": "760c3d5da710b5a715590eafd0e7330f167403afc5b4d4a7bd7c3bad966d1acd"
       },
       {
         "name": "bpr-mark-ball",
-        "svg_sha256": "01acaab492e15eadb475d6ec3f4bd0566e7cd395b74fc1f07afc9b999ab88fe2"
+        "svg_sha256": "760c3d5da710b5a715590eafd0e7330f167403afc5b4d4a7bd7c3bad966d1acd"
       }
     ]
   }

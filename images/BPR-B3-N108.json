@@ -32,10 +32,10 @@
       "height": 478
     },
     "crop": {
-      "x": 4,
-      "y": 4,
-      "width": 617,
-      "height": 473
+      "x": 11,
+      "y": 11,
+      "width": 603,
+      "height": 459
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "yellow"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Floating object or floating establishments whose anchors may be a danger to navigation, day marks (Netherlands BPR-B3-N108).svg",
@@ -67,19 +67,20 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.961,
-        "chamfer": 0.999,
+        "blurred_ssim": 0.942,
+        "chamfer": 0.998,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "08d9c77a441a86aa634d3b54e81645072b6e4b3ada03b2264ba04fcef2f6b60c",
+      "svg_sha256": "ea289f995f14f96266446c3d10ea33a7a38a2ee8dfbe975cfd48fed13ef5b22b",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
-    }
+      "date": "2027-01-02"
+    },
+    "fidelity_waiver": "The waves in the scan are heavy and irregular beside the quay. The SVG keeps the wave pattern regular and leaves out the print frame."
   },
   "relations": {
     "composite_parent": null,
@@ -87,23 +88,23 @@
     "families": [
       {
         "name": "bpr-floating-object-moored",
-        "svg_sha256": "08d9c77a441a86aa634d3b54e81645072b6e4b3ada03b2264ba04fcef2f6b60c"
+        "svg_sha256": "ea289f995f14f96266446c3d10ea33a7a38a2ee8dfbe975cfd48fed13ef5b22b"
       },
       {
         "name": "bpr-quay",
-        "svg_sha256": "08d9c77a441a86aa634d3b54e81645072b6e4b3ada03b2264ba04fcef2f6b60c"
+        "svg_sha256": "ea289f995f14f96266446c3d10ea33a7a38a2ee8dfbe975cfd48fed13ef5b22b"
       },
       {
         "name": "bpr-anchor-buoy",
-        "svg_sha256": "08d9c77a441a86aa634d3b54e81645072b6e4b3ada03b2264ba04fcef2f6b60c"
+        "svg_sha256": "ea289f995f14f96266446c3d10ea33a7a38a2ee8dfbe975cfd48fed13ef5b22b"
       },
       {
         "name": "bpr-radar-reflector",
-        "svg_sha256": "08d9c77a441a86aa634d3b54e81645072b6e4b3ada03b2264ba04fcef2f6b60c"
+        "svg_sha256": "ea289f995f14f96266446c3d10ea33a7a38a2ee8dfbe975cfd48fed13ef5b22b"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "08d9c77a441a86aa634d3b54e81645072b6e4b3ada03b2264ba04fcef2f6b60c"
+        "svg_sha256": "ea289f995f14f96266446c3d10ea33a7a38a2ee8dfbe975cfd48fed13ef5b22b"
       }
     ]
   }

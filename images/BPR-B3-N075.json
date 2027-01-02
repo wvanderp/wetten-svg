@@ -32,10 +32,10 @@
       "height": 476
     },
     "crop": {
-      "x": 0,
-      "y": 0,
-      "width": 615,
-      "height": 476
+      "x": 7,
+      "y": 10,
+      "width": 601,
+      "height": 458
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Vessel unable to manoeuvre, day marks (Netherlands BPR-B3-N075).svg",
@@ -67,18 +67,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.972,
+        "blurred_ssim": 0.967,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "b3313fff9abe8928636230e7bd9f6de8ec2aa3f2eda0c1a5a064ced75b1fa8f8",
+      "svg_sha256": "21f311bb3612abd01d50a263fec306df6a196077f7c3295d825fb95d352545f8",
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-28"
+      "date": "2027-01-02"
     }
   },
   "relations": {
@@ -87,15 +87,15 @@
     "families": [
       {
         "name": "bpr-vessel-barge",
-        "svg_sha256": "b3313fff9abe8928636230e7bd9f6de8ec2aa3f2eda0c1a5a064ced75b1fa8f8"
+        "svg_sha256": "21f311bb3612abd01d50a263fec306df6a196077f7c3295d825fb95d352545f8"
       },
       {
         "name": "bpr-person-with-signal",
-        "svg_sha256": "b3313fff9abe8928636230e7bd9f6de8ec2aa3f2eda0c1a5a064ced75b1fa8f8"
+        "svg_sha256": "21f311bb3612abd01d50a263fec306df6a196077f7c3295d825fb95d352545f8"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "b3313fff9abe8928636230e7bd9f6de8ec2aa3f2eda0c1a5a064ced75b1fa8f8"
+        "svg_sha256": "21f311bb3612abd01d50a263fec306df6a196077f7c3295d825fb95d352545f8"
       }
     ]
   }

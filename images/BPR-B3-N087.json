@@ -32,10 +32,10 @@
       "height": 482
     },
     "crop": {
-      "x": 0,
-      "y": 2,
-      "width": 627,
-      "height": 480
+      "x": 8,
+      "y": 10,
+      "width": 611,
+      "height": 462
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Stationary vessel carrying dangerous substances, day marks (Netherlands BPR-B3-N087).svg",
@@ -68,19 +68,20 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.968,
-        "chamfer": 0.999,
+        "blurred_ssim": 0.932,
+        "chamfer": 0.998,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "36d202d3a7c9ffbc8f25d4217af21624265b4b9ad8eed867fc2bc315d1ace964",
+      "svg_sha256": "9da85dbc159f435dc99eecebb76155c42682033ece4e8df4fe8bc0695ac79f29",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
-    }
+      "date": "2027-01-02"
+    },
+    "fidelity_waiver": "Waves in the print are uneven near the stern and bow. The border-free drawing keeps the shared regular wave pattern."
   },
   "relations": {
     "composite_parent": null,
@@ -88,15 +89,15 @@
     "families": [
       {
         "name": "bpr-vessel-barge",
-        "svg_sha256": "36d202d3a7c9ffbc8f25d4217af21624265b4b9ad8eed867fc2bc315d1ace964"
+        "svg_sha256": "9da85dbc159f435dc99eecebb76155c42682033ece4e8df4fe8bc0695ac79f29"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "36d202d3a7c9ffbc8f25d4217af21624265b4b9ad8eed867fc2bc315d1ace964"
+        "svg_sha256": "9da85dbc159f435dc99eecebb76155c42682033ece4e8df4fe8bc0695ac79f29"
       },
       {
         "name": "bpr-mark-cone",
-        "svg_sha256": "36d202d3a7c9ffbc8f25d4217af21624265b4b9ad8eed867fc2bc315d1ace964"
+        "svg_sha256": "9da85dbc159f435dc99eecebb76155c42682033ece4e8df4fe8bc0695ac79f29"
       }
     ]
   }

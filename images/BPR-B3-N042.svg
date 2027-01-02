@@ -41,5 +41,4 @@
   <!-- The day marks -->
   <circle cx="427.5" cy="256.5" r="31.5" fill="#fad201" stroke="#000000" stroke-width="2"/>
   <path d="M397.5 255.5Q427.5 270.5 457.5 255.5M427.5 226.5Q406 256.5 427.5 286.5" fill="none" stroke="#000000" stroke-width="2"/>
-  <rect x="2" y="2" width="636" height="485" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

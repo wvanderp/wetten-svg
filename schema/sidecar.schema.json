@@ -274,6 +274,11 @@
           ],
           "description": "Text that is drawn as outlines."
         },
+        "own_border": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Why the border around the canvas is part of the drawing, such as the edge of the sign itself. Without it, lint rejects such a border (SPEC §5.2)."
+        },
         "cevni_code": {
           "type": [
             "string",

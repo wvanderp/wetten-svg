@@ -32,10 +32,10 @@
       "height": 479
     },
     "crop": {
-      "x": 1,
-      "y": 3,
-      "width": 616,
-      "height": 474
+      "x": 8,
+      "y": 10,
+      "width": 602,
+      "height": 460
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Stationary side-by-side formation carrying dangerous substances, day marks (Netherlands BPR-B3-N091).svg",
@@ -68,19 +68,20 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.954,
+        "blurred_ssim": 0.949,
         "chamfer": 0.999,
-        "hausdorff95": 0.997
+        "hausdorff95": 0.998
       },
-      "svg_sha256": "e2363efe9a5994e839e515d98c7a2abbb7e37092881b3a449555173db5b2e2d4",
+      "svg_sha256": "0b76cb7c6e8cb1335540911453ed60a394b6fdbccc70a0a3bf4fbc5faece437d",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
-    }
+      "date": "2027-01-02"
+    },
+    "fidelity_waiver": "The scan has pale thin outlines on the vessels and uneven waves at the edge. The drawing keeps the lines continuous without the print frame."
   },
   "relations": {
     "composite_parent": null,
@@ -88,15 +89,15 @@
     "families": [
       {
         "name": "bpr-coupled-vessels",
-        "svg_sha256": "e2363efe9a5994e839e515d98c7a2abbb7e37092881b3a449555173db5b2e2d4"
+        "svg_sha256": "0b76cb7c6e8cb1335540911453ed60a394b6fdbccc70a0a3bf4fbc5faece437d"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "e2363efe9a5994e839e515d98c7a2abbb7e37092881b3a449555173db5b2e2d4"
+        "svg_sha256": "0b76cb7c6e8cb1335540911453ed60a394b6fdbccc70a0a3bf4fbc5faece437d"
       },
       {
         "name": "bpr-mark-cone",
-        "svg_sha256": "e2363efe9a5994e839e515d98c7a2abbb7e37092881b3a449555173db5b2e2d4"
+        "svg_sha256": "0b76cb7c6e8cb1335540911453ed60a394b6fdbccc70a0a3bf4fbc5faece437d"
       }
     ]
   }

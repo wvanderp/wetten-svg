@@ -48,7 +48,8 @@
     "meaning_en": "Emergency telephone and fire extinguisher",
     "category": "information",
     "text_content": "S.O.S.",
-    "notes": "Het raster toont ook de achtergrond om het bord; die is niet getekend (source.crop)."
+    "notes": "Het raster toont ook de achtergrond om het bord; die is niet getekend (source.crop).",
+    "own_border": "The rounded black edge is that of the sign itself."
   },
   "commons": {
     "target_title": "File:Emergency telephone and fire extinguisher (Netherlands RVV-B1-L18).svg",

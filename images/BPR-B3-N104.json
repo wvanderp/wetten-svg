@@ -32,10 +32,10 @@
       "height": 477
     },
     "crop": {
-      "x": 0,
-      "y": 0,
-      "width": 625,
-      "height": 477
+      "x": 7,
+      "y": 8,
+      "width": 611,
+      "height": 462
     },
     "ignore": [
       {
@@ -56,7 +56,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan. De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Working, grounded or sunken vessel, passage clear on one side, avoid wash, day marks (Netherlands BPR-B3-N104).svg",
@@ -75,13 +75,13 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.973,
+        "blurred_ssim": 0.978,
         "chamfer": 0.999,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "3f8cd4ccd466b5208aeecd7eedb29d78db5863883416529904527b96404437e1",
+      "svg_sha256": "08eaeea5a09b6347b6e54ac69e32afad4bcd7c553b56dca5f5b1752fc369a677",
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
@@ -95,15 +95,15 @@
     "families": [
       {
         "name": "bpr-vessel-bow-view",
-        "svg_sha256": "3f8cd4ccd466b5208aeecd7eedb29d78db5863883416529904527b96404437e1"
+        "svg_sha256": "08eaeea5a09b6347b6e54ac69e32afad4bcd7c553b56dca5f5b1752fc369a677"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "3f8cd4ccd466b5208aeecd7eedb29d78db5863883416529904527b96404437e1"
+        "svg_sha256": "08eaeea5a09b6347b6e54ac69e32afad4bcd7c553b56dca5f5b1752fc369a677"
       },
       {
         "name": "bpr-mark-red-white-flag",
-        "svg_sha256": "3f8cd4ccd466b5208aeecd7eedb29d78db5863883416529904527b96404437e1"
+        "svg_sha256": "08eaeea5a09b6347b6e54ac69e32afad4bcd7c553b56dca5f5b1752fc369a677"
       }
     ]
   }

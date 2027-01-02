@@ -1,8 +1,4 @@
-"""The frame of a drawing: the edge of a squarish sign, or a border around the whole image.
-
-A frame has square corners and lies on the edge of the viewBox, without a white or transparent
-margin around it (SPEC §5.2). This module finds the frame and says what is wrong with it.
-"""
+"""Geometry checks for sign edges and decorative canvas borders (SPEC §5.2)."""
 
 from __future__ import annotations
 
@@ -10,6 +6,7 @@ import math
 import re
 from collections.abc import Callable, Iterator
 from dataclasses import dataclass
+from itertools import pairwise
 
 from lxml import etree
 
@@ -31,6 +28,13 @@ EPSILON = 0.01
 EDGE_TOLERANCE = 0.1
 """How far a frame may be from the edge, in units of the viewBox. The tip of a rounded corner cannot
 always end exactly on it; any other shape on the coordinate grid is either right or further off."""
+PERIMETER_MARGIN = 0.05
+"""How far a decorative border may be inset, as a fraction of the shorter canvas dimension."""
+
+BORDER_MESSAGE = (
+    "leave decorative borders around the image to the consumer; if the border is part of the "
+    "drawing, say why in semantics.own_border"
+)
 
 _TRANSFORM = re.compile(r"([A-Za-z]+)\s*\(([^()]*)\)")
 
@@ -50,18 +54,42 @@ class Shape:
     """The four angles in degrees between the straight sides, if this is a squarish shape. The
     corners themselves may be rounded, and the shape may be turned (a diamond)."""
     closed: bool
+    upright: bool
+    fill: str
+    stroke: str
+    lines: tuple[tuple[Point, Point], ...]
+    visible_on_paper: bool
+    winding: int
+    even_odd: bool
 
 
 def frame_faults(
-    root: etree._Element, elements: list[etree._Element], style: Style, white: str | None
-) -> Iterator[tuple[str, etree._Element]]:
-    """What is wrong with the frame of a drawing, and the element that draws it."""
+    root: etree._Element,
+    elements: list[etree._Element],
+    style: Style,
+    white: str | None,
+    *,
+    own_border: bool = False,
+) -> Iterator[tuple[str, str, etree._Element]]:
+    """Report canvas borders and geometry errors in sign edges.
+
+    With ``own_border`` the border is part of the drawing, such as the black edge of a sign.
+    """
     try:
         left, top, width, height = (float(n) for n in root.get("viewBox", "").split())
         shapes = [s for e in elements for s in _shapes(e, style, white)]
     except (ValueError, TypeError):
         return  # malformed numbers have an issue of their own
     canvas = (left, top, left + width, top + height)
+    if not shapes:
+        return
+    borders = {} if own_border else _canvas_borders(shapes, canvas, white)
+    for element in borders:
+        yield "canvas-border", BORDER_MESSAGE, element
+    has_white_ground = any(
+        shape.fill == white and shape.stroke == "none" and shape.box == canvas for shape in shapes
+    )
+    shapes = [shape for shape in shapes if shape.visible_on_paper and shape.element not in borders]
     if not shapes:
         return
     outer = _union([s.box for s in shapes])
@@ -79,8 +107,14 @@ def frame_faults(
             ):
                 angles = ", ".join(f"{angle:.1f}" for angle in shape.corners)
                 message = f"the sides of a frame must be at 90 degrees, not {angles}"
-                yield message, shape.element
-    frames = [s for s in shapes if s.corners and surrounds(s.box)]
+                yield "frame", message, shape.element
+    frames = [
+        s
+        for s in shapes
+        if s.corners
+        and surrounds(s.box)
+        and not (has_white_ground and s.fill == "none" and _inside(s.box, canvas))
+    ]
     if not frames:
         return
     frame = max(frames, key=lambda s: (s.box[2] - s.box[0]) * (s.box[3] - s.box[1]))
@@ -89,9 +123,119 @@ def frame_faults(
         gap = sign * (frame.box[index] - canvas[index])
         beside = sign * (frame.box[index] - outer[index])  # what sticks out of the frame
         if gap > EDGE_TOLERANCE and beside <= EPSILON:
-            yield f"the frame is {gap:.4g} from the {side} edge of the viewBox", frame.element
+            yield (
+                "frame",
+                f"the frame is {gap:.4g} from the {side} edge of the viewBox",
+                frame.element,
+            )
         elif gap < -EDGE_TOLERANCE:
-            yield f"the frame is cut off: {-gap:.4g} past the {side} edge", frame.element
+            message = f"the frame is cut off: {-gap:.4g} past the {side} edge"
+            yield "frame", message, frame.element
+
+
+def _canvas_borders(
+    shapes: list[Shape], canvas: Box, white: str | None
+) -> dict[etree._Element, None]:
+    left, top, right, bottom = canvas
+    margin = min(right - left, bottom - top) * PERIMETER_MARGIN
+    borders: dict[etree._Element, None] = {}
+    edge_lines: dict[etree._Element, list[int | None]] = {}
+    for index, shape in enumerate(shapes):
+        if shape.stroke == "none" or shape.fill not in {"none", white}:
+            continue
+        if shape.fill == white and shape.stroke not in {"#000000", white}:
+            continue  # colored edge of a sign
+        if shape.stroke == white and any(
+            other.closed and other.fill not in {"none", white} and _inside(shape.box, other.box)
+            for other in shapes[:index]
+        ):
+            continue  # white keyline inside a painted sign face
+        if shape.upright and all(
+            abs(a - b) <= margin / 2 for a, b in zip(shape.box, canvas, strict=True)
+        ):
+            if not _joins_dividers(shape, shapes):
+                borders[shape.element] = None
+        if shape.lines:
+            edge_lines.setdefault(shape.element, []).extend(
+                _perimeter_side(line, canvas, margin) for line in shape.lines
+            )
+    # A single long edge may be a waterline or another part of the figure.
+    perimeter = {element: set(sides) for element, sides in edge_lines.items() if None not in sides}
+    all_sides = set().union(*perimeter.values())
+    for element, sides in perimeter.items():
+        if len(all_sides) == 4 or (sides & {0, 1} and sides & {2, 3}):
+            borders[element] = None
+    for index, (outside, inside) in enumerate(pairwise(shapes)):
+        painted_band = (
+            outside.element is not inside.element
+            and outside.fill in {"#000000", "#8d948d"}
+            and inside.fill not in {"none", outside.fill}
+        )
+        cutout = (
+            outside.element is inside.element
+            and outside.fill != "none"
+            and (outside.even_odd or outside.winding != inside.winding)
+            and not (
+                outside.fill == white
+                and any(
+                    other.closed
+                    and other.fill not in {"none", white}
+                    and _inside(outside.box, other.box)
+                    for other in shapes[:index]
+                )
+            )
+        )
+        if (
+            (painted_band or cutout)
+            and outside.stroke == inside.stroke == "none"
+            and outside.upright
+            and inside.upright
+            and _inside(inside.box, outside.box)
+            and max(abs(a - b) for a, b in zip(outside.box, canvas, strict=True)) <= margin
+            and max(abs(a - b) for a, b in zip(outside.box, inside.box, strict=True))
+            <= 1.5 * margin
+        ):
+            borders[outside.element] = None
+    return borders
+
+
+def _perimeter_side(line: tuple[Point, Point], canvas: Box, margin: float) -> int | None:
+    (x1, y1), (x2, y2) = line
+    left, top, right, bottom = canvas
+    if abs(y2 - y1) <= EPSILON and abs(x2 - x1) >= right - left - 2 * margin:
+        return next(
+            (side for side, edge in ((0, top), (1, bottom)) if abs(y1 - edge) <= margin), None
+        )
+    if abs(x2 - x1) <= EPSILON and abs(y2 - y1) >= bottom - top - 2 * margin:
+        return next(
+            (side for side, edge in ((2, left), (3, right)) if abs(x1 - edge) <= margin), None
+        )
+    return None
+
+
+def _joins_dividers(frame: Shape, shapes: list[Shape]) -> bool:
+    """A table or diagram border can connect dividing lines on opposite sides."""
+    for divider in shapes:
+        if divider.stroke != frame.stroke:
+            continue
+        for start, end in divider.lines:
+            for axis in (0, 1):
+                normal = 1 - axis
+                if abs(start[normal] - end[normal]) > EPSILON:
+                    continue
+                fixed = start[normal]
+                if (
+                    not frame.box[normal] + EDGE_TOLERANCE
+                    < fixed
+                    < frame.box[normal + 2] - EDGE_TOLERANCE
+                ):
+                    continue
+                if all(
+                    abs(divider.box[edge] - frame.box[edge]) <= EDGE_TOLERANCE
+                    for edge in (axis, axis + 2)
+                ):
+                    return True
+    return False
 
 
 def _shapes(element: etree._Element, style: Style, white: str | None) -> Iterator[Shape]:
@@ -111,13 +255,21 @@ def _shapes(element: etree._Element, style: Style, white: str | None) -> Iterato
     unseen = {"none", white}
     fill = inherited("fill", "#000000")
     filled = fill not in unseen
-    stroked = inherited("stroke", "none") not in unseen
-    if not filled and not stroked:
+    stroke = inherited("stroke", "none")
+    if inherited("stroke-opacity", "1") == "0":
+        stroke = "none"
+    stroked = stroke not in unseen
+    if fill == "none" and stroke == "none":
+        return
+    if any(style(a, "display") == "none" or style(a, "opacity") == "0" for a in chain):
+        return
+    if inherited("visibility", "visible") in {"hidden", "collapse"}:
         return
     matrix = _matrix(chain)
     scale = math.sqrt(abs(matrix[0] * matrix[3] - matrix[1] * matrix[2]))
-    half = float(inherited("stroke-width", "1")) * scale / 2 if stroked else 0.0
+    half = float(inherited("stroke-width", "1")) * scale / 2 if stroke != "none" else 0.0
     mitered = inherited("stroke-linejoin", "miter") == "miter"
+    even_odd = inherited("fill-rule", "nonzero") == "evenodd"
     for outline in outlines:
         outline.points = [_apply(matrix, p) for p in outline.points]
         sides = _sides(outline) if outline.closed or filled else None
@@ -131,7 +283,27 @@ def _shapes(element: etree._Element, style: Style, white: str | None) -> Iterato
             reach *= abs(dx) + abs(dy)
         box = _union([(x, y, x, y) for x, y in outline.points])
         box = (box[0] - reach, box[1] - reach, box[2] + reach, box[3] + reach)
-        yield Shape(element, box, _corners(sides) if sides else None, outline.closed or filled)
+        lines = ()
+        if fill == "none" and not outline.closed and not any(outline.curved):
+            lines = tuple(zip(outline.points, outline.points[1:], strict=False))
+        upright = bool(sides and _upright(sides[0]))
+        winding = 0
+        if upright:
+            closed = [*outline.points, outline.points[0]]
+            winding = 1 if sum(x * v - y * u for (x, y), (u, v) in pairwise(closed)) > 0 else -1
+        yield Shape(
+            element,
+            box,
+            _corners(sides) if sides else None,
+            outline.closed or filled,
+            upright,
+            fill,
+            stroke,
+            lines,
+            filled or stroked,
+            winding,
+            even_odd,
+        )
 
 
 def _is(element: etree._Element, *names: str) -> bool:

@@ -32,10 +32,10 @@
       "height": 481
     },
     "crop": {
-      "x": 0,
-      "y": 0,
-      "width": 631,
-      "height": 481
+      "x": 10,
+      "y": 9,
+      "width": 611,
+      "height": 463
     }
   },
   "semantics": {
@@ -49,7 +49,7 @@
       "yellow"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Pushed convoy being assisted, day marks (Netherlands BPR-B3-N037).svg",
@@ -64,24 +64,25 @@
     "authors": [
       "wvdp"
     ],
-    "review_status": "needs-review",
-    "updated": "2027-01-01",
+    "review_status": "draft",
+    "updated": "2027-01-02",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.974,
-        "chamfer": 0.998,
-        "hausdorff95": 0.997
+        "blurred_ssim": 0.956,
+        "chamfer": 0.999,
+        "hausdorff95": 0.998
       },
-      "svg_sha256": "5cff357fa9fc0ae3e2f203347b0ee8a801e8ef9b569a12f60c072a2a63c981d6",
+      "svg_sha256": "77803d992d366ad73aabff98bcd9950d248370e7b94d8fa7c933c5918cccc3e4",
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-28"
-    }
+      "date": "2027-01-02"
+    },
+    "fidelity_waiver": "The printed ball has an uneven outline and its internal curves differ slightly from the regular ball used throughout the vessel diagrams. The printed frame is omitted."
   },
   "relations": {
     "composite_parent": null,
@@ -89,15 +90,15 @@
     "families": [
       {
         "name": "bpr-pushed-convoy",
-        "svg_sha256": "5cff357fa9fc0ae3e2f203347b0ee8a801e8ef9b569a12f60c072a2a63c981d6"
+        "svg_sha256": "77803d992d366ad73aabff98bcd9950d248370e7b94d8fa7c933c5918cccc3e4"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "5cff357fa9fc0ae3e2f203347b0ee8a801e8ef9b569a12f60c072a2a63c981d6"
+        "svg_sha256": "77803d992d366ad73aabff98bcd9950d248370e7b94d8fa7c933c5918cccc3e4"
       },
       {
         "name": "bpr-mark-ball",
-        "svg_sha256": "5cff357fa9fc0ae3e2f203347b0ee8a801e8ef9b569a12f60c072a2a63c981d6"
+        "svg_sha256": "77803d992d366ad73aabff98bcd9950d248370e7b94d8fa7c933c5918cccc3e4"
       }
     ]
   }

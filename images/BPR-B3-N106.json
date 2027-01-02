@@ -32,10 +32,10 @@
       "height": 473
     },
     "crop": {
-      "x": 0,
-      "y": 0,
-      "width": 626,
-      "height": 473
+      "x": 8,
+      "y": 7,
+      "width": 611,
+      "height": 458
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "yellow"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Vessel whose anchors may be a danger to navigation, day marks (Netherlands BPR-B3-N106).svg",
@@ -67,19 +67,20 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.969,
+        "blurred_ssim": 0.968,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "4f17d3282f7a0c08964a583220eab8a19351a2840c143b104e2b01848c4f5fbd",
+      "svg_sha256": "24705992ef8edaf934ba95124f7c03460315ced64a9c9a0cc7cce4e420269701",
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-28"
-    }
+      "date": "2027-01-02"
+    },
+    "fidelity_waiver": "The upper thin line is dark and slightly ragged in the scan. The drawing uses a clean line and omits the surrounding print frame."
   },
   "relations": {
     "composite_parent": null,
@@ -87,23 +88,23 @@
     "families": [
       {
         "name": "bpr-vessel-bow-view",
-        "svg_sha256": "4f17d3282f7a0c08964a583220eab8a19351a2840c143b104e2b01848c4f5fbd"
+        "svg_sha256": "24705992ef8edaf934ba95124f7c03460315ced64a9c9a0cc7cce4e420269701"
       },
       {
         "name": "bpr-anchor-on-bed",
-        "svg_sha256": "4f17d3282f7a0c08964a583220eab8a19351a2840c143b104e2b01848c4f5fbd"
+        "svg_sha256": "24705992ef8edaf934ba95124f7c03460315ced64a9c9a0cc7cce4e420269701"
       },
       {
         "name": "bpr-anchor-buoy",
-        "svg_sha256": "4f17d3282f7a0c08964a583220eab8a19351a2840c143b104e2b01848c4f5fbd"
+        "svg_sha256": "24705992ef8edaf934ba95124f7c03460315ced64a9c9a0cc7cce4e420269701"
       },
       {
         "name": "bpr-radar-reflector",
-        "svg_sha256": "4f17d3282f7a0c08964a583220eab8a19351a2840c143b104e2b01848c4f5fbd"
+        "svg_sha256": "24705992ef8edaf934ba95124f7c03460315ced64a9c9a0cc7cce4e420269701"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "4f17d3282f7a0c08964a583220eab8a19351a2840c143b104e2b01848c4f5fbd"
+        "svg_sha256": "24705992ef8edaf934ba95124f7c03460315ced64a9c9a0cc7cce4e420269701"
       }
     ]
   }

@@ -218,7 +218,7 @@ def no_parallel_mooring(x: int, y: int) -> Drawing:
     ]
     return Drawing(
         (331, 468),
-        [frame(331, 468, 3), *at(38, 43, [*plate, *sign])],
+        [rect(0, 0, 331, 468, "white"), *at(38, 43, [*plate, *sign])],
         category="prohibition",
         text="P 10",
         box=(x, y, x + 331, y + 467),

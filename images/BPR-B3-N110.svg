@@ -62,5 +62,4 @@
   <polygon points="470,292 500.5,340.5 470,358 439.5,340.5" fill="#fad201" stroke="#000000" stroke-width="1"/>
   <polygon points="470,229 501,260.5 470,291 439,260.5" fill="#ffffff" stroke="#000000" stroke-width="1" stroke-linejoin="round"/>
   <path d="M470 229V291M439 260.5H501M439 260.5L470 249L501 260.5" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/>
-  <rect x="1.5" y="1.5" width="637" height="487" fill="none" stroke="#000000" stroke-width="3"/>
 </svg>

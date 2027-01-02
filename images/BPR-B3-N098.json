@@ -32,10 +32,10 @@
       "height": 480
     },
     "crop": {
-      "x": 3,
-      "y": 4,
-      "width": 618,
-      "height": 475
+      "x": 10,
+      "y": 11,
+      "width": 604,
+      "height": 461
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Vessel working in the fairway, passage clear on both sides, day marks (Netherlands BPR-B3-N098).svg",
@@ -68,19 +68,20 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.956,
-        "chamfer": 0.999,
-        "hausdorff95": 0.997
+        "blurred_ssim": 0.93,
+        "chamfer": 0.998,
+        "hausdorff95": 0.996
       },
-      "svg_sha256": "ed67576fa9c805616716ae5525782b9276b52e5095be4306865611f036325e4a",
+      "svg_sha256": "83db7390a6f2a292ac8bb5cb5b968d2aa9775597c5288f07d886a375acf0e706",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
-    }
+      "date": "2027-01-02"
+    },
+    "fidelity_waiver": "The scan has pale ship outlines and uneven waves inside the border. The simplified drawing omits the print frame and keeps regular waves."
   },
   "relations": {
     "composite_parent": null,
@@ -88,15 +89,15 @@
     "families": [
       {
         "name": "bpr-vessel-bow-view",
-        "svg_sha256": "ed67576fa9c805616716ae5525782b9276b52e5095be4306865611f036325e4a"
+        "svg_sha256": "83db7390a6f2a292ac8bb5cb5b968d2aa9775597c5288f07d886a375acf0e706"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "ed67576fa9c805616716ae5525782b9276b52e5095be4306865611f036325e4a"
+        "svg_sha256": "83db7390a6f2a292ac8bb5cb5b968d2aa9775597c5288f07d886a375acf0e706"
       },
       {
         "name": "bpr-mark-diamond",
-        "svg_sha256": "ed67576fa9c805616716ae5525782b9276b52e5095be4306865611f036325e4a"
+        "svg_sha256": "83db7390a6f2a292ac8bb5cb5b968d2aa9775597c5288f07d886a375acf0e706"
       }
     ]
   }

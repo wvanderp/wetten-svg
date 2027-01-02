@@ -32,10 +32,10 @@
       "height": 479
     },
     "crop": {
-      "x": 0,
-      "y": 1,
-      "width": 628,
-      "height": 478
+      "x": 10,
+      "y": 11,
+      "width": 608,
+      "height": 459
     },
     "ignore": [
       {
@@ -56,7 +56,7 @@
       "yellow"
     ],
     "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan. De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Motor vessel towing or assisting, day marks (Netherlands BPR-B3-N020).svg",
@@ -71,24 +71,25 @@
     "authors": [
       "wvdp"
     ],
-    "review_status": "needs-review",
-    "updated": "2027-01-01",
+    "review_status": "draft",
+    "updated": "2027-01-02",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.97,
+        "blurred_ssim": 0.949,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "effef219ac764b766e5f92ca3d07898693d1153faad5f7ccac76569454d11b01",
+      "svg_sha256": "439a15977737cfdfc60feb0264d4d252d73a28f2e6afb41bc30d7acbf58dd6e6",
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-28"
-    }
+      "date": "2027-01-02"
+    },
+    "fidelity_waiver": "The scan has pale, broken hull and flag outlines. The SVG keeps those outlines continuous and omits the printed frame."
   },
   "relations": {
     "composite_parent": null,
@@ -96,15 +97,15 @@
     "families": [
       {
         "name": "bpr-vessel-motor",
-        "svg_sha256": "effef219ac764b766e5f92ca3d07898693d1153faad5f7ccac76569454d11b01"
+        "svg_sha256": "439a15977737cfdfc60feb0264d4d252d73a28f2e6afb41bc30d7acbf58dd6e6"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "effef219ac764b766e5f92ca3d07898693d1153faad5f7ccac76569454d11b01"
+        "svg_sha256": "439a15977737cfdfc60feb0264d4d252d73a28f2e6afb41bc30d7acbf58dd6e6"
       },
       {
         "name": "bpr-mark-cylinder",
-        "svg_sha256": "effef219ac764b766e5f92ca3d07898693d1153faad5f7ccac76569454d11b01"
+        "svg_sha256": "439a15977737cfdfc60feb0264d4d252d73a28f2e6afb41bc30d7acbf58dd6e6"
       }
     ]
   }

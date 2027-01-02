@@ -32,10 +32,10 @@
       "height": 499
     },
     "crop": {
-      "x": 10,
-      "y": 11,
-      "width": 621,
-      "height": 474
+      "x": 17,
+      "y": 18,
+      "width": 607,
+      "height": 460
     },
     "ignore": [
       {
@@ -55,7 +55,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan. De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Fishing vessel, day marks (Netherlands BPR-B3-N135).svg",
@@ -75,19 +75,20 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.974,
+        "blurred_ssim": 0.937,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "5fc1400d5a8ace877ecbaaf6498afb0de7e3ce07bb201e3b0882e7a0f510459b",
+      "svg_sha256": "3e9a042057414e423bd438af180aa2221bb8612e1a7807a8e8a859759d362186",
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-28"
-    }
+      "date": "2027-01-02"
+    },
+    "fidelity_waiver": "Pale hull and mast lines and the uneven printed waves lower the score once the print frame is omitted. The SVG keeps regular linework."
   },
   "relations": {
     "composite_parent": null,
@@ -95,15 +96,15 @@
     "families": [
       {
         "name": "bpr-vessel-motor",
-        "svg_sha256": "5fc1400d5a8ace877ecbaaf6498afb0de7e3ce07bb201e3b0882e7a0f510459b"
+        "svg_sha256": "3e9a042057414e423bd438af180aa2221bb8612e1a7807a8e8a859759d362186"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "5fc1400d5a8ace877ecbaaf6498afb0de7e3ce07bb201e3b0882e7a0f510459b"
+        "svg_sha256": "3e9a042057414e423bd438af180aa2221bb8612e1a7807a8e8a859759d362186"
       },
       {
         "name": "bpr-mark-cone",
-        "svg_sha256": "5fc1400d5a8ace877ecbaaf6498afb0de7e3ce07bb201e3b0882e7a0f510459b"
+        "svg_sha256": "3e9a042057414e423bd438af180aa2221bb8612e1a7807a8e8a859759d362186"
       }
     ]
   }

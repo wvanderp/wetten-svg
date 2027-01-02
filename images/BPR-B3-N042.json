@@ -32,10 +32,10 @@
       "height": 497
     },
     "crop": {
-      "x": 11,
-      "y": 13,
-      "width": 620,
-      "height": 474
+      "x": 18,
+      "y": 20,
+      "width": 606,
+      "height": 458
     }
   },
   "semantics": {
@@ -49,7 +49,7 @@
       "yellow"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Side-by-side formation being assisted, day marks (Netherlands BPR-B3-N042).svg",
@@ -64,24 +64,25 @@
     "authors": [
       "wvdp"
     ],
-    "review_status": "needs-review",
-    "updated": "2027-01-01",
+    "review_status": "draft",
+    "updated": "2027-01-02",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.95,
+        "blurred_ssim": 0.958,
         "chamfer": 0.999,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "f12e1e39c57255786b919bdd9abe505c6b8486bd17fb134c52de8b7927c8d600",
+      "svg_sha256": "8a98a925938bbb727b33a6f529ac61bb84ded1791277145180fc52a1af2c597c",
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-25"
-    }
+      "date": "2027-01-02"
+    },
+    "fidelity_waiver": "The print has a slightly uneven ball and broken thin lines on the hull. The shared ball and continuous outlines are used after omitting the print frame."
   },
   "relations": {
     "composite_parent": null,
@@ -89,15 +90,15 @@
     "families": [
       {
         "name": "bpr-coupled-vessels",
-        "svg_sha256": "f12e1e39c57255786b919bdd9abe505c6b8486bd17fb134c52de8b7927c8d600"
+        "svg_sha256": "8a98a925938bbb727b33a6f529ac61bb84ded1791277145180fc52a1af2c597c"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "f12e1e39c57255786b919bdd9abe505c6b8486bd17fb134c52de8b7927c8d600"
+        "svg_sha256": "8a98a925938bbb727b33a6f529ac61bb84ded1791277145180fc52a1af2c597c"
       },
       {
         "name": "bpr-mark-ball",
-        "svg_sha256": "f12e1e39c57255786b919bdd9abe505c6b8486bd17fb134c52de8b7927c8d600"
+        "svg_sha256": "8a98a925938bbb727b33a6f529ac61bb84ded1791277145180fc52a1af2c597c"
       }
     ]
   }

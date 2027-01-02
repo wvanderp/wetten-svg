@@ -32,10 +32,10 @@
       "height": 480
     },
     "crop": {
-      "x": 0,
-      "y": 0,
-      "width": 433,
-      "height": 480
+      "x": 13,
+      "y": 8,
+      "width": 414,
+      "height": 463
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Vessel, floating object or floating establishment that wishes to be protected against wash, day marks (Netherlands BPR-B3-N116).svg",
@@ -65,16 +65,16 @@
     "review_status": "needs-review",
     "updated": "2027-01-01",
     "method": "seeded",
-    "fidelity_waiver": "The left side of the printed frame leans by about 11 units over its height, and the mast by about one. The frame is drawn square and the mast upright.",
+    "fidelity_waiver": "The mast in the scan leans slightly. The drawing makes it upright.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.946,
+        "blurred_ssim": 0.951,
         "chamfer": 0.999,
-        "hausdorff95": 0.996
+        "hausdorff95": 0.998
       },
-      "svg_sha256": "4cf8d19150914d296ddee113b424e467aae1b077957af5f7ff7f47344f0c0370",
+      "svg_sha256": "114d82e06b7b009b6f5149d39d8ad32990054b50c7c691e2d4c07c1c53e9d02e",
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
@@ -88,15 +88,15 @@
     "families": [
       {
         "name": "bpr-vessel-bow-view",
-        "svg_sha256": "4cf8d19150914d296ddee113b424e467aae1b077957af5f7ff7f47344f0c0370"
+        "svg_sha256": "114d82e06b7b009b6f5149d39d8ad32990054b50c7c691e2d4c07c1c53e9d02e"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "4cf8d19150914d296ddee113b424e467aae1b077957af5f7ff7f47344f0c0370"
+        "svg_sha256": "114d82e06b7b009b6f5149d39d8ad32990054b50c7c691e2d4c07c1c53e9d02e"
       },
       {
         "name": "bpr-mark-red-white-flag",
-        "svg_sha256": "4cf8d19150914d296ddee113b424e467aae1b077957af5f7ff7f47344f0c0370"
+        "svg_sha256": "114d82e06b7b009b6f5149d39d8ad32990054b50c7c691e2d4c07c1c53e9d02e"
       }
     ]
   }

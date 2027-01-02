@@ -273,20 +273,6 @@ def scene(spec: dict) -> Drawing:
         items.append(polygon([((x - fx0) * s, (y - fy0) * s) for x, y in solid], ink))
     for light in spec["lights"]:
         items += _light(light, s, fx0, fy0, night)
-    sides = spec.get("sides", "tblr") if b else ""
-    if sides == "tblr":
-        items.append(
-            f'<rect x="{n(b / 2)}" y="{n(b / 2)}" width="{n(fw - b)}" height="{n(fh - b)}" '
-            f'fill="none" stroke="@black" stroke-width="{n(b)}"/>'
-        )
-    elif sides:
-        edges = {
-            "t": f"M0 {n(b / 2)}H{n(fw)}",
-            "b": f"M0 {n(fh - b / 2)}H{n(fw)}",
-            "l": f"M{n(b / 2)} 0V{n(fh)}",
-            "r": f"M{n(fw - b / 2)} 0V{n(fh)}",
-        }
-        items.append(stroke("".join(edges[e] for e in sides), "black", b))
     W, H = spec["size"]
     crop = (fx0 / W, fy0 / H, fx1 / W, fy1 / H)
     notes = "De genegeerde vlakjes zijn stofjes op de scan." if spec.get("specks") else None

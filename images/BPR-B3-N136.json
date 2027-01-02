@@ -32,10 +32,10 @@
       "height": 493
     },
     "crop": {
-      "x": 11,
-      "y": 9,
-      "width": 622,
-      "height": 470
+      "x": 18,
+      "y": 16,
+      "width": 608,
+      "height": 456
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Vessel used for a diver in the water, day marks (Netherlands BPR-B3-N136).svg",
@@ -67,19 +67,20 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.975,
+        "blurred_ssim": 0.944,
         "chamfer": 0.999,
-        "hausdorff95": 0.998
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "0750c2f97e1d6bb623a076d05a641ce3cef11f135ab5d81ef4c64626d4f575ef",
+      "svg_sha256": "8b5927c8efe786434484a78b9e45b15d500db88dfb6e064070dbb86b30df98b3",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
-    }
+      "date": "2027-01-02"
+    },
+    "fidelity_waiver": "The scan has faint fine lines along the ship and uneven wave strokes. The border-free drawing keeps the shared vessel and water geometry."
   },
   "relations": {
     "composite_parent": null,
@@ -87,11 +88,11 @@
     "families": [
       {
         "name": "bpr-vessel-motor",
-        "svg_sha256": "0750c2f97e1d6bb623a076d05a641ce3cef11f135ab5d81ef4c64626d4f575ef"
+        "svg_sha256": "8b5927c8efe786434484a78b9e45b15d500db88dfb6e064070dbb86b30df98b3"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "0750c2f97e1d6bb623a076d05a641ce3cef11f135ab5d81ef4c64626d4f575ef"
+        "svg_sha256": "8b5927c8efe786434484a78b9e45b15d500db88dfb6e064070dbb86b30df98b3"
       }
     ]
   }

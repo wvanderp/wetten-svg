@@ -32,10 +32,10 @@
       "height": 478
     },
     "crop": {
-      "x": 2,
-      "y": 5,
-      "width": 624,
-      "height": 471
+      "x": 9,
+      "y": 12,
+      "width": 610,
+      "height": 457
     }
   },
   "semantics": {
@@ -47,7 +47,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Vessel under sail that is also using its mechanical means of propulsion, day marks (Netherlands BPR-B3-N045).svg",
@@ -62,19 +62,19 @@
     "authors": [
       "wvdp"
     ],
-    "review_status": "needs-review",
-    "updated": "2027-01-01",
+    "review_status": "reviewed",
+    "updated": "2027-01-02",
     "method": "seeded",
     "fidelity_waiver": "In the scan the lowest wave crest at the bottom right has filled in with ink and runs into the frame. It is drawn open, like the other crests.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.972,
-        "chamfer": 0.998,
-        "hausdorff95": 0.997
+        "blurred_ssim": 0.973,
+        "chamfer": 0.999,
+        "hausdorff95": 0.998
       },
-      "svg_sha256": "aa91b8982d3e3286d2ffd09c6b16ecc4c9af43995acfee846e9cf17c062ef291",
+      "svg_sha256": "b316942f55685f83663e2e67cead471c1f95b6eb0463ea193f0078b7bc57687f",
       "tool_version": "0.1.0",
-      "date": "2026-12-26"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
@@ -88,19 +88,19 @@
     "families": [
       {
         "name": "bpr-vessel-motor-sailer",
-        "svg_sha256": "aa91b8982d3e3286d2ffd09c6b16ecc4c9af43995acfee846e9cf17c062ef291"
+        "svg_sha256": "b316942f55685f83663e2e67cead471c1f95b6eb0463ea193f0078b7bc57687f"
       },
       {
         "name": "bpr-sail",
-        "svg_sha256": "aa91b8982d3e3286d2ffd09c6b16ecc4c9af43995acfee846e9cf17c062ef291"
+        "svg_sha256": "b316942f55685f83663e2e67cead471c1f95b6eb0463ea193f0078b7bc57687f"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "aa91b8982d3e3286d2ffd09c6b16ecc4c9af43995acfee846e9cf17c062ef291"
+        "svg_sha256": "b316942f55685f83663e2e67cead471c1f95b6eb0463ea193f0078b7bc57687f"
       },
       {
         "name": "bpr-mark-cone",
-        "svg_sha256": "aa91b8982d3e3286d2ffd09c6b16ecc4c9af43995acfee846e9cf17c062ef291"
+        "svg_sha256": "b316942f55685f83663e2e67cead471c1f95b6eb0463ea193f0078b7bc57687f"
       }
     ]
   }

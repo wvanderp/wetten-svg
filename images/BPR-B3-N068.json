@@ -32,10 +32,10 @@
       "height": 468
     },
     "crop": {
-      "x": 2,
-      "y": 4,
-      "width": 593,
-      "height": 463
+      "x": 8,
+      "y": 10,
+      "width": 581,
+      "height": 451
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Pushed convoy with two pushers carrying dangerous substances, day marks (Netherlands BPR-B3-N068).svg",
@@ -68,13 +68,13 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.989,
+        "blurred_ssim": 0.981,
         "chamfer": 0.999,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "9dca6075bbe43aeff11b216c4e199af64347fb12ae2d74ae44a8f52ebc473834",
+      "svg_sha256": "5b1d1a1574199ee687f2dc6ff879b07dd87ae8e44e649f0bce0797837f7b89a9",
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
@@ -88,15 +88,15 @@
     "families": [
       {
         "name": "bpr-pushed-convoy",
-        "svg_sha256": "9dca6075bbe43aeff11b216c4e199af64347fb12ae2d74ae44a8f52ebc473834"
+        "svg_sha256": "5b1d1a1574199ee687f2dc6ff879b07dd87ae8e44e649f0bce0797837f7b89a9"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "9dca6075bbe43aeff11b216c4e199af64347fb12ae2d74ae44a8f52ebc473834"
+        "svg_sha256": "5b1d1a1574199ee687f2dc6ff879b07dd87ae8e44e649f0bce0797837f7b89a9"
       },
       {
         "name": "bpr-mark-cone",
-        "svg_sha256": "9dca6075bbe43aeff11b216c4e199af64347fb12ae2d74ae44a8f52ebc473834"
+        "svg_sha256": "5b1d1a1574199ee687f2dc6ff879b07dd87ae8e44e649f0bce0797837f7b89a9"
       }
     ]
   }

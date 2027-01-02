@@ -31,5 +31,4 @@
   <!-- The day marks -->
   <rect x="400" y="128.5" width="72.5" height="54.5" fill="#005a8c" stroke="#000000" stroke-width="1"/>
   <path d="M424 141.5H436V145.5H432.5V166.5H442L443.5 161H448L446.5 171H424V167H427.5V145.5H424Z" fill="#ffffff" stroke="#000000" stroke-width="1"/>
-  <rect x="2" y="2" width="636" height="480" fill="none" stroke="#000000" stroke-width="4"/>
 </svg>

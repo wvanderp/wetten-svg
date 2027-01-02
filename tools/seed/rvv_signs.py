@@ -644,8 +644,7 @@ def _parking(fig: dict[str, Drawing]) -> None:
             *text("max 2h", 168, 421.5, 550.5, 50, ink, 2.6),
         ]
         return [
-            rect(0, 0, 500, 622, K),
-            rect(1.5, 1.5, 497, 619, W),
+            rect(0, 0, 500, 622, W),
             *letters,
             rect(83, 125, 341, 340, ground, 15),
             parking(167.5, 169, 251, 156, stroke=42),

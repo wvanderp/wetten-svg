@@ -32,10 +32,10 @@
       "height": 481
     },
     "crop": {
-      "x": 2,
-      "y": 6,
-      "width": 620,
-      "height": 471
+      "x": 9,
+      "y": 13,
+      "width": 606,
+      "height": 457
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "yellow"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Motor vessels towing or assisting while not proceeding in line ahead, day marks (Netherlands BPR-B3-N022).svg",
@@ -63,24 +63,25 @@
     "authors": [
       "wvdp"
     ],
-    "review_status": "needs-review",
-    "updated": "2027-01-01",
+    "review_status": "draft",
+    "updated": "2027-01-02",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.951,
+        "blurred_ssim": 0.941,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "1f190c62be6c85873d78ac8d622ff634edbb1544806c51268cdf80cbf5cdf64b",
+      "svg_sha256": "7ce7d1417464be3b7fcc06a779746d78b5e78a56601b7107ebac3f4e84eddf24",
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
-    }
+      "date": "2027-01-02"
+    },
+    "fidelity_waiver": "The raster has pale hull outlines and soft, uneven wave lines. The border-free drawing keeps the clean linework."
   },
   "relations": {
     "composite_parent": null,
@@ -88,15 +89,15 @@
     "families": [
       {
         "name": "bpr-vessel-motor",
-        "svg_sha256": "1f190c62be6c85873d78ac8d622ff634edbb1544806c51268cdf80cbf5cdf64b"
+        "svg_sha256": "7ce7d1417464be3b7fcc06a779746d78b5e78a56601b7107ebac3f4e84eddf24"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "1f190c62be6c85873d78ac8d622ff634edbb1544806c51268cdf80cbf5cdf64b"
+        "svg_sha256": "7ce7d1417464be3b7fcc06a779746d78b5e78a56601b7107ebac3f4e84eddf24"
       },
       {
         "name": "bpr-mark-cylinder",
-        "svg_sha256": "1f190c62be6c85873d78ac8d622ff634edbb1544806c51268cdf80cbf5cdf64b"
+        "svg_sha256": "7ce7d1417464be3b7fcc06a779746d78b5e78a56601b7107ebac3f4e84eddf24"
       }
     ]
   }

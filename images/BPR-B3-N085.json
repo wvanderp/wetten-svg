@@ -32,10 +32,10 @@
       "height": 493
     },
     "crop": {
-      "x": 11,
-      "y": 9,
-      "width": 623,
-      "height": 475
+      "x": 18,
+      "y": 16,
+      "width": 609,
+      "height": 461
     }
   },
   "semantics": {
@@ -47,7 +47,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Small vessel at anchor, day marks (Netherlands BPR-B3-N085).svg",
@@ -67,19 +67,20 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.974,
+        "blurred_ssim": 0.94,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "be586d2048661545c63f4f08df97a53932718bfd0c863f6ce9315d4ece46e96e",
+      "svg_sha256": "ce47d57b39a015e9ceae127a82d4fac62e0dc9371818ead80ac20440ac00dc7d",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
-    }
+      "date": "2027-01-02"
+    },
+    "fidelity_waiver": "The waves in the scan vary in thickness and the thin vessel outlines are pale. The border-free drawing retains regular waves and clean outlines."
   },
   "relations": {
     "composite_parent": null,
@@ -87,15 +88,15 @@
     "families": [
       {
         "name": "bpr-vessel-small-motor",
-        "svg_sha256": "be586d2048661545c63f4f08df97a53932718bfd0c863f6ce9315d4ece46e96e"
+        "svg_sha256": "ce47d57b39a015e9ceae127a82d4fac62e0dc9371818ead80ac20440ac00dc7d"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "be586d2048661545c63f4f08df97a53932718bfd0c863f6ce9315d4ece46e96e"
+        "svg_sha256": "ce47d57b39a015e9ceae127a82d4fac62e0dc9371818ead80ac20440ac00dc7d"
       },
       {
         "name": "bpr-mark-ball",
-        "svg_sha256": "be586d2048661545c63f4f08df97a53932718bfd0c863f6ce9315d4ece46e96e"
+        "svg_sha256": "ce47d57b39a015e9ceae127a82d4fac62e0dc9371818ead80ac20440ac00dc7d"
       }
     ]
   }

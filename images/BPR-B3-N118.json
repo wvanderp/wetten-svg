@@ -32,10 +32,10 @@
       "height": 499
     },
     "crop": {
-      "x": 19,
-      "y": 12,
-      "width": 620,
-      "height": 475
+      "x": 26,
+      "y": 19,
+      "width": 606,
+      "height": 461
     }
   },
   "semantics": {
@@ -50,7 +50,7 @@
       "yellow"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Vessel in distress that wishes to receive help, day marks (Netherlands BPR-B3-N118).svg",
@@ -70,19 +70,20 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.962,
-        "chamfer": 0.998,
+        "blurred_ssim": 0.948,
+        "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "1f0a6491805b5f6d422598197851ca744074512058f3a98e986f81c990b7e16e",
+      "svg_sha256": "20b98b6abdff575836ba51bf6090abafcfac4cc2eb3955613b5e5c66b5296160",
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
-    }
+      "date": "2027-01-02"
+    },
+    "fidelity_waiver": "The colors overlap along the printed flame and the pale outer edge of the smoke is patchy. The SVG uses clean edges and omits the decorative print frame."
   },
   "relations": {
     "composite_parent": null,
@@ -90,19 +91,19 @@
     "families": [
       {
         "name": "bpr-person-with-signal",
-        "svg_sha256": "1f0a6491805b5f6d422598197851ca744074512058f3a98e986f81c990b7e16e"
+        "svg_sha256": "20b98b6abdff575836ba51bf6090abafcfac4cc2eb3955613b5e5c66b5296160"
       },
       {
         "name": "bpr-distress-scene",
-        "svg_sha256": "1f0a6491805b5f6d422598197851ca744074512058f3a98e986f81c990b7e16e"
+        "svg_sha256": "20b98b6abdff575836ba51bf6090abafcfac4cc2eb3955613b5e5c66b5296160"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "1f0a6491805b5f6d422598197851ca744074512058f3a98e986f81c990b7e16e"
+        "svg_sha256": "20b98b6abdff575836ba51bf6090abafcfac4cc2eb3955613b5e5c66b5296160"
       },
       {
         "name": "bpr-mark-ball",
-        "svg_sha256": "1f0a6491805b5f6d422598197851ca744074512058f3a98e986f81c990b7e16e"
+        "svg_sha256": "20b98b6abdff575836ba51bf6090abafcfac4cc2eb3955613b5e5c66b5296160"
       }
     ]
   }

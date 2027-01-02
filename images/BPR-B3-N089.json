@@ -32,10 +32,10 @@
       "height": 478
     },
     "crop": {
-      "x": 4,
-      "y": 5,
-      "width": 622,
-      "height": 472
+      "x": 11,
+      "y": 12,
+      "width": 608,
+      "height": 458
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Stationary pushed convoy carrying dangerous substances, day marks (Netherlands BPR-B3-N089).svg",
@@ -68,19 +68,20 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.962,
-        "chamfer": 0.998,
-        "hausdorff95": 0.997
+        "blurred_ssim": 0.949,
+        "chamfer": 0.999,
+        "hausdorff95": 0.998
       },
-      "svg_sha256": "b30a9e60738f6eb23c156eb19f169fad2397bf0720d072daf6aabc3e79eb8f96",
+      "svg_sha256": "4c0aada39a062c0a59d7ff833a9304d1f14fc97be013c7d1b81792689c2eac08",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
-    }
+      "date": "2027-01-02"
+    },
+    "fidelity_waiver": "The scan has faint vessel outlines and uneven printed waves. The SVG retains the standard waves and omits the frame."
   },
   "relations": {
     "composite_parent": null,
@@ -88,15 +89,15 @@
     "families": [
       {
         "name": "bpr-pushed-convoy",
-        "svg_sha256": "b30a9e60738f6eb23c156eb19f169fad2397bf0720d072daf6aabc3e79eb8f96"
+        "svg_sha256": "4c0aada39a062c0a59d7ff833a9304d1f14fc97be013c7d1b81792689c2eac08"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "b30a9e60738f6eb23c156eb19f169fad2397bf0720d072daf6aabc3e79eb8f96"
+        "svg_sha256": "4c0aada39a062c0a59d7ff833a9304d1f14fc97be013c7d1b81792689c2eac08"
       },
       {
         "name": "bpr-mark-cone",
-        "svg_sha256": "b30a9e60738f6eb23c156eb19f169fad2397bf0720d072daf6aabc3e79eb8f96"
+        "svg_sha256": "4c0aada39a062c0a59d7ff833a9304d1f14fc97be013c7d1b81792689c2eac08"
       }
     ]
   }

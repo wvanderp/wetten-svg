@@ -32,10 +32,10 @@
       "height": 493
     },
     "crop": {
-      "x": 17,
-      "y": 11,
-      "width": 621,
-      "height": 474
+      "x": 24,
+      "y": 18,
+      "width": 607,
+      "height": 460
     }
   },
   "semantics": {
@@ -47,7 +47,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Vessel unable to manoeuvre, day marks (Netherlands BPR-B3-N077).svg",
@@ -67,13 +67,13 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.981,
+        "blurred_ssim": 0.968,
         "chamfer": 0.999,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "ce7dbddab165b493cacb4622e13e7177cd7abf90fa68741fd99cb4cd1300c45e",
+      "svg_sha256": "b3f7b6bf07e7f3706ef74d004e9275b996e946410c1565c64e0e62d24b029dd4",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
@@ -87,15 +87,15 @@
     "families": [
       {
         "name": "bpr-vessel-motor",
-        "svg_sha256": "ce7dbddab165b493cacb4622e13e7177cd7abf90fa68741fd99cb4cd1300c45e"
+        "svg_sha256": "b3f7b6bf07e7f3706ef74d004e9275b996e946410c1565c64e0e62d24b029dd4"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "ce7dbddab165b493cacb4622e13e7177cd7abf90fa68741fd99cb4cd1300c45e"
+        "svg_sha256": "b3f7b6bf07e7f3706ef74d004e9275b996e946410c1565c64e0e62d24b029dd4"
       },
       {
         "name": "bpr-mark-ball",
-        "svg_sha256": "ce7dbddab165b493cacb4622e13e7177cd7abf90fa68741fd99cb4cd1300c45e"
+        "svg_sha256": "b3f7b6bf07e7f3706ef74d004e9275b996e946410c1565c64e0e62d24b029dd4"
       }
     ]
   }

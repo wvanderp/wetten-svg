@@ -1,3 +1,5 @@
+import json
+
 import pytest
 
 from wetsvg.lint import lint_file, lint_svg
@@ -185,10 +187,6 @@ def test_good_frame(lint_with, drawing):
         ),
         # A small sign that holds everything else.
         ('<rect x="5" width="95" height="50" fill="#aa0000"/>', "from the left edge"),
-        (
-            '<rect width="100" height="100" fill="none" stroke="#aa0000" stroke-width="5"/>',
-            "cut off: 2.5 past the left edge",
-        ),
         ('<polygon points="0,0 100,1 100,100 0,100" fill="#aa0000"/>', "90 degrees, not"),
         # Wider at the foot, but not the same on the left and the right; wider at the top.
         ('<polygon points="10,0 100,0 100,100 0,100" fill="#aa0000"/>', "90 degrees, not"),
@@ -221,3 +219,57 @@ def test_bad_frame(lint_with, drawing, message):
     issues = lint_with(FRAME, drawing)
     assert rules(issues) == {"frame"}
     assert any(message in issue.message for issue in issues)
+
+
+@pytest.mark.parametrize(
+    "border",
+    [
+        '<rect width="100" height="100" fill="none" stroke="#aa0000" stroke-width="5"/>',
+        '<rect x="2.5" y="2.5" width="95" height="95" rx="8" fill="#fefefe" '
+        'stroke="#000000" stroke-width="5"/>',
+        '<g transform="translate(0.5 0.5)" fill="none" stroke="#aa0000">'
+        '<path d="M0 0H99V99H0z"/></g>',
+        '<path d="M0 1H100M99 0V100" fill="none" stroke="#000000"/>',
+        '<rect width="100" height="100" fill="#000000"/>'
+        '<rect x="2" y="2" width="96" height="96" fill="#fefefe"/>',
+        '<path d="M0 0H100V100H0ZM2 2H98V98H2Z" fill="#aa0000" fill-rule="evenodd"/>',
+        '<path d="M0 0H100V100H0ZM2 2V98H98V2Z" fill="#aa0000"/>',
+    ],
+)
+def test_canvas_border(project, lint_with, border):
+    project.registry.config("BPR").colors["black"] = "#000000"
+    drawing = border + '<circle cx="50" cy="50" r="20" fill="#aa0000"/>'
+    assert rules(lint_with(FRAME, drawing)) == {"canvas-border"}
+
+
+def test_own_border(project, lint_with):
+    project.registry.config("BPR").colors["black"] = "#000000"
+    sidecar = project.images / "BPR-B7-A01a.json"
+    data = json.loads(sidecar.read_text())
+    data["semantics"]["own_border"] = "The black edge of the sign."
+    sidecar.write_text(json.dumps(data))
+    drawing = (
+        '<rect x="2.5" y="2.5" width="95" height="95" rx="8" fill="#fefefe" '
+        'stroke="#000000" stroke-width="5"/>'
+    )
+    assert lint_with(FRAME, drawing) == []
+    assert lint_file(sidecar, project) == []
+
+
+def test_sign_keyline(lint_with):
+    sign = (
+        '<rect width="100" height="100" rx="10" fill="#aa0000"/>'
+        '<rect x="4" y="4" width="92" height="92" rx="6" fill="none" '
+        'stroke="#fefefe" stroke-width="5"/>'
+    )
+    assert lint_with(FRAME, sign) == []
+
+
+def test_table_grid(project, lint_with):
+    project.registry.config("BPR").colors["black"] = "#000000"
+    table = (
+        '<rect x="2.5" y="2.5" width="95" height="95" fill="none" '
+        'stroke="#000000" stroke-width="5"/>'
+        '<path d="M2.5 50H97.5M50 2.5V97.5" fill="none" stroke="#000000" stroke-width="5"/>'
+    )
+    assert lint_with(FRAME, table) == []

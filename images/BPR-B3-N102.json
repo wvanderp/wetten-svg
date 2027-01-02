@@ -32,10 +32,10 @@
       "height": 478
     },
     "crop": {
-      "x": 1,
-      "y": 4,
-      "width": 620,
-      "height": 472
+      "x": 8,
+      "y": 11,
+      "width": 606,
+      "height": 458
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Working, grounded or sunken vessel, passage clear on both sides, avoid wash, day marks (Netherlands BPR-B3-N102).svg",
@@ -67,19 +67,20 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.97,
+        "blurred_ssim": 0.94,
         "chamfer": 0.999,
-        "hausdorff95": 0.998
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "bb77c3342b037f9fbd7db98f8e968386a7943594faa44241a03a589e8608879e",
+      "svg_sha256": "a5c128de51c7f1ba4d325256ae3ec394d769752ef7806ecaaa0551c614d01d55",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
-    }
+      "date": "2027-01-02"
+    },
+    "fidelity_waiver": "The cropped scan still has uneven waves and pale hull lines. The drawing keeps the shared smooth waves and omits the print frame."
   },
   "relations": {
     "composite_parent": null,
@@ -87,15 +88,15 @@
     "families": [
       {
         "name": "bpr-vessel-bow-view",
-        "svg_sha256": "bb77c3342b037f9fbd7db98f8e968386a7943594faa44241a03a589e8608879e"
+        "svg_sha256": "a5c128de51c7f1ba4d325256ae3ec394d769752ef7806ecaaa0551c614d01d55"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "bb77c3342b037f9fbd7db98f8e968386a7943594faa44241a03a589e8608879e"
+        "svg_sha256": "a5c128de51c7f1ba4d325256ae3ec394d769752ef7806ecaaa0551c614d01d55"
       },
       {
         "name": "bpr-mark-red-white-flag",
-        "svg_sha256": "bb77c3342b037f9fbd7db98f8e968386a7943594faa44241a03a589e8608879e"
+        "svg_sha256": "a5c128de51c7f1ba4d325256ae3ec394d769752ef7806ecaaa0551c614d01d55"
       }
     ]
   }

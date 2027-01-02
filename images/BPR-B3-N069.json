@@ -48,7 +48,7 @@
       "yellow"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Passenger vessel under way whose hull has a maximum length of less than 20 m, day marks (Netherlands BPR-B3-N069).svg",
@@ -66,16 +66,16 @@
     "review_status": "needs-review",
     "updated": "2027-01-01",
     "method": "seeded",
-    "fidelity_waiver": "The scan is coarse and grainy: the thin lines are pale and broken and the wave lines are frayed, which lowers the blurred SSIM without any difference in shape. The printed frame is too pale and speckled to read as a line, so the crop leaves it out while the drawing has it.",
+    "fidelity_waiver": "The scan is coarse and grainy: the thin lines are pale and broken and the wave lines are frayed, which lowers the blurred SSIM without any difference in shape.",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.911,
+        "blurred_ssim": 0.912,
         "chamfer": 0.998,
         "hausdorff95": 0.996
       },
-      "svg_sha256": "e8a4a19e5eb8ff1658b36ee399aee327b3bf0e2e4fcae80e0986b0a306e2f4d7",
+      "svg_sha256": "ccff19fb4ddaadefbf28ada46a9c66ee1fdb0c98486edc92bc5e3fc922bb13fa",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
@@ -89,11 +89,11 @@
     "families": [
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "e8a4a19e5eb8ff1658b36ee399aee327b3bf0e2e4fcae80e0986b0a306e2f4d7"
+        "svg_sha256": "ccff19fb4ddaadefbf28ada46a9c66ee1fdb0c98486edc92bc5e3fc922bb13fa"
       },
       {
         "name": "bpr-mark-diamond",
-        "svg_sha256": "e8a4a19e5eb8ff1658b36ee399aee327b3bf0e2e4fcae80e0986b0a306e2f4d7"
+        "svg_sha256": "ccff19fb4ddaadefbf28ada46a9c66ee1fdb0c98486edc92bc5e3fc922bb13fa"
       }
     ]
   }

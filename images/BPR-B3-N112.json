@@ -32,10 +32,10 @@
       "height": 478
     },
     "crop": {
-      "x": 0,
-      "y": 0,
-      "width": 623,
-      "height": 478
+      "x": 8,
+      "y": 10,
+      "width": 608,
+      "height": 461
     }
   },
   "semantics": {
@@ -48,7 +48,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Vessel of officials charged with supervision or investigation, or fireboat, day marks (Netherlands BPR-B3-N112).svg",
@@ -67,13 +67,13 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.961,
+        "blurred_ssim": 0.958,
         "chamfer": 0.999,
         "hausdorff95": 0.998
       },
-      "svg_sha256": "bc199c5ebe4304ae4b335b7ee478754495053bb1360a12d987cc8eee39a8b780",
+      "svg_sha256": "31c01eaf91bca083c398c6274edde93b69b4a16a1976145f0ecfa1b2cd11e40b",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
@@ -87,15 +87,15 @@
     "families": [
       {
         "name": "bpr-vessel-small-motor",
-        "svg_sha256": "bc199c5ebe4304ae4b335b7ee478754495053bb1360a12d987cc8eee39a8b780"
+        "svg_sha256": "31c01eaf91bca083c398c6274edde93b69b4a16a1976145f0ecfa1b2cd11e40b"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "bc199c5ebe4304ae4b335b7ee478754495053bb1360a12d987cc8eee39a8b780"
+        "svg_sha256": "31c01eaf91bca083c398c6274edde93b69b4a16a1976145f0ecfa1b2cd11e40b"
       },
       {
         "name": "bpr-flicker-light",
-        "svg_sha256": "bc199c5ebe4304ae4b335b7ee478754495053bb1360a12d987cc8eee39a8b780"
+        "svg_sha256": "31c01eaf91bca083c398c6274edde93b69b4a16a1976145f0ecfa1b2cd11e40b"
       }
     ]
   }

@@ -32,10 +32,10 @@
       "height": 471
     },
     "crop": {
-      "x": 3,
-      "y": 4,
-      "width": 617,
-      "height": 464
+      "x": 9,
+      "y": 10,
+      "width": 605,
+      "height": 452
     },
     "ignore": [
       {
@@ -56,7 +56,7 @@
       "yellow"
     ],
     "text_content": null,
-    "notes": "De genegeerde vlakjes zijn stofjes op de scan."
+    "notes": "De genegeerde vlakjes zijn stofjes op de scan. De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Section of a tow consisting of more than two vessels made fast side by side, day marks (Netherlands BPR-B3-N028).svg",
@@ -71,23 +71,23 @@
     "authors": [
       "wvdp"
     ],
-    "review_status": "needs-review",
-    "updated": "2027-01-01",
+    "review_status": "draft",
+    "updated": "2027-01-02",
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.981,
+        "blurred_ssim": 0.97,
         "chamfer": 0.999,
-        "hausdorff95": 0.998
+        "hausdorff95": 0.997
       },
-      "svg_sha256": "8d1b8d98f20ee5d16e80ac9b46fa0b27afed46e1c916cd51683b4f0516d965b8",
+      "svg_sha256": "beb54c5afb1975d25efe936a7c3e31c015c254a0c7e9608d1d5f5edc1d7f2e1f",
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-24"
+      "date": "2027-01-02"
     }
   },
   "relations": {
@@ -96,15 +96,15 @@
     "families": [
       {
         "name": "bpr-vessels-abreast",
-        "svg_sha256": "8d1b8d98f20ee5d16e80ac9b46fa0b27afed46e1c916cd51683b4f0516d965b8"
+        "svg_sha256": "beb54c5afb1975d25efe936a7c3e31c015c254a0c7e9608d1d5f5edc1d7f2e1f"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "8d1b8d98f20ee5d16e80ac9b46fa0b27afed46e1c916cd51683b4f0516d965b8"
+        "svg_sha256": "beb54c5afb1975d25efe936a7c3e31c015c254a0c7e9608d1d5f5edc1d7f2e1f"
       },
       {
         "name": "bpr-mark-ball",
-        "svg_sha256": "8d1b8d98f20ee5d16e80ac9b46fa0b27afed46e1c916cd51683b4f0516d965b8"
+        "svg_sha256": "beb54c5afb1975d25efe936a7c3e31c015c254a0c7e9608d1d5f5edc1d7f2e1f"
       }
     ]
   }

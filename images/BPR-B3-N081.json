@@ -32,10 +32,10 @@
       "height": 496
     },
     "crop": {
-      "x": 7,
-      "y": 11,
-      "width": 632,
-      "height": 479
+      "x": 17,
+      "y": 20,
+      "width": 612,
+      "height": 461
     }
   },
   "semantics": {
@@ -47,7 +47,7 @@
       "white"
     ],
     "text_content": null,
-    "notes": null
+    "notes": "De buitenste omlijsting van de bronafbeelding is weggelaten."
   },
   "commons": {
     "target_title": "File:Large vessel at anchor, day marks (Netherlands BPR-B3-N081).svg",
@@ -67,18 +67,18 @@
     "method": "seeded",
     "last_score": {
       "values": {
-        "blurred_ssim": 0.974,
+        "blurred_ssim": 0.969,
         "chamfer": 0.999,
         "hausdorff95": 0.997
       },
-      "svg_sha256": "689afad1acdbe35eeda73be138936dcf2b96341a7fd5b91e2ddf1efd024109ab",
+      "svg_sha256": "d18c86fa34a83a7a7c74e55758ad04924975005ad929f9543963c971b38f0b67",
       "tool_version": "0.1.0",
-      "date": "2026-12-27"
+      "date": "2027-01-02"
     },
     "last_lint": {
       "passed": true,
       "tool_version": "0.1.0",
-      "date": "2026-12-28"
+      "date": "2027-01-02"
     }
   },
   "relations": {
@@ -87,15 +87,15 @@
     "families": [
       {
         "name": "bpr-vessel-motor",
-        "svg_sha256": "689afad1acdbe35eeda73be138936dcf2b96341a7fd5b91e2ddf1efd024109ab"
+        "svg_sha256": "d18c86fa34a83a7a7c74e55758ad04924975005ad929f9543963c971b38f0b67"
       },
       {
         "name": "bpr-scene-water",
-        "svg_sha256": "689afad1acdbe35eeda73be138936dcf2b96341a7fd5b91e2ddf1efd024109ab"
+        "svg_sha256": "d18c86fa34a83a7a7c74e55758ad04924975005ad929f9543963c971b38f0b67"
       },
       {
         "name": "bpr-mark-ball",
-        "svg_sha256": "689afad1acdbe35eeda73be138936dcf2b96341a7fd5b91e2ddf1efd024109ab"
+        "svg_sha256": "d18c86fa34a83a7a7c74e55758ad04924975005ad929f9543963c971b38f0b67"
       }
     ]
   }

@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="622" viewBox="0 0 500 622">
   <title>E10: Parkeerschijf-zone met verplicht gebruik van parkeerschijf, tevens parkeerverbod indien er langer wordt geparkeerd dan de parkeerduur die op het bord is aangegeven</title>
   <desc>Parkeerschijf-zone met verplicht gebruik van parkeerschijf, tevens parkeerverbod indien er langer wordt geparkeerd dan de parkeerduur die op het bord is aangegeven. Tekst: ZONE P max 2h.</desc>
-  <rect x="0" y="0" width="500" height="622" fill="#000000"/>
-  <rect x="1.5" y="1.5" width="497" height="619" fill="#ffffff"/>
+  <rect width="500" height="622" fill="#ffffff"/>
   <path d="M155.5 50H194V59L167 91.5H194V100H153.5V91L180 58.5H155.5z" fill="#000000"/>
   <ellipse cx="225" cy="75" rx="16.5" ry="21" fill="none" stroke="#000000" stroke-width="8.5"/>
   <path d="M258 100V50H267L290 83V50H298.5V100H290L266 66V100z" fill="#000000"/>
